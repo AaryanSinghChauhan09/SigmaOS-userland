@@ -8,17 +8,17 @@ require_command quickshell
 
 stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
-mkdir -p "$stage/services" "$stage/bin" "$stage/home/.local/state/omarchy/current"
+mkdir -p "$stage/services" "$stage/bin" "$stage/home/.local/state/sigmaos/current"
 printf 'P6\n1 1\n255\n\377\000\377' >"$stage/still.ppm"
-ln -s "$stage/still.ppm" "$stage/home/.local/state/omarchy/current/background"
+ln -s "$stage/still.ppm" "$stage/home/.local/state/sigmaos/current/background"
 ln -s "$ROOT/shell/Commons" "$stage/Commons"
 cp "$ROOT/shell/services/BackgroundIntro.qml" "$stage/services/"
 cp "$SHELL_TEST_DIR/fixtures/background-startup/shell.qml" "$stage/shell.qml"
-cat >"$stage/bin/omarchy-theme-bg-boot-intro" <<'SH'
+cat >"$stage/bin/sigmaos-theme-bg-boot-intro" <<'SH'
 #!/bin/bash
 exit 0
 SH
-chmod +x "$stage/bin/omarchy-theme-bg-boot-intro"
+chmod +x "$stage/bin/sigmaos-theme-bg-boot-intro"
 output=$(HOME="$stage/home" PATH="$stage/bin:$PATH" timeout 6 quickshell -p "$stage" --no-color 2>&1) || fail "background startup fixture exits cleanly" "$output"
 [[ $output == *"RESULT pass"* ]] || fail "the wallpaper restores before background plugin loading" "$output"
 if rg -q 'RESULT fail|ReferenceError|TypeError|Error:|Unable to assign|Binding loop' <<<"$output"; then

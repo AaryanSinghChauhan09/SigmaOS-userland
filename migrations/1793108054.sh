@@ -1,3 +1,3 @@
-echo "Install the native Omarchy screensaver"
+echo "Install the native SigmaOS screensaver"
 
-omarchy-pkg-add omarchy-screensaver
+sigmaos-pkg-add sigmaos-screensaver

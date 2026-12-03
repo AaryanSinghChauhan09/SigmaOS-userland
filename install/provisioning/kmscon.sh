@@ -1,4 +1,4 @@
-# The installer and first-boot owner setup (omarchy-provision-owner) are drawn
+# The installer and first-boot owner setup (sigmaos-provision-owner) are drawn
 # in kmscon: real fonts in place of the console's one bitmap font, so both read
 # the same on every machine and in Chinese, Japanese and Korean too. The ISO
 # vendors this very file beside its copy of setup-form.sh, so an install and
@@ -6,24 +6,24 @@
 #
 # kmscon takes its keyboard layout and its font once, at its start. Both
 # callers ask for a layout and a language, so they have kmscon started again
-# once either changes what kmscon was started with: OMARCHY_KMSCON_XKB and
-# OMARCHY_KMSCON_FACE, which the command it runs finds in its environment
-# beside OMARCHY_KMSCON=1.
+# once either changes what kmscon was started with: SIGMAOS_KMSCON_XKB and
+# SIGMAOS_KMSCON_FACE, which the command it runs finds in its environment
+# beside SIGMAOS_KMSCON=1.
 #
-#   omarchy_keymap_xkb_extra <keymap>
+#   sigmaos_keymap_xkb_extra <keymap>
 #       XKB "layout variant options" ("-" for none) for a keymap of the form
 #       that systemd's kbd-model-map lacks; 1 for any other keymap
-#   omarchy_keymap_xkb <keymap>      XKB "layout model variant options" for a
+#   sigmaos_keymap_xkb <keymap>      XKB "layout model variant options" for a
 #                                    console keymap, us for one nobody knows
-#   omarchy_kmscon_face <lang>       the font family Han characters are drawn in
-#   omarchy_kmscon <log> <keymap> <lang> <#rrggbb or ""> <command...>
+#   sigmaos_kmscon_face <lang>       the font family Han characters are drawn in
+#   sigmaos_kmscon <log> <keymap> <lang> <#rrggbb or ""> <command...>
 #       run command in kmscon on this VT; returns when kmscon ends
 
 # The form's keymaps that kbd-model-map lacks, as its rows for the nearest
 # keymap give them, so kmscon and the desktop type what the console does:
 # kbd's cz is QWERTY and bg-cp1251 phonetic. Non-Latin layouts keep a US layout
 # to switch to, so the shared password stays typeable.
-omarchy_keymap_xkb_extra() {
+sigmaos_keymap_xkb_extra() {
   local layout variant=- options=- switch=grp:shifts_toggle,grp_led:scroll
   case $1 in
     colemak) layout=us variant=colemak ;;
@@ -43,9 +43,9 @@ omarchy_keymap_xkb_extra() {
 # typed in it is typed again at boot under that keymap: the layouts must place
 # keys alike. From systemd's table, the one localectl and the installed system
 # use.
-omarchy_keymap_xkb() {
+sigmaos_keymap_xkb() {
   local keymap=${1:-us} layout="" model=- variant=- options=-
-  if ! read -r layout variant options < <(omarchy_keymap_xkb_extra "$keymap"); then
+  if ! read -r layout variant options < <(sigmaos_keymap_xkb_extra "$keymap"); then
     read -r layout model variant options < <(awk -v k="$keymap" '$1 == k { print $2, $3, $4, $5; exit }' /usr/share/systemd/kbd-model-map 2>/dev/null) || true
   fi
   printf '%s %s %s %s\n' "${layout:-us}" "${model:--}" "${variant:--}" "${options:--}"
@@ -53,7 +53,7 @@ omarchy_keymap_xkb() {
 
 # Han characters take a different form in each CJK language, and Noto's
 # collection carries every one of them: draw them as the language writes them.
-omarchy_kmscon_face() {
+sigmaos_kmscon_face() {
   case $1 in
     ja) printf 'Noto Sans Mono CJK JP' ;;
     ko) printf 'Noto Sans Mono CJK KR' ;;
@@ -67,7 +67,7 @@ omarchy_kmscon_face() {
 # spans under half the screen, as it did there. At least 44 rows (a row is 1.33
 # of the height), so an ultrawide panel is sized by its height, and never under
 # 14 px, which a small screen stays readable at.
-omarchy_kmscon_font_size() {
+sigmaos_kmscon_font_size() {
   local w h size
   { IFS=, read -r w h </sys/class/graphics/fb0/virtual_size; } 2>/dev/null || { w=1280 h=800; }
   size=$((w / 108))
@@ -76,7 +76,7 @@ omarchy_kmscon_font_size() {
   printf '%s' "$size"
 }
 
-omarchy_kmscon() {
+sigmaos_kmscon() {
   local log=$1 keymap=$2 language=$3 color=${4#\#}
   local layout model variant options bright_red="247, 118, 142"
   shift 4
@@ -85,10 +85,10 @@ omarchy_kmscon() {
   [[ $color =~ ^[0-9a-fA-F]{6}$ ]] && bright_red="$((16#${color:0:2})), $((16#${color:2:2})), $((16#${color:4:2}))"
 
   (
-    export OMARCHY_KMSCON=1 OMARCHY_KMSCON_XKB OMARCHY_KMSCON_FACE
-    OMARCHY_KMSCON_XKB=$(omarchy_keymap_xkb "$keymap")
-    OMARCHY_KMSCON_FACE=$(omarchy_kmscon_face "$language")
-    read -r layout model variant options <<<"$OMARCHY_KMSCON_XKB"
+    export SIGMAOS_KMSCON=1 SIGMAOS_KMSCON_XKB SIGMAOS_KMSCON_FACE
+    SIGMAOS_KMSCON_XKB=$(sigmaos_keymap_xkb "$keymap")
+    SIGMAOS_KMSCON_FACE=$(sigmaos_kmscon_face "$language")
+    read -r layout model variant options <<<"$SIGMAOS_KMSCON_XKB"
     [[ $model == "-" ]] && model=""
     [[ $variant == "-" ]] && variant=""
     [[ $options == "-" ]] && options=""
@@ -108,8 +108,8 @@ omarchy_kmscon() {
       --no-mouse \
       --dpms-timeout=0 \
       --font-engine=pango \
-      --font-name="JetBrainsMono Nerd Font,$OMARCHY_KMSCON_FACE,monospace" \
-      --font-size="$(omarchy_kmscon_font_size)" \
+      --font-name="JetBrainsMono Nerd Font,$SIGMAOS_KMSCON_FACE,monospace" \
+      --font-size="$(sigmaos_kmscon_font_size)" \
       --xkb-layout="$layout" \
       ${model:+--xkb-model="$model"} \
       ${variant:+--xkb-variant="$variant"} \

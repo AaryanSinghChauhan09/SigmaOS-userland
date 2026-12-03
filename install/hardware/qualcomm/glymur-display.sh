@@ -2,9 +2,9 @@
 # whose trees name their own SoC but carry Glymur's display, USB-C and GPU
 # blocks.
 
-mkinitcpio_dir=${OMARCHY_QUALCOMM_MKINITCPIO_DIR:-/etc/mkinitcpio.conf.d}
+mkinitcpio_dir=${SIGMAOS_QUALCOMM_MKINITCPIO_DIR:-/etc/mkinitcpio.conf.d}
 
-if omarchy-hw-aarch64-qualcomm && omarchy-hw-match-device-tree qcom,glymur qcom,mahua qcom,kalambo; then
+if sigmaos-hw-aarch64-qualcomm && sigmaos-hw-match-device-tree qcom,glymur qcom,mahua qcom,kalambo; then
   # Glymur's display driver resets the panel's output when it loads from the
   # initramfs, and draws again only once its USB-C outputs have bound, which
   # waits for pmic_glink_altmode. Without it here the unlock prompt stays

@@ -1,13 +1,13 @@
-echo "Move Elsewhen, the world clock, into Omarchy as omarchy.elsewhen"
+echo "Move Elsewhen, the world clock, into SigmaOS as sigmaos.elsewhen"
 
 # The widget keeps its entry, and with it the cities and settings stored there.
-config_file="$HOME/.config/omarchy/shell.json"
+config_file="$HOME/.config/sigmaos/shell.json"
 if [[ -s $config_file ]]; then
   tmp=$(mktemp)
   jq '
     def rename:
-      if . == "omacom.elsewhen" then "omarchy.elsewhen"
-      elif type == "object" and .id == "omacom.elsewhen" then .id = "omarchy.elsewhen"
+      if . == "AaryanSinghChauhan09.elsewhen" then "sigmaos.elsewhen"
+      elif type == "object" and .id == "AaryanSinghChauhan09.elsewhen" then .id = "sigmaos.elsewhen"
       end;
 
     if (.bar.layout | type) == "object" then .bar.layout |= map_values(if type == "array" then map(rename) end) end
@@ -20,11 +20,11 @@ fi
 
 # Dev checkouts found the packaged plugin through this link; one the user made
 # elsewhere is left alone.
-user_plugin="$HOME/.config/omarchy/plugins/omacom.elsewhen"
-if [[ -L $user_plugin && $(readlink "$user_plugin") == /usr/share/omarchy/* ]]; then
+user_plugin="$HOME/.config/sigmaos/plugins/AaryanSinghChauhan09.elsewhen"
+if [[ -L $user_plugin && $(readlink "$user_plugin") == /usr/share/sigmaos/* ]]; then
   rm "$user_plugin"
 fi
 
-rm -rf "${XDG_CACHE_HOME:-$HOME/.cache}/omacom-elsewhen"
+rm -rf "${XDG_CACHE_HOME:-$HOME/.cache}/AaryanSinghChauhan09-elsewhen"
 
-omarchy-pkg-drop elsewhen
+sigmaos-pkg-drop elsewhen

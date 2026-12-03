@@ -1,6 +1,6 @@
 name: Tests
 
-# Runs ./test/all on a real Omarchy install: the VM image of the current
+# Runs ./test/all on a real SigmaOS install: the VM image of the current
 # release, booted fresh for the run, with this checkout's code copied in.
 # The package recipes are checked out beside it, because some tests hold
 # this repository's scripts against them. Nothing it runs holds a secret, so
@@ -23,16 +23,16 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 30
     env:
-      SITE: https://nightly.omarchy.org
+      SITE: https://nightly.sigmaos.org
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          path: src/omarchy
+          path: src/sigmaos
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: omacom/omarchy-pkgs
-          path: src/omarchy-pkgs
+          repository: AaryanSinghChauhan09/sigmaos-pkgs
+          path: src/sigmaos-pkgs
           persist-credentials: false
 
       - name: Install the fetch tools
@@ -40,8 +40,8 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq --no-install-recommends aria2 jq
 
-      # The image of the current release: an installed Omarchy with user
-      # omarchy, built and boot-tested by omarchy-iso. It is fetched from
+      # The image of the current release: an installed SigmaOS with user
+      # sigmaos, built and boot-tested by sigmaos-iso. It is fetched from
       # Cloudflare on every run, into RAM: runners write their disk at 200
       # or 400 MB/s, which bound the fetch to 15-31 s, and /dev/shm took it
       # in 7-12 s on eight runners. Restoring it from the Actions cache took
@@ -50,7 +50,7 @@ jobs:
         run: |
           mkdir -p /dev/shm/image && cd /dev/shm/image
           curl -fsS --retry 3 -o latest.json "$SITE/stable/latest.json"
-          jq -r '"Image: Omarchy \(.omarchy_version), kernel \(.kernel)"' latest.json | tee -a "$GITHUB_STEP_SUMMARY"
+          jq -r '"Image: SigmaOS \(.sigmaos_version), kernel \(.kernel)"' latest.json | tee -a "$GITHUB_STEP_SUMMARY"
           unpacked=$(jq -r .vm.unpacked latest.json)
           for file in vmlinuz initrd cmdline; do
             curl -fsS --retry 3 -o "$file" "$unpacked$file"
@@ -63,21 +63,21 @@ jobs:
 
       # QEMU runs in an Arch container on the runner's KVM: Arch's current
       # QEMU (11) instead of the runner's older one, the same as
-      # omarchy-iso's install test and an Omarchy workstation.
+      # sigmaos-iso's install test and an SigmaOS workstation.
       - name: Run the tests in the VM
         run: |
           sudo chmod 0666 /dev/kvm
           docker run --rm --device /dev/kvm -v "$PWD:/w" -v /dev/shm/image:/image:ro -w /w -e VM_STATE_DIR=/tmp -e MEM=6G \
             ghcr.io/archlinux/archlinux:latest bash -euo pipefail -c '
               # pacman 7 fails every sync on a kernel without Landlock, which
-              # these runners have; omarchy-iso does the same.
+              # these runners have; sigmaos-iso does the same.
               if ! grep -qw landlock /sys/kernel/security/lsm 2>/dev/null; then
                 printf "#!/bin/sh\nexec /usr/bin/pacman --disable-sandbox \"\$@\"\n" >/usr/local/bin/pacman
                 chmod 0755 /usr/local/bin/pacman
               fi
               # Our own Arch mirror first, the public ones after it; a mirror
               # that drops one file must not fail the run: try again.
-              sed -i "1i Server = https://mirror.omarchy.org/\$repo/os/\$arch" /etc/pacman.d/mirrorlist
+              sed -i "1i Server = https://mirror.sigmaos.org/\$repo/os/\$arch" /etc/pacman.d/mirrorlist
               for attempt in 1 2 3; do
                 if pacman -Syu --noconfirm --needed qemu-system-x86 qemu-hw-display-virtio-gpu qemu-hw-display-virtio-vga qemu-img openssh >/dev/null; then
                   break
@@ -90,7 +90,7 @@ jobs:
                 fi
               done
               qemu-system-x86_64 --version | head -n 1
-              src/omarchy/test/ci-vm /image src out
+              src/sigmaos/test/ci-vm /image src out
             '
 
       # The container ran as root: its output belongs to root until here.

@@ -1,8 +1,8 @@
-# The setup form: every question Omarchy asks a human to describe their machine
+# The setup form: every question SigmaOS asks a human to describe their machine
 # — language, keyboard, account, hostname, timezone — the table they are reviewed
 # in, plus the rules those answers are checked against. Shared by the two places that ask them: the ISO
 # configurator's user step and this package's first-boot owner setup
-# (omarchy-provision-owner). Sourced by both, so the copies cannot drift the way
+# (sigmaos-provision-owner). Sourced by both, so the copies cannot drift the way
 # the keyboard list already did.
 #
 # Every prompt reports one of three statuses, and both callers read them the
@@ -22,20 +22,20 @@
 # keyboard_input_method, keyboard_xkb_layout, username,
 # password, password_confirmation, full_name, email_address, hostname, timezone.
 #
-# Callers may also set OMARCHY_FORM_LANGUAGE (a language registry code for the
-# form's text), OMARCHY_FORM_KEYBOARD_DEFAULT (a layout label to preselect),
-# OMARCHY_FORM_TIMEZONE_DEFAULT (a timezone that beats the network's guess) and
-# OMARCHY_FORM_TIMEZONE_FALLBACK (one used only when that guess fails).
-# omarchy_prompt_language sets the first and, from the language picked, the
+# Callers may also set SIGMAOS_FORM_LANGUAGE (a language registry code for the
+# form's text), SIGMAOS_FORM_KEYBOARD_DEFAULT (a layout label to preselect),
+# SIGMAOS_FORM_TIMEZONE_DEFAULT (a timezone that beats the network's guess) and
+# SIGMAOS_FORM_TIMEZONE_FALLBACK (one used only when that guess fails).
+# sigmaos_prompt_language sets the first and, from the language picked, the
 # second and fourth.
 
 # The form is drawn on the Linux console, whose font (console-font.sh) covers
 # Latin, Cyrillic and Greek. These are the languages it can be read in there;
 # any other is listed under its English name and leaves the form in English.
-OMARCHY_FORM_CONSOLE_LANGUAGES='bg ca cs da de el en es-MX et fi fil fr ga hr hu id is it lt lv ms nl no pl pt pt-BR ro ru sk sl sr sv sw tr uk uz'
+SIGMAOS_FORM_CONSOLE_LANGUAGES='bg ca cs da de el en es-MX et fi fil fr ga hr hu id is it lt lv ms nl no pl pt pt-BR ro ru sk sl sr sv sw tr uk uz'
 
-OMARCHY_FORM_BACK=1
-OMARCHY_FORM_SIGNAL=130
+SIGMAOS_FORM_BACK=1
+SIGMAOS_FORM_SIGNAL=130
 
 # How every screen of the form looks. gum's key hints ("enter submit") are
 # hardcoded English and add nothing to prompts that already say what to do.
@@ -57,7 +57,7 @@ export COLORTERM=${COLORTERM:-yes}
 # so an alphabetical English (US) landed deep enough to sit alone at the edge
 # of a page of layouts nobody scanning for it reads. Up here the default and
 # its variants are the first thing on screen no matter how the list grows.
-OMARCHY_KEYBOARD_LAYOUTS=$'English (US)|us
+SIGMAOS_KEYBOARD_LAYOUTS=$'English (US)|us
 English (UK)|uk
 English (US, Dvorak)|dvorak
 English (US, Colemak)|colemak
@@ -110,14 +110,14 @@ Tajik|tj_alt-UTF8
 Turkish|trq
 Ukrainian|ua'
 
-OMARCHY_USERNAME_PATTERN='^[a-z_][a-z0-9_-]*[$]?$'
-OMARCHY_RESERVED_USERNAMES='^(root|bin|daemon|mail|ftp|http|nobody|dbus|systemd-coredump|systemd-network|systemd-oom|systemd-journal-remote|systemd-resolve|systemd-timesync|tss|uuidd|alpm|git|avahi|cups|cups-browsed|lp|_talkd|polkitd|rtkit|qemu|brltty|gluster|rpc|libvirt-qemu|pcscd|nvidia-persistenced|sddm)$'
-OMARCHY_HOSTNAME_PATTERN='^[A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?$'
-OMARCHY_HOSTNAME_DEFAULT='omarchy'
+SIGMAOS_USERNAME_PATTERN='^[a-z_][a-z0-9_-]*[$]?$'
+SIGMAOS_RESERVED_USERNAMES='^(root|bin|daemon|mail|ftp|http|nobody|dbus|systemd-coredump|systemd-network|systemd-oom|systemd-journal-remote|systemd-resolve|systemd-timesync|tss|uuidd|alpm|git|avahi|cups|cups-browsed|lp|_talkd|polkitd|rtkit|qemu|brltty|gluster|rpc|libvirt-qemu|pcscd|nvidia-persistenced|sddm)$'
+SIGMAOS_HOSTNAME_PATTERN='^[A-Za-z0-9]([A-Za-z0-9-]{0,61}[A-Za-z0-9])?$'
+SIGMAOS_HOSTNAME_DEFAULT='sigmaos'
 
 # Installer targets are empty, so any account is fair game; first-boot setup
 # overrides this because its machine already has users.
-omarchy_username_taken() { return 1; }
+sigmaos_username_taken() { return 1; }
 
 # `x=$(gum ...) && status=0 || status=$?` rather than a bare assignment followed
 # by `status=$?`: one caller runs under `set -e`, where a cancelled prompt is a
@@ -126,30 +126,30 @@ omarchy_username_taken() { return 1; }
 # Install media for one market can leave its keyboard and timezone choices for
 # a first-boot owner setup: plain KEY=value lines, read as data. The live
 # installer sets the same defaults in its environment instead.
-omarchy_form_defaults=${OMARCHY_FORM_DEFAULTS:-/etc/omarchy/form-defaults}
-if [[ -r $omarchy_form_defaults ]]; then
-  while IFS='=' read -r omarchy_form_key omarchy_form_value; do
-    case "$omarchy_form_key" in
-      KEYBOARD) : "${OMARCHY_FORM_KEYBOARD_DEFAULT:=$omarchy_form_value}" ;;
-      TIMEZONE) : "${OMARCHY_FORM_TIMEZONE_DEFAULT:=$omarchy_form_value}" ;;
+sigmaos_form_defaults=${SIGMAOS_FORM_DEFAULTS:-/etc/sigmaos/form-defaults}
+if [[ -r $sigmaos_form_defaults ]]; then
+  while IFS='=' read -r sigmaos_form_key sigmaos_form_value; do
+    case "$sigmaos_form_key" in
+      KEYBOARD) : "${SIGMAOS_FORM_KEYBOARD_DEFAULT:=$sigmaos_form_value}" ;;
+      TIMEZONE) : "${SIGMAOS_FORM_TIMEZONE_DEFAULT:=$sigmaos_form_value}" ;;
     esac
-  done <"$omarchy_form_defaults"
-  unset omarchy_form_key omarchy_form_value
+  done <"$sigmaos_form_defaults"
+  unset sigmaos_form_key sigmaos_form_value
 fi
 # A layout the caller or the install media named: the one a language's own
 # layout does not replace.
-omarchy_form_keyboard_preset=${OMARCHY_FORM_KEYBOARD_DEFAULT:-}
+sigmaos_form_keyboard_preset=${SIGMAOS_FORM_KEYBOARD_DEFAULT:-}
 
-# The form's strings live in Omarchy's CLI catalogs, which the live ISO carries
-# too. The caller names the language in OMARCHY_FORM_LANGUAGE; English fills in.
-omarchy_form_i18n=${OMARCHY_PATH:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}/default/i18n
+# The form's strings live in SigmaOS's CLI catalogs, which the live ISO carries
+# too. The caller names the language in SIGMAOS_FORM_LANGUAGE; English fills in.
+sigmaos_form_i18n=${SIGMAOS_PATH:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}/default/i18n
 
-# omarchy_form_text <key> [args...]: the string, %1.. filled from the arguments.
-omarchy_form_text() {
-  local language=${OMARCHY_FORM_LANGUAGE:-en} text key=$1 arg i=1
-  local -a catalogs=("$omarchy_form_i18n/en/cli.json")
-  [[ $language =~ ^[a-z]{2,3}(-[A-Z]{2})?$ && -r $omarchy_form_i18n/$language/cli.json ]] &&
-    catalogs=("$omarchy_form_i18n/$language/cli.json" "${catalogs[@]}")
+# sigmaos_form_text <key> [args...]: the string, %1.. filled from the arguments.
+sigmaos_form_text() {
+  local language=${SIGMAOS_FORM_LANGUAGE:-en} text key=$1 arg i=1
+  local -a catalogs=("$sigmaos_form_i18n/en/cli.json")
+  [[ $language =~ ^[a-z]{2,3}(-[A-Z]{2})?$ && -r $sigmaos_form_i18n/$language/cli.json ]] &&
+    catalogs=("$sigmaos_form_i18n/$language/cli.json" "${catalogs[@]}")
   text=$(jq -rn --arg key "$1" 'first(inputs | .[$key] // empty) // empty' "${catalogs[@]}" 2>/dev/null) || text=""
   text=${text:-$key}
   shift
@@ -161,16 +161,16 @@ omarchy_form_text() {
 }
 
 # Beside this file in the runtime, and beside the copy the ISO vendors.
-omarchy_form_language_defaults=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/language-defaults.json
+sigmaos_form_language_defaults=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/language-defaults.json
 
-omarchy_form_language_drawn() {
-  [[ " $OMARCHY_FORM_CONSOLE_LANGUAGES " == *" $1 "* ]]
+sigmaos_form_language_drawn() {
+  [[ " $SIGMAOS_FORM_CONSOLE_LANGUAGES " == *" $1 "* ]]
 }
 
-omarchy_form_language_label() {
+sigmaos_form_language_label() {
   local field=englishName
-  omarchy_form_language_drawn "$1" && field=name
-  jq -r --arg code "$1" --arg field "$field" '.[$code][$field] // $code' "$omarchy_form_i18n/locales.json" 2>/dev/null || printf '%s' "$1"
+  sigmaos_form_language_drawn "$1" && field=name
+  jq -r --arg code "$1" --arg field "$field" '.[$code][$field] // $code' "$sigmaos_form_i18n/locales.json" 2>/dev/null || printf '%s' "$1"
 }
 
 # What follows from the language: the form's own text, the layout preselected
@@ -179,48 +179,48 @@ omarchy_form_language_label() {
 # no single country (English, Arabic, Swahili, Tamil) falls back to UTC: with
 # no fallback the timezone step opens on a search, where Enter takes the first
 # zone, Africa/Abidjan.
-omarchy_form_use_language() {
-  local defaults=$omarchy_form_language_defaults keyboard_default="" timezone_default=""
+sigmaos_form_use_language() {
+  local defaults=$sigmaos_form_language_defaults keyboard_default="" timezone_default=""
   language=$1
-  OMARCHY_FORM_LANGUAGE=en
-  omarchy_form_language_drawn "$language" && OMARCHY_FORM_LANGUAGE=$language
+  SIGMAOS_FORM_LANGUAGE=en
+  sigmaos_form_language_drawn "$language" && SIGMAOS_FORM_LANGUAGE=$language
 
   if [[ -r $defaults ]]; then
     keyboard_default=$(jq -r --arg code "$language" '.[$code].keyboard // empty' "$defaults" 2>/dev/null) || keyboard_default=""
     timezone_default=$(jq -r --arg code "$language" '.[$code].timezone // empty' "$defaults" 2>/dev/null) || timezone_default=""
   fi
-  OMARCHY_FORM_KEYBOARD_DEFAULT=${omarchy_form_keyboard_preset:-${keyboard_default:-English (US)}}
-  OMARCHY_FORM_TIMEZONE_FALLBACK=${timezone_default:-UTC}
+  SIGMAOS_FORM_KEYBOARD_DEFAULT=${sigmaos_form_keyboard_preset:-${keyboard_default:-English (US)}}
+  SIGMAOS_FORM_TIMEZONE_FALLBACK=${timezone_default:-UTC}
 }
 
-# Every Omarchy language, English first and the rest alphabetical by what is
+# Every SigmaOS language, English first and the rest alphabetical by what is
 # shown, with the current one selected.
-omarchy_prompt_language() {
+sigmaos_prompt_language() {
   local choice status drawn
-  drawn=$(printf '%s\n' $OMARCHY_FORM_CONSOLE_LANGUAGES | jq -R . | jq -sc .)
+  drawn=$(printf '%s\n' $SIGMAOS_FORM_CONSOLE_LANGUAGES | jq -R . | jq -sc .)
   choice=$(jq -r --argjson drawn "$drawn" '
       to_entries
       | map({code: .key, label: (if (.key | IN($drawn[])) then .value.name else .value.englishName end)})
       | sort_by(.code != "en", (.label | sub("^Í"; "I") | sub("^Č"; "C") | ascii_downcase))
       | .[] | "\(.label)\t\(.code)"
-    ' "$omarchy_form_i18n/locales.json" |
-    gum choose --height 10 --label-delimiter $'\t' --selected "$(omarchy_form_language_label "${language:-en}")" \
-      --header "$(omarchy_form_text setupForm.languageHeader)") && status=0 || status=$?
+    ' "$sigmaos_form_i18n/locales.json" |
+    gum choose --height 10 --label-delimiter $'\t' --selected "$(sigmaos_form_language_label "${language:-en}")" \
+      --header "$(sigmaos_form_text setupForm.languageHeader)") && status=0 || status=$?
   ((status == 0)) || return $status
   [[ -n $choice ]] || return 1
 
-  omarchy_form_use_language "$choice"
+  sigmaos_form_use_language "$choice"
 }
 
-omarchy_prompt_keyboard() {
-  local choice status default=${OMARCHY_FORM_KEYBOARD_DEFAULT:-English (US)}
+sigmaos_prompt_keyboard() {
+  local choice status default=${SIGMAOS_FORM_KEYBOARD_DEFAULT:-English (US)}
   # gum splits --selected on commas, so "Chinese (Simplified, Pinyin)" needs them escaped.
-  choice=$(printf '%s\n' "$OMARCHY_KEYBOARD_LAYOUTS" | cut -d'|' -f1 |
-    gum choose --height 10 --selected "${default//,/\\,}" --header "$(omarchy_form_text setupForm.keyboardHeader)") && status=0 || status=$?
+  choice=$(printf '%s\n' "$SIGMAOS_KEYBOARD_LAYOUTS" | cut -d'|' -f1 |
+    gum choose --height 10 --selected "${default//,/\\,}" --header "$(sigmaos_form_text setupForm.keyboardHeader)") && status=0 || status=$?
   ((status == 0)) || return $status
 
   local selection
-  selection=$(printf '%s\n' "$OMARCHY_KEYBOARD_LAYOUTS" | awk -F'|' -v c="$choice" '$1==c{print; exit}')
+  selection=$(printf '%s\n' "$SIGMAOS_KEYBOARD_LAYOUTS" | awk -F'|' -v c="$choice" '$1==c{print; exit}')
   [[ -n $selection ]] || return 1
   IFS='|' read -r keyboard_label keyboard keyboard_input_method keyboard_xkb_layout <<< "$selection"
   keyboard_input_method=${keyboard_input_method:-none}
@@ -229,56 +229,56 @@ omarchy_prompt_keyboard() {
 
 # Root-side persistence. Console keymaps remain real keymaps; the input
 # preference survives separately for every user of the installed system.
-omarchy_persist_input_selection() {
+sigmaos_persist_input_selection() {
   local target_root=${1:-} method=${keyboard_input_method:-none} layout=${keyboard_xkb_layout:-}
   case "$method" in none | mozc | hangul | pinyin | chewing | cangjie5) ;; *) return 1 ;; esac
   case "$layout" in "" | kr | kr:kr104 | la) ;; *) return 1 ;; esac
-  mkdir -p "$target_root/etc/omarchy"
-  printf 'INPUT_METHOD=%s\nXKB_LAYOUT=%s\n' "$method" "$layout" > "$target_root/etc/omarchy/input-method"
+  mkdir -p "$target_root/etc/sigmaos"
+  printf 'INPUT_METHOD=%s\nXKB_LAYOUT=%s\n' "$method" "$layout" > "$target_root/etc/sigmaos/input-method"
 }
 
-omarchy_prompt_username() {
+sigmaos_prompt_username() {
   local status
   while true; do
-    username=$(gum input --placeholder "$(omarchy_form_text setupForm.usernamePlaceholder)" --prompt.foreground="#845DF9" --prompt "$(omarchy_form_text setupForm.usernamePrompt)") && status=0 || status=$?
+    username=$(gum input --placeholder "$(sigmaos_form_text setupForm.usernamePlaceholder)" --prompt.foreground="#845DF9" --prompt "$(sigmaos_form_text setupForm.usernamePrompt)") && status=0 || status=$?
     ((status == 0)) || return $status
 
-    if [[ "$username" =~ $OMARCHY_USERNAME_PATTERN ]]; then
-      if [[ "$username" =~ $OMARCHY_RESERVED_USERNAMES ]]; then
-        notice "$(omarchy_form_text setupForm.usernameReserved)" 1
-      elif omarchy_username_taken "$username"; then
-        notice "$(omarchy_form_text setupForm.usernameTaken)" 1
+    if [[ "$username" =~ $SIGMAOS_USERNAME_PATTERN ]]; then
+      if [[ "$username" =~ $SIGMAOS_RESERVED_USERNAMES ]]; then
+        notice "$(sigmaos_form_text setupForm.usernameReserved)" 1
+      elif sigmaos_username_taken "$username"; then
+        notice "$(sigmaos_form_text setupForm.usernameTaken)" 1
       else
         return 0
       fi
     else
-      notice "$(omarchy_form_text setupForm.usernameInvalid)" 1
+      notice "$(sigmaos_form_text setupForm.usernameInvalid)" 1
     fi
   done
 }
 
-omarchy_prompt_password() {
+sigmaos_prompt_password() {
   local status
   while true; do
-    password=$(gum input --placeholder "$(omarchy_form_text setupForm.passwordPlaceholder)" --prompt.foreground="#845DF9" --password --prompt "$(omarchy_form_text setupForm.passwordPrompt)") && status=0 || status=$?
+    password=$(gum input --placeholder "$(sigmaos_form_text setupForm.passwordPlaceholder)" --prompt.foreground="#845DF9" --password --prompt "$(sigmaos_form_text setupForm.passwordPrompt)") && status=0 || status=$?
     ((status == 0)) || return $status
-    password_confirmation=$(gum input --placeholder "$(omarchy_form_text setupForm.confirmPlaceholder)" --prompt.foreground="#845DF9" --password --prompt "$(omarchy_form_text setupForm.confirmPrompt)") && status=0 || status=$?
+    password_confirmation=$(gum input --placeholder "$(sigmaos_form_text setupForm.confirmPlaceholder)" --prompt.foreground="#845DF9" --password --prompt "$(sigmaos_form_text setupForm.confirmPrompt)") && status=0 || status=$?
     ((status == 0)) || return $status
 
     if [[ -n "$password" && "$password" == "$password_confirmation" ]]; then
       return 0
     elif [[ -z "$password" ]]; then
-      notice "$(omarchy_form_text setupForm.passwordBlank)" 1
+      notice "$(sigmaos_form_text setupForm.passwordBlank)" 1
     else
-      notice "$(omarchy_form_text setupForm.passwordMismatch)" 1
+      notice "$(sigmaos_form_text setupForm.passwordMismatch)" 1
     fi
   done
 }
 
-# Only ISO configurators from before omarchy-setup-git still call this.
+# Only ISO configurators from before sigmaos-setup-git still call this.
 # Both fields are skippable with Return, so an empty value is a real answer and
 # only Esc/Ctrl+C end the prompt early.
-omarchy_prompt_identity() {
+sigmaos_prompt_identity() {
   local status
   full_name=$(gum input --placeholder "Used for git authentication (hit return to skip)" --prompt.foreground="#845DF9" --prompt "Full name> ") && status=0 || status=$?
   ((status == 0)) || return $status
@@ -288,7 +288,7 @@ omarchy_prompt_identity() {
 
 # Lowercase letters and digits, every other run of characters one dash, none at
 # either end: "Dell Inc." is "dell-inc".
-omarchy_hostname_slug() {
+sigmaos_hostname_slug() {
   sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//' <<<"${1,,}"
 }
 
@@ -298,8 +298,8 @@ omarchy_hostname_slug() {
 # which is the name people know: XPS 14 9440, EliteBook 840 G10 Notebook PC,
 # Laptop 13 (AMD Ryzen 7040Series). Virtual machines are "vm", and placeholders
 # from boards nobody filled in are nothing.
-omarchy_hardware_name() {
-  local dmi=${OMARCHY_DMI_DIR:-/sys/class/dmi/id} tree=${OMARCHY_DEVICE_TREE_MODEL:-/proc/device-tree/model}
+sigmaos_hardware_name() {
+  local dmi=${SIGMAOS_DMI_DIR:-/sys/class/dmi/id} tree=${SIGMAOS_DEVICE_TREE_MODEL:-/proc/device-tree/model}
   local vendor="" model="" maker first words
 
   if [[ -r $dmi/sys_vendor ]]; then
@@ -326,7 +326,7 @@ omarchy_hardware_name() {
   case ${vendor,,} in *"to be filled"* | *"system manufacturer"* | *"default string"* | *"not applicable"*) vendor="" ;; esac
   case ${model,,} in *"to be filled"* | *"system product name"* | *"default string"* | *"not applicable"*) model="" ;; esac
 
-  first=$(omarchy_hostname_slug "${vendor%% *}")
+  first=$(sigmaos_hostname_slug "${vendor%% *}")
   case $first in
     asustek) maker=asus ;;
     micro-star) maker=msi ;;
@@ -336,7 +336,7 @@ omarchy_hardware_name() {
 
   # Drop what's in parentheses, and the maker's name where the model repeats
   # it (HP EliteBook, ASUS Zenbook).
-  read -ra words <<<"$(omarchy_hostname_slug "$(sed -E 's/\([^)]*\)//g' <<<"$model")" | tr - ' ')"
+  read -ra words <<<"$(sigmaos_hostname_slug "$(sed -E 's/\([^)]*\)//g' <<<"$model")" | tr - ' ')"
   [[ -n ${words[0]:-} && (${words[0]} == "$maker" || ${words[0]} == "$first") ]] && words=("${words[@]:1}")
   model="${words[0]:-}${words[1]:-}"
 
@@ -345,12 +345,12 @@ omarchy_hardware_name() {
 
 # The hostname, made from the owner and the machine (dhh-dell-xps14) rather
 # than asked for; Setup > Network > Hostname changes it after install.
-omarchy_generate_hostname() {
+sigmaos_generate_hostname() {
   local hardware
-  hardware=$(omarchy_hardware_name)
-  [[ -n ${hardware// /} ]] || hardware=$OMARCHY_HOSTNAME_DEFAULT
-  hostname=$(omarchy_hostname_slug "${username:0:30} $hardware")
-  [[ $hostname =~ $OMARCHY_HOSTNAME_PATTERN ]] || hostname=$OMARCHY_HOSTNAME_DEFAULT
+  hardware=$(sigmaos_hardware_name)
+  [[ -n ${hardware// /} ]] || hardware=$SIGMAOS_HOSTNAME_DEFAULT
+  hostname=$(sigmaos_hostname_slug "${username:0:30} $hardware")
+  [[ $hostname =~ $SIGMAOS_HOSTNAME_PATTERN ]] || hostname=$SIGMAOS_HOSTNAME_DEFAULT
 }
 
 # A fresh machine often hasn't joined a network yet, so the geo guess fails
@@ -361,22 +361,22 @@ omarchy_generate_hostname() {
 # searches every zone. Neither --value nor --selected does this. --value puts
 # the guess in the search, so typing "london" searches "Europe/Amsterdamlondon".
 # At limit 1, --selected prints that entry even after another one was picked.
-omarchy_prompt_timezone() {
+sigmaos_prompt_timezone() {
   local guess status zones
-  # A preset install media names its timezone; otherwise ask geo.omarchy.org,
-  # Omarchy's own lookup of where this network is, and failing that take the
+  # A preset install media names its timezone; otherwise ask geo.sigmaos.org,
+  # SigmaOS's own lookup of where this network is, and failing that take the
   # caller's fallback, like the language's capital.
-  guess=${OMARCHY_FORM_TIMEZONE_DEFAULT:-}
-  [[ -n $guess ]] || guess=$(curl -fsS --max-time 5 https://geo.omarchy.org/ 2>/dev/null | jq -r '.timezone // empty' 2>/dev/null) || guess=""
-  [[ -n $guess ]] || guess=${OMARCHY_FORM_TIMEZONE_FALLBACK:-}
+  guess=${SIGMAOS_FORM_TIMEZONE_DEFAULT:-}
+  [[ -n $guess ]] || guess=$(curl -fsS --max-time 5 https://geo.sigmaos.org/ 2>/dev/null | jq -r '.timezone // empty' 2>/dev/null) || guess=""
+  [[ -n $guess ]] || guess=${SIGMAOS_FORM_TIMEZONE_FALLBACK:-}
 
   zones=$(timedatectl list-timezones)
   if [[ -n $guess && $guess != *$'\n'* && $'\n'$zones$'\n' == *$'\n'"$guess"$'\n'* ]]; then
     zones=$(printf '%s\n' "$guess"; grep -vxF -- "$guess" <<<"$zones")
   fi
 
-  timezone=$(gum filter --height 10 --header "$(omarchy_form_text setupForm.timezoneHeader)" \
-    --placeholder "$(omarchy_form_text setupForm.timezonePlaceholder)" <<<"$zones") && status=0 || status=$?
+  timezone=$(gum filter --height 10 --header "$(sigmaos_form_text setupForm.timezoneHeader)" \
+    --placeholder "$(sigmaos_form_text setupForm.timezonePlaceholder)" <<<"$zones") && status=0 || status=$?
   ((status == 0)) || return $status
 
   [[ -n $timezone ]] || timezone="UTC"
@@ -385,19 +385,19 @@ omarchy_prompt_timezone() {
 # The answers in one table, and the question that ends the form: 0 they are
 # right, 1 they are to be changed (or Esc), 130 Ctrl+C. gum table ignores gum's
 # padding, so the caller passes the indent its other widgets get.
-omarchy_form_review() {
+sigmaos_form_review() {
   local indent=${1:-}
   printf '%s\t%s\n' \
-    "$(omarchy_form_text setupForm.reviewField)" "$(omarchy_form_text setupForm.reviewValue)" \
-    "$(omarchy_form_text setupForm.reviewLanguage)" "$(omarchy_form_language_label "${language:-en}")" \
-    "$(omarchy_form_text setupForm.reviewKeyboard)" "${keyboard_label:-$keyboard}" \
-    "$(omarchy_form_text setupForm.reviewTimezone)" "$timezone" \
-    "$(omarchy_form_text setupForm.reviewUsername)" "$username" \
-    "$(omarchy_form_text setupForm.reviewPassword)" "$(printf "%${#password}s" | tr ' ' '*')" \
-    "$(omarchy_form_text setupForm.reviewHostname)" "$hostname" |
+    "$(sigmaos_form_text setupForm.reviewField)" "$(sigmaos_form_text setupForm.reviewValue)" \
+    "$(sigmaos_form_text setupForm.reviewLanguage)" "$(sigmaos_form_language_label "${language:-en}")" \
+    "$(sigmaos_form_text setupForm.reviewKeyboard)" "${keyboard_label:-$keyboard}" \
+    "$(sigmaos_form_text setupForm.reviewTimezone)" "$timezone" \
+    "$(sigmaos_form_text setupForm.reviewUsername)" "$username" \
+    "$(sigmaos_form_text setupForm.reviewPassword)" "$(printf "%${#password}s" | tr ' ' '*')" \
+    "$(sigmaos_form_text setupForm.reviewHostname)" "$hostname" |
     gum table -s $'\t' -p | sed "s/^/$indent/"
 
   echo
-  gum confirm --affirmative "$(omarchy_form_text setupForm.reviewYes)" --negative "$(omarchy_form_text setupForm.reviewChange)" \
-    "$(omarchy_form_text setupForm.reviewPrompt)"
+  gum confirm --affirmative "$(sigmaos_form_text setupForm.reviewYes)" --negative "$(sigmaos_form_text setupForm.reviewChange)" \
+    "$(sigmaos_form_text setupForm.reviewPrompt)"
 }

@@ -16,10 +16,10 @@ run_setup() (
   set -eE
   local dir=$1
   PATH="$ROOT/bin:$PATH"
-  omarchy-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
 
-  OMARCHY_PROC_ROOT="$dir/proc" \
-    OMARCHY_QUALCOMM_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
+  SIGMAOS_PROC_ROOT="$dir/proc" \
+    SIGMAOS_QUALCOMM_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
     source "$setup"
 )
 
@@ -44,7 +44,7 @@ done
   mkdir -p "$firmware_root/qcom" "$firmware_root/updates/qcom"
   touch "$firmware_root/qcom/gen70500_sqe.fw.zst" "$firmware_root/updates/qcom/gen70500_sqe.fw" "$firmware_root/qcom/gen71500_gmu.bin.xz"
   MODULES=() FILES=()
-  OMARCHY_QUALCOMM_FIRMWARE_ROOT="$firmware_root" \
+  SIGMAOS_QUALCOMM_FIRMWARE_ROOT="$firmware_root" \
     source "$scratch/matching-lenovo,yoga-slim7x/mkinitcpio.conf.d/qualcomm-hamoa-display.conf"
 
   for module in "${MODULES[@]}"; do
@@ -70,8 +70,8 @@ done
   dir="$scratch/not-qualcomm"
   compatible "$dir" 'lenovo,yoga-slim7x\0qcom,x1e80100\0'
   PATH="$ROOT/bin:$PATH"
-  omarchy-hw-aarch64-qualcomm() { return 1; }
-  OMARCHY_PROC_ROOT="$dir/proc" OMARCHY_QUALCOMM_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" source "$setup"
+  sigmaos-hw-aarch64-qualcomm() { return 1; }
+  SIGMAOS_PROC_ROOT="$dir/proc" SIGMAOS_QUALCOMM_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" source "$setup"
   [[ ! -e $dir/mkinitcpio.conf.d ]] || fail "a machine that is not a Snapdragon is left alone"
 )
 

@@ -14,21 +14,21 @@ mock_bin="$test_tmp/bin"
 notifications="$test_tmp/notifications"
 mkdir -p "$mock_bin" "$test_tmp/home/.claude" "$test_tmp/home/.codex"
 
-cat >"$mock_bin/omarchy-notification-send" <<'SH'
+cat >"$mock_bin/sigmaos-notification-send" <<'SH'
 #!/bin/bash
-printf '%s\n' "$*" >>"$OMARCHY_TEST_NOTIFICATIONS"
+printf '%s\n' "$*" >>"$SIGMAOS_TEST_NOTIFICATIONS"
 SH
 
 # A first sign-in installs the subscription's desktop app. These stand in for
 # the package tools ahead of every PATH the tests use, so nothing real installs
 # and no password dialog opens.
 pkg_bin="$test_tmp/pkg-bin"
-export OMARCHY_TEST_PKG_LOG="$test_tmp/pkg-log"
+export SIGMAOS_TEST_PKG_LOG="$test_tmp/pkg-log"
 mkdir -p "$pkg_bin"
-printf '#!/bin/bash\necho "pkexec $*" >>"$OMARCHY_TEST_PKG_LOG"\n' >"$pkg_bin/pkexec"
-printf '#!/bin/bash\necho "pkg-add $*" >>"$OMARCHY_TEST_PKG_LOG"\n' >"$pkg_bin/omarchy-pkg-add"
-printf '#!/bin/bash\nexit 1\n' >"$pkg_bin/omarchy-pkg-present"
-printf '#!/bin/bash\nexit 0\n' >"$pkg_bin/omarchy-region-global"
+printf '#!/bin/bash\necho "pkexec $*" >>"$SIGMAOS_TEST_PKG_LOG"\n' >"$pkg_bin/pkexec"
+printf '#!/bin/bash\necho "pkg-add $*" >>"$SIGMAOS_TEST_PKG_LOG"\n' >"$pkg_bin/sigmaos-pkg-add"
+printf '#!/bin/bash\nexit 1\n' >"$pkg_bin/sigmaos-pkg-present"
+printf '#!/bin/bash\nexit 0\n' >"$pkg_bin/sigmaos-region-global"
 chmod +x "$pkg_bin"/*
 
 # The CLIs report which home they were started in, and a login writes the
@@ -36,21 +36,21 @@ chmod +x "$pkg_bin"/*
 cat >"$mock_bin/claude" <<'SH'
 #!/bin/bash
 if [[ ${1:-} == "auth" && ${2:-} == "login" ]]; then
-  "${BROWSER:-omarchy-test-default-browser}" "https://claude.com/oauth/authorize"
-  if [[ -n ${OMARCHY_TEST_LOGIN_HANGS:-} ]]; then
-    echo $$ >"$OMARCHY_TEST_LOGIN_HANGS"
+  "${BROWSER:-sigmaos-test-default-browser}" "https://claude.com/oauth/authorize"
+  if [[ -n ${SIGMAOS_TEST_LOGIN_HANGS:-} ]]; then
+    echo $$ >"$SIGMAOS_TEST_LOGIN_HANGS"
     exec sleep 30
   fi
-  [[ -n ${OMARCHY_TEST_LOGIN_UUID:-} ]] || exit 1
+  [[ -n ${SIGMAOS_TEST_LOGIN_UUID:-} ]] || exit 1
   home=${CLAUDE_CONFIG_DIR:-$HOME/.claude}
   account_file="$home/.claude.json"
   [[ -z ${CLAUDE_CONFIG_DIR:-} ]] && account_file="$HOME/.claude.json"
   printf '{"oauthAccount":{"accountUuid":"%s","emailAddress":"%s","organizationName":"Work"}}\n' \
-    "$OMARCHY_TEST_LOGIN_UUID" "$OMARCHY_TEST_LOGIN_EMAIL" >"$account_file"
-  printf '{"claudeAiOauth":{"refreshToken":"%s","rateLimitTier":"default_claude_max_5x","subscriptionType":"max"}}\n' "$OMARCHY_TEST_LOGIN_UUID-$$-$RANDOM" >"$home/.credentials.json"
+    "$SIGMAOS_TEST_LOGIN_UUID" "$SIGMAOS_TEST_LOGIN_EMAIL" >"$account_file"
+  printf '{"claudeAiOauth":{"refreshToken":"%s","rateLimitTier":"default_claude_max_5x","subscriptionType":"max"}}\n' "$SIGMAOS_TEST_LOGIN_UUID-$$-$RANDOM" >"$home/.credentials.json"
   exit 0
 fi
-if [[ -n ${OMARCHY_TEST_SHOW_PATH:-} ]]; then
+if [[ -n ${SIGMAOS_TEST_SHOW_PATH:-} ]]; then
   echo "$PATH"
   exit 0
 fi
@@ -60,9 +60,9 @@ SH
 cat >"$mock_bin/codex" <<'SH'
 #!/bin/bash
 if [[ ${1:-} == "login" ]]; then
-  "${BROWSER:-omarchy-test-default-browser}" "https://auth.openai.com/oauth/authorize"
-  claims=$(printf '{"email":"%s","https://api.openai.com/auth":{"chatgpt_plan_type":"pro"}}' "$OMARCHY_TEST_LOGIN_EMAIL" | base64 -w0 | tr '+/' '-_' | tr -d '=')
-  printf '{"auth_mode":"chatgpt","tokens":{"account_id":"%s","id_token":"h.%s.s"}}\n' "$OMARCHY_TEST_LOGIN_UUID" "$claims" >"${CODEX_HOME:-$HOME/.codex}/auth.json"
+  "${BROWSER:-sigmaos-test-default-browser}" "https://auth.openai.com/oauth/authorize"
+  claims=$(printf '{"email":"%s","https://api.openai.com/auth":{"chatgpt_plan_type":"pro"}}' "$SIGMAOS_TEST_LOGIN_EMAIL" | base64 -w0 | tr '+/' '-_' | tr -d '=')
+  printf '{"auth_mode":"chatgpt","tokens":{"account_id":"%s","id_token":"h.%s.s"}}\n' "$SIGMAOS_TEST_LOGIN_UUID" "$claims" >"${CODEX_HOME:-$HOME/.codex}/auth.json"
   exit 0
 fi
 echo "codex home=${CODEX_HOME:-default} args=$*"
@@ -73,34 +73,34 @@ SH
 cat >"$mock_bin/grok" <<'SH'
 #!/bin/bash
 if [[ ${1:-} == "login" ]]; then
-  "${BROWSER:-omarchy-test-default-browser}" "https://auth.x.ai/oauth/authorize"
+  "${BROWSER:-sigmaos-test-default-browser}" "https://auth.x.ai/oauth/authorize"
   home=${GROK_HOME:-$HOME/.grok}
   mkdir -p "$home"
   printf '{"https://auth.x.ai::client":{"key":"t","user_id":"%s","email":"%s"}}\n' \
-    "${OMARCHY_TEST_LOGIN_UUID:-u-grok}" "${OMARCHY_TEST_LOGIN_EMAIL:-me@example.com}" >"$home/auth.json"
+    "${SIGMAOS_TEST_LOGIN_UUID:-u-grok}" "${SIGMAOS_TEST_LOGIN_EMAIL:-me@example.com}" >"$home/auth.json"
   printf '{"payload":"{\\"settings\\":{\\"subscription_tier_display\\":\\"SuperGrok\\"}}"}\n' >"$home/settings_cache.json"
   exit 0
 fi
 echo "grok home=${GROK_HOME:-default} args=$*"
 SH
 
-cat >"$mock_bin/omarchy-test-default-browser" <<'SH'
+cat >"$mock_bin/sigmaos-test-default-browser" <<'SH'
 #!/bin/bash
-printf 'default %s\n' "$*" >>"$OMARCHY_TEST_BROWSER_LOG"
+printf 'default %s\n' "$*" >>"$SIGMAOS_TEST_BROWSER_LOG"
 SH
 
-cat >"$mock_bin/omarchy-agent-usage-update" <<'SH'
+cat >"$mock_bin/sigmaos-agent-usage-update" <<'SH'
 #!/bin/bash
 SH
 
-cat >"$mock_bin/omarchy-default-agent" <<'SH'
+cat >"$mock_bin/sigmaos-default-agent" <<'SH'
 #!/bin/bash
-echo "${OMARCHY_TEST_DEFAULT_AGENT-claude}"
+echo "${SIGMAOS_TEST_DEFAULT_AGENT-claude}"
 SH
 
-cat >"$mock_bin/omarchy-launch-browser" <<'SH'
+cat >"$mock_bin/sigmaos-launch-browser" <<'SH'
 #!/bin/bash
-printf '%s\n' "$*" >>"$OMARCHY_TEST_BROWSER_LOG"
+printf '%s\n' "$*" >>"$SIGMAOS_TEST_BROWSER_LOG"
 SH
 
 chmod +x "$mock_bin"/*
@@ -108,27 +108,27 @@ chmod +x "$mock_bin"/*
 export HOME="$test_tmp/home"
 export XDG_STATE_HOME="$test_tmp/state"
 export PATH="$pkg_bin:$mock_bin:$ROOT/bin:$PATH"
-export OMARCHY_PATH="$ROOT"
-export OMARCHY_TEST_NOTIFICATIONS="$notifications"
-export OMARCHY_TEST_BROWSER_LOG="$test_tmp/browser"
+export SIGMAOS_PATH="$ROOT"
+export SIGMAOS_TEST_NOTIFICATIONS="$notifications"
+export SIGMAOS_TEST_BROWSER_LOG="$test_tmp/browser"
 # A session started by an account launch pins its home through these, and
-# a run from inside one (an agent working on Omarchy) must not inherit it.
+# a run from inside one (an agent working on SigmaOS) must not inherit it.
 unset CLAUDE_CONFIG_DIR CODEX_HOME GROK_HOME BROWSER
-unset OMARCHY_AGENT_CLAUDE_HOME OMARCHY_AGENT_CODEX_HOME OMARCHY_AGENT_GROK_HOME
+unset SIGMAOS_AGENT_CLAUDE_HOME SIGMAOS_AGENT_CODEX_HOME SIGMAOS_AGENT_GROK_HOME
 
-accounts="$XDG_STATE_HOME/omarchy/agents/accounts"
+accounts="$XDG_STATE_HOME/sigmaos/agents/accounts"
 
 echo '{"oauthAccount":{"accountUuid":"u-main","emailAddress":"me@example.com","organizationName":"Me"},"mcpServers":{"docs":{"command":"docs-mcp"}}}' >"$HOME/.claude.json"
 echo '{"claudeAiOauth":{"rateLimitTier":"default_claude_max_20x","subscriptionType":"max"}}' >"$HOME/.claude/.credentials.json"
-echo '{"theme":"custom:omarchy"}' >"$HOME/.claude/settings.json"
+echo '{"theme":"custom:sigmaos"}' >"$HOME/.claude/settings.json"
 
 # ---------------------------------------------------------------- single account
 
-[[ -z $(omarchy-agent-account-home claude) ]] || fail "a machine with one account routes nowhere"
+[[ -z $(sigmaos-agent-account-home claude) ]] || fail "a machine with one account routes nowhere"
 [[ ! -e $accounts/claude.json ]] || fail "reading the active home never creates a registry"
 pass "a machine with one account launches exactly as before"
 
-list=$(omarchy-agent-account-list claude --json)
+list=$(sigmaos-agent-account-list claude --json)
 [[ $(jq -c '.[0].accounts | map({id, label, plan, email, active, primary})' <<<"$list") == '[{"id":"main","label":"Main","plan":"Max 20x","email":"me@example.com","active":true,"primary":true}]' ]] ||
   fail "the existing login is listed as the primary account" "$list"
 pass "the existing login is listed as the primary account"
@@ -140,13 +140,13 @@ pass "the existing login is listed as the primary account"
 # alone rather than fail on it.
 ln -s "$test_tmp/dotfiles/claude-skills" "$HOME/.claude/skills"
 
-OMARCHY_TEST_LOGIN_UUID=u-work OMARCHY_TEST_LOGIN_EMAIL=work@example.com \
-  omarchy-agent-account-add claude Work </dev/null >"$test_tmp/add-output" 2>&1 ||
+SIGMAOS_TEST_LOGIN_UUID=u-work SIGMAOS_TEST_LOGIN_EMAIL=work@example.com \
+  sigmaos-agent-account-add claude Work </dev/null >"$test_tmp/add-output" 2>&1 ||
   fail "adding an account works when a shared folder is a dangling symlink" "$(cat "$test_tmp/add-output")"
 grep -q "Added Work (work@example.com)" "$test_tmp/add-output" || fail "adding an account reports who signed in" "$(cat "$test_tmp/add-output")"
 grep -q "private window that opens" "$test_tmp/add-output" || fail "adding an account says to sign in within the private window"
-[[ $(head -1 "$OMARCHY_TEST_BROWSER_LOG") == "--private https://claude.com/oauth/authorize" ]] ||
-  fail "a Claude login opens in a private window" "$(cat "$OMARCHY_TEST_BROWSER_LOG")"
+[[ $(head -1 "$SIGMAOS_TEST_BROWSER_LOG") == "--private https://claude.com/oauth/authorize" ]] ||
+  fail "a Claude login opens in a private window" "$(cat "$SIGMAOS_TEST_BROWSER_LOG")"
 pass "adding an account signs in through the CLI's own login"
 
 work="$accounts/claude/work"
@@ -176,8 +176,8 @@ pass "an added account shares everything but its login with the primary"
 # error, and the half-made login home is cleaned up rather than left behind.
 mv "$HOME/.claude/commands" "$test_tmp/commands-dir" 2>/dev/null || true
 touch "$HOME/.claude/commands"
-if OMARCHY_TEST_LOGIN_UUID=u-broken OMARCHY_TEST_LOGIN_EMAIL=broken@example.com \
-  omarchy-agent-account-add claude Broken </dev/null >"$test_tmp/broken-output" 2>&1; then
+if SIGMAOS_TEST_LOGIN_UUID=u-broken SIGMAOS_TEST_LOGIN_EMAIL=broken@example.com \
+  sigmaos-agent-account-add claude Broken </dev/null >"$test_tmp/broken-output" 2>&1; then
   fail "a shared folder that is a file stops the add"
 fi
 grep -Fq "Couldn't set up a home for the new account." "$test_tmp/broken-output" ||
@@ -190,8 +190,8 @@ if [[ -d $test_tmp/commands-dir ]]; then
 fi
 pass "a failed account setup is refused and cleans up after itself"
 
-if OMARCHY_TEST_LOGIN_UUID=u-work OMARCHY_TEST_LOGIN_EMAIL=work@example.com \
-  omarchy-agent-account-add claude Again </dev/null >"$test_tmp/dup-output" 2>&1; then
+if SIGMAOS_TEST_LOGIN_UUID=u-work SIGMAOS_TEST_LOGIN_EMAIL=work@example.com \
+  sigmaos-agent-account-add claude Again </dev/null >"$test_tmp/dup-output" 2>&1; then
   fail "adding the same account twice fails"
 fi
 grep -q "That's Work" "$test_tmp/dup-output" || fail "a duplicate login names the account it already is" "$(cat "$test_tmp/dup-output")"
@@ -203,143 +203,143 @@ pass "adding an account that's already there is refused"
 jq '.oauthAccount.accountUuid = "u-relogged"' "$HOME/.claude.json" >"$test_tmp/relogged.json"
 cp "$HOME/.claude.json" "$test_tmp/original.json"
 mv "$test_tmp/relogged.json" "$HOME/.claude.json"
-if OMARCHY_TEST_LOGIN_UUID=u-relogged OMARCHY_TEST_LOGIN_EMAIL=me@example.com \
-  omarchy-agent-account-add claude Twin </dev/null >"$test_tmp/twin-output" 2>&1; then
+if SIGMAOS_TEST_LOGIN_UUID=u-relogged SIGMAOS_TEST_LOGIN_EMAIL=me@example.com \
+  sigmaos-agent-account-add claude Twin </dev/null >"$test_tmp/twin-output" 2>&1; then
   fail "a login matching ~/.claude's current sign-in is refused"
 fi
 grep -q "That's Work" "$test_tmp/twin-output" || fail "a login matching ~/.claude's current sign-in names the account seated there" "$(cat "$test_tmp/twin-output")"
 mv "$test_tmp/original.json" "$HOME/.claude.json"
 pass "duplicates are judged by who each home is signed in as now"
 
-if OMARCHY_TEST_LOGIN_UUID="" omarchy-agent-account-add claude Nope </dev/null >/dev/null 2>&1; then
+if SIGMAOS_TEST_LOGIN_UUID="" sigmaos-agent-account-add claude Nope </dev/null >/dev/null 2>&1; then
   fail "an abandoned login adds nothing"
 fi
-[[ $(omarchy-agent-account-list claude --json | jq '.[0].accounts | length') == 2 ]] || fail "an abandoned login adds nothing"
+[[ $(sigmaos-agent-account-list claude --json | jq '.[0].accounts | length') == 2 ]] || fail "an abandoned login adds nothing"
 pass "an abandoned login adds nothing"
 
-OMARCHY_TEST_LOGIN_UUID=u-next OMARCHY_TEST_LOGIN_EMAIL=next@example.com \
-  omarchy-agent-account-add claude Next </dev/null >/dev/null
-[[ $(omarchy-agent-account-list claude --json | jq -r '.[0].accounts[] | select(.label == "Next") | .id') == "next-2" ]] ||
+SIGMAOS_TEST_LOGIN_UUID=u-next SIGMAOS_TEST_LOGIN_EMAIL=next@example.com \
+  sigmaos-agent-account-add claude Next </dev/null >/dev/null
+[[ $(sigmaos-agent-account-list claude --json | jq -r '.[0].accounts[] | select(.label == "Next") | .id') == "next-2" ]] ||
   fail "an account label can't take an id that routing already answers to"
 # Its login is the one in ~/.claude now, so removing it would sign every
 # session out.
-if omarchy-agent-account-remove claude next-2 </dev/null >/dev/null 2>"$test_tmp/seated-remove"; then
+if sigmaos-agent-account-remove claude next-2 </dev/null >/dev/null 2>"$test_tmp/seated-remove"; then
   fail "the account running sessions use can't be removed"
 fi
 grep -q "Switch to another account first" "$test_tmp/seated-remove" || fail "removing the seated account says what to do" "$(cat "$test_tmp/seated-remove")"
-omarchy-agent-account-use claude work >/dev/null
-omarchy-agent-account-remove claude next-2 </dev/null >/dev/null
+sigmaos-agent-account-use claude work >/dev/null
+sigmaos-agent-account-remove claude next-2 </dev/null >/dev/null
 pass "account ids stay clear of routing keywords"
 
-OMARCHY_TEST_LOGIN_UUID=acct-1 OMARCHY_TEST_LOGIN_EMAIL=me@example.com \
-  omarchy-agent-account-add codex </dev/null >"$test_tmp/first-codex"
+SIGMAOS_TEST_LOGIN_UUID=acct-1 SIGMAOS_TEST_LOGIN_EMAIL=me@example.com \
+  sigmaos-agent-account-add codex </dev/null >"$test_tmp/first-codex"
 [[ -f $HOME/.codex/auth.json && ! -d $accounts/codex ]] || fail "the first Codex account signs in to ~/.codex itself"
-grep -qx "default https://auth.openai.com/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" ||
-  fail "the first Codex account signs in through the normal browser" "$(cat "$OMARCHY_TEST_BROWSER_LOG")"
-[[ ! -e $HOME/.config/omarchy/defaults/agent ]] || fail "a first sign-in leaves an existing default agent alone"
+grep -qx "default https://auth.openai.com/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" ||
+  fail "the first Codex account signs in through the normal browser" "$(cat "$SIGMAOS_TEST_BROWSER_LOG")"
+[[ ! -e $HOME/.config/sigmaos/defaults/agent ]] || fail "a first sign-in leaves an existing default agent alone"
 pass "the first account of a provider signs in to its own home in the normal browser"
 
-OMARCHY_TEST_LOGIN_UUID=acct-2 OMARCHY_TEST_LOGIN_EMAIL=side@example.com \
-  omarchy-agent-account-add codex Side </dev/null >/dev/null
-[[ $(omarchy-agent-account-list codex --json | jq -c '.[0].accounts[1] | {id, email, plan}') == '{"id":"side","email":"side@example.com","plan":"Pro"}' ]] ||
+SIGMAOS_TEST_LOGIN_UUID=acct-2 SIGMAOS_TEST_LOGIN_EMAIL=side@example.com \
+  sigmaos-agent-account-add codex Side </dev/null >/dev/null
+[[ $(sigmaos-agent-account-list codex --json | jq -c '.[0].accounts[1] | {id, email, plan}') == '{"id":"side","email":"side@example.com","plan":"Pro"}' ]] ||
   fail "a Codex account reads its identity from the login's token claims"
 [[ $(readlink "$accounts/codex/side/sessions") == "$HOME/.codex/sessions" ]] || fail "a Codex account shares sessions with the primary"
-grep -qx -- "--private https://auth.openai.com/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" ||
-  fail "a Codex login opens in a private window" "$(cat "$OMARCHY_TEST_BROWSER_LOG")"
-[[ $(omarchy-agent-account-exec codex) == "codex home=$accounts/codex/side args=" ]] ||
-  fail "an added account becomes the one new sessions use" "$(omarchy-agent-account-exec codex)"
-omarchy-agent-account-use codex main >/dev/null
+grep -qx -- "--private https://auth.openai.com/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" ||
+  fail "a Codex login opens in a private window" "$(cat "$SIGMAOS_TEST_BROWSER_LOG")"
+[[ $(sigmaos-agent-account-exec codex) == "codex home=$accounts/codex/side args=" ]] ||
+  fail "an added account becomes the one new sessions use" "$(sigmaos-agent-account-exec codex)"
+sigmaos-agent-account-use codex main >/dev/null
 pass "Codex accounts are added the same way"
 
-OMARCHY_TEST_DEFAULT_AGENT="" omarchy-agent-account-add grok </dev/null >/dev/null
-[[ $(cat "$HOME/.config/omarchy/defaults/agent") == "grok" ]] ||
+SIGMAOS_TEST_DEFAULT_AGENT="" sigmaos-agent-account-add grok </dev/null >/dev/null
+[[ $(cat "$HOME/.config/sigmaos/defaults/agent") == "grok" ]] ||
   fail "the first agent signed in on a machine with no default becomes the default"
-[[ -s $HOME/.grok/auth.json ]] && grep -qx "default https://auth.x.ai/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" ||
+[[ -s $HOME/.grok/auth.json ]] && grep -qx "default https://auth.x.ai/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" ||
   fail "a first Grok sign-in lands in ~/.grok through the normal browser"
 pass "Grok signs in its first account"
 
-OMARCHY_TEST_LOGIN_UUID=u-grok-2 OMARCHY_TEST_LOGIN_EMAIL=side@example.com \
-  omarchy-agent-account-add grok Side </dev/null >/dev/null
-[[ $(omarchy-agent-account-list grok --json | jq -c '.[0].accounts[1] | {id, email, plan}') == '{"id":"side","email":"side@example.com","plan":"SuperGrok"}' ]] ||
-  fail "a Grok account reads its identity and plan from its own home" "$(omarchy-agent-account-list grok --json)"
+SIGMAOS_TEST_LOGIN_UUID=u-grok-2 SIGMAOS_TEST_LOGIN_EMAIL=side@example.com \
+  sigmaos-agent-account-add grok Side </dev/null >/dev/null
+[[ $(sigmaos-agent-account-list grok --json | jq -c '.[0].accounts[1] | {id, email, plan}') == '{"id":"side","email":"side@example.com","plan":"SuperGrok"}' ]] ||
+  fail "a Grok account reads its identity and plan from its own home" "$(sigmaos-agent-account-list grok --json)"
 [[ $(readlink "$accounts/grok/side/sessions") == "$HOME/.grok/sessions" ]] ||
   fail "a Grok account shares sessions with the primary"
-grep -qx -- "--private https://auth.x.ai/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" ||
-  fail "a second Grok login opens in a private window" "$(cat "$OMARCHY_TEST_BROWSER_LOG")"
-omarchy-agent-account-use grok side >/dev/null
-[[ $(omarchy-agent-account-exec grok --version) == "grok home=$accounts/grok/side args=--version" ]] || fail "grok starts as the active Grok account" "$(omarchy-agent-account-exec grok --version)"
-omarchy-agent-account-use grok main >/dev/null
+grep -qx -- "--private https://auth.x.ai/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" ||
+  fail "a second Grok login opens in a private window" "$(cat "$SIGMAOS_TEST_BROWSER_LOG")"
+sigmaos-agent-account-use grok side >/dev/null
+[[ $(sigmaos-agent-account-exec grok --version) == "grok home=$accounts/grok/side args=--version" ]] || fail "grok starts as the active Grok account" "$(sigmaos-agent-account-exec grok --version)"
+sigmaos-agent-account-use grok main >/dev/null
 pass "Grok accounts are added and used like the others"
 
 # ---------------------------------------------------------------------- routing
 
 claude_account() { jq -r .oauthAccount.accountUuid "$HOME/.claude.json"; }
 
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 [[ $(claude_account) == u-main && $(jq -r .claudeAiOauth.rateLimitTier "$work/.credentials.json") == default_claude_max_5x && ! -e $parked/.credentials.json ]] ||
   fail "switching back puts Main's login in ~/.claude and Work's back in its own home"
-use_output=$(omarchy-agent-account-use claude work)
-[[ -z $(omarchy-agent-account-home claude) && $(claude_account) == u-work ]] || fail "Claude sessions start in ~/.claude, signed in as the account chosen"
+use_output=$(sigmaos-agent-account-use claude work)
+[[ -z $(sigmaos-agent-account-home claude) && $(claude_account) == u-work ]] || fail "Claude sessions start in ~/.claude, signed in as the account chosen"
 [[ $use_output == "Claude sessions now use Work (Max 5x), running ones included." ]] || fail "use says running sessions follow" "$use_output"
 grep -q "Claude sessions now use Work Running sessions use it too." "$notifications" || fail "switching says running sessions follow" "$(cat "$notifications")"
 pass "use moves the chosen login into ~/.claude, so running sessions follow"
 
-[[ $(omarchy-agent-account-exec claude --version) == "claude home=default args=--version" ]] || fail "claude at a prompt starts in ~/.claude"
-[[ $(CLAUDE_CONFIG_DIR=/elsewhere omarchy-agent-account-exec claude) == "claude home=/elsewhere args=" ]] || fail "an explicit CLAUDE_CONFIG_DIR wins over the active account"
-[[ $(omarchy-agent-account-exec codex) == "codex home=default args=" ]] || fail "codex stays on its primary until switched"
+[[ $(sigmaos-agent-account-exec claude --version) == "claude home=default args=--version" ]] || fail "claude at a prompt starts in ~/.claude"
+[[ $(CLAUDE_CONFIG_DIR=/elsewhere sigmaos-agent-account-exec claude) == "claude home=/elsewhere args=" ]] || fail "an explicit CLAUDE_CONFIG_DIR wins over the active account"
+[[ $(sigmaos-agent-account-exec codex) == "codex home=default args=" ]] || fail "codex stays on its primary until switched"
 # mise strips its shims before running a wrapper, so the agent would only see
 # tools installed before it started.
-[[ :$(MISE_DATA_DIR="$test_tmp/mise" OMARCHY_TEST_SHOW_PATH=1 omarchy-agent-account-exec claude): == *":$test_tmp/mise/shims:"* ]] ||
+[[ :$(MISE_DATA_DIR="$test_tmp/mise" SIGMAOS_TEST_SHOW_PATH=1 sigmaos-agent-account-exec claude): == *":$test_tmp/mise/shims:"* ]] ||
   fail "an agent finds mise tools installed after it started"
 pass "account dispatch follows the active account"
 
-[[ $(OMARCHY_TEST_DEFAULT_AGENT=claude omarchy-agent --inline) == "claude home=default args=--permission-mode auto" ]] ||
-  fail "omarchy-agent starts Claude in ~/.claude"
-omarchy-agent-account-use codex side >/dev/null
-[[ $(OMARCHY_TEST_DEFAULT_AGENT=codex omarchy-agent --inline) == "codex home=$accounts/codex/side args=--approve-for-me" ]] ||
-  fail "omarchy-agent starts Codex as the active account"
-pass "omarchy-agent follows the active account"
+[[ $(SIGMAOS_TEST_DEFAULT_AGENT=claude sigmaos-agent --inline) == "claude home=default args=--permission-mode auto" ]] ||
+  fail "sigmaos-agent starts Claude in ~/.claude"
+sigmaos-agent-account-use codex side >/dev/null
+[[ $(SIGMAOS_TEST_DEFAULT_AGENT=codex sigmaos-agent --inline) == "codex home=$accounts/codex/side args=--approve-for-me" ]] ||
+  fail "sigmaos-agent starts Codex as the active account"
+pass "sigmaos-agent follows the active account"
 
-omarchy-agent-account-use claude next >/dev/null
+sigmaos-agent-account-use claude next >/dev/null
 [[ $(claude_account) == u-main ]] || fail "next cycles back to the primary"
 pass "next cycles through accounts"
 
 # With Claude as the default agent, the provider can be left out.
-OMARCHY_TEST_DEFAULT_AGENT=claude omarchy-agent-account-use work >/dev/null
+SIGMAOS_TEST_DEFAULT_AGENT=claude sigmaos-agent-account-use work >/dev/null
 [[ $(claude_account) == u-work ]] || fail "use without a provider picks the default agent's account"
-OMARCHY_TEST_DEFAULT_AGENT=claude omarchy-agent-account-use main >/dev/null
+SIGMAOS_TEST_DEFAULT_AGENT=claude sigmaos-agent-account-use main >/dev/null
 [[ $(claude_account) == u-main ]] || fail "use without a provider switches back to Main"
-OMARCHY_TEST_DEFAULT_AGENT=codex omarchy-agent-account-use main >/dev/null
-[[ -z $(omarchy-agent-account-home codex) ]] || fail "the default agent decides which provider a short use means"
-if OMARCHY_TEST_DEFAULT_AGENT=pi omarchy-agent-account-use work >/dev/null 2>&1; then
+SIGMAOS_TEST_DEFAULT_AGENT=codex sigmaos-agent-account-use main >/dev/null
+[[ -z $(sigmaos-agent-account-home codex) ]] || fail "the default agent decides which provider a short use means"
+if SIGMAOS_TEST_DEFAULT_AGENT=pi sigmaos-agent-account-use work >/dev/null 2>&1; then
   fail "a default agent with no accounts still needs the provider named"
 fi
 pass "the provider defaults to your default agent"
 
 # ----------------------------------------------------------------------- rename
 
-omarchy-agent-account-use claude work >/dev/null
-rename_output=$(omarchy-agent-account-rename claude work Day job)
+sigmaos-agent-account-use claude work >/dev/null
+rename_output=$(sigmaos-agent-account-rename claude work Day job)
 # The suggested command names the provider, so it works whatever the default agent is.
-[[ $rename_output == *"Switch to it with: omarchy agent account use claude day-job" ]] ||
+[[ $rename_output == *"Switch to it with: sigmaos agent account use claude day-job" ]] ||
   fail "rename suggests a use command that names the provider" "$rename_output"
-[[ $(omarchy-agent-account-list claude --json | jq -c '.[0] | {active, renamed: (.accounts[] | select(.id == "day-job") | .label)}') == '{"active":"day-job","renamed":"Day job"}' ]] ||
+[[ $(sigmaos-agent-account-list claude --json | jq -c '.[0] | {active, renamed: (.accounts[] | select(.id == "day-job") | .label)}') == '{"active":"day-job","renamed":"Day job"}' ]] ||
   fail "renaming changes the label and the id it answers to, and the active account follows"
 [[ $(jq -r .seated "$accounts/claude.json") == day-job && $(claude_account) == u-work && -d $work ]] ||
   fail "renaming leaves the account's login and home where they are"
-OMARCHY_TEST_DEFAULT_AGENT=claude omarchy-agent-account-rename day-job Work >/dev/null
+SIGMAOS_TEST_DEFAULT_AGENT=claude sigmaos-agent-account-rename day-job Work >/dev/null
 [[ $(jq -r .seated "$accounts/claude.json") == work ]] || fail "a renamed account can be renamed back"
-omarchy-agent-account-rename claude main Personal >/dev/null
-[[ $(omarchy-agent-account-list claude --json | jq -r '.[0].accounts[] | select(.primary) | "\(.id) \(.home)"') == "personal $parked" ]] ||
+sigmaos-agent-account-rename claude main Personal >/dev/null
+[[ $(sigmaos-agent-account-list claude --json | jq -r '.[0].accounts[] | select(.primary) | "\(.id) \(.home)"') == "personal $parked" ]] ||
   fail "the primary account can be renamed and keeps its login where it is"
-omarchy-agent-account-rename claude personal Main >/dev/null
+sigmaos-agent-account-rename claude personal Main >/dev/null
 # `primary` reaches the first login whatever it's called, as the manual says.
-omarchy-agent-account-rename claude primary Hey >/dev/null ||
+sigmaos-agent-account-rename claude primary Hey >/dev/null ||
   fail "primary names the primary account"
-omarchy-agent-account-rename claude primary Main >/dev/null
-[[ $(omarchy-agent-account-list claude --json | jq -r '.[0].accounts[] | select(.primary) | .id') == "main" ]] ||
+sigmaos-agent-account-rename claude primary Main >/dev/null
+[[ $(sigmaos-agent-account-list claude --json | jq -r '.[0].accounts[] | select(.primary) | .id') == "main" ]] ||
   fail "primary still reaches the primary account after a rename"
-if omarchy-agent-account-rename claude work "" >/dev/null 2>&1; then
+if sigmaos-agent-account-rename claude work "" >/dev/null 2>&1; then
   fail "an account can't be renamed to nothing"
 fi
 pass "rename relabels an account without moving it"
@@ -351,18 +351,18 @@ pass "rename relabels an account without moving it"
 
 # A session started in Work's own home before logins moved still holds its
 # token there, so the login stays put until that session quits.
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 CLAUDE_CONFIG_DIR="$work" sleep 30 &
 legacy=$!
-use_output=$(omarchy-agent-account-use claude work)
-[[ $(omarchy-agent-account-home claude) == "$work" && $(claude_account) == u-main && -f $work/.credentials.json ]] ||
+use_output=$(sigmaos-agent-account-use claude work)
+[[ $(sigmaos-agent-account-home claude) == "$work" && $(claude_account) == u-main && -f $work/.credentials.json ]] ||
   fail "a login a running session holds stays put, and new sessions start beside it"
 [[ $use_output == *"Running sessions stay on Main."* && $use_output == *"(pid $legacy)"* ]] || fail "use names the sessions holding the login" "$use_output"
 kill "$legacy"
 wait "$legacy" 2>/dev/null || true
 : >"$notifications"
-omarchy-agent-account-state alert claude >/dev/null
-[[ -z $(omarchy-agent-account-home claude) && $(claude_account) == u-work && ! -e $work/.credentials.json ]] ||
+sigmaos-agent-account-state alert claude >/dev/null
+[[ -z $(sigmaos-agent-account-home claude) && $(claude_account) == u-work && ! -e $work/.credentials.json ]] ||
   fail "once those sessions quit, the next check moves the login into ~/.claude"
 grep -q "Running sessions on Main moved over too." "$notifications" || fail "catching up says running sessions moved" "$(cat "$notifications")"
 pass "a switch waits for sessions holding the login, then catches up"
@@ -371,7 +371,7 @@ pass "a switch waits for sessions holding the login, then catches up"
 # live one is waited out, so a session never refreshes mid-move.
 mkdir "$HOME/.claude/.oauth_refresh.lock"
 touch -d '2 minutes ago' "$HOME/.claude/.oauth_refresh.lock"
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 [[ $(claude_account) == u-main && ! -e $HOME/.claude/.oauth_refresh.lock ]] || fail "a stale refresh lock is taken over and released"
 mkdir "$HOME/.claude/.oauth_refresh.lock"
 (
@@ -379,7 +379,7 @@ mkdir "$HOME/.claude/.oauth_refresh.lock"
   claude_account >"$test_tmp/during-refresh"
   rmdir "$HOME/.claude/.oauth_refresh.lock"
 ) &
-omarchy-agent-account-use claude work >/dev/null
+sigmaos-agent-account-use claude work >/dev/null
 wait
 [[ $(cat "$test_tmp/during-refresh") == u-main && $(claude_account) == u-work ]] || fail "a move waits for a session renewing its sign-in"
 pass "logins move under Claude's own locks"
@@ -388,7 +388,7 @@ pass "logins move under Claude's own locks"
 # account; the next refresh puts both right from who ~/.claude is.
 cp "$HOME/.claude/.credentials.json" "$work/.credentials.json"
 jq '.seated = "main"' "$accounts/claude.json" >"$test_tmp/registry" && mv "$test_tmp/registry" "$accounts/claude.json"
-omarchy-agent-account-state refresh claude
+sigmaos-agent-account-state refresh claude
 [[ $(jq -r .seated "$accounts/claude.json") == work && ! -e $work/.credentials.json && -f $parked/.credentials.json ]] ||
   fail "refresh seats whoever ~/.claude is signed in as and drops the copy" "$(cat "$accounts/claude.json")"
 pass "an interrupted move is put right"
@@ -396,12 +396,12 @@ pass "an interrupted move is put right"
 # Killed between writing Work's token into ~/.claude and its profile, the
 # move leaves Main's profile beside Work's token. Only the token says who it
 # is, so Main's parked login is kept and ~/.claude takes Work's profile.
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 echo '{"claudeAiOauth":{"refreshToken":"main-token"}}' >"$HOME/.claude/.credentials.json"
 echo '{"claudeAiOauth":{"refreshToken":"work-token"}}' >"$work/.credentials.json"
 cp "$HOME/.claude/.credentials.json" "$parked/.credentials.json"
 cp "$work/.credentials.json" "$HOME/.claude/.credentials.json"
-omarchy-agent-account-state refresh claude
+sigmaos-agent-account-state refresh claude
 [[ $(jq -r .claudeAiOauth.refreshToken "$parked/.credentials.json") == main-token && $(jq -r .seated "$accounts/claude.json") == work ]] ||
   fail "a half-made move never costs the parked login" "$(cat "$accounts/claude.json")"
 [[ ! -e $work/.credentials.json && $(claude_account) == u-work ]] || fail "a half-made move is finished from the token's side"
@@ -409,46 +409,46 @@ pass "a move killed halfway keeps every login"
 
 # Putting a half-made move right is saved before its copy goes, even when the
 # command that noticed it then fails.
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 cp "$HOME/.claude/.credentials.json" "$parked/.credentials.json"
 cp "$work/.credentials.json" "$HOME/.claude/.credentials.json"
-if omarchy-agent-account-use claude nobody >/dev/null 2>&1; then
+if sigmaos-agent-account-use claude nobody >/dev/null 2>&1; then
   fail "using an unknown account fails"
 fi
 [[ $(jq -r .seated "$accounts/claude.json") == work && ! -e $work/.credentials.json ]] ||
   fail "a failed command still keeps what settle put right" "$(cat "$accounts/claude.json")"
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 pass "a correction survives the command that made it failing"
 
 # ------------------------------------------------------- threshold and remove
 
-OMARCHY_TEST_DEFAULT_AGENT=claude omarchy-agent-account-threshold 90 >/dev/null
+SIGMAOS_TEST_DEFAULT_AGENT=claude sigmaos-agent-account-threshold 90 >/dev/null
 [[ $(jq -r .threshold "$accounts/claude.json") == 90 ]] || fail "threshold sets when an account is announced"
-if omarchy-agent-account-threshold claude soon >/dev/null 2>&1; then
+if sigmaos-agent-account-threshold claude soon >/dev/null 2>&1; then
   fail "threshold refuses anything but a percentage"
 fi
 pass "threshold sets when an account is announced"
 
-if omarchy-agent-account-remove claude main </dev/null >/dev/null 2>&1; then
+if sigmaos-agent-account-remove claude main </dev/null >/dev/null 2>&1; then
   fail "the primary account can't be removed"
 fi
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 # A session still running in the account keeps its login until it quits.
 CLAUDE_CONFIG_DIR="$work" sleep 30 &
 session=$!
-if omarchy-agent-account-remove claude work </dev/null >/dev/null 2>"$test_tmp/in-use"; then
+if sigmaos-agent-account-remove claude work </dev/null >/dev/null 2>"$test_tmp/in-use"; then
   fail "an account a running session uses can't be removed"
 fi
 [[ -d $work ]] && grep -q "Quit it first" "$test_tmp/in-use" || fail "removing an account in use leaves it and says why" "$(cat "$test_tmp/in-use")"
 kill "$session"; wait "$session" 2>/dev/null || true
-omarchy-agent-account-remove claude work </dev/null >/dev/null
+sigmaos-agent-account-remove claude work </dev/null >/dev/null
 [[ ! -e $work && -d $HOME/.claude/projects && -f $HOME/.claude/settings.json ]] || fail "removing an account deletes its home and nothing it links to"
-[[ -z $(omarchy-agent-account-home claude) && $(claude_account) == u-main ]] || fail "removing an account leaves ~/.claude as it was"
+[[ -z $(sigmaos-agent-account-home claude) && $(claude_account) == u-main ]] || fail "removing an account leaves ~/.claude as it was"
 pass "remove forgets an added account without touching shared files"
 
 # A registry that can't be saved leaves the new login pending for recovery,
 # rather than in a home nothing can manage.
-STATE="$ROOT/bin/omarchy-agent-account-state" python3 - <<'PY' || fail "a failed registration rolls the new home back to pending"
+STATE="$ROOT/bin/sigmaos-agent-account-state" python3 - <<'PY' || fail "a failed registration rolls the new home back to pending"
 import importlib.machinery, importlib.util, json, os, sys
 loader = importlib.machinery.SourceFileLoader("state", os.environ["STATE"])
 spec = importlib.util.spec_from_loader(loader.name, loader)
@@ -478,7 +478,7 @@ PY
 pass "a failed registration rolls the new home back to pending"
 
 # A settings cache whose settings aren't an object costs only the plan.
-STATE="$ROOT/bin/omarchy-agent-account-state" python3 - <<'PY' || fail "a Grok settings cache of the wrong shape reads as no plan"
+STATE="$ROOT/bin/sigmaos-agent-account-state" python3 - <<'PY' || fail "a Grok settings cache of the wrong shape reads as no plan"
 import importlib.machinery, importlib.util, json, os, tempfile
 from pathlib import Path
 loader = importlib.machinery.SourceFileLoader("state", os.environ["STATE"])
@@ -496,7 +496,7 @@ pass "a Grok settings cache of the wrong shape reads as no plan"
 
 # ------------------------------------------------------------ panel add flow
 
-check=$(omarchy-agent-account-add --check)
+check=$(sigmaos-agent-account-add --check)
 [[ $check == $'claude additional\ncodex additional\ngrok additional\n'* && $'\n'$check$'\n' == *$'\nfireworks first\n'* ]] ||
   fail "--check says what adding would mean for each provider" "$check"
 pass "--check says what adding would mean for each provider"
@@ -505,11 +505,11 @@ pass "--check says what adding would mean for each provider"
 # imported into OpenCode, without ever being a command argument.
 fireworks_bin="$test_tmp/fireworks-bin"
 mkdir -p "$fireworks_bin"
-cat >"$fireworks_bin/omarchy-agent-usage-fireworks" <<'SH'
+cat >"$fireworks_bin/sigmaos-agent-usage-fireworks" <<'SH'
 #!/bin/bash
 # A key saved elsewhere, as Z.ai's config file can hold one, would vouch for
 # any key it was checked beside.
-if [[ -f ${XDG_CONFIG_HOME:-$HOME/.config}/omarchy/agents/fireworks.json ]]; then
+if [[ -f ${XDG_CONFIG_HOME:-$HOME/.config}/sigmaos/agents/fireworks.json ]]; then
   echo '{"usageStatusText":""}'
   exit
 fi
@@ -529,67 +529,67 @@ echo "\$* \$([[ \$2 == "import" ]] && jq -r '.[0].value.key')" >>"$test_tmp/fire
 SH
 chmod +x "$fireworks_bin"/*
 
-if PATH="$fireworks_bin:$PATH" omarchy-agent-account-add --events fireworks <<<"fw_bad" >"$test_tmp/fireworks-refused" 2>&1 ||
+if PATH="$fireworks_bin:$PATH" sigmaos-agent-account-add --events fireworks <<<"fw_bad" >"$test_tmp/fireworks-refused" 2>&1 ||
   [[ -e $test_tmp/fireworks-opencode ]] ||
-  ! grep -qx "@@omarchy error Fireworks didn't accept that key." "$test_tmp/fireworks-refused"; then
+  ! grep -qx "@@sigmaos error Fireworks didn't accept that key." "$test_tmp/fireworks-refused"; then
   fail "a key Fireworks refuses is not saved, and says so" "$(cat "$test_tmp/fireworks-refused")"
 fi
 pass "a key Fireworks refuses is not saved, and says so"
 
 # The check sees only the pasted key, not one saved elsewhere.
-mkdir -p "$HOME/.config/omarchy/agents"
-echo '{"apiKey":"fw_saved"}' >"$HOME/.config/omarchy/agents/fireworks.json"
-if PATH="$fireworks_bin:$PATH" omarchy-agent-account-add --events fireworks <<<"fw_bad" >/dev/null 2>&1 || [[ -e $test_tmp/fireworks-opencode ]]; then
+mkdir -p "$HOME/.config/sigmaos/agents"
+echo '{"apiKey":"fw_saved"}' >"$HOME/.config/sigmaos/agents/fireworks.json"
+if PATH="$fireworks_bin:$PATH" sigmaos-agent-account-add --events fireworks <<<"fw_bad" >/dev/null 2>&1 || [[ -e $test_tmp/fireworks-opencode ]]; then
   fail "a saved key can't vouch for a pasted one"
 fi
-rm "$HOME/.config/omarchy/agents/fireworks.json"
+rm "$HOME/.config/sigmaos/agents/fireworks.json"
 pass "a saved key can't vouch for a pasted one"
 
 # A key Fireworks couldn't be asked about isn't saved either, and says to retry.
-if PATH="$fireworks_bin:$PATH" omarchy-agent-account-add --events fireworks <<<"fw_offline" >"$test_tmp/fireworks-unchecked" 2>&1 ||
+if PATH="$fireworks_bin:$PATH" sigmaos-agent-account-add --events fireworks <<<"fw_offline" >"$test_tmp/fireworks-unchecked" 2>&1 ||
   [[ -e $test_tmp/fireworks-opencode ]] ||
-  ! grep -qx "@@omarchy error Couldn't reach Fireworks to check that key. Try again in a moment." "$test_tmp/fireworks-unchecked"; then
+  ! grep -qx "@@sigmaos error Couldn't reach Fireworks to check that key. Try again in a moment." "$test_tmp/fireworks-unchecked"; then
   fail "a key that couldn't be checked is not saved" "$(cat "$test_tmp/fireworks-unchecked")"
 fi
 pass "a key that couldn't be checked is not saved"
 
-PATH="$fireworks_bin:$PATH" omarchy-agent-account-add --events fireworks <<<"fw_good" >"$test_tmp/fireworks-output"
+PATH="$fireworks_bin:$PATH" sigmaos-agent-account-add --events fireworks <<<"fw_good" >"$test_tmp/fireworks-output"
 [[ ! -e $HOME/.pi/agent/auth.json ]] || fail "a Fireworks key is not saved for pi"
-grep -q "^auth import fw_good$" "$test_tmp/fireworks-opencode" && grep -q "^auth switch fireworks-ai omarchy-" "$test_tmp/fireworks-opencode" ||
+grep -q "^auth import fw_good$" "$test_tmp/fireworks-opencode" && grep -q "^auth switch fireworks-ai sigmaos-" "$test_tmp/fireworks-opencode" ||
   fail "a Fireworks key is made opencode's active one" "$(cat "$test_tmp/fireworks-opencode")"
-grep -q "^@@omarchy key " "$test_tmp/fireworks-output" && grep -qx "@@omarchy done Signed in to Fireworks." "$test_tmp/fireworks-output" ||
+grep -q "^@@sigmaos key " "$test_tmp/fireworks-output" && grep -qx "@@sigmaos done Signed in to Fireworks." "$test_tmp/fireworks-output" ||
   fail "the panel is asked for the key and told the result" "$(cat "$test_tmp/fireworks-output")"
 pass "a Fireworks key is saved in OpenCode"
 
 : >"$notifications"
-OMARCHY_TEST_LOGIN_UUID=u-events OMARCHY_TEST_LOGIN_EMAIL=events@example.com \
-  omarchy-agent-account-add --events claude Events </dev/null >"$test_tmp/events-output"
-grep -qx "@@omarchy status Sign in as the account you're adding in the private window that opens." "$test_tmp/events-output" ||
+SIGMAOS_TEST_LOGIN_UUID=u-events SIGMAOS_TEST_LOGIN_EMAIL=events@example.com \
+  sigmaos-agent-account-add --events claude Events </dev/null >"$test_tmp/events-output"
+grep -qx "@@sigmaos status Sign in as the account you're adding in the private window that opens." "$test_tmp/events-output" ||
   fail "--events reports progress as tagged lines" "$(cat "$test_tmp/events-output")"
-grep -qx "@@omarchy done Added Events (events@example.com)." "$test_tmp/events-output" ||
+grep -qx "@@sigmaos done Added Events (events@example.com)." "$test_tmp/events-output" ||
   fail "--events reports the result as a tagged line" "$(cat "$test_tmp/events-output")"
 grep -q "Claude Code is ready for more Tokens now flowing from Events account" "$notifications" ||
   fail "--events also notifies, in case the panel closed" "$(cat "$notifications")"
-if OMARCHY_TEST_LOGIN_UUID=u-events OMARCHY_TEST_LOGIN_EMAIL=events@example.com \
-  omarchy-agent-account-add --events claude Again </dev/null >"$test_tmp/events-dup" 2>&1; then
+if SIGMAOS_TEST_LOGIN_UUID=u-events SIGMAOS_TEST_LOGIN_EMAIL=events@example.com \
+  sigmaos-agent-account-add --events claude Again </dev/null >"$test_tmp/events-dup" 2>&1; then
   fail "--events fails a duplicate"
 fi
-grep -q "^@@omarchy error That's Events" "$test_tmp/events-dup" || fail "--events reports a failure as a tagged line" "$(cat "$test_tmp/events-dup")"
+grep -q "^@@sigmaos error That's Events" "$test_tmp/events-dup" || fail "--events reports a failure as a tagged line" "$(cat "$test_tmp/events-dup")"
 pass "--events reports progress and results for the panel"
 
 # An account that's added but can't be made active says so, rather than
 # claiming tokens now flow from it.
 : >"$notifications"
-cat >"$mock_bin/omarchy-agent-account-state" <<SH
+cat >"$mock_bin/sigmaos-agent-account-state" <<SH
 #!/bin/bash
 [[ \$1 == use ]] && exit 1
-exec "$ROOT/bin/omarchy-agent-account-state" "\$@"
+exec "$ROOT/bin/sigmaos-agent-account-state" "\$@"
 SH
-chmod +x "$mock_bin/omarchy-agent-account-state"
-OMARCHY_TEST_LOGIN_UUID=u-stuck OMARCHY_TEST_LOGIN_EMAIL=stuck@example.com \
-  omarchy-agent-account-add --events claude Stuck </dev/null >"$test_tmp/stuck-output"
-rm "$mock_bin/omarchy-agent-account-state"
-grep -qx "@@omarchy done Added Stuck (stuck@example.com), but couldn't switch new sessions to it." "$test_tmp/stuck-output" ||
+chmod +x "$mock_bin/sigmaos-agent-account-state"
+SIGMAOS_TEST_LOGIN_UUID=u-stuck SIGMAOS_TEST_LOGIN_EMAIL=stuck@example.com \
+  sigmaos-agent-account-add --events claude Stuck </dev/null >"$test_tmp/stuck-output"
+rm "$mock_bin/sigmaos-agent-account-state"
+grep -qx "@@sigmaos done Added Stuck (stuck@example.com), but couldn't switch new sessions to it." "$test_tmp/stuck-output" ||
   fail "an added account that can't be selected says so" "$(cat "$test_tmp/stuck-output")"
 ! grep -q "ready for more" "$notifications" || fail "an added account that can't be selected isn't announced as ready" "$(cat "$notifications")"
 pass "an added account that can't be selected says so"
@@ -602,7 +602,7 @@ lazy_data="$test_tmp/lazy-mise"
 lazy_bin="$test_tmp/lazy-bin"
 lazy_path="$pkg_bin:$lazy_data/command-wrappers/bin:$lazy_bin:$ROOT/bin:/usr/bin"
 mkdir -p "$lazy_data/command-wrappers/bin" "$lazy_data/shims" "$lazy_bin"
-for helper in omarchy-notification-send omarchy-agent-usage-update omarchy-default-agent omarchy-launch-browser; do
+for helper in sigmaos-notification-send sigmaos-agent-usage-update sigmaos-default-agent sigmaos-launch-browser; do
   ln -s "$mock_bin/$helper" "$lazy_bin/$helper"
 done
 cat >"$lazy_bin/mise" <<SH
@@ -616,12 +616,12 @@ where) [[ -e $test_tmp/lazy-installed ]] ;;
 install)
   echo "install \$2" >>"$test_tmp/lazy-log"
   printf '  codex@1.0.0  downloading  3.0s  512.0 kB/194.4 MB · 3.1 MB/s\r' >&2
-  if [[ -n \${OMARCHY_TEST_MISE_INSTALL_HANGS:-} ]]; then
-    echo \$\$ >"\$OMARCHY_TEST_MISE_INSTALL_HANGS"
+  if [[ -n \${SIGMAOS_TEST_MISE_INSTALL_HANGS:-} ]]; then
+    echo \$\$ >"\$SIGMAOS_TEST_MISE_INSTALL_HANGS"
     exec sleep 30
   fi
   printf '  codex@1.0.0  downloading  6.0s  157.1/194.4 MB · 52.4 MB/s\n' >&2
-  [[ -z \${OMARCHY_TEST_MISE_INSTALL_FAILS:-} ]] || exit 1
+  [[ -z \${SIGMAOS_TEST_MISE_INSTALL_FAILS:-} ]] || exit 1
   touch "$test_tmp/lazy-installed"
   ;;
 *) exit 2 ;;
@@ -630,22 +630,22 @@ SH
 chmod +x "$lazy_bin/mise"
 ln -s "$lazy_bin/mise" "$lazy_data/command-wrappers/bin/codex"
 ln -s "$lazy_bin/mise" "$lazy_data/shims/codex"
-printf '[tools]\ncodex = { version = "latest", lazy = true }\n' >"$test_tmp/omarchy-tools.toml"
-export OMARCHY_MISE_CONFIG_PATH="$test_tmp/omarchy-tools.toml"
+printf '[tools]\ncodex = { version = "latest", lazy = true }\n' >"$test_tmp/sigmaos-tools.toml"
+export SIGMAOS_MISE_CONFIG_PATH="$test_tmp/sigmaos-tools.toml"
 
 add_lazy() {
-  PATH="$lazy_path:$lazy_data/shims" MISE_DATA_DIR="$lazy_data" omarchy-agent-account-add --events codex "$@" </dev/null
+  PATH="$lazy_path:$lazy_data/shims" MISE_DATA_DIR="$lazy_data" sigmaos-agent-account-add --events codex "$@" </dev/null
 }
 
-if OMARCHY_TEST_MISE_INSTALL_FAILS=1 add_lazy Lazy >"$test_tmp/lazy-failed" 2>&1; then
+if SIGMAOS_TEST_MISE_INSTALL_FAILS=1 add_lazy Lazy >"$test_tmp/lazy-failed" 2>&1; then
   fail "a CLI download that fails stops the add"
 fi
-grep -qx "@@omarchy error Installing the Codex CLI didn't finish." "$test_tmp/lazy-failed" ||
+grep -qx "@@sigmaos error Installing the Codex CLI didn't finish." "$test_tmp/lazy-failed" ||
   fail "a failed CLI download is reported as a tagged error" "$(cat "$test_tmp/lazy-failed")"
 grep -q "^run codex" "$test_tmp/lazy-log" && fail "a failed CLI download never starts the login" "$(cat "$test_tmp/lazy-log")"
 
-OMARCHY_TEST_MISE_INSTALL_HANGS="$test_tmp/install.pid" PATH="$lazy_path:$lazy_data/shims" MISE_DATA_DIR="$lazy_data" \
-  omarchy-agent-account-add --events codex Slow </dev/null >/dev/null 2>&1 &
+SIGMAOS_TEST_MISE_INSTALL_HANGS="$test_tmp/install.pid" PATH="$lazy_path:$lazy_data/shims" MISE_DATA_DIR="$lazy_data" \
+  sigmaos-agent-account-add --events codex Slow </dev/null >/dev/null 2>&1 &
 adding=$!
 for _ in {1..30}; do
   [[ -s $test_tmp/install.pid ]] && break
@@ -665,84 +665,84 @@ if kill -0 "$install_pid" 2>/dev/null; then
 fi
 
 : >"$test_tmp/lazy-log"
-OMARCHY_TEST_LOGIN_UUID=u-lazy OMARCHY_TEST_LOGIN_EMAIL=lazy@example.com add_lazy Lazy >"$test_tmp/lazy-output" 2>&1 ||
+SIGMAOS_TEST_LOGIN_UUID=u-lazy SIGMAOS_TEST_LOGIN_EMAIL=lazy@example.com add_lazy Lazy >"$test_tmp/lazy-output" 2>&1 ||
   fail "adding an account installs a lazy CLI first" "$(cat "$test_tmp/lazy-output")"
-[[ $(grep '^@@omarchy \(status\|progress\)' "$test_tmp/lazy-output" | head -5) == $'@@omarchy status Installing the Codex CLI…\n@@omarchy progress 0 0 0\n@@omarchy progress 512000 194400000 3100000\n@@omarchy progress 157100000 194400000 52400000\n@@omarchy status Sign in as the account you\'re adding in the private window that opens.' ]] ||
+[[ $(grep '^@@sigmaos \(status\|progress\)' "$test_tmp/lazy-output" | head -5) == $'@@sigmaos status Installing the Codex CLI…\n@@sigmaos progress 0 0 0\n@@sigmaos progress 512000 194400000 3100000\n@@sigmaos progress 157100000 194400000 52400000\n@@sigmaos status Sign in as the account you\'re adding in the private window that opens.' ]] ||
   fail "a lazy CLI's download is reported as progress and speed in bytes, before the sign-in" "$(cat "$test_tmp/lazy-output")"
 [[ $(cat "$test_tmp/lazy-log") == $'install codex\nrun codex login' ]] ||
   fail "a lazy CLI is installed before its login runs" "$(cat "$test_tmp/lazy-log")"
-grep -qx "@@omarchy done Added Lazy (lazy@example.com)." "$test_tmp/lazy-output" ||
+grep -qx "@@sigmaos done Added Lazy (lazy@example.com)." "$test_tmp/lazy-output" ||
   fail "a sign-in after a lazy install finishes as usual" "$(cat "$test_tmp/lazy-output")"
 
 # Installed by mise, or some other way: either way it signs in directly.
 : >"$test_tmp/lazy-log"
-OMARCHY_TEST_LOGIN_UUID=u-lazy-2 OMARCHY_TEST_LOGIN_EMAIL=lazy2@example.com add_lazy Lazier >"$test_tmp/lazy-again" 2>&1 ||
+SIGMAOS_TEST_LOGIN_UUID=u-lazy-2 SIGMAOS_TEST_LOGIN_EMAIL=lazy2@example.com add_lazy Lazier >"$test_tmp/lazy-again" 2>&1 ||
   fail "an installed CLI signs in directly" "$(cat "$test_tmp/lazy-again")"
 rm "$test_tmp/lazy-installed"
 ln -s "$mock_bin/codex" "$lazy_bin/codex"
-OMARCHY_TEST_LOGIN_UUID=u-lazy-3 OMARCHY_TEST_LOGIN_EMAIL=lazy3@example.com add_lazy Own >>"$test_tmp/lazy-again" 2>&1 ||
+SIGMAOS_TEST_LOGIN_UUID=u-lazy-3 SIGMAOS_TEST_LOGIN_EMAIL=lazy3@example.com add_lazy Own >>"$test_tmp/lazy-again" 2>&1 ||
   fail "a CLI installed outside mise signs in directly" "$(cat "$test_tmp/lazy-again")"
 rm "$lazy_bin/codex"
-grep -q "^@@omarchy progress" "$test_tmp/lazy-again" && fail "an installed CLI isn't downloaded again" "$(cat "$test_tmp/lazy-again")"
+grep -q "^@@sigmaos progress" "$test_tmp/lazy-again" && fail "an installed CLI isn't downloaded again" "$(cat "$test_tmp/lazy-again")"
 grep -q "^install" "$test_tmp/lazy-log" && fail "an installed CLI isn't installed again" "$(cat "$test_tmp/lazy-log")"
 pass "a lazy CLI is downloaded, with progress and a way to cancel, before its sign-in"
 
 # ------------------------------------------------------------------- reauth
 
-: >"$OMARCHY_TEST_BROWSER_LOG"
-before=$(omarchy-agent-account-list claude --json | jq '.[0].accounts | length')
-omarchy-agent-account-use claude main >/dev/null
+: >"$SIGMAOS_TEST_BROWSER_LOG"
+before=$(sigmaos-agent-account-list claude --json | jq '.[0].accounts | length')
+sigmaos-agent-account-use claude main >/dev/null
 rm -f "$accounts/claude/events/.credentials.json"
-OMARCHY_TEST_LOGIN_UUID=u-events OMARCHY_TEST_LOGIN_EMAIL=events@example.com \
-  omarchy-agent-account-add --events --reauth events claude </dev/null >"$test_tmp/reauth-output"
-grep -qx "@@omarchy done Signed in to Claude again." "$test_tmp/reauth-output" || fail "--reauth reports the sign-in" "$(cat "$test_tmp/reauth-output")"
+SIGMAOS_TEST_LOGIN_UUID=u-events SIGMAOS_TEST_LOGIN_EMAIL=events@example.com \
+  sigmaos-agent-account-add --events --reauth events claude </dev/null >"$test_tmp/reauth-output"
+grep -qx "@@sigmaos done Signed in to Claude again." "$test_tmp/reauth-output" || fail "--reauth reports the sign-in" "$(cat "$test_tmp/reauth-output")"
 [[ -s $accounts/claude/events/.credentials.json ]] || fail "--reauth signs in to the account's own home"
-[[ $(omarchy-agent-account-list claude --json | jq '.[0].accounts | length') == "$before" ]] || fail "--reauth adds no account"
-grep -qx -- "--private https://claude.com/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" || fail "--reauth of an added account uses a private window"
+[[ $(sigmaos-agent-account-list claude --json | jq '.[0].accounts | length') == "$before" ]] || fail "--reauth adds no account"
+grep -qx -- "--private https://claude.com/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" || fail "--reauth of an added account uses a private window"
 
 # The account sessions use signs in again in ~/.claude, where its login is,
 # and still in a private window: the normal browser is the primary's.
-omarchy-agent-account-use claude events >/dev/null
-: >"$OMARCHY_TEST_BROWSER_LOG"
+sigmaos-agent-account-use claude events >/dev/null
+: >"$SIGMAOS_TEST_BROWSER_LOG"
 rm -f "$HOME/.claude/.credentials.json"
-OMARCHY_TEST_LOGIN_UUID=u-events OMARCHY_TEST_LOGIN_EMAIL=events@example.com \
-  omarchy-agent-account-add --reauth events claude </dev/null >/dev/null
+SIGMAOS_TEST_LOGIN_UUID=u-events SIGMAOS_TEST_LOGIN_EMAIL=events@example.com \
+  sigmaos-agent-account-add --reauth events claude </dev/null >/dev/null
 [[ -s $HOME/.claude/.credentials.json && $(claude_account) == u-events && $(jq -c .mcpServers "$HOME/.claude.json") != null && ! -e $HOME/.claude/.claude.json && ! -e $accounts/claude/events/.credentials.json ]] ||
   fail "--reauth of the seated account signs in to ~/.claude itself"
-grep -qx -- "--private https://claude.com/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" || fail "--reauth of a seated added account still uses a private window"
+grep -qx -- "--private https://claude.com/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" || fail "--reauth of a seated added account still uses a private window"
 [[ -z $(ls -A "$accounts/claude/.pending") ]] || fail "--reauth leaves no scratch home behind"
 
 # Whoever signs in in the private window would become every running session's
 # account, so it has to be the account being signed in again.
-if OMARCHY_TEST_LOGIN_UUID=u-stranger OMARCHY_TEST_LOGIN_EMAIL=stranger@example.com \
-  omarchy-agent-account-add --reauth events claude </dev/null >"$test_tmp/wrong-reauth" 2>&1; then
+if SIGMAOS_TEST_LOGIN_UUID=u-stranger SIGMAOS_TEST_LOGIN_EMAIL=stranger@example.com \
+  sigmaos-agent-account-add --reauth events claude </dev/null >"$test_tmp/wrong-reauth" 2>&1; then
   fail "--reauth as another account is refused"
 fi
 grep -q "That's stranger@example.com, not Events" "$test_tmp/wrong-reauth" && [[ $(claude_account) == u-events ]] ||
   fail "--reauth as another account says so and leaves ~/.claude alone" "$(cat "$test_tmp/wrong-reauth")"
 
 # --reauth without an account is a mistake, not a request to add one.
-: >"$OMARCHY_TEST_BROWSER_LOG"
-before=$(omarchy-agent-account-list claude --json | jq '.[0].accounts | length')
+: >"$SIGMAOS_TEST_BROWSER_LOG"
+before=$(sigmaos-agent-account-list claude --json | jq '.[0].accounts | length')
 for args in "--reauth" "--reauth --events"; do
   # shellcheck disable=SC2086
-  if OMARCHY_TEST_LOGIN_UUID=u-stray OMARCHY_TEST_LOGIN_EMAIL=stray@example.com \
-    omarchy-agent-account-add $args </dev/null >/dev/null 2>&1; then
+  if SIGMAOS_TEST_LOGIN_UUID=u-stray SIGMAOS_TEST_LOGIN_EMAIL=stray@example.com \
+    sigmaos-agent-account-add $args </dev/null >/dev/null 2>&1; then
     fail "--reauth needs an account: $args"
   fi
 done
-[[ $(omarchy-agent-account-list claude --json | jq '.[0].accounts | length') == "$before" && ! -s $OMARCHY_TEST_BROWSER_LOG ]] ||
+[[ $(sigmaos-agent-account-list claude --json | jq '.[0].accounts | length') == "$before" && ! -s $SIGMAOS_TEST_BROWSER_LOG ]] ||
   fail "--reauth without an account adds nothing and opens no sign-in"
 pass "--reauth without an account is refused"
 
-: >"$OMARCHY_TEST_BROWSER_LOG"
-OMARCHY_TEST_LOGIN_UUID=u-main OMARCHY_TEST_LOGIN_EMAIL=me@example.com \
-  omarchy-agent-account-add --reauth main claude </dev/null >/dev/null
-grep -qx "default https://claude.com/oauth/authorize" "$OMARCHY_TEST_BROWSER_LOG" || fail "--reauth of the primary uses the normal browser"
+: >"$SIGMAOS_TEST_BROWSER_LOG"
+SIGMAOS_TEST_LOGIN_UUID=u-main SIGMAOS_TEST_LOGIN_EMAIL=me@example.com \
+  sigmaos-agent-account-add --reauth main claude </dev/null >/dev/null
+grep -qx "default https://claude.com/oauth/authorize" "$SIGMAOS_TEST_BROWSER_LOG" || fail "--reauth of the primary uses the normal browser"
 [[ $(jq -r .oauthAccount.accountUuid "$parked/.claude.json") == u-main && $(claude_account) == u-events ]] ||
   fail "--reauth of the primary signs in where its login waits, leaving ~/.claude alone"
 
-if omarchy-agent-account-add --reauth nobody claude </dev/null >/dev/null 2>&1; then
+if sigmaos-agent-account-add --reauth nobody claude </dev/null >/dev/null 2>&1; then
   fail "--reauth of an unknown account fails"
 fi
 pass "--reauth signs an existing account in again where it lives"
@@ -751,7 +751,7 @@ pass "--reauth signs an existing account in again where it lives"
 
 # Cancelling from the panel stops a login that's waiting on the browser, right
 # away, and leaves no half-made account behind.
-OMARCHY_TEST_LOGIN_HANGS="$test_tmp/login.pid" omarchy-agent-account-add --events claude Slow </dev/null >/dev/null 2>&1 &
+SIGMAOS_TEST_LOGIN_HANGS="$test_tmp/login.pid" sigmaos-agent-account-add --events claude Slow </dev/null >/dev/null 2>&1 &
 adding=$!
 sleep 1
 started=$(date +%s)
@@ -775,9 +775,9 @@ pass "cancelling a sign-in stops the login and cleans up"
 # With one account, the usage record keeps its limits at the top level, and
 # the list still shows them.
 solo="$test_tmp/solo"
-mkdir -p "$solo/omarchy/agents/usage"
-echo '{"id":"claude","limits":[{"label":"Session (5-hour)","percent":0.4,"resetsAt":""}]}' >"$solo/omarchy/agents/usage/claude.json"
-[[ $(XDG_STATE_HOME="$solo" omarchy-agent-account-list claude --json | jq -c '.[0].accounts[0].limits[0].percent') == "0.4" ]] ||
+mkdir -p "$solo/sigmaos/agents/usage"
+echo '{"id":"claude","limits":[{"label":"Session (5-hour)","percent":0.4,"resetsAt":""}]}' >"$solo/sigmaos/agents/usage/claude.json"
+[[ $(XDG_STATE_HOME="$solo" sigmaos-agent-account-list claude --json | jq -c '.[0].accounts[0].limits[0].percent') == "0.4" ]] ||
   fail "a single account's limits are listed from the record's top level"
 pass "a single account's limits are listed"
 
@@ -785,24 +785,24 @@ pass "a single account's limits are listed"
 
 # A login that's gone is gone, whatever the registry remembered about it.
 rm -f "$HOME/.codex/auth.json"
-[[ $(omarchy-agent-account-add --check | grep '^codex ') == "codex first" ]] ||
-  fail "a signed-out primary counts as a first sign-in again" "$(omarchy-agent-account-add --check)"
+[[ $(sigmaos-agent-account-add --check | grep '^codex ') == "codex first" ]] ||
+  fail "a signed-out primary counts as a first sign-in again" "$(sigmaos-agent-account-add --check)"
 pass "a signed-out account no longer counts as signed in"
 
 # --------------------------------------------------------------- refresh
 
 # A home signed in to someone else since it was added is saved as who it is
 # now, which is what the usage records name it by.
-omarchy-agent-account-use claude main >/dev/null
+sigmaos-agent-account-use claude main >/dev/null
 jq '.oauthAccount.emailAddress = "switched@example.com"' "$accounts/claude/events/.claude.json" >"$test_tmp/switched.json"
 mv "$test_tmp/switched.json" "$accounts/claude/events/.claude.json"
-omarchy-agent-account-state refresh claude
+sigmaos-agent-account-state refresh claude
 [[ $(jq -r '.accounts[] | select(.id == "events") | .email' "$accounts/claude.json") == "switched@example.com" ]] ||
   fail "refresh saves who each home is signed in as now"
 pass "refresh saves who each home is signed in as now"
 
 # A first sign-in installs the subscription's desktop app, once: Codex's and
 # Grok's here, from a terminal. Adding another account installs nothing more.
-[[ $(cat "$OMARCHY_TEST_PKG_LOG" 2>/dev/null) == $'pkg-add openai-codex-desktop\npkg-add grok-bot' ]] ||
-  fail "a first sign-in installs its subscription's desktop app, and only that" "$(cat "$OMARCHY_TEST_PKG_LOG" 2>/dev/null)"
+[[ $(cat "$SIGMAOS_TEST_PKG_LOG" 2>/dev/null) == $'pkg-add openai-codex-desktop\npkg-add grok-bot' ]] ||
+  fail "a first sign-in installs its subscription's desktop app, and only that" "$(cat "$SIGMAOS_TEST_PKG_LOG" 2>/dev/null)"
 pass "a first sign-in installs its subscription's desktop app"

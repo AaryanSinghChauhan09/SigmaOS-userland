@@ -4,7 +4,7 @@ import Quickshell.Io
 import qs.Commons
 
 // The display side of agent usage. All extraction lives behind
-// omarchy-agent-usage-update, which writes one JSON record per agent into
+// sigmaos-agent-usage-update, which writes one JSON record per agent into
 // the usage directory; this file only discovers those records, watches them
 // for changes, and optionally merges snapshots synced from other machines.
 Item {
@@ -14,7 +14,7 @@ Item {
   property var settings: ({})
 
   readonly property string home: Quickshell.env("HOME") || ""
-  readonly property string usageDir: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/omarchy/agents/usage"
+  readonly property string usageDir: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/sigmaos/agents/usage"
 
   // ------------------------------------------------------------- discovery
 
@@ -173,7 +173,7 @@ Item {
   }
 
   function updateCommand(kind, agentIds) {
-    var command = ["omarchy-agent-usage-update"]
+    var command = ["sigmaos-agent-usage-update"]
     if (kind === "force") command.push("--force")
     if (kind === "limits") command.push("--limits-only")
     var providers = settings && settings.providers ? settings.providers : {}
@@ -253,7 +253,7 @@ Item {
   // The panel's agents in the order someone dragged them into, kept beside the
   // usage records. An agent the order doesn't name yet keeps its place after
   // the ones it does.
-  readonly property string orderPath: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/omarchy/agents/order.json"
+  readonly property string orderPath: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/sigmaos/agents/order.json"
   property var providerOrder: []
 
   readonly property var panelProviders: orderedProviders(accountLines(subscribedProviders).concat(localModelLines.filter(localModelAdded)))
@@ -294,7 +294,7 @@ Item {
 
   FileView {
     id: addedLocalModelsFile
-    path: (Quickshell.env("XDG_STATE_HOME") || root.home + "/.local/state") + "/omarchy/agents/local-models.json"
+    path: (Quickshell.env("XDG_STATE_HOME") || root.home + "/.local/state") + "/sigmaos/agents/local-models.json"
     watchChanges: true
     atomicWrites: true
     printErrors: false
@@ -307,13 +307,13 @@ Item {
     onFileChanged: reload()
   }
 
-  // The local model a default of "local" opens, as `omarchy default agent
+  // The local model a default of "local" opens, as `sigmaos default agent
   // local <model>` pins it. Empty when none is: it opens the one started last.
   property string localPin: ""
 
   FileView {
     id: localPinFile
-    path: root.home + "/.config/omarchy/defaults/local-model"
+    path: root.home + "/.config/sigmaos/defaults/local-model"
     watchChanges: true
     printErrors: false
     onLoaded: root.localPin = text().trim()
@@ -385,7 +385,7 @@ Item {
     orderFile.setText(JSON.stringify(ids) + "\n")
   }
 
-  // The default agent, as `omarchy default agent` keeps it: a harness id, or
+  // The default agent, as `sigmaos default agent` keeps it: a harness id, or
   // "local" for the local model. Empty until one is chosen.
   property string defaultAgent: ""
 
@@ -397,7 +397,7 @@ Item {
 
   FileView {
     id: defaultAgentFile
-    path: root.home + "/.config/omarchy/defaults/agent"
+    path: root.home + "/.config/sigmaos/defaults/agent"
     watchChanges: true
     printErrors: false
     onLoaded: root.defaultAgent = text().trim()
@@ -535,7 +535,7 @@ Item {
   readonly property string syncEffectiveDir: expandPath(syncDir)
   readonly property string syncEffectiveFileName: safeSnapshotFileName(syncFileName, syncDeviceId)
   readonly property string syncEffectiveDeviceId: safeDeviceId(syncDeviceId || syncEffectiveFileName.replace(/\.json$/i, ""))
-  readonly property string syncSnapshotPath: syncConfigured() ? syncEffectiveDir + "/" + syncEffectiveFileName : home + "/.cache/omarchy/agents-disabled.json"
+  readonly property string syncSnapshotPath: syncConfigured() ? syncEffectiveDir + "/" + syncEffectiveFileName : home + "/.cache/sigmaos/agents-disabled.json"
   property var aggregateData: ({})
   property int syncRevision: 0
   property bool syncRunning: false
@@ -903,7 +903,7 @@ Item {
     }
   }
 
-  // Snapshots keep the field names older Omarchy versions wrote, so a fleet
+  // Snapshots keep the field names older SigmaOS versions wrote, so a fleet
   // of machines on mixed versions still merges cleanly in both directions.
   function providerSnapshot(record) {
     return {

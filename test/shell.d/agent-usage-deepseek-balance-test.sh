@@ -63,7 +63,7 @@ expect("DeepSeek collector --force asks past the reuse window", [http.count, rec
 
 # DeepSeek never says what was bought, and a funding figure left in the old
 # deepseek.json is no longer read: the balance is what is left, alone.
-write_json(config_home() / "omarchy" / "agents" / "deepseek.json", {"fundedAmount": 50})
+write_json(config_home() / "sigmaos" / "agents" / "deepseek.json", {"fundedAmount": 50})
 answer.update(total="8.15", currency="USD")
 record, _ = deepseek()
 expect("DeepSeek collector shows the remaining balance with no funded figure",

@@ -60,8 +60,8 @@
   "learn.keybindings": {
     "label": "Keybindings"
   },
-  "learn.omarchy": {
-    "label": "Omarchy"
+  "learn.sigmaos": {
+    "label": "SigmaOS"
   },
   "learn.hyprland": {
     "label": "Hyprland"
@@ -1194,8 +1194,8 @@
   "remove.development.elixir.phoenix": {
     "label": "Phoenix"
   },
-  "update.omarchy": {
-    "label": "Omarchy"
+  "update.sigmaos": {
+    "label": "SigmaOS"
   },
   "update.channel": {
     "label": "Channel"

@@ -190,7 +190,7 @@ PanelWindow {
   }
 
   color: "transparent"
-  WlrLayershell.namespace: "omarchy-dock"
+  WlrLayershell.namespace: "sigmaos-dock"
   WlrLayershell.layer: WlrLayer.Top
   WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
   // Kept clear of the bar's reserved edge, without reserving one of its own:
@@ -520,7 +520,7 @@ PanelWindow {
     }
   }
 
-  // A theme switch redraws Omarchy's app icons. The icon on screen stays until
+  // A theme switch redraws SigmaOS's app icons. The icon on screen stays until
   // its successor has loaded, rather than blanking while it loads, and the new
   // one fades in over it like the bar's palette.
   component AppIcon: Item {
@@ -609,7 +609,7 @@ PanelWindow {
           text: modelData[1]
           checked: window.position === modelData[0]
           onTriggered: {
-            Util.execDetached("omarchy-dock position " + modelData[0])
+            Util.execDetached("sigmaos-dock position " + modelData[0])
             window.closeMenu()
           }
         }
@@ -620,7 +620,7 @@ PanelWindow {
         text: Commons.I18n.t("dock.autoHide")
         checked: window.autohide
         onTriggered: {
-          Util.execDetached("omarchy-dock autohide " + (window.autohide ? "off" : "on"))
+          Util.execDetached("sigmaos-dock autohide " + (window.autohide ? "off" : "on"))
           window.closeMenu()
         }
       }

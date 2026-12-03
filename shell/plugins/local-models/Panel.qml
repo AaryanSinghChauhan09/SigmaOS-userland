@@ -9,18 +9,18 @@ import "../panels/elsewhen/Model.js" as Reorder
 import "../panels/tailscale" as Tailscale
 
 // The models that run on hardware you own, and the memory they run in: one
-// bar across the top that splits this machine's RAM between Omarchy itself, each running
+// bar across the top that splits this machine's RAM between SigmaOS itself, each running
 // model and what's free, then a line per model.
 Panel {
   id: root
-  moduleName: "omarchy.local-models"
-  ipcTarget: "omarchy.local-models"
+  moduleName: "sigmaos.local-models"
+  ipcTarget: "sigmaos.local-models"
   manageIpc: false
   visible: !!engine && engine.relevant
 
   // The plugin's service, one for the whole shell however many bars show
   // the icon: it follows the engine's files and runs what the panel starts.
-  readonly property var engine: bar && bar.shell ? bar.shell.firstPartyServiceFor("omarchy.local-models") : null
+  readonly property var engine: bar && bar.shell ? bar.shell.firstPartyServiceFor("sigmaos.local-models") : null
 
   // Items inside the panel's lazily built content, null until it first
   // opens. Code inside the content reaches its own ids directly.
@@ -119,8 +119,8 @@ Panel {
     // keeping their status for the terminal's last line, and the line drops it.
     var recipe = Util.shellQuote(String(model.recipe))
     var command = failure ? "printf %s " + Util.shellQuote(String(failure.output)) + "; false"
-      : "omarchy-models logs " + recipe + "; logs=$?; omarchy-models dismiss " + recipe + " >/dev/null 2>&1; (exit $logs)"
-    Util.execArgv(["omarchy-launch-floating-terminal-with-presentation", command])
+      : "sigmaos-models logs " + recipe + "; logs=$?; sigmaos-models dismiss " + recipe + " >/dev/null 2>&1; (exit $logs)"
+    Util.execArgv(["sigmaos-launch-floating-terminal-with-presentation", command])
     // A failed pairing lives only here.
     if (failure && !model.panelSetup) engine.dismissPairFailure(modelId(model))
     root.close()
@@ -148,7 +148,7 @@ Panel {
   readonly property string fantasiIcon: fantasiDrawn ? Util.fileUrl(fantasiSetIcon) + "?theme=" + iconRevision : Quickshell.iconPath("fantasi", true)
 
   FileView {
-    path: Quickshell.env("HOME") + "/.local/state/omarchy/current/icons.revision"
+    path: Quickshell.env("HOME") + "/.local/state/sigmaos/current/icons.revision"
     watchChanges: true
     printErrors: false
     onFileChanged: {
@@ -170,7 +170,7 @@ Panel {
       // An image or video model makes pictures or clips in Fantasi rather than running an agent.
       // An open Fantasi takes the model and comes to the front, so this always opens.
       if (makesInFantasi(model)) Util.execArgv(["uwsm-app", "--", "fantasi", "open", "--model", modelId(model)])
-      else Util.execArgv(["omarchy-agent", "--local-model", modelId(model)])
+      else Util.execArgv(["sigmaos-agent", "--local-model", modelId(model)])
       root.close()
     } else if (action === "toggle") {
       var running = model.unit === "active" || model.unit === "activating"
@@ -178,9 +178,9 @@ Panel {
       if (!running && localStartBlocked(model)) return
       // The panel has no terminal: a start that fails records its reason,
       // which the model's line shows.
-      Util.execArgv(["omarchy-models", running ? "stop" : "start", model.recipe])
+      Util.execArgv(["sigmaos-models", running ? "stop" : "start", model.recipe])
     } else if (action === "share") {
-      Util.execArgv(["omarchy-models", "share", model.recipe].concat(model.shared ? ["--off"] : []))
+      Util.execArgv(["sigmaos-models", "share", model.recipe].concat(model.shared ? ["--off"] : []))
     } else if (action === "update") {
       // In the background, like a setup. Its bar starts at the press, before
       // the engine has said a word, and runs until the model is updated.
@@ -188,14 +188,14 @@ Panel {
         var section = modelSections.itemAt(i)
         if (section && section.model && !section.model.host && section.model.recipe === model.recipe) section.askUpdate()
       }
-      Util.execArgv(["omarchy-models", "update", "--detach", model.recipe])
+      Util.execArgv(["sigmaos-models", "update", "--detach", model.recipe])
     } else if (action === "pair") {
       // Pairs in the background while the panel stays open; a failure shows
       // on the model's line.
       engine.pair(model)
       if (engine.pairingId === modelId(model)) landAfterPair = modelId(model)
     } else if (action === "disconnect") {
-      Util.execArgv(["omarchy-models", "forget", modelId(model)])
+      Util.execArgv(["sigmaos-models", "forget", modelId(model)])
     }
   }
 
@@ -266,7 +266,7 @@ Panel {
     // A Spark cabled to this one: its setup asks for the other machine's password once, so it
     // runs in a terminal.
     if (recipe.link) {
-      Util.execArgv(["omarchy-launch-floating-terminal-with-presentation", "omarchy-models link setup"])
+      Util.execArgv(["sigmaos-launch-floating-terminal-with-presentation", "sigmaos-models link setup"])
       root.close()
       return
     }
@@ -343,7 +343,7 @@ Panel {
 
   // ----------------------------------------------------------------- memory
   //
-  // This machine's RAM split into what Omarchy holds (the system and its apps), what each running model
+  // This machine's RAM split into what SigmaOS holds (the system and its apps), what each running model
   // holds, and what's free for the next one to load into.
 
   // Whole GB, but a tenth under one, so a model that has let go of nearly
@@ -429,7 +429,7 @@ Panel {
     deleteTarget = null
     if (!target) return
     if (target.model && !target.model.host) {
-      Util.execArgv(["omarchy-models", "remove", target.model.recipe])
+      Util.execArgv(["sigmaos-models", "remove", target.model.recipe])
     } else {
       setHidden(target.id, true)
     }
@@ -850,7 +850,7 @@ Panel {
     engine.readMemory()
     // "Doesn't fit" was true when a model last started or stopped; memory an
     // app has since let go of only shows after a fresh look, once per open.
-    if (localBlocked) Util.execArgv(["omarchy-models", "status", "--write"])
+    if (localBlocked) Util.execArgv(["sigmaos-models", "status", "--write"])
     engine.refreshNetwork()
     Qt.callLater(function() { if (panel.loadedContent) panel.loadedContent.forceActiveFocus() })
   }
@@ -1025,7 +1025,7 @@ Panel {
     }
   }
 
-  // The machine's memory as one bar: Omarchy, then each running model, then
+  // The machine's memory as one bar: SigmaOS, then each running model, then
   // what's free, to scale. Under it, what the bar adds up to, or what the
   // line under the pointer or cursor means for it.
   component MemoryBar: Column {
@@ -1062,7 +1062,7 @@ Panel {
         anchors.fill: parent
         spacing: memoryBar.gap
 
-        // What Omarchy holds, in the track's own color.
+        // What SigmaOS holds, in the track's own color.
         Rectangle {
           height: parent.height
           width: memoryBar.sliceWidth(root.memory.system)

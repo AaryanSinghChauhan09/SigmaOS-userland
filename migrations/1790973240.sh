@@ -2,14 +2,14 @@ echo "Give the ASUS ProArt P14 (NVIDIA N1x) speakers ASUS's amplifier tuning and
 
 # See install/hardware/asus/fix-asus-proart-p14-speakers.sh and the
 # asus-proart-p14-n1x speaker tuning. The amplifiers load the new tuning at the
-# next boot, under a linux-omarchy-n1x that passes them the laptop's subsystem ID.
-if ! omarchy-hw-match "H7407BA"; then
+# next boot, under a linux-sigmaos-n1x that passes them the laptop's subsystem ID.
+if ! sigmaos-hw-match "H7407BA"; then
   exit 0
 fi
 
-omarchy-pkg-add asus-proart-p14-audio
+sigmaos-pkg-add asus-proart-p14-audio
 
-if omarchy-audio-tuning match >/dev/null 2>&1; then
-  omarchy-pkg-add lsp-plugins-lv2
-  omarchy-audio-tuning on
+if sigmaos-audio-tuning match >/dev/null 2>&1; then
+  sigmaos-pkg-add lsp-plugins-lv2
+  sigmaos-audio-tuning on
 fi

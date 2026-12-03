@@ -15,7 +15,7 @@ trap 'chmod -R u+rwX "$test_tmp"; rm -rf "$test_tmp"' EXIT
 # remoteproc starter.
 dispatched=$(
   run_logged() { printf '%s\n' "${1#"$ROOT/install/"}"; }
-  OMARCHY_INSTALL="$ROOT/install"
+  SIGMAOS_INSTALL="$ROOT/install"
   source "$ROOT/install/config/all.sh"
   source "$ROOT/install/hardware/all.sh"
   source "$ROOT/install/user/all.sh"
@@ -35,14 +35,14 @@ while read -r leaf; do
   leaf=${leaf#"$ROOT/install/"}
   grep -Fxq "$leaf" <<<"$dispatched" || fail "install/$leaf runs during setup" "its all.sh does not run it"
 done < <(find "$ROOT/install/config" "$ROOT/install/user" -maxdepth 1 -name '*.sh' ! -name all.sh | sort)
-# Platform packages hook in after everything Omarchy sets up for the user.
+# Platform packages hook in after everything SigmaOS sets up for the user.
 [[ $(tail -n1 <<<"$dispatched") == "user/platform-setup.sh" ]] ||
   fail "platform setup runs last" "last: $(tail -n1 <<<"$dispatched")"
 pass "every setup script is reached from setup"
 
 # --- Each quirk is a no-op on other hardware and applies on its own ---
 
-# The fake machine: DMI attributes as files, which cat and omarchy-hw-match
+# The fake machine: DMI attributes as files, which cat and sigmaos-hw-match
 # read in place of /sys/class/dmi/id; the platform, loaded modules, input
 # devices and lspci listing come from FAKE_* variables. Writes the leaves make
 # through sudo land under a scratch root, and every other effect is logged.
@@ -52,7 +52,7 @@ stub_bin="$test_tmp/bin"
 calls="$test_tmp/calls"
 mkdir -p "$stub_bin"
 
-sed 's|/sys/class/dmi/id|$FAKE_HW/dmi|g' "$ROOT/bin/omarchy-hw-match" >"$stub_bin/omarchy-hw-match"
+sed 's|/sys/class/dmi/id|$FAKE_HW/dmi|g' "$ROOT/bin/sigmaos-hw-match" >"$stub_bin/sigmaos-hw-match"
 
 cat >"$stub_bin/cat" <<'SH'
 #!/bin/bash
@@ -64,18 +64,18 @@ done
 exec /usr/bin/cat "${args[@]}"
 SH
 
-cat >"$stub_bin/omarchy-hw-x86" <<'SH'
+cat >"$stub_bin/sigmaos-hw-x86" <<'SH'
 #!/bin/bash
 [[ $FAKE_PLATFORM == "x86" ]]
 SH
 
-cat >"$stub_bin/omarchy-hw-aarch64-qualcomm" <<'SH'
+cat >"$stub_bin/sigmaos-hw-aarch64-qualcomm" <<'SH'
 #!/bin/bash
 [[ $FAKE_PLATFORM == "aarch64-qualcomm" ]]
 SH
 
 # The device tree's compatible strings come from the fake machine.
-cat >"$stub_bin/omarchy-hw-match-device-tree" <<'SH'
+cat >"$stub_bin/sigmaos-hw-match-device-tree" <<'SH'
 #!/bin/bash
 for wanted in "$@"; do
   for entry in $FAKE_COMPATIBLE; do
@@ -85,7 +85,7 @@ done
 exit 1
 SH
 
-cat >"$stub_bin/omarchy-hw-aarch64-n1x" <<'SH'
+cat >"$stub_bin/sigmaos-hw-aarch64-n1x" <<'SH'
 #!/bin/bash
 [[ $FAKE_PLATFORM == "aarch64-n1x" ]]
 SH
@@ -109,13 +109,13 @@ printf 'modprobe %s\n' "$*" >>"$CALLS"
 exit "$FAKE_MODPROBE_STATUS"
 SH
 
-cat >"$stub_bin/omarchy-pkg-add" <<'SH'
+cat >"$stub_bin/sigmaos-pkg-add" <<'SH'
 #!/bin/bash
 printf 'pkg-add %s\n' "$*" >>"$CALLS"
 exit "$FAKE_PKG_ADD_STATUS"
 SH
 
-cat >"$stub_bin/omarchy-pkg-drop" <<'SH'
+cat >"$stub_bin/sigmaos-pkg-drop" <<'SH'
 #!/bin/bash
 printf 'pkg-drop %s\n' "$*" >>"$CALLS"
 SH
@@ -195,7 +195,7 @@ machine() {
   : >"$hw/input-devices"
   FAKE_PLATFORM=x86 FAKE_LSMOD="" FAKE_LSPCI="00:02.0 VGA compatible controller: Intel Corporation Alder Lake\n\tKernel driver in use: i915"
   FAKE_MODPROBE_RESOLVES=0 FAKE_MODPROBE_STATUS=0 FAKE_PKG_ADD_STATUS=0 FAKE_APPLY_STATUS=0 FAKE_MISSING_FIRMWARE="" FAKE_COMPATIBLE=""
-  unset OMARCHY_IMAGE_DEFERRED_HARDWARE
+  unset SIGMAOS_IMAGE_DEFERRED_HARDWARE
 
   dmi() { printf '%s\n' "$2" >"$hw/dmi/$1"; }
   xps13() { dmi sys_vendor "Dell Inc."; dmi product_name "XPS 13 ${1:-DX13260}"; dmi product_sku "${2:-0E53}"; }
@@ -291,7 +291,7 @@ machine() {
     galaxy-book4-edge-14-not-qualcomm) FAKE_PLATFORM=aarch64; FAKE_COMPATIBLE="samsung,galaxy-book4-edge-14 samsung,galaxy-book4-edge qcom,x1e80100" ;;
     galaxy-book4-edge-16) FAKE_PLATFORM=aarch64-qualcomm; FAKE_COMPATIBLE="samsung,galaxy-book4-edge-16 samsung,galaxy-book4-edge qcom,x1e80100" ;;
     raspberry-pi-4) FAKE_PLATFORM=aarch64; FAKE_COMPATIBLE="raspberrypi,4-model-b brcm,bcm2711" ;;
-    raspberry-pi-4-first-boot) FAKE_PLATFORM=aarch64; FAKE_COMPATIBLE="raspberrypi,4-model-b brcm,bcm2711"; export OMARCHY_IMAGE_DEFERRED_HARDWARE=1 ;;
+    raspberry-pi-4-first-boot) FAKE_PLATFORM=aarch64; FAKE_COMPATIBLE="raspberrypi,4-model-b brcm,bcm2711"; export SIGMAOS_IMAGE_DEFERRED_HARDWARE=1 ;;
     # The Pi 5 has another SoC and is untested.
     raspberry-pi-5) FAKE_PLATFORM=aarch64; FAKE_COMPATIBLE="raspberrypi,5-model-b brcm,bcm2712" ;;
     zenbook-14-ux3480qa) dmi sys_vendor ASUS; dmi product_name "Zenbook 14 UX3480QA"; dmi product_family "Zenbook 14"; FAKE_PLATFORM=aarch64-qualcomm ;;
@@ -311,11 +311,11 @@ machine() {
     xps13-apply-fails) xps13; FAKE_APPLY_STATUS=1 ;;
     xps13-pkg-add-fails) xps13; FAKE_PKG_ADD_STATUS=1 ;;
     wcn7850-card) ath12k 1107 ;;
-    wcn7850-card-first-boot) ath12k 1107; export OMARCHY_IMAGE_DEFERRED_HARDWARE=1 ;;
+    wcn7850-card-first-boot) ath12k 1107; export SIGMAOS_IMAGE_DEFERRED_HARDWARE=1 ;;
     qcc2072-card) ath12k 1112 board-data ;;
-    qcc2072-card-first-boot) ath12k 1112 board-data; export OMARCHY_IMAGE_DEFERRED_HARDWARE=1 ;;
+    qcc2072-card-first-boot) ath12k 1112 board-data; export SIGMAOS_IMAGE_DEFERRED_HARDWARE=1 ;;
     wcn6855-card) ath12k 1103 ;;
-    wcn6855-card-first-boot) ath12k 1103 board-data; export OMARCHY_IMAGE_DEFERRED_HARDWARE=1 ;;
+    wcn6855-card-first-boot) ath12k 1103 board-data; export SIGMAOS_IMAGE_DEFERRED_HARDWARE=1 ;;
     qualcomm-no-wifi) FAKE_LSPCI="0004:00:00.0 PCI bridge [0604]: Qualcomm Technologies, Inc SC8380XP PCIe Root Complex [17cb:0111]" ;;
     nouveau) FAKE_LSPCI="01:00.0 VGA compatible controller: NVIDIA Corporation GK208B\n\tKernel driver in use: nouveau" ;;
     nouveau-proprietary) FAKE_LSPCI="01:00.0 VGA compatible controller: NVIDIA Corporation GK208B\n\tKernel driver in use: nouveau"; : >"$hw/nvidia.conf" ;;
@@ -339,32 +339,32 @@ run_leaf() {
   local before status=0
   : >"$calls"
   before=$(snapshot)
-  HOME="$root/home" OMARCHY_PATH="$ROOT" PATH="$stub_bin:$ROOT/bin:$PATH" STUB_BIN="$stub_bin" CALLS="$calls" \
+  HOME="$root/home" SIGMAOS_PATH="$ROOT" PATH="$stub_bin:$ROOT/bin:$PATH" STUB_BIN="$stub_bin" CALLS="$calls" \
     FAKE_HW="$hw" FAKE_ROOT="$root" FAKE_PROVIDERS="$test_tmp/providers" \
-    OMARCHY_QCOM_FIRMWARE_MANIFEST="$hw/qcom-firmware-manifest" \
-    OMARCHY_DMI_PRODUCT_SKU="$hw/dmi/product_sku" \
-    OMARCHY_SYNAPTIC_INPUT_DEVICES="$hw/input-devices" \
-    OMARCHY_SURFACE_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ASPIRE_16_AI_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ZENBOOK_A16_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ZENBOOK_A14_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ZENBOOK_A16_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
-    OMARCHY_GALAXY_BOOK4_EDGE_14_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
-    OMARCHY_GALAXY_BOOK4_EDGE_14_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_GALAXY_BOOK4_EDGE_14_INITCPIO_INSTALL_DIR="$root/etc/initcpio/install" \
-    OMARCHY_RASPBERRY_PI_4_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
-    OMARCHY_ZENBOOK_A16_SLEEP_CONFIG_DIR="$root/etc/systemd/sleep.conf.d" \
-    OMARCHY_VIVOBOOK_S15_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_VIVOBOOK_S16_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_OMNIBOOK_X14_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ZBOOK_ULTRA_G3A_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
-    OMARCHY_IDEACENTRE_MINI_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_QUALCOMM_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ZENBOOK_UX3480QA_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
-    OMARCHY_ZENBOOK_UX3480QA_SLEEP_CONFIG_DIR="$root/etc/systemd/sleep.conf.d" \
-    OMARCHY_NVIDIA_MODPROBE_CONFIG="$hw/nvidia.conf" \
-    OMARCHY_PCI_DEVICES="$root/sys/bus/pci/devices" \
-    OMARCHY_ATH12K_BOARD_STATE="$root/var/lib/ath12k-board-fallback/installed" \
+    SIGMAOS_QCOM_FIRMWARE_MANIFEST="$hw/qcom-firmware-manifest" \
+    SIGMAOS_DMI_PRODUCT_SKU="$hw/dmi/product_sku" \
+    SIGMAOS_SYNAPTIC_INPUT_DEVICES="$hw/input-devices" \
+    SIGMAOS_SURFACE_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ASPIRE_16_AI_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ZENBOOK_A16_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ZENBOOK_A14_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ZENBOOK_A16_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
+    SIGMAOS_GALAXY_BOOK4_EDGE_14_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
+    SIGMAOS_GALAXY_BOOK4_EDGE_14_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_GALAXY_BOOK4_EDGE_14_INITCPIO_INSTALL_DIR="$root/etc/initcpio/install" \
+    SIGMAOS_RASPBERRY_PI_4_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
+    SIGMAOS_ZENBOOK_A16_SLEEP_CONFIG_DIR="$root/etc/systemd/sleep.conf.d" \
+    SIGMAOS_VIVOBOOK_S15_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_VIVOBOOK_S16_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_OMNIBOOK_X14_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ZBOOK_ULTRA_G3A_LIMINE_CONFIG_DIR="$root/etc/limine-entry-tool.d" \
+    SIGMAOS_IDEACENTRE_MINI_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_QUALCOMM_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ZENBOOK_UX3480QA_MKINITCPIO_DIR="$root/etc/mkinitcpio.conf.d" \
+    SIGMAOS_ZENBOOK_UX3480QA_SLEEP_CONFIG_DIR="$root/etc/systemd/sleep.conf.d" \
+    SIGMAOS_NVIDIA_MODPROBE_CONFIG="$hw/nvidia.conf" \
+    SIGMAOS_PCI_DEVICES="$root/sys/bus/pci/devices" \
+    SIGMAOS_ATH12K_BOARD_STATE="$root/var/lib/ath12k-board-fallback/installed" \
     bash -eE -c 'source "$1"' bash "$ROOT/install/$1" </dev/null >/dev/null 2>&1 || status=$?
   {
     printf '%s\n' "$status"
@@ -373,7 +373,7 @@ run_leaf() {
   } | paste -sd '|'
 }
 
-# n1x.sh drops every kernel but linux-omarchy, so its gate is the one thing
+# n1x.sh drops every kernel but linux-sigmaos, so its gate is the one thing
 # standing between it and any other machine.
 leaves=(
   hardware/apple/fix-spi-keyboard.sh
@@ -481,7 +481,7 @@ hardware/qualcomm/oem-firmware.sh|surface-pro-11-from-windows|0|pkg-add microsof
 hardware/qualcomm/oem-firmware.sh|ideacentre-mini-x-no-firmware|0|pkg-add lenovo-ideacentre-mini-x-firmware
 hardware/qualcomm/oem-firmware.sh|snapdragon-unpackaged|0
 hardware/qualcomm/oem-firmware.sh|yoga-slim7x|0
-hardware/asus/fix-asus-zenbook-a16-boot.sh|zenbook-a16|0|wrote etc/systemd/sleep.conf.d/omarchy-sleep-disabled.conf|wrote etc/limine-entry-tool.d/zenbook-a16.conf|wrote etc/mkinitcpio.conf.d/zenbook-a16-initramfs.conf
+hardware/asus/fix-asus-zenbook-a16-boot.sh|zenbook-a16|0|wrote etc/systemd/sleep.conf.d/sigmaos-sleep-disabled.conf|wrote etc/limine-entry-tool.d/zenbook-a16.conf|wrote etc/mkinitcpio.conf.d/zenbook-a16-initramfs.conf
 hardware/asus/fix-asus-zenbook-a16-boot.sh|zenbook-a16+unreadable|0
 hardware/asus/fix-asus-zenbook-a16-boot.sh|zenbook-a16-not-qualcomm|0
 hardware/asus/fix-asus-zenbook-a16-boot.sh|yoga-slim7x|0
@@ -600,7 +600,7 @@ pass "nouveau cursor setup is idempotent"
 # The N1x firmware filter wraps mkinitcpio's add_firmware: Turing's GSP
 # firmware stays out, everything else goes through, and the status of what it
 # did add still reaches add_module, which warns about missing firmware with it.
-n1x_firmware_conf=$(sed -n "/omarchy-n1x-nvidia-firmware.conf <<'CONF'/,/^CONF\$/p" "$ROOT/install/hardware/n1x.sh" | sed '1d;$d')
+n1x_firmware_conf=$(sed -n "/sigmaos-n1x-nvidia-firmware.conf <<'CONF'/,/^CONF\$/p" "$ROOT/install/hardware/n1x.sh" | sed '1d;$d')
 filtered=$(bash -c '
   add_firmware() { printf "%s\n" "$@"; [[ $* != *missing* ]]; }
   eval "$1"

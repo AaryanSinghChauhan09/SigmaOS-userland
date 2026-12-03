@@ -18,7 +18,7 @@ ShellRoot {
 
   QtObject {
     id: registry
-    property var installedPlugins: ({ "omarchy.background": {} })
+    property var installedPlugins: ({ "sigmaos.background": {} })
     signal pluginsChanged()
     function resolveEnabledId(id) { return id }
     function isEnabled(id) { return false }
@@ -38,7 +38,7 @@ ShellRoot {
       test.check(intro.cover && !intro.themeBackground, "fresh startup does not prepare an outgoing still image")
       test.check(intro.startupSettled, "the launcher has finished without an intro")
       test.check(intro.startupPending && intro.startupOpacity === 1, "a fresh login hides the desktop until its media and bar are ready")
-      test.services = ({ "omarchy.background": background })
+      test.services = ({ "sigmaos.background": background })
     }
   }
   Timer {

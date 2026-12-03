@@ -1,3 +1,3 @@
-if omarchy-hw-framework16; then
-  omarchy-pkg-add qmk-hid
+if sigmaos-hw-framework16; then
+  sigmaos-pkg-add qmk-hid
 fi

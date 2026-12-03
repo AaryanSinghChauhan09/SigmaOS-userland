@@ -5,6 +5,6 @@
 # carry, so without the package it never registers and there is no speaker or
 # microphone. Its UCM profile comes with alsa-ucm-conf.
 
-if omarchy-hw-aarch64-qualcomm && omarchy-hw-match "HT5306QA"; then
-  omarchy-pkg-add asus-proart-pz13-audio
+if sigmaos-hw-aarch64-qualcomm && sigmaos-hw-match "HT5306QA"; then
+  sigmaos-pkg-add asus-proart-pz13-audio
 fi

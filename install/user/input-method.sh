@@ -1,1 +1,1 @@
-omarchy-input-method configure --seed
+sigmaos-input-method configure --seed

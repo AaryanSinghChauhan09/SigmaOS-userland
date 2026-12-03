@@ -13,11 +13,11 @@ stub_bin="$test_tmp/bin"
 mkdir -p "$stub_bin"
 
 # No notification service, as in a provisioning chroot: the notice fails.
-cat >"$stub_bin/omarchy-notification-send" <<'SH'
+cat >"$stub_bin/sigmaos-notification-send" <<'SH'
 #!/bin/bash
 exit 1
 SH
-cat >"$stub_bin/omarchy-launch-editor" <<'SH'
+cat >"$stub_bin/sigmaos-launch-editor" <<'SH'
 #!/bin/bash
 echo "edit $1" >>"$HOME/editor.log"
 SH
@@ -30,7 +30,7 @@ new_home() {
 }
 
 instructions() {
-  HOME=$test_home PATH="$stub_bin:$ROOT/bin:$PATH" omarchy-agent-instructions "$@"
+  HOME=$test_home PATH="$stub_bin:$ROOT/bin:$PATH" sigmaos-agent-instructions "$@"
 }
 
 # A dotfiles link is the first rules found: it becomes the shared file and
@@ -74,11 +74,11 @@ pass "a dangling instructions link is left alone"
 # An added Grok account's GROK_HOME doesn't move the link out of ~/.grok, and
 # the account's own AGENTS.md links back to it.
 new_home grok
-account="$test_home/.local/state/omarchy/agents/accounts/grok/side"
+account="$test_home/.local/state/sigmaos/agents/accounts/grok/side"
 mkdir -p "$test_home/.grok" "$account"
 GROK_HOME=$account instructions grok >/dev/null
 [[ $test_home/.grok/AGENTS.md -ef $canonical && ! -e $account/AGENTS.md ]] ||
   fail "Grok is linked in its primary home" "$(ls -la "$test_home/.grok" "$account")"
-HOME=$test_home PATH="$ROOT/bin:$PATH" omarchy-agent-account-state link grok "$account" >/dev/null
+HOME=$test_home PATH="$ROOT/bin:$PATH" sigmaos-agent-account-state link grok "$account" >/dev/null
 [[ $account/AGENTS.md -ef $canonical ]] || fail "an added Grok account reads the shared rules" "$(ls -la "$account")"
 pass "an added Grok account reads the shared rules"

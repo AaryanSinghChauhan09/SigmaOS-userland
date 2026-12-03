@@ -1,5 +1,5 @@
-echo "Install CMake for building Omarchy-style apps"
+echo "Install CMake for building SigmaOS-style apps"
 
-# The omarchy-app agent skill now builds apps with CMake, Qt 6's own build
+# The sigmaos-app agent skill now builds apps with CMake, Qt 6's own build
 # system, as Folio does, rather than qmake6.
-omarchy-pkg-add cmake
+sigmaos-pkg-add cmake

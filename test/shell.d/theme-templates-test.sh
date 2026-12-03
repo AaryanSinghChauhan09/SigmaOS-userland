@@ -8,8 +8,8 @@ test_tmp=$(mktemp -d)
 trap 'rm -rf "$test_tmp"' EXIT
 
 home="$test_tmp/home"
-next="$home/.local/state/omarchy/current/next-theme"
-themed="$home/.config/omarchy/themed"
+next="$home/.local/state/sigmaos/current/next-theme"
+themed="$home/.config/sigmaos/themed"
 mkdir -p "$next" "$themed"
 
 cat >"$next/colors.toml" <<'EOF'
@@ -41,7 +41,7 @@ printf 'no newline {{ accent }}' >"$themed/tail.txt.tpl"
 # Function arguments may be separated by any whitespace, tabs included.
 printf '{{ mix\tbackground accent 30%% }} {{\tmix_rgb red\tblue 50%%\t}} {{ gradient_start\thyprland_active_border accent }}\n' >"$themed/tabs.txt.tpl"
 
-HOME="$home" XDG_STATE_HOME="$home/.local/state" OMARCHY_PATH="$ROOT" PATH="$ROOT/bin:$PATH" "$ROOT/bin/omarchy-theme-set-templates"
+HOME="$home" XDG_STATE_HOME="$home/.local/state" SIGMAOS_PATH="$ROOT" PATH="$ROOT/bin:$PATH" "$ROOT/bin/sigmaos-theme-set-templates"
 
 # Expected values were produced by the sed-based renderer this replaced, so
 # every theme keeps rendering byte for byte the same.
@@ -82,7 +82,7 @@ pass "theme templates leave app icons to the retints after the switch"
 
 icon_role() {
   local colors="$1" role="$2"
-  { "$ROOT/bin/omarchy-theme-color" --file "$colors" --all; "$ROOT/bin/omarchy-theme-color" --file "$colors" --raw | sed 's/^/raw_/'; } | "$ROOT/bin/omarchy-theme-icon-palette" | awk -F '\t' -v role="$role" '$1 == role { print $2 }'
+  { "$ROOT/bin/sigmaos-theme-color" --file "$colors" --all; "$ROOT/bin/sigmaos-theme-color" --file "$colors" --raw | sed 's/^/raw_/'; } | "$ROOT/bin/sigmaos-theme-icon-palette" | awk -F '\t' -v role="$role" '$1 == role { print $2 }'
 }
 
 # Magenta is Tokyo Night's violet but Gruvbox's pink, which the icons pass over
@@ -99,7 +99,7 @@ printf 'accent = "#7aa2f7"\nbackground = "#1a1b26"\nforeground = "#a9b1d6"\nicon
 printf 'accent = "0xff7aa2f7"\nbackground = "#1a1b26"\nforeground = "#a9b1d6"\n' >"$test_tmp/argb.toml"
 [[ $(icon_role "$test_tmp/argb.toml" icon_main) == "#7aa2f7" ]] || fail "app icons read a color written as 0xAARRGGBB"
 printf 'accent = "nope"\nbackground = "#1a1b26"\nforeground = "#a9b1d6"\n' >"$test_tmp/unreadable.toml"
-[[ -z $("$ROOT/bin/omarchy-theme-color" --file "$test_tmp/unreadable.toml" --all | "$ROOT/bin/omarchy-theme-icon-palette") ]] || fail "app icons are skipped when the accent can't be read as a color"
+[[ -z $("$ROOT/bin/sigmaos-theme-color" --file "$test_tmp/unreadable.toml" --all | "$ROOT/bin/sigmaos-theme-icon-palette") ]] || fail "app icons are skipped when the accent can't be read as a color"
 
 # A theme that sets only its accent, background and foreground still gets
 # paper, text and a highlight that stand apart.
@@ -118,9 +118,9 @@ pass "app icon colors honor the theme and skip palettes they cannot draw"
 # which supplies colors and no icons. A user's set of the same name lies over
 # the built-in one; a user's own icon stays; and a theme that can't draw them
 # takes the icons and their links away again.
-state="$home/.local/state/omarchy/current"
+state="$home/.local/state/sigmaos/current"
 apps="$home/.local/share/icons/hicolor/scalable/apps"
-sets="$home/.config/omarchy/icons"
+sets="$home/.config/sigmaos/icons"
 mkdir -p "$state" "$apps"
 mv "$next" "$state/theme"
 mkdir -p "$state/theme/icons"
@@ -132,9 +132,9 @@ printf '<svg>{{ icon_main }}</svg>\n' >"$sets/papercraft/plain.svg.tpl"
 printf 'drawn\n' >"$sets/papercraft/gliff.svg"
 ln -s "$test_tmp/gone/omacalc.svg" "$apps/omacalc.svg"
 mkdir -p "$test_tmp/stubs"
-printf '#!/bin/bash\nexit 0\n' >"$test_tmp/stubs/omarchy-notification-send"
-chmod +x "$test_tmp/stubs/omarchy-notification-send"
-icons() { HOME="$home" XDG_DATA_HOME="$home/.local/share" OMARCHY_PATH="$ROOT" PATH="$test_tmp/stubs:$ROOT/bin:$PATH" "$ROOT/bin/omarchy-$1" "${@:2}"; }
+printf '#!/bin/bash\nexit 0\n' >"$test_tmp/stubs/sigmaos-notification-send"
+chmod +x "$test_tmp/stubs/sigmaos-notification-send"
+icons() { HOME="$home" XDG_DATA_HOME="$home/.local/share" SIGMAOS_PATH="$ROOT" PATH="$test_tmp/stubs:$ROOT/bin:$PATH" "$ROOT/bin/sigmaos-$1" "${@:2}"; }
 set_icons() { icons theme-set-icons; }
 set_icons
 for tpl in "$ROOT"/icons/papercraft/*.tpl; do
@@ -189,7 +189,7 @@ icons icons-set Original
 [[ $(icons icons-current --id) == "original" ]] || fail "a refused icon set leaves the current one in use"
 pass "the Original icon set shows every app's own icon"
 
-# Every set Omarchy ships draws its own icons with all of their colors resolved.
+# Every set SigmaOS ships draws its own icons with all of their colors resolved.
 for set in "$ROOT"/icons/*/; do
   set=${set%/}
   icons icons-set "${set##*/}"
@@ -240,14 +240,14 @@ pass "removing the icon set in use falls back to the default"
 # set's own preview.png, the user's ahead of the built-in set of its name, and
 # for a set that came without one a sheet of its icons drawn in the theme. It
 # opens on the set in use.
-printf '#!/bin/bash\nprintf "%%s\\n" "$@" >"%s"\nls "${@: -1}" >"%s"\necho arcade\n' "$test_tmp/picker-args" "$test_tmp/picker-previews" >"$test_tmp/stubs/omarchy-menu-images"
-chmod +x "$test_tmp/stubs/omarchy-menu-images"
+printf '#!/bin/bash\nprintf "%%s\\n" "$@" >"%s"\nls "${@: -1}" >"%s"\necho arcade\n' "$test_tmp/picker-args" "$test_tmp/picker-previews" >"$test_tmp/stubs/sigmaos-menu-images"
+chmod +x "$test_tmp/stubs/sigmaos-menu-images"
 mkdir -p "$sets/papercraft" "$sets/drawn"
 printf 'mine\n' >"$sets/papercraft/preview.png"
 printf '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8"><rect width="8" height="8" fill="{{ icon_main }}"/></svg>\n' >"$sets/drawn/mpv.svg.tpl"
 icons icons-set Papercraft
 picked=$(XDG_CACHE_HOME="$test_tmp/cache" icons icons-switcher)
-previews="$test_tmp/cache/omarchy/icons-selector/previews"
+previews="$test_tmp/cache/sigmaos/icons-selector/previews"
 [[ $picked == "arcade" ]] || fail "the icon switcher prints the set that was picked"
 [[ $(readlink "$previews/arcade.png") == "$ROOT/icons/arcade/preview.png" && $(readlink "$previews/original.png") == "$ROOT/icons/original/preview.png" ]] || fail "the icon switcher shows each built-in set's preview"
 [[ $(<"$previews/papercraft.png") == "mine" ]] || fail "a user's preview goes ahead of the built-in set's"
@@ -291,17 +291,17 @@ rm -r "$sets/drawn" "$sets/papercraft/preview.png"
 pass "the icon switcher shows one preview per set and opens on the set in use"
 
 # A set picked while another is being removed is kept. The stand-in for
-# omarchy-icons-current answers with the set being removed and, as a second
+# sigmaos-icons-current answers with the set being removed and, as a second
 # command would at that moment, picks Arcade under the lock: at once if the lock
 # is free, or as soon as it is. A removal that holds the lock from its check to
 # its clear makes that pick wait, so it lands after the clear and stands.
 mkdir -p "$sets/going" "$test_tmp/racing"
 printf 'going\n' >"$state/icons.name"
-cat >"$test_tmp/racing/omarchy-icons-current" <<SH
+cat >"$test_tmp/racing/sigmaos-icons-current" <<SH
 #!/bin/bash
 # Only the removal's own question is answered this way; the draw after it asks
 # the real command.
-[[ ! -e $test_tmp/racing/asked ]] || exec "$ROOT/bin/omarchy-icons-current" "\$@"
+[[ ! -e $test_tmp/racing/asked ]] || exec "$ROOT/bin/sigmaos-icons-current" "\$@"
 touch "$test_tmp/racing/asked"
 if flock -n 9; then
   printf 'arcade\\n' >"$state/icons.name"
@@ -310,8 +310,8 @@ else
 fi 9>"$state/.icons.lock"
 echo going
 SH
-chmod +x "$test_tmp/racing/omarchy-icons-current"
-HOME="$home" XDG_DATA_HOME="$home/.local/share" OMARCHY_PATH="$ROOT" PATH="$test_tmp/racing:$test_tmp/stubs:$ROOT/bin:$PATH" "$ROOT/bin/omarchy-icons-remove" Going >/dev/null
+chmod +x "$test_tmp/racing/sigmaos-icons-current"
+HOME="$home" XDG_DATA_HOME="$home/.local/share" SIGMAOS_PATH="$ROOT" PATH="$test_tmp/racing:$test_tmp/stubs:$ROOT/bin:$PATH" "$ROOT/bin/sigmaos-icons-remove" Going >/dev/null
 for _ in {1..40}; do
   [[ $(cat "$state/icons.name" 2>/dev/null) == "arcade" ]] && break
   sleep 0.05

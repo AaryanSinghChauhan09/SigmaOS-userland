@@ -8,9 +8,9 @@ firmware_setup="$ROOT/install/hardware/qualcomm/firmware.sh"
 dtb_setup="$ROOT/install/hardware/qualcomm/dtb-uki.sh"
 scratch=$(mktemp -d)
 trap 'rm -rf "$scratch"' EXIT
-# Every case runs without systemd-stub-omarchy unless it names a stub, also on
+# Every case runs without systemd-stub-sigmaos unless it names a stub, also on
 # a Snapdragon machine that has the package installed.
-export OMARCHY_QUALCOMM_UKI_STUB="$scratch/no-stub/linuxaa64.efi.stub"
+export SIGMAOS_QUALCOMM_UKI_STUB="$scratch/no-stub/linuxaa64.efi.stub"
 
 for script in "$firmware_setup" "$dtb_setup"; do
   bash -n "$script" || fail "Snapdragon hardware scripts have valid syntax"
@@ -29,8 +29,8 @@ usb_root_sysfs() {
 }
 
 run_usb_root_firmware_setup() (
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { :; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { :; }
   qcom-firmware-extract() {
     if [[ $1 == "--install" ]]; then
       return 1
@@ -47,8 +47,8 @@ run_usb_root_firmware_setup() (
     printf 'root \nsda2 \nsda usb\n'
   }
 
-  OMARCHY_QUALCOMM_SYSFS=$1
-  OMARCHY_QUALCOMM_MODPROBE_DIR="$scratch/modprobe.d"
+  SIGMAOS_QUALCOMM_SYSFS=$1
+  SIGMAOS_QUALCOMM_MODPROBE_DIR="$scratch/modprobe.d"
   source "$firmware_setup"
 )
 
@@ -62,8 +62,8 @@ run_usb_root_firmware_setup "$(usb_root_sysfs a400000 qcom,x1e80100-dwc3-mp)"
   fail "Snapdragon firmware setup lets the DSPs start with the root disk on a USB-A port"
 
 run_internal_firmware_setup() (
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { :; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { :; }
   findmnt() { printf '/dev/mapper/root\n'; }
   lsblk() { printf 'nvme\n'; }
   inspection_status=$1
@@ -71,7 +71,7 @@ run_internal_firmware_setup() (
     [[ $1 == "--list-missing" ]] || return 0
     return "$inspection_status"
   }
-  OMARCHY_QUALCOMM_MODPROBE_DIR="$scratch/modprobe.d"
+  SIGMAOS_QUALCOMM_MODPROBE_DIR="$scratch/modprobe.d"
   source "$firmware_setup"
 )
 
@@ -104,14 +104,14 @@ PCRPrivateKey=/secure/pcr.key
 CONF
 
 run_dtb_setup() (
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { :; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { :; }
 
   PATH="$ROOT/bin:$PATH"
-  OMARCHY_PROC_ROOT="$scratch/no-proc"
-  OMARCHY_QUALCOMM_DTB_DIR="$scratch/dtbs"
-  OMARCHY_QUALCOMM_UKI_CONFIG="$scratch/uki.conf"
-  OMARCHY_QUALCOMM_BOOT_HOOKS_DIR="$scratch/boot-hooks"
+  SIGMAOS_PROC_ROOT="$scratch/no-proc"
+  SIGMAOS_QUALCOMM_DTB_DIR="$scratch/dtbs"
+  SIGMAOS_QUALCOMM_UKI_CONFIG="$scratch/uki.conf"
+  SIGMAOS_QUALCOMM_BOOT_HOOKS_DIR="$scratch/boot-hooks"
   source "$dtb_setup"
 )
 
@@ -125,7 +125,7 @@ grep -Fq 'SecureBootPrivateKey=/secure/db.key' "$scratch/uki.conf" ||
   fail "Snapdragon DTB setup preserves Secure Boot settings"
 grep -Fq 'PCRPrivateKey=/secure/pcr.key' "$scratch/uki.conf" ||
   fail "Snapdragon DTB setup preserves PCR settings"
-[[ $(grep -Fc '# BEGIN OMARCHY QUALCOMM DEVICE TREES' "$scratch/uki.conf") == 1 ]] ||
+[[ $(grep -Fc '# BEGIN SIGMAOS QUALCOMM DEVICE TREES' "$scratch/uki.conf") == 1 ]] ||
   fail "Snapdragon DTB setup keeps one managed UKI block"
 grep -Fq "DeviceTreeAuto=$scratch/dtbs/x1e80100-test.dtb" "$scratch/uki.conf" ||
   fail "Snapdragon DTB setup lists the matching device tree"
@@ -152,72 +152,72 @@ fi
 # uki.conf, so a changed list asks for that rebuild and an unchanged one does not.
 request="$scratch/boot-rebuild"
 : >"$scratch/dtbs/x1e80100-added.dtb"
-(export OMARCHY_IMAGE_BOOT_REBUILD="$request" && run_dtb_setup)
+(export SIGMAOS_IMAGE_BOOT_REBUILD="$request" && run_dtb_setup)
 [[ -e $request ]] ||
   fail "a changed device tree list asks an image's first boot for the rebuild"
 rm -f "$request"
-(export OMARCHY_IMAGE_BOOT_REBUILD="$request" && run_dtb_setup)
+(export SIGMAOS_IMAGE_BOOT_REBUILD="$request" && run_dtb_setup)
 [[ ! -e $request ]] ||
   fail "an unchanged device tree list asks for no rebuild"
 
 # limine refreshes the list before every boot image build, so a tree a kernel
-# update brings reaches the image. A configuration without Omarchy's list, like
+# update brings reaches the image. A configuration without SigmaOS's list, like
 # the Surface Pro 11's pinned tree, stays as it is, and no build stops on it.
-refresh="$ROOT/bin/omarchy-update-qualcomm-device-trees"
-[[ $(readlink "$scratch/boot-hooks/20-omarchy-qualcomm-device-trees") == "/usr/bin/omarchy-update-qualcomm-device-trees" ]] ||
+refresh="$ROOT/bin/sigmaos-update-qualcomm-device-trees"
+[[ $(readlink "$scratch/boot-hooks/20-sigmaos-qualcomm-device-trees") == "/usr/bin/sigmaos-update-qualcomm-device-trees" ]] ||
   fail "Snapdragon DTB setup refreshes the list before every boot image build"
 : >"$scratch/dtbs/glymur-update.dtb"
-OMARCHY_PROC_ROOT="$scratch/no-proc" OMARCHY_QUALCOMM_DTB_DIR="$scratch/dtbs" OMARCHY_QUALCOMM_UKI_CONFIG="$scratch/uki.conf" "$refresh" >/dev/null
+SIGMAOS_PROC_ROOT="$scratch/no-proc" SIGMAOS_QUALCOMM_DTB_DIR="$scratch/dtbs" SIGMAOS_QUALCOMM_UKI_CONFIG="$scratch/uki.conf" "$refresh" >/dev/null
 grep -Fq "$scratch/dtbs/glymur-update.dtb" "$scratch/uki.conf" ||
   fail "a device tree a kernel update brings reaches the list"
 printf '[UKI]\nDeviceTree=/boot/dtbs/qcom/pinned.dtb\n' >"$scratch/pinned.conf"
 cp -p "$scratch/pinned.conf" "$scratch/pinned-before.conf"
-OMARCHY_PROC_ROOT="$scratch/no-proc" OMARCHY_QUALCOMM_DTB_DIR="$scratch/dtbs" OMARCHY_QUALCOMM_UKI_CONFIG="$scratch/pinned.conf" "$refresh" ||
+SIGMAOS_PROC_ROOT="$scratch/no-proc" SIGMAOS_QUALCOMM_DTB_DIR="$scratch/dtbs" SIGMAOS_QUALCOMM_UKI_CONFIG="$scratch/pinned.conf" "$refresh" ||
   fail "the device tree refresh never stops a boot image build"
 cmp -s "$scratch/pinned.conf" "$scratch/pinned-before.conf" ||
-  fail "the device tree refresh leaves a configuration without Omarchy's list alone"
+  fail "the device tree refresh leaves a configuration without SigmaOS's list alone"
 # A copy it can't finish writing never replaces the configuration (root reads
 # through the lock, so only an unprivileged run can stage the failure).
 if (( EUID != 0 )); then
   cp -p "$scratch/uki.conf" "$scratch/locked.conf"
   chmod 000 "$scratch/locked.conf"
-  OMARCHY_PROC_ROOT="$scratch/no-proc" OMARCHY_QUALCOMM_DTB_DIR="$scratch/dtbs" OMARCHY_QUALCOMM_UKI_CONFIG="$scratch/locked.conf" "$refresh" --install 2>/dev/null ||
+  SIGMAOS_PROC_ROOT="$scratch/no-proc" SIGMAOS_QUALCOMM_DTB_DIR="$scratch/dtbs" SIGMAOS_QUALCOMM_UKI_CONFIG="$scratch/locked.conf" "$refresh" --install 2>/dev/null ||
     fail "a failed device tree list write never stops a boot image build"
   chmod 600 "$scratch/locked.conf"
   cmp -s "$scratch/locked.conf" "$scratch/uki.conf" ||
     fail "a failed device tree list write leaves the configuration as it was"
 fi
 
-# Omarchy's own kernel keeps its device trees under its package name. They come
+# SigmaOS's own kernel keeps its device trees under its package name. They come
 # before SigmaOS ARM's, so the trees match the kernel that boots.
-mkdir -p "$scratch/dtbroot/qcom" "$scratch/dtbroot/linux-omarchy/qcom"
+mkdir -p "$scratch/dtbroot/qcom" "$scratch/dtbroot/linux-sigmaos/qcom"
 : >"$scratch/dtbroot/qcom/x1e80100-stock.dtb"
-: >"$scratch/dtbroot/linux-omarchy/qcom/x1e80100-own.dtb"
+: >"$scratch/dtbroot/linux-sigmaos/qcom/x1e80100-own.dtb"
 run_dtb_root_setup() (
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { :; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { :; }
 
   PATH="$ROOT/bin:$PATH"
-  OMARCHY_PROC_ROOT="$scratch/no-proc"
-  OMARCHY_QUALCOMM_DTB_ROOT="$scratch/dtbroot"
-  OMARCHY_QUALCOMM_UKI_CONFIG="$scratch/uki-root.conf"
-  OMARCHY_QUALCOMM_BOOT_HOOKS_DIR="$scratch/boot-hooks"
+  SIGMAOS_PROC_ROOT="$scratch/no-proc"
+  SIGMAOS_QUALCOMM_DTB_ROOT="$scratch/dtbroot"
+  SIGMAOS_QUALCOMM_UKI_CONFIG="$scratch/uki-root.conf"
+  SIGMAOS_QUALCOMM_BOOT_HOOKS_DIR="$scratch/boot-hooks"
   source "$dtb_setup"
 )
 run_dtb_root_setup
-grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-omarchy/qcom/x1e80100-own.dtb" "$scratch/uki-root.conf" ||
-  fail "Snapdragon DTB setup takes the device trees of Omarchy's own kernel first"
+grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-sigmaos/qcom/x1e80100-own.dtb" "$scratch/uki-root.conf" ||
+  fail "Snapdragon DTB setup takes the device trees of SigmaOS's own kernel first"
 # A second kernel named after it, as a test build is, sorts ahead of it.
-mkdir -p "$scratch/dtbroot/linux-omarchy-test/qcom"
-: >"$scratch/dtbroot/linux-omarchy-test/qcom/x1e80100-test-kernel.dtb"
+mkdir -p "$scratch/dtbroot/linux-sigmaos-test/qcom"
+: >"$scratch/dtbroot/linux-sigmaos-test/qcom/x1e80100-test-kernel.dtb"
 run_dtb_root_setup
-grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-omarchy/qcom/x1e80100-own.dtb" "$scratch/uki-root.conf" ||
-  fail "Snapdragon DTB setup takes linux-omarchy's device trees before another linux-omarchy kernel's"
-rm -r "$scratch/dtbroot/linux-omarchy"
+grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-sigmaos/qcom/x1e80100-own.dtb" "$scratch/uki-root.conf" ||
+  fail "Snapdragon DTB setup takes linux-sigmaos's device trees before another linux-sigmaos kernel's"
+rm -r "$scratch/dtbroot/linux-sigmaos"
 run_dtb_root_setup
-grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-omarchy-test/qcom/x1e80100-test-kernel.dtb" "$scratch/uki-root.conf" ||
-  fail "Snapdragon DTB setup takes another linux-omarchy kernel's device trees when linux-omarchy has none"
-rm -r "$scratch/dtbroot/linux-omarchy-test"
+grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-sigmaos-test/qcom/x1e80100-test-kernel.dtb" "$scratch/uki-root.conf" ||
+  fail "Snapdragon DTB setup takes another linux-sigmaos kernel's device trees when linux-sigmaos has none"
+rm -r "$scratch/dtbroot/linux-sigmaos-test"
 run_dtb_root_setup
 grep -Fq "DeviceTreeAuto=$scratch/dtbroot/qcom/x1e80100-stock.dtb" "$scratch/uki-root.conf" ||
   fail "Snapdragon DTB setup falls back to SigmaOS ARM's device trees"
@@ -238,14 +238,14 @@ fake_dtb() {
 fake_dtb "$own/dtbs/x1p42100-acer-swift-go14-01.dtb" "$acer"
 fake_dtb "$own/dtbs/x1e78100-lenovo-thinkpad-t14s.dtb" "$t14s"
 run_own_dtb_setup() (
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { :; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { :; }
 
   PATH="$ROOT/bin:$PATH"
-  OMARCHY_PROC_ROOT="$own/proc"
-  OMARCHY_QUALCOMM_DTB_DIR="$own/dtbs"
-  OMARCHY_QUALCOMM_UKI_CONFIG="$own/uki.conf"
-  OMARCHY_QUALCOMM_BOOT_HOOKS_DIR="$own/boot-hooks"
+  SIGMAOS_PROC_ROOT="$own/proc"
+  SIGMAOS_QUALCOMM_DTB_DIR="$own/dtbs"
+  SIGMAOS_QUALCOMM_UKI_CONFIG="$own/uki.conf"
+  SIGMAOS_QUALCOMM_BOOT_HOOKS_DIR="$own/boot-hooks"
   source "$dtb_setup"
 )
 printf "$acer" >"$own/proc/device-tree/compatible"
@@ -257,7 +257,7 @@ grep -qx "DeviceTreeAuto=$own/dtbs/x1e78100-lenovo-thinkpad-t14s.dtb $own/dtbs/x
 # The refresh before every boot image build follows a kernel update that
 # renames the machine's tree.
 mv "$own/dtbs/x1p42100-acer-swift-go14-01.dtb" "$own/dtbs/x1p42100-acer-swift-go14.dtb"
-OMARCHY_PROC_ROOT="$own/proc" OMARCHY_QUALCOMM_DTB_DIR="$own/dtbs" OMARCHY_QUALCOMM_UKI_CONFIG="$own/uki.conf" "$refresh" >/dev/null
+SIGMAOS_PROC_ROOT="$own/proc" SIGMAOS_QUALCOMM_DTB_DIR="$own/dtbs" SIGMAOS_QUALCOMM_UKI_CONFIG="$own/uki.conf" "$refresh" >/dev/null
 grep -qx "DeviceTree=$own/dtbs/x1p42100-acer-swift-go14.dtb" "$own/uki.conf" ||
   fail "the refresh before a boot image build keeps the machine's own tree when a kernel update renames it"
 mv "$own/dtbs/x1p42100-acer-swift-go14.dtb" "$own/dtbs/x1p42100-acer-swift-go14-01.dtb"
@@ -271,14 +271,14 @@ grep -q '^DeviceTreeAuto=' "$own/uki.conf" && ! grep -q '^DeviceTree=' "$own/uki
   fail "two trees with the machine's compatible leave the choice to systemd-stub"
 rm "$own/dtbs/x1e78100-lenovo-thinkpad-t14s-copy.dtb"
 
-# The UKI uses systemd-stub-omarchy's stub when it is installed, whose header
+# The UKI uses systemd-stub-sigmaos's stub when it is installed, whose header
 # holds every tree's section, and systemd's own otherwise.
 grep -q '^Stub=' "$own/uki.conf" &&
-  fail "the UKI keeps systemd's stub when systemd-stub-omarchy isn't installed"
+  fail "the UKI keeps systemd's stub when systemd-stub-sigmaos isn't installed"
 : >"$own/linuxaa64.efi.stub"
-OMARCHY_QUALCOMM_UKI_STUB="$own/linuxaa64.efi.stub" run_own_dtb_setup
+SIGMAOS_QUALCOMM_UKI_STUB="$own/linuxaa64.efi.stub" run_own_dtb_setup
 grep -qx "Stub=$own/linuxaa64.efi.stub" "$own/uki.conf" ||
-  fail "the UKI uses systemd-stub-omarchy's stub when it is installed"
+  fail "the UKI uses systemd-stub-sigmaos's stub when it is installed"
 fake_dtb "$own/dtbs/x1e80100-microsoft-denali-oled.dtb" 'microsoft,denali-oled\0microsoft,denali\0qcom,x1e80100\0'
 printf 'microsoft,denali\0qcom,x1e80100\0' >"$own/proc/device-tree/compatible"
 run_own_dtb_setup
@@ -291,14 +291,14 @@ grep -q '^DeviceTreeAuto=' "$own/uki.conf" && ! grep -q '^DeviceTree=' "$own/uki
 
 pass "Snapdragon setup tolerates missing firmware and preserves UKI settings"
 
-defaults=$(OMARCHY_PATH="$ROOT" "$ROOT/bin/omarchy-pkg-defaults" aarch64-qualcomm)
+defaults=$(SIGMAOS_PATH="$ROOT" "$ROOT/bin/sigmaos-pkg-defaults" aarch64-qualcomm)
 for package in linux-firmware-qcom qcom-firmware-extract systemd-ukify vulkan-freedreno; do
   grep -qx "$package" <<<"$defaults" ||
     fail "the Snapdragon package set has $package for offline setup"
 done
 pass "the Snapdragon package set has every package its setup installs"
 
-# The leaves ask omarchy-hw-aarch64-qualcomm, so run them under the real
+# The leaves ask sigmaos-hw-aarch64-qualcomm, so run them under the real
 # detector: a Snapdragon device tree gets the setup and no other platform does.
 require_platform_fixtures "Snapdragon setup under the real detector"
 
@@ -314,10 +314,10 @@ run_leaves_on() (
   out="$scratch/on/$platform"
   mkdir -p "$out"
   fake_platform "$scratch/platforms/$platform" "$platform"
-  export OMARCHY_PROC_ROOT="$scratch/platforms/$platform/proc"
+  export SIGMAOS_PROC_ROOT="$scratch/platforms/$platform/proc"
   export PATH="$scratch/platforms/$platform/bin:$ROOT/bin:$PATH"
 
-  omarchy-pkg-add() { :; }
+  sigmaos-pkg-add() { :; }
   qcom-firmware-extract() { [[ $1 != "--list-missing" ]]; }
   findmnt() { printf '/dev/mapper/root\n'; }
   lsblk() { printf 'nvme\n'; }
@@ -325,13 +325,13 @@ run_leaves_on() (
   # kernel-params.sh writes a fixed path, so run a copy that writes the fixture.
   sed "s|/etc/limine-entry-tool.d|$out/limine-entry-tool.d|g" "$kernel_params_setup" >"$out/kernel-params.sh"
 
-  OMARCHY_QUALCOMM_MODPROBE_DIR="$out/modprobe.d"
-  OMARCHY_QUALCOMM_DTB_DIR="$scratch/dtbs"
-  OMARCHY_QUALCOMM_UKI_CONFIG="$out/uki.conf"
-  OMARCHY_QUALCOMM_BOOT_HOOKS_DIR="$out/boot-hooks"
-  OMARCHY_QUALCOMM_MKINITCPIO_DIR="$out/mkinitcpio.conf.d"
-  OMARCHY_QUALCOMM_INITCPIO_INSTALL_DIR="$out/initcpio-install"
-  OMARCHY_QUALCOMM_SYSTEM_CONF_DIR="$out/system.conf.d"
+  SIGMAOS_QUALCOMM_MODPROBE_DIR="$out/modprobe.d"
+  SIGMAOS_QUALCOMM_DTB_DIR="$scratch/dtbs"
+  SIGMAOS_QUALCOMM_UKI_CONFIG="$out/uki.conf"
+  SIGMAOS_QUALCOMM_BOOT_HOOKS_DIR="$out/boot-hooks"
+  SIGMAOS_QUALCOMM_MKINITCPIO_DIR="$out/mkinitcpio.conf.d"
+  SIGMAOS_QUALCOMM_INITCPIO_INSTALL_DIR="$out/initcpio-install"
+  SIGMAOS_QUALCOMM_SYSTEM_CONF_DIR="$out/system.conf.d"
   source "$firmware_setup"
   source "$dtb_setup"
   source "$out/kernel-params.sh"
@@ -345,7 +345,7 @@ snapdragon="$scratch/on/aarch64-qualcomm"
   fail "a Snapdragon device tree gets the firmware setup"
 grep -Fq "DeviceTreeAuto=" "$snapdragon/uki.conf" ||
   fail "a Snapdragon device tree gets the device tree list"
-grep -Fqx "RebootWatchdogSec=off" "$snapdragon/system.conf.d/60-omarchy-qualcomm-reboot-watchdog.conf" ||
+grep -Fqx "RebootWatchdogSec=off" "$snapdragon/system.conf.d/60-sigmaos-qualcomm-reboot-watchdog.conf" ||
   fail "a Snapdragon device tree stops asking its watchdog for ten minutes at shutdown"
 (
   declare -A KERNEL_CMDLINE=([default]="quiet splash")
@@ -380,8 +380,8 @@ grep -Fqx "RebootWatchdogSec=off" "$snapdragon/system.conf.d/60-omarchy-qualcomm
   # until the QSEECOM driver loads, in the image's copy of init_functions.
   HOOKS=(base)
   source "$snapdragon/mkinitcpio.conf.d/qualcomm-platform.conf"
-  [[ ${HOOKS[*]} == "base omarchy-quiet-efivars" ]] ||
-    fail "a Snapdragon device tree runs omarchy-quiet-efivars after base"
+  [[ ${HOOKS[*]} == "base sigmaos-quiet-efivars" ]] ||
+    fail "a Snapdragon device tree runs sigmaos-quiet-efivars after base"
 
   BUILDROOT="$scratch/buildroot"
   mkdir -p "$BUILDROOT"
@@ -389,10 +389,10 @@ grep -Fqx "RebootWatchdogSec=off" "$snapdragon/system.conf.d/60-omarchy-qualcomm
     '    if [ -e /sys/firmware/efi ]; then' \
     '        mount -t efivarfs efivarfs /sys/firmware/efi/efivars -o nosuid,nodev,noexec' \
     '    fi' '}' >"$BUILDROOT/init_functions"
-  source "$snapdragon/initcpio-install/omarchy-quiet-efivars"
+  source "$snapdragon/initcpio-install/sigmaos-quiet-efivars"
   build
   grep -Fqx '        mount -t efivarfs efivarfs /sys/firmware/efi/efivars -o nosuid,nodev,noexec 2>/dev/null' "$BUILDROOT/init_functions" ||
-    fail "omarchy-quiet-efivars quiets mkinitcpio's efivarfs mount"
+    fail "sigmaos-quiet-efivars quiets mkinitcpio's efivarfs mount"
 )
 
 for platform in aarch64 aarch64-apple x86; do
@@ -411,13 +411,13 @@ run_slim5x_setup() (
   set -eE
   local dir=$1
   PATH="$ROOT/bin:$PATH"
-  omarchy-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
 
-  OMARCHY_PROC_ROOT="$dir/proc" \
-    OMARCHY_IDEAPAD_SLIM5X_DRM_ROOT="$dir/drm" \
-    OMARCHY_IDEAPAD_SLIM5X_UKI_CONFIG="$dir/kernel/uki.conf" \
-    OMARCHY_IDEAPAD_SLIM5X_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
-    OMARCHY_QUALCOMM_DTB_ROOT="$dir/dtbs" \
+  SIGMAOS_PROC_ROOT="$dir/proc" \
+    SIGMAOS_IDEAPAD_SLIM5X_DRM_ROOT="$dir/drm" \
+    SIGMAOS_IDEAPAD_SLIM5X_UKI_CONFIG="$dir/kernel/uki.conf" \
+    SIGMAOS_IDEAPAD_SLIM5X_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
+    SIGMAOS_QUALCOMM_DTB_ROOT="$dir/dtbs" \
     source "$slim5x_setup"
 )
 
@@ -426,18 +426,18 @@ run_slim5x_setup() (
 # the panel whose manufacturer and product code are given in hex.
 slim5x_board() {
   local dir=$1 panel=$2
-  mkdir -p "$dir/proc/device-tree" "$dir/drm/card1-eDP-1" "$dir/dtbs/linux-omarchy/qcom" "$dir/kernel"
+  mkdir -p "$dir/proc/device-tree" "$dir/drm/card1-eDP-1" "$dir/dtbs/linux-sigmaos/qcom" "$dir/kernel"
   printf 'lenovo,ideapad-slim5x-oled\0qcom,x1p42100\0' >"$dir/proc/device-tree/compatible"
   printf "\\x00\\xff\\xff\\xff\\xff\\xff\\xff\\x00$panel\\x00\\x00\\x00\\x00" >"$dir/drm/card1-eDP-1/edid"
-  : >"$dir/dtbs/linux-omarchy/qcom/x1p42100-lenovo-ideapad-slim5x-lcd.dtb"
-  : >"$dir/dtbs/linux-omarchy/qcom/x1p42100-lenovo-ideapad-slim5x-oled.dtb"
+  : >"$dir/dtbs/linux-sigmaos/qcom/x1p42100-lenovo-ideapad-slim5x-lcd.dtb"
+  : >"$dir/dtbs/linux-sigmaos/qcom/x1p42100-lenovo-ideapad-slim5x-oled.dtb"
   cat >"$dir/kernel/uki.conf" <<'CONF'
 [UKI]
 Cmdline=@/etc/kernel/cmdline
-# BEGIN OMARCHY QUALCOMM DEVICE TREES
+# BEGIN SIGMAOS QUALCOMM DEVICE TREES
 [UKI]
-DeviceTreeAuto=/boot/dtbs/linux-omarchy/qcom/x1p42100-lenovo-ideapad-slim5x-oled.dtb
-# END OMARCHY QUALCOMM DEVICE TREES
+DeviceTreeAuto=/boot/dtbs/linux-sigmaos/qcom/x1p42100-lenovo-ideapad-slim5x-oled.dtb
+# END SIGMAOS QUALCOMM DEVICE TREES
 CONF
 }
 
@@ -447,7 +447,7 @@ slim5x_board "$lcd" '\x0d\xae\x76\x14'
 run_slim5x_setup "$lcd" >/dev/null
 printf 'lenovo,ideapad-slim5x-lcd\0qcom,x1p42100\0' >"$lcd/proc/device-tree/compatible"
 run_slim5x_setup "$lcd" >/dev/null
-(( $(grep -c "^DeviceTree=$lcd/dtbs/linux-omarchy/qcom/x1p42100-lenovo-ideapad-slim5x-lcd.dtb\$" "$lcd/kernel/uki.conf") == 1 )) ||
+(( $(grep -c "^DeviceTree=$lcd/dtbs/linux-sigmaos/qcom/x1p42100-lenovo-ideapad-slim5x-lcd.dtb\$" "$lcd/kernel/uki.conf") == 1 )) ||
   fail "the LCD model gets the LCD tree, once across reruns on either tree"
 ! grep -q 'DeviceTreeAuto' "$lcd/kernel/uki.conf" ||
   fail "the shared device-tree list is replaced, since the models share an SMBIOS identity"

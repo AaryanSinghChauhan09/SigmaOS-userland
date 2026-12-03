@@ -1,9 +1,9 @@
-echo "Take the T2 Mac packages from the Omarchy repository"
+echo "Take the T2 Mac packages from the SigmaOS repository"
 
-# Omarchy builds linux-t2 and the T2 support packages in its own repository
+# SigmaOS builds linux-t2 and the T2 support packages in its own repository
 # now, so the extra repository T2 installs used to add is no longer needed.
 # Done once per machine; other users find the marker.
-marker="${OMARCHY_T2_REPO_MARKER:-/var/lib/omarchy/migrations/1794859637}"
+marker="${SIGMAOS_T2_REPO_MARKER:-/var/lib/sigmaos/migrations/1794859637}"
 [[ ! -e $marker ]] || exit 0
 
 pacman_conf=/etc/pacman.conf
@@ -13,17 +13,17 @@ t2_packages=(linux-t2 linux-t2-headers apple-t2-audio-config apple-bcm-firmware-
 repos=$(pacman-conf --repo-list)
 grep -qx "$old_repo" <<<"$repos" || exit 0
 
-# Every installed T2 package must come from [omarchy]. Reinstall them from
+# Every installed T2 package must come from [sigmaos]. Reinstall them from
 # there by name first, while the old repository is still configured, so a
 # failed transaction leaves this migration pending with nothing removed.
 targets=()
 for pkg in "${t2_packages[@]}"; do
   pacman -Q -- "$pkg" &>/dev/null || continue
-  if ! pacman -Si "omarchy/$pkg" &>/dev/null; then
-    echo "omarchy/$pkg is not available on this channel yet; leaving the $old_repo repository in place" >&2
+  if ! pacman -Si "sigmaos/$pkg" &>/dev/null; then
+    echo "sigmaos/$pkg is not available on this channel yet; leaving the $old_repo repository in place" >&2
     exit 1
   fi
-  targets+=("omarchy/$pkg")
+  targets+=("sigmaos/$pkg")
 done
 if (( ${#targets[@]} )); then
   sudo pacman -S --noconfirm "${targets[@]}"
@@ -42,7 +42,7 @@ sudo awk -v drop="[$old_repo]" '
 expected=$(grep -vx "$old_repo" <<<"$repos")
 if [[ $(pacman-conf --config "$new_conf" --repo-list) != "$expected" ]]; then
   sudo rm -f "$new_conf"
-  echo "Could not remove [$old_repo] from $pacman_conf by itself; remove it by hand and rerun omarchy-migrate" >&2
+  echo "Could not remove [$old_repo] from $pacman_conf by itself; remove it by hand and rerun sigmaos-migrate" >&2
   exit 1
 fi
 

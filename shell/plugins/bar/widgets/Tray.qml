@@ -10,7 +10,7 @@ import "TrayModel.js" as TrayModel
 
 BarWidget {
   id: root
-  moduleName: "omarchy.tray"
+  moduleName: "sigmaos.tray"
 
   property bool expanded: false
   property bool managePopupOpen: false
@@ -62,7 +62,7 @@ BarWidget {
 
   // Submenu drill-down state. QsMenuEntry.display() renders a *platform* menu,
   // which Quickshell refuses unless the shell root sets `//@ pragma
-  // UseQApplication` - omarchy's shell.qml does not, so every submenu click was
+  // UseQApplication` - sigmaos's shell.qml does not, so every submenu click was
   // a silent no-op ("Cannot display PlatformMenuEntry as quickshell was not
   // started in QApplication mode" in the shell log) and apps whose whole UI is
   // submenus, e.g. radiotray-ng's station list, were unusable. QsMenuEntry
@@ -148,7 +148,7 @@ BarWidget {
     // no D-Bus menu, and Quickshell can only show D-Bus menus. Ask the app
     // for its menu instead.
     if (!item.hasMenu) {
-      Util.execArgv(["omarchy-tray-context-menu", item.id])
+      Util.execArgv(["sigmaos-tray-context-menu", item.id])
       return
     }
 
@@ -196,9 +196,9 @@ BarWidget {
     return "drawer"
   }
 
-  function ownedByOmarchy(item) {
+  function ownedBySigmaOS(item) {
     var layout = root.bar && root.bar.layoutConfig ? root.bar.layoutConfig : null
-    return TrayModel.ownedByOmarchy(item, layout)
+    return TrayModel.ownedBySigmaOS(item, layout)
   }
 
   function bucket(category) {
@@ -207,7 +207,7 @@ BarWidget {
     for (var i = 0; i < values.length; i++) {
       var item = values[i]
       if (item.status === Status.Passive) continue
-      if (ownedByOmarchy(item)) continue
+      if (ownedBySigmaOS(item)) continue
       if (category === "all") {
         result.push(item)
         continue
@@ -219,7 +219,7 @@ BarWidget {
 
   function persistTrayState(pinned, hidden) {
     if (!root.bar || !root.bar.shell || typeof root.bar.shell.updateEntryInline !== "function") return
-    var id = root.moduleName || "omarchy.tray"
+    var id = root.moduleName || "sigmaos.tray"
     root.bar.shell.updateEntryInline(id, { id: id, pinned: pinned, hidden: hidden })
   }
 

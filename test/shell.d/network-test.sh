@@ -273,10 +273,10 @@ if [[ $* == *"--output HARD"* ]]; then
 fi
 SH
 chmod +x "$tmpdir/bin/"*
-PATH="$tmpdir/bin:$PATH" HARD_BLOCKS=unblocked "$ROOT/bin/omarchy-restart-wifi" >"$tmpdir/output" 2>&1 ||
+PATH="$tmpdir/bin:$PATH" HARD_BLOCKS=unblocked "$ROOT/bin/sigmaos-restart-wifi" >"$tmpdir/output" 2>&1 ||
   fail "Wi-Fi restart accepts radios without a hard block" "$(cat "$tmpdir/output")"
 status=0
-PATH="$tmpdir/bin:$PATH" HARD_BLOCKS=$'unblocked\nblocked' "$ROOT/bin/omarchy-restart-wifi" >"$tmpdir/output" 2>&1 || status=$?
+PATH="$tmpdir/bin:$PATH" HARD_BLOCKS=$'unblocked\nblocked' "$ROOT/bin/sigmaos-restart-wifi" >"$tmpdir/output" 2>&1 || status=$?
 (( status == 1 )) && grep -q "still hardware-blocked" "$tmpdir/output" ||
   fail "Wi-Fi restart reports a remaining hardware block" "status=$status: $(cat "$tmpdir/output")"
 pass "Wi-Fi restart distinguishes unblocked and hardware-blocked radios"

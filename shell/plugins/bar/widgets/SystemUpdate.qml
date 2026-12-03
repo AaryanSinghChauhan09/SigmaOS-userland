@@ -7,7 +7,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "omarchy.system-update"
+  moduleName: "sigmaos.system-update"
 
   property bool updateAvailable: false
   // A refresh asked for while a check is running (say, the network coming back
@@ -22,7 +22,7 @@ BarWidget {
   function clear() { updateAvailable = false }
 
   function runUpdate() {
-    if (root.bar) root.bar.run("omarchy-launch-floating-terminal-with-presentation omarchy-update")
+    if (root.bar) root.bar.run("sigmaos-launch-floating-terminal-with-presentation sigmaos-update")
   }
 
   visible: updateAvailable
@@ -30,7 +30,7 @@ BarWidget {
   implicitHeight: button.implicitHeight
 
   ShellIpc {
-    target: "omarchy.system-update"
+    target: "sigmaos.system-update"
 
     function refresh(): void {
       root.broadcast("refresh")
@@ -43,7 +43,7 @@ BarWidget {
 
   Process {
     id: updateProc
-    command: ["omarchy-update-available"]
+    command: ["sigmaos-update-available"]
     onExited: function(exitCode) {
       root.updateAvailable = exitCode === 0
       if (root.refreshPending) {

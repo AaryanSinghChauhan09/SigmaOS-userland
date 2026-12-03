@@ -4,8 +4,8 @@ import Quickshell.Io
 import qs.Commons
 
 // The plugin's service, one for the whole shell: everything the panel shows,
-// followed from the files omarchy-models
-// writes under ~/.local/state/omarchy/agent-local/: this machine's models, the
+// followed from the files sigmaos-models
+// writes under ~/.local/state/sigmaos/agent-local/: this machine's models, the
 // catalog's recipes, and the models other machines share on the tailnet. The
 // commands that set models up and pair with them run from here too, so they
 // carry on while the panel is closed.
@@ -20,13 +20,13 @@ Item {
   // The states the engine writes a model in; a file with any other is half written.
   readonly property var units: ["installing", "active", "activating", "inactive", "failed", "deactivating", "removing"]
 
-  // What omarchy-models runs here, followed even before the panel's
+  // What sigmaos-models runs here, followed even before the panel's
   // content has been built.
   property var localModel: ({})
 
   FileView {
     id: localModelFile
-    path: root.home + "/.local/state/omarchy/agent-local/status.json"
+    path: root.home + "/.local/state/sigmaos/agent-local/status.json"
     watchChanges: true
     printErrors: false
     onFileChanged: reload()
@@ -41,7 +41,7 @@ Item {
 
   FileView {
     id: localRecipesFile
-    path: root.home + "/.local/state/omarchy/agent-local/list.json"
+    path: root.home + "/.local/state/sigmaos/agent-local/list.json"
     watchChanges: true
     printErrors: false
     onFileChanged: reload()
@@ -64,7 +64,7 @@ Item {
 
   Process {
     id: localRefresh
-    command: ["omarchy-models", "refresh", "--quiet"]
+    command: ["sigmaos-models", "refresh", "--quiet"]
     onExited: {
       localRecipesFile.reload()
       localModelFile.reload()
@@ -72,7 +72,7 @@ Item {
     }
   }
 
-  // Models other machines share on the tailnet, as omarchy-models
+  // Models other machines share on the tailnet, as sigmaos-models
   // network last surveyed them: running, stopped, or offline with the host
   // away. The survey runs while the panel is open; this only follows its file.
   property var networkModels: ({})
@@ -85,21 +85,21 @@ Item {
 
   FileView {
     id: networkFile
-    path: root.home + "/.local/state/omarchy/agent-local/network.json"
+    path: root.home + "/.local/state/sigmaos/agent-local/network.json"
     watchChanges: true
     printErrors: false
     onFileChanged: reload()
     onLoaded: root.parseNetwork(text())
   }
 
-  // How many machines use each shared model, as omarchy-models's share
+  // How many machines use each shared model, as sigmaos-models's share
   // proxy counts them: those whose request it served in the last five
   // minutes. The proxy rewrites the file only when a count changes.
   property var shareClients: ({})
 
   FileView {
     id: clientsFile
-    path: root.home + "/.local/state/omarchy/agent-local/clients.json"
+    path: root.home + "/.local/state/sigmaos/agent-local/clients.json"
     watchChanges: true
     printErrors: false
     onFileChanged: reload()
@@ -127,13 +127,13 @@ Item {
 
   Process {
     id: networkRefresh
-    command: ["omarchy-models", "network", "--write"]
+    command: ["sigmaos-models", "network", "--write"]
     // A first survey creates the file, which can't be watched before it exists.
     onExited: networkFile.reload()
   }
 
   // Pairing with a model another machine shares runs here, not in a terminal,
-  // so the panel stays open on it: with no terminal, omarchy-models pair
+  // so the panel stays open on it: with no terminal, sigmaos-models pair
   // trusts a host met for the first time and asks nothing, so it pairs or
   // fails with a reason. One at a time; the model being paired, while it runs.
   property string pairingId: ""
@@ -157,11 +157,11 @@ Item {
     pairingId = id
     // A host already paired for another model is found by its tailnet name
     // too, and connects this one with no SSH.
-    pairProcess.command = ["bash", "-c", "exec omarchy-models pair \"$1\" \"$2\" 2>&1", "pair", String(model.dns || model.host), String(model.recipe)]
+    pairProcess.command = ["bash", "-c", "exec sigmaos-models pair \"$1\" \"$2\" 2>&1", "pair", String(model.dns || model.host), String(model.recipe)]
     pairProcess.running = true
   }
 
-  // The reason omarchy-models gives, which it prints as "Error: " and
+  // The reason sigmaos-models gives, which it prints as "Error: " and
   // a first line saying what went wrong; empty when it gave none.
   function pairFailureMessage(output) {
     var lines = String(output || "").split("\n")
@@ -212,7 +212,7 @@ Item {
     setupFailure = null
     setupOutput = ""
     settingUp = Object.assign({}, setup, { since_ms: Date.now() })
-    setupProcess.command = ["bash", "-c", "exec omarchy-models use --detach \"$1\" 2>&1", "use", setup.recipe]
+    setupProcess.command = ["bash", "-c", "exec sigmaos-models use --detach \"$1\" 2>&1", "use", setup.recipe]
     setupProcess.running = true
   }
 
@@ -220,7 +220,7 @@ Item {
     setupQueue = setupQueue.filter(function(queued) { return queued.recipe !== recipe })
   }
 
-  // omarchy-models says "Installing …" before it asks for the password,
+  // sigmaos-models says "Installing …" before it asks for the password,
   // and only on a first setup: until then the line just says it's starting.
   function setupLine(line) {
     setupOutput += line + "\n"
@@ -246,7 +246,7 @@ Item {
   }
 
   // The lines setups have before status.json lists them, shaped like the
-  // installing rows omarchy-local-ai writes: the one starting, or the one that
+  // installing rows sigmaos-local-ai writes: the one starting, or the one that
   // failed, and those waiting their turn.
   function setupRows() {
     var rows = []
@@ -335,7 +335,7 @@ Item {
   }
 
   // A model that is set up has a launcher of its own, which
-  // omarchy-models-launchers draws. omarchy-models runs that after
+  // sigmaos-models-launchers draws. sigmaos-models runs that after
   // a setup or a removal it waited for, but a setup started here carries on
   // in the background, so the launcher is added when the model stops
   // installing. A setup that finished while the shell wasn't watching gets
@@ -365,12 +365,12 @@ Item {
   }
 
   function syncLaunchers() {
-    Util.execArgv(["omarchy-models-launchers"])
+    Util.execArgv(["sigmaos-models-launchers"])
   }
 
   function notifyModelReady(model) {
     Util.execArgv(["bash", "-c",
-      'exec omarchy-notification-send -g 󰚩 --image "$(omarchy-agent-logo "$1")" "$(omarchy-i18n agents.readyToCode "$2")" "$(omarchy-i18n agents.readyToCodeBody)" --exec omarchy-agent --local-model "$3"',
+      'exec sigmaos-notification-send -g 󰚩 --image "$(sigmaos-agent-logo "$1")" "$(sigmaos-i18n agents.readyToCode "$2")" "$(sigmaos-i18n agents.readyToCodeBody)" --exec sigmaos-agent --local-model "$3"',
       "notify", String(model.vendor || "local"), String(model.name || model.recipe), String(model.recipe)])
   }
 
@@ -402,7 +402,7 @@ Item {
     var offer = localOffer(localRecipes, models)
     if (offer) list.push({ id: "local:" + offer.id, name: offer.name || offer.id, offer: offer })
     list = orderedLines(list)
-    // Another DGX Spark cabled to this one and not set up yet (omarchy-models's status.json
+    // Another DGX Spark cabled to this one and not set up yet (sigmaos-models's status.json
     // `link`) is offered like a recommended model, always first: its line opens link setup.
     var link = localModel.link
     if (link && link.state === "available")
@@ -424,7 +424,7 @@ Item {
 
   // The order lines were dragged into, by line id. A line the order doesn't
   // name yet keeps its place after the ones it does.
-  readonly property string orderPath: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/omarchy/local-models-order.json"
+  readonly property string orderPath: (Quickshell.env("XDG_STATE_HOME") || home + "/.local/state") + "/sigmaos/local-models-order.json"
   property var lineOrder: []
 
   function orderedLines(list) {
@@ -475,7 +475,7 @@ Item {
 
   // ----------------------------------------------------------------- memory
   //
-  // What's free for a model to load into, read the way omarchy-local-ai
+  // What's free for a model to load into, read the way sigmaos-local-ai
   // decides whether one fits: available memory plus the pages a GPU driver
   // keeps pooled (GPUReclaim), which the kernel hands back under pressure.
   // Memory has no change signal, so the panel reads it while it's open.
@@ -496,7 +496,7 @@ Item {
 
   Process {
     id: memoryProcess
-    command: ["omarchy-models", "memory", "--json"]
+    command: ["sigmaos-models", "memory", "--json"]
     stdout: StdioCollector {
       onStreamFinished: root.modelMemory = root.parseModelMemory(text)
     }

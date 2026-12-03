@@ -7,6 +7,6 @@
 # speakers attached across idle and gives them a working volume range. It runs
 # before speaker-tuning.sh, whose tuning for this laptop needs the speaker sink.
 
-if omarchy-hw-aarch64-qualcomm && omarchy-hw-match "UX3607OA"; then
-  omarchy-pkg-add asus-zenbook-a16-audio
+if sigmaos-hw-aarch64-qualcomm && sigmaos-hw-match "UX3607OA"; then
+  sigmaos-pkg-add asus-zenbook-a16-audio
 fi

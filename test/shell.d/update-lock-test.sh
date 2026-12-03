@@ -10,19 +10,19 @@ stub_bin="$SUDO_TEST_ROOT/bin"
 test_home="$SUDO_TEST_HOME"
 runtime_dir="/run/user/$(id -u)"
 test_run_id="test-$BASHPID-$RANDOM"
-update_lock_name="omarchy-update-$test_run_id.lock"
-stay_awake_dir_name="omarchy-update-stay-awake-$test_run_id"
+update_lock_name="sigmaos-update-$test_run_id.lock"
+stay_awake_dir_name="sigmaos-update-stay-awake-$test_run_id"
 trap 'rm -rf -- "$runtime_dir/$stay_awake_dir_name"; rm -f -- "$runtime_dir/$update_lock_name"; rm -rf -- "$boundary_tmp"' EXIT
-for command in omarchy-update omarchy-update-lock omarchy-update-stay-awake; do
+for command in sigmaos-update sigmaos-update-lock sigmaos-update-stay-awake; do
   rm -f "$SUDO_TEST_ROOT/bin/$command"
   copy_boundary_file "bin/$command"
 done
 sed -i \
-  -e "s/omarchy-update\.lock/$update_lock_name/g" \
-  -e "s#state_dir=\"\$state_base/omarchy-update-stay-awake\"#state_dir=\"\$state_base/$stay_awake_dir_name\"#" \
-  "$SUDO_TEST_ROOT/bin/omarchy-update" \
-  "$SUDO_TEST_ROOT/bin/omarchy-update-lock" \
-  "$SUDO_TEST_ROOT/bin/omarchy-update-stay-awake"
+  -e "s/sigmaos-update\.lock/$update_lock_name/g" \
+  -e "s#state_dir=\"\$state_base/sigmaos-update-stay-awake\"#state_dir=\"\$state_base/$stay_awake_dir_name\"#" \
+  "$SUDO_TEST_ROOT/bin/sigmaos-update" \
+  "$SUDO_TEST_ROOT/bin/sigmaos-update-lock" \
+  "$SUDO_TEST_ROOT/bin/sigmaos-update-stay-awake"
 cat >"$SUDO_TEST_ROOT/mock/setpriv" <<'STUB'
 #!/bin/bash
 while [[ ${1:-} == --* ]]; do
@@ -57,57 +57,57 @@ SH
 }
 
 for command in \
-  omarchy-toggle-idle \
+  sigmaos-toggle-idle \
   pkexec \
   systemd-inhibit \
-  omarchy-update-pkg-prune \
-  omarchy-update-dev \
-  omarchy-update-keyring \
-  omarchy-update-system-pkgs \
-  omarchy-migrate \
-  omarchy-update-aur-pkgs \
-  omarchy-update-mise \
-  omarchy-update-orphan-pkgs \
-  omarchy-update-boot \
-  omarchy-hook \
-  omarchy-update-analyze-logs \
-  omarchy-restart-shell \
-  omarchy-shell \
-  omarchy-update-restart; do
+  sigmaos-update-pkg-prune \
+  sigmaos-update-dev \
+  sigmaos-update-keyring \
+  sigmaos-update-system-pkgs \
+  sigmaos-migrate \
+  sigmaos-update-aur-pkgs \
+  sigmaos-update-mise \
+  sigmaos-update-orphan-pkgs \
+  sigmaos-update-boot \
+  sigmaos-hook \
+  sigmaos-update-analyze-logs \
+  sigmaos-restart-shell \
+  sigmaos-shell \
+  sigmaos-update-restart; do
   write_stub "$command" 'exit 0'
 done
-write_stub omarchy-update-available 'exit 1'
-write_stub omarchy-done 'exit 0'
+write_stub sigmaos-update-available 'exit 1'
+write_stub sigmaos-done 'exit 0'
 write_stub pkexec 'exec "$@"'
 ln -s ../bin/pkexec "$SUDO_TEST_ROOT/mock/pkexec"
 write_stub systemd-inhibit 'while [[ $1 == --* ]]; do shift; done; exec "$@"'
 ln -s ../bin/systemd-inhibit "$SUDO_TEST_ROOT/mock/systemd-inhibit"
 
-# omarchy-update should hold the lock before snapshotting, so a second update
+# sigmaos-update should hold the lock before snapshotting, so a second update
 # cannot even enter its pre-update snapshot.
 update_snapshot_marker="$test_tmp/update-snapshot-started"
-write_stub omarchy-snapshot 'echo started >"$TEST_MARKER"; sleep 0.8; exit 0'
+write_stub sigmaos-snapshot 'echo started >"$TEST_MARKER"; sleep 0.8; exit 0'
 
-OMARCHY_UPDATE_LOGGED=1 TEST_MARKER="$update_snapshot_marker" run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update" -y >"$test_tmp/update-first.out" 2>&1 &
+SIGMAOS_UPDATE_LOGGED=1 TEST_MARKER="$update_snapshot_marker" run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update" -y >"$test_tmp/update-first.out" 2>&1 &
 update_pid=$!
 
 for _ in {1..50}; do
   [[ -f $update_snapshot_marker ]] && break
   sleep 0.05
 done
-[[ -f $update_snapshot_marker ]] || fail "first omarchy-update reached snapshot under lock"
+[[ -f $update_snapshot_marker ]] || fail "first sigmaos-update reached snapshot under lock"
 
 set +e
-OMARCHY_UPDATE_LOGGED=1 TEST_MARKER="$test_tmp/update-second-snapshot-started" run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update" -y >"$test_tmp/update-second.out" 2>&1
+SIGMAOS_UPDATE_LOGGED=1 TEST_MARKER="$test_tmp/update-second-snapshot-started" run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update" -y >"$test_tmp/update-second.out" 2>&1
 update_second_status=$?
 set -e
 
 wait "$update_pid"
 
-[[ $update_second_status -ne 0 ]] || fail "second omarchy-update exits non-zero while update lock is held"
-grep -q "already running" "$test_tmp/update-second.out" || fail "second omarchy-update reports held update lock"
-[[ ! -f $test_tmp/update-second-snapshot-started ]] || fail "second omarchy-update did not snapshot while lock was held"
-pass "omarchy-update prevents overlapping top-level updates"
+[[ $update_second_status -ne 0 ]] || fail "second sigmaos-update exits non-zero while update lock is held"
+grep -q "already running" "$test_tmp/update-second.out" || fail "second sigmaos-update reports held update lock"
+[[ ! -f $test_tmp/update-second-snapshot-started ]] || fail "second sigmaos-update did not snapshot while lock was held"
+pass "sigmaos-update prevents overlapping top-level updates"
 
 # The PID is only a diagnostic; flock still decides whether the lock is held.
 # In particular, a rejected contender must leave the recorded PID intact.
@@ -117,7 +117,7 @@ grep -q "Update lock acquired by PID $owner_pid\." "$test_tmp/update-second.out"
   fail "contender reports the holder without overwriting its PID"
 # A stale PID in the file must not prevent the next acquisition.
 printf '999999999\n' >"$runtime_dir/$update_lock_name"
-run_with_lock_env "$stub_bin/omarchy-update-lock" run /bin/bash -c \
+run_with_lock_env "$stub_bin/sigmaos-update-lock" run /bin/bash -c \
   'read -r owner <"$XDG_RUNTIME_DIR/'"$update_lock_name"'"; [[ $owner == "$$" ]]' ||
   fail "free flock replaces a stale diagnostic PID"
 pass "update lock PID is diagnostic and survives rejected contenders"
@@ -125,15 +125,15 @@ pass "update lock PID is diagnostic and survives rejected contenders"
 # The sleep inhibitor deliberately outlives the step that starts it, so it must
 # not inherit the update lock. An update killed before restore_update_inhibitors
 # would otherwise leave the inhibitor holding the flock forever, blocking every
-# later update and silencing omarchy-migrate-notify, which reads the same lock.
+# later update and silencing sigmaos-migrate-notify, which reads the same lock.
 inhibit_pid_file="$test_tmp/inhibit-pid"
 keyring_marker="$test_tmp/keyring-started"
-write_stub omarchy-snapshot 'exit 0'
+write_stub sigmaos-snapshot 'exit 0'
 write_stub systemd-inhibit '[[ -z ${INHIBIT_PID_FILE:-} ]] || echo "$$" >"$INHIBIT_PID_FILE"; while [[ $1 == --* ]]; do shift; done; exec "$@"'
-write_stub omarchy-update-keyring 'echo started >"$TEST_MARKER"; sleep 1; exit 0'
+write_stub sigmaos-update-keyring 'echo started >"$TEST_MARKER"; sleep 1; exit 0'
 
-OMARCHY_UPDATE_LOGGED=1 TEST_MARKER="$keyring_marker" INHIBIT_PID_FILE="$inhibit_pid_file" \
-  run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update" -y >"$test_tmp/update-inhibit.out" 2>&1 &
+SIGMAOS_UPDATE_LOGGED=1 TEST_MARKER="$keyring_marker" INHIBIT_PID_FILE="$inhibit_pid_file" \
+  run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update" -y >"$test_tmp/update-inhibit.out" 2>&1 &
 inhibit_update_pid=$!
 
 for _ in {1..100}; do
@@ -155,11 +155,11 @@ done
 wait "$inhibit_update_pid"
 
 (( inhibitor_holds_lock == 0 )) || fail "update keeps the update lock out of the sleep inhibitor it leaves running"
-pass "omarchy-update keeps the update lock out of its sleep inhibitor"
+pass "sigmaos-update keeps the update lock out of its sleep inhibitor"
 
 kill -0 "$inhibitor_pid" 2>/dev/null &&
   fail "update waits for its sleep inhibitor to stop before continuing"
-pass "omarchy-update waits for its sleep inhibitor to stop"
+pass "sigmaos-update waits for its sleep inhibitor to stop"
 
 if (( EUID != 0 )); then
   sudo_log="$SUDO_TEST_LOG"
@@ -175,9 +175,9 @@ if (( EUID != 0 )); then
   cat >"$terminal_driver" <<'SH'
 #!/bin/bash
 set -euo pipefail
-omarchy-update-stay-awake start
+sigmaos-update-stay-awake start
 [[ -s $XDG_RUNTIME_DIR/REPLACE_STAY_AWAKE_DIR/inhibit-pid ]]
-omarchy-update-stay-awake stop
+sigmaos-update-stay-awake stop
 [[ ! -e $XDG_RUNTIME_DIR/REPLACE_STAY_AWAKE_DIR/inhibit-pid ]]
 SH
   sed -i "s/REPLACE_STAY_AWAKE_DIR/$stay_awake_dir_name/g" "$terminal_driver"
@@ -188,7 +188,7 @@ SH
 
   grep -q -- '^sudo -b -- ' "$sudo_log" || fail "terminal inhibition runs its background command through sudo -b" "$(<"$sudo_log")"
   [[ ! -e $pkexec_marker ]] || fail "terminal sleep inhibition does not use pkexec"
-  run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update-stay-awake" stop
+  run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update-stay-awake" stop
   pass "terminal updates use sudo instead of Polkit for sleep inhibition"
 
   wait_for_process_exit() {
@@ -212,7 +212,7 @@ SH
   cat >"$delayed_terminal_driver" <<'SH'
 #!/bin/bash
 set +e
-omarchy-update-stay-awake start </dev/tty &
+sigmaos-update-stay-awake start </dev/tty &
 helper_pid=$!
 echo "$helper_pid" >"$DELAYED_HELPER_PID_FILE"
 wait "$helper_pid"
@@ -241,7 +241,7 @@ SH
   cat >"$delayed_graphical_driver" <<'SH'
 #!/bin/bash
 echo "$$" >"$DELAYED_HELPER_PID_FILE"
-exec omarchy-update-stay-awake start </dev/null
+exec sigmaos-update-stay-awake start </dev/null
 SH
   chmod +x "$delayed_graphical_driver"
   DELAYED_MARKER="$delayed_marker" DELAYED_HELPER_PID_FILE="$delayed_graphical_helper_pid_file" \
@@ -264,10 +264,10 @@ fi
 
 # Update-owned Stay Awake state must be cleared before the restart helper can
 # reboot the machine, rather than relying on an EXIT trap during shutdown.
-write_stub omarchy-snapshot 'exit 0'
-write_stub omarchy-update-keyring 'exit 0'
-write_stub omarchy-toggle-idle '
-state_file="$SUDO_TEST_HOME/.local/state/omarchy/indicators/stay-awake"
+write_stub sigmaos-snapshot 'exit 0'
+write_stub sigmaos-update-keyring 'exit 0'
+write_stub sigmaos-toggle-idle '
+state_file="$SUDO_TEST_HOME/.local/state/sigmaos/indicators/stay-awake"
 case "$1" in
   stay-awake)
     mkdir -p "$(dirname "$state_file")"
@@ -277,66 +277,66 @@ case "$1" in
     rm -f "$state_file"
     ;;
 esac'
-write_stub omarchy-update-restart '
-state_file="$SUDO_TEST_HOME/.local/state/omarchy/indicators/stay-awake"
+write_stub sigmaos-update-restart '
+state_file="$SUDO_TEST_HOME/.local/state/sigmaos/indicators/stay-awake"
 if [[ ${1:-} == "--services-only" || ${EXPECT_STAY_AWAKE:-0} == "1" ]]; then
   [[ -f $state_file ]]
 else
   [[ ! -f $state_file ]]
 fi'
 
-rm -f "$test_home/.local/state/omarchy/indicators/stay-awake"
-OMARCHY_UPDATE_LOGGED=1 run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update" -y
-[[ ! -f $test_home/.local/state/omarchy/indicators/stay-awake ]] || fail "update clears its Stay Awake state before restart handling"
+rm -f "$test_home/.local/state/sigmaos/indicators/stay-awake"
+SIGMAOS_UPDATE_LOGGED=1 run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update" -y
+[[ ! -f $test_home/.local/state/sigmaos/indicators/stay-awake ]] || fail "update clears its Stay Awake state before restart handling"
 
-mkdir -p "$test_home/.local/state/omarchy/indicators"
-touch "$test_home/.local/state/omarchy/indicators/stay-awake"
-OMARCHY_UPDATE_LOGGED=1 EXPECT_STAY_AWAKE=1 run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update" -y
-[[ -f $test_home/.local/state/omarchy/indicators/stay-awake ]] || fail "update preserves pre-existing Stay Awake state"
-pass "omarchy-update restores only its own Stay Awake state before restart handling"
+mkdir -p "$test_home/.local/state/sigmaos/indicators"
+touch "$test_home/.local/state/sigmaos/indicators/stay-awake"
+SIGMAOS_UPDATE_LOGGED=1 EXPECT_STAY_AWAKE=1 run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update" -y
+[[ -f $test_home/.local/state/sigmaos/indicators/stay-awake ]] || fail "update preserves pre-existing Stay Awake state"
+pass "sigmaos-update restores only its own Stay Awake state before restart handling"
 
 # Model package replacement while the existing updater is still running:
 # start writes the old two-field state; the transaction installs the real new
 # helper, whose stop must clean that state before reboot handling.
-/usr/bin/cp "$stub_bin/omarchy-update-stay-awake" "$test_tmp/inhibitor-after-upgrade"
-write_stub omarchy-update-stay-awake '
+/usr/bin/cp "$stub_bin/sigmaos-update-stay-awake" "$test_tmp/inhibitor-after-upgrade"
+write_stub sigmaos-update-stay-awake '
 set -e
 [[ $1 == "start" ]]
 umask 022
 state="$XDG_RUNTIME_DIR/$LEGACY_STATE_NAME"
-mkdir -p "$state" "$SUDO_TEST_HOME/.local/state/omarchy/indicators"
-( exec {OMARCHY_UPDATE_LOCK_FD}>&-; exec sleep infinity ) &
+mkdir -p "$state" "$SUDO_TEST_HOME/.local/state/sigmaos/indicators"
+( exec {SIGMAOS_UPDATE_LOCK_FD}>&-; exec sleep infinity ) &
 pid=$!
 printf "%s %s\n" "$pid" "$(awk '\''{ print $22 }'\'' /proc/$pid/stat)" >"$state/inhibit-pid"
 printf "%s:1:1\n" "$$" >"$state/idle-owner"
-/usr/bin/cp "$state/idle-owner" "$SUDO_TEST_HOME/.local/state/omarchy/indicators/stay-awake"'
-write_stub omarchy-update-system-pkgs '
-/usr/bin/cp "$INHIBITOR_AFTER_UPGRADE" "$OMARCHY_PATH/bin/omarchy-update-stay-awake"'
-write_stub omarchy-update-restart '
+/usr/bin/cp "$state/idle-owner" "$SUDO_TEST_HOME/.local/state/sigmaos/indicators/stay-awake"'
+write_stub sigmaos-update-system-pkgs '
+/usr/bin/cp "$INHIBITOR_AFTER_UPGRADE" "$SIGMAOS_PATH/bin/sigmaos-update-stay-awake"'
+write_stub sigmaos-update-restart '
 if [[ $1 == "--reboot-only" ]]; then
-  [[ ! -e $SUDO_TEST_HOME/.local/state/omarchy/indicators/stay-awake ]] || exit 91
+  [[ ! -e $SUDO_TEST_HOME/.local/state/sigmaos/indicators/stay-awake ]] || exit 91
   [[ ! -e $XDG_RUNTIME_DIR/$LEGACY_STATE_NAME ]] || exit 92
   touch "$UPGRADE_RESTARTED"
 fi'
-rm -f "$test_home/.local/state/omarchy/indicators/stay-awake"
-OMARCHY_UPDATE_LOGGED=1 LEGACY_STATE_NAME="$stay_awake_dir_name" \
+rm -f "$test_home/.local/state/sigmaos/indicators/stay-awake"
+SIGMAOS_UPDATE_LOGGED=1 LEGACY_STATE_NAME="$stay_awake_dir_name" \
   INHIBITOR_AFTER_UPGRADE="$test_tmp/inhibitor-after-upgrade" \
   UPGRADE_RESTARTED="$test_tmp/upgrade-restarted" \
-  run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update" -y
+  run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update" -y
 [[ -e $test_tmp/upgrade-restarted ]] || fail "first upgrade did not reach reboot handling"
 pass "first upgrade cleans old inhibitor state with the newly installed helper"
 
 # Stale cleanup state from a killed update must not override a Stay Awake choice
 # the user made afterward.
 stay_awake_helper_state="$runtime_dir/$stay_awake_dir_name"
-stay_awake_state="$test_home/.local/state/omarchy/indicators/stay-awake"
+stay_awake_state="$test_home/.local/state/sigmaos/indicators/stay-awake"
 mkdir -m 700 -p "$stay_awake_helper_state"
 mkdir -p "$(dirname "$stay_awake_state")"
 printf '%s\n' "123:456:789" >"$stay_awake_helper_state/idle-owner"
 chmod 600 "$stay_awake_helper_state/idle-owner"
 printf '%s\n' "user-choice" >"$stay_awake_state"
 
-run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update-stay-awake" stop
+run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update-stay-awake" stop
 [[ $(<"$stay_awake_state") == "user-choice" ]] ||
   fail "stale update ownership does not remove a newer Stay Awake choice"
 pass "stale update ownership preserves a newer Stay Awake choice"
@@ -349,7 +349,7 @@ mkdir -m 700 -p "$stay_awake_helper_state"
 printf '1 %s %s %s %032x\n' "$unrelated_pid" "$((unrelated_start_time + 1))" "$(id -u)" 1 >"$stay_awake_helper_state/inhibit-pid"
 chmod 600 "$stay_awake_helper_state/inhibit-pid"
 
-run_with_lock_env "$SUDO_TEST_ROOT/bin/omarchy-update-stay-awake" stop
+run_with_lock_env "$SUDO_TEST_ROOT/bin/sigmaos-update-stay-awake" stop
 kill -0 "$unrelated_pid" 2>/dev/null ||
   fail "stale inhibitor state does not terminate a reused PID"
 kill "$unrelated_pid"

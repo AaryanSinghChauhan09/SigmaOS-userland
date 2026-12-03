@@ -6,7 +6,7 @@
     "locale": "en_US.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.org/"
+    "site": "https://sigmaos.org/"
   },
   "da": {
     "name": "Dansk",
@@ -15,7 +15,7 @@
     "locale": "da_DK.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.dk/"
+    "site": "https://sigmaos.dk/"
   },
   "ar": {
     "name": "العربية",
@@ -25,7 +25,7 @@
     "direction": "rtl",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.ae/"
+    "site": "https://sigmaos.ae/"
   },
   "fi": {
     "name": "Suomi",
@@ -34,7 +34,7 @@
     "locale": "fi_FI.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.fi/"
+    "site": "https://sigmaos.fi/"
   },
   "fr": {
     "name": "Français",
@@ -43,7 +43,7 @@
     "locale": "fr_FR.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.fr/"
+    "site": "https://sigmaos.fr/"
   },
   "el": {
     "name": "Ελληνικά",
@@ -52,7 +52,7 @@
     "locale": "el_GR.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.gr/"
+    "site": "https://sigmaos.gr/"
   },
   "hu": {
     "name": "Magyar",
@@ -61,7 +61,7 @@
     "locale": "hu_HU.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.hu/"
+    "site": "https://sigmaos.hu/"
   },
   "hi": {
     "name": "हिन्दी",
@@ -70,7 +70,7 @@
     "locale": "hi_IN.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.in/"
+    "site": "https://sigmaos.in/"
   },
   "is": {
     "name": "Íslenska",
@@ -79,7 +79,7 @@
     "locale": "is_IS.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.is/"
+    "site": "https://sigmaos.is/"
   },
   "ja": {
     "name": "日本語",
@@ -88,7 +88,7 @@
     "locale": "ja_JP.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.jp/"
+    "site": "https://sigmaos.jp/"
   },
   "ko": {
     "name": "한국어",
@@ -97,7 +97,7 @@
     "locale": "ko_KR.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.kr/"
+    "site": "https://sigmaos.kr/"
   },
   "es-MX": {
     "name": "Español (México)",
@@ -106,7 +106,7 @@
     "locale": "es_MX.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.mx/"
+    "site": "https://sigmaos.mx/"
   },
   "fil": {
     "name": "Filipino",
@@ -115,7 +115,7 @@
     "locale": "fil_PH.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://omarchy.ph/"
+    "site": "https://sigmaos.ph/"
   },
   "pt": {
     "name": "Português (Portugal)",
@@ -124,7 +124,7 @@
     "locale": "pt_PT.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.pt/"
+    "site": "https://sigmaos.pt/"
   },
   "sv": {
     "name": "Svenska",
@@ -133,7 +133,7 @@
     "locale": "sv_SE.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.se/"
+    "site": "https://sigmaos.se/"
   },
   "tr": {
     "name": "Türkçe",
@@ -142,7 +142,7 @@
     "locale": "tr_TR.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.tr/"
+    "site": "https://sigmaos.tr/"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -151,7 +151,7 @@
     "locale": "vi_VN.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://vi.omarchy.org/"
+    "site": "https://vi.sigmaos.org/"
   },
   "ur": {
     "name": "اردو",
@@ -161,7 +161,7 @@
     "direction": "rtl",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://ur.omarchy.org/"
+    "site": "https://ur.sigmaos.org/"
   },
   "bn": {
     "name": "বাংলা",
@@ -170,7 +170,7 @@
     "locale": "bn_BD.UTF-8",
     "decimal": ".",
     "zeroDigit": "০",
-    "site": "https://bn.omarchy.org/"
+    "site": "https://bn.sigmaos.org/"
   },
   "ca": {
     "name": "Català",
@@ -179,7 +179,7 @@
     "locale": "ca_AD.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://ca.omarchy.org/"
+    "site": "https://ca.sigmaos.org/"
   },
   "si": {
     "name": "සිංහල",
@@ -188,7 +188,7 @@
     "locale": "si_LK.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://si.omarchy.org/"
+    "site": "https://si.sigmaos.org/"
   },
   "ta": {
     "name": "தமிழ்",
@@ -197,7 +197,7 @@
     "locale": "ta_LK.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://ta.omarchy.org/"
+    "site": "https://ta.sigmaos.org/"
   },
   "th": {
     "name": "ไทย",
@@ -206,7 +206,7 @@
     "locale": "th_TH.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://th.omarchy.org/"
+    "site": "https://th.sigmaos.org/"
   },
   "uz": {
     "name": "Oʻzbekcha",
@@ -215,7 +215,7 @@
     "locale": "uz_UZ.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://uz.omarchy.org/"
+    "site": "https://uz.sigmaos.org/"
   },
   "it": {
     "name": "Italiano",
@@ -224,7 +224,7 @@
     "locale": "it_IT.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://it.omarchy.org/"
+    "site": "https://it.sigmaos.org/"
   },
   "zh-CN": {
     "name": "简体中文",
@@ -233,7 +233,7 @@
     "locale": "zh_CN.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://zh.omarchy.org/"
+    "site": "https://zh.sigmaos.org/"
   },
   "pl": {
     "name": "Polski",
@@ -242,7 +242,7 @@
     "locale": "pl_PL.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://pl.omarchy.org/"
+    "site": "https://pl.sigmaos.org/"
   },
   "lt": {
     "name": "Lietuvių",
@@ -251,7 +251,7 @@
     "locale": "lt_LT.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://lt.omarchy.org/"
+    "site": "https://lt.sigmaos.org/"
   },
   "ga": {
     "name": "Gaeilge",
@@ -260,7 +260,7 @@
     "locale": "ga_IE.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://ga.omarchy.org/"
+    "site": "https://ga.sigmaos.org/"
   },
   "nl": {
     "name": "Nederlands",
@@ -269,7 +269,7 @@
     "locale": "nl_NL.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://nl.omarchy.org/"
+    "site": "https://nl.sigmaos.org/"
   },
   "no": {
     "name": "Norsk",
@@ -278,7 +278,7 @@
     "locale": "nb_NO.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://omarchy.no/"
+    "site": "https://sigmaos.no/"
   },
   "ru": {
     "name": "Русский",
@@ -287,7 +287,7 @@
     "locale": "ru_RU.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://ru.omarchy.org/"
+    "site": "https://ru.sigmaos.org/"
   },
   "id": {
     "name": "Bahasa Indonesia",
@@ -296,7 +296,7 @@
     "locale": "id_ID.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://id.omarchy.org/"
+    "site": "https://id.sigmaos.org/"
   },
   "de": {
     "name": "Deutsch",
@@ -305,7 +305,7 @@
     "locale": "de_DE.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://de.omarchy.org/"
+    "site": "https://de.sigmaos.org/"
   },
   "sw": {
     "name": "Kiswahili",
@@ -314,7 +314,7 @@
     "locale": "sw_TZ.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://sw.omarchy.org/"
+    "site": "https://sw.sigmaos.org/"
   },
   "fa": {
     "name": "فارسی",
@@ -324,7 +324,7 @@
     "direction": "rtl",
     "decimal": "٫",
     "zeroDigit": "۰",
-    "site": "https://fa.omarchy.org/"
+    "site": "https://fa.sigmaos.org/"
   },
   "ms": {
     "name": "Bahasa Melayu",
@@ -333,7 +333,7 @@
     "locale": "ms_MY.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://ms.omarchy.org/"
+    "site": "https://ms.sigmaos.org/"
   },
   "uk": {
     "name": "Українська",
@@ -342,7 +342,7 @@
     "locale": "uk_UA.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://uk.omarchy.org/"
+    "site": "https://uk.sigmaos.org/"
   },
   "ro": {
     "name": "Română",
@@ -351,7 +351,7 @@
     "locale": "ro_RO.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://ro.omarchy.org/"
+    "site": "https://ro.sigmaos.org/"
   },
   "cs": {
     "name": "Čeština",
@@ -360,7 +360,7 @@
     "locale": "cs_CZ.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://cs.omarchy.org/"
+    "site": "https://cs.sigmaos.org/"
   },
   "sr": {
     "name": "Српски",
@@ -369,7 +369,7 @@
     "locale": "sr_RS.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://sr.omarchy.org/"
+    "site": "https://sr.sigmaos.org/"
   },
   "he": {
     "name": "עברית",
@@ -379,7 +379,7 @@
     "direction": "rtl",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://he.omarchy.org/"
+    "site": "https://he.sigmaos.org/"
   },
   "bg": {
     "name": "Български",
@@ -388,7 +388,7 @@
     "locale": "bg_BG.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://bg.omarchy.org/"
+    "site": "https://bg.sigmaos.org/"
   },
   "sk": {
     "name": "Slovenčina",
@@ -397,7 +397,7 @@
     "locale": "sk_SK.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://sk.omarchy.org/"
+    "site": "https://sk.sigmaos.org/"
   },
   "hr": {
     "name": "Hrvatski",
@@ -406,7 +406,7 @@
     "locale": "hr_HR.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://hr.omarchy.org/"
+    "site": "https://hr.sigmaos.org/"
   },
   "sl": {
     "name": "Slovenščina",
@@ -415,7 +415,7 @@
     "locale": "sl_SI.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://sl.omarchy.org/"
+    "site": "https://sl.sigmaos.org/"
   },
   "zh-TW": {
     "name": "繁體中文",
@@ -424,7 +424,7 @@
     "locale": "zh_TW.UTF-8",
     "decimal": ".",
     "zeroDigit": "0",
-    "site": "https://zh-tw.omarchy.org/"
+    "site": "https://zh-tw.sigmaos.org/"
   },
   "et": {
     "name": "Eesti",
@@ -433,7 +433,7 @@
     "locale": "et_EE.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://et.omarchy.org/"
+    "site": "https://et.sigmaos.org/"
   },
   "lv": {
     "name": "Latviešu",
@@ -442,7 +442,7 @@
     "locale": "lv_LV.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://lv.omarchy.org/"
+    "site": "https://lv.sigmaos.org/"
   },
   "pt-BR": {
     "name": "Português (Brasil)",
@@ -451,6 +451,6 @@
     "locale": "pt_BR.UTF-8",
     "decimal": ",",
     "zeroDigit": "0",
-    "site": "https://pt-br.omarchy.org/"
+    "site": "https://pt-br.sigmaos.org/"
   }
 }

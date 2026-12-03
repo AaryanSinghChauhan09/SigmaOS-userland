@@ -10,8 +10,8 @@ import "../panels/elsewhen/Model.js" as Reorder
 
 Panel {
   id: root
-  moduleName: "omarchy.agents"
-  ipcTarget: "omarchy.agents"
+  moduleName: "sigmaos.agents"
+  ipcTarget: "sigmaos.agents"
   manageIpc: false
 
   // Items inside the panel's lazily built content, null until it first
@@ -84,7 +84,7 @@ Panel {
       return
     }
     if (forgets(target)) {
-      Util.execArgv(["bash", "-c", 'out=$(omarchy-agent-account-remove "$1" "$2" </dev/null 2>&1) || omarchy-notification-send -u critical "$3" "$out"',
+      Util.execArgv(["bash", "-c", 'out=$(sigmaos-agent-account-remove "$1" "$2" </dev/null 2>&1) || sigmaos-notification-send -u critical "$3" "$out"',
                      "remove-account", target.providerId, String(target.account.id), Commons.I18n.t("agents.removeFailed").arg(lineName(target))])
       return
     }
@@ -370,14 +370,14 @@ Panel {
   //
   // Adding a subscription happens right here: pick a provider, name it if
   // it's a second account, then sign in through the browser while the panel
-  // follows omarchy-agent-account-add --events. The browser taking focus may
+  // follows sigmaos-agent-account-add --events. The browser taking focus may
   // close the panel; the login carries on, and its result arrives as a
   // notification too.
 
   // Every agent the panel can sign in to, and so offer to sign in to again.
   // The add picker shows those with a group, in its blocks: the four
   // subscriptions, then the model providers whose key or plan runs in
-  // OpenCode. Copilot, Cursor, and Muse are added with `omarchy agent account
+  // OpenCode. Copilot, Cursor, and Muse are added with `sigmaos agent account
   // add`. Muse and OpenCode print their sign-in page rather than opening it,
   // so the panel opens it for them. Copilot's limits are asked with gh's
   // sign-in, which its own login doesn't renew, so trouble there keeps its
@@ -395,7 +395,7 @@ Panel {
     { providerId: "opencode", providerName: "OpenCode", group: "provider", printsPage: true },
     { providerId: "openrouter", providerName: "OpenRouter", group: "provider" },
     { providerId: "more-providers", providerName: Commons.I18n.t("agents.more"), group: "provider", more: "moreProviders" },
-    // Behind More: providers whose usage Omarchy reads, so their keys can be
+    // Behind More: providers whose usage SigmaOS reads, so their keys can be
     // checked before they're saved in OpenCode.
     // Monthly coding plans: OpenCode Go, on the same OpenCode sign-in as the
     // pay-as-you-go tile, and those that sign in with a key; then DeepSeek,
@@ -423,7 +423,7 @@ Panel {
   // The third block: the best coding model for this computer, when one fits.
   // Setting it up belongs to the local models panel, which follows the
   // download, so choosing it hands over there.
-  readonly property var localModelsService: bar && bar.shell ? bar.shell.firstPartyServiceFor("omarchy.local-models") : null
+  readonly property var localModelsService: bar && bar.shell ? bar.shell.firstPartyServiceFor("sigmaos.local-models") : null
 
   // What the network and local blocks offer: each coding model running now,
   // ready at once, a paired machine's before this one's; then one shared on
@@ -553,7 +553,7 @@ Panel {
   function selectLocalDefault(target) {
     usage.defaultAgent = "local"
     usage.localPin = target
-    selectDefault.command = ["omarchy-default-agent", "--select", "local", target]
+    selectDefault.command = ["sigmaos-default-agent", "--select", "local", target]
     selectDefault.running = true
   }
 
@@ -630,7 +630,7 @@ Panel {
       root.close()
       // Ready now, so it's the first one finished when nothing else is.
       if (usage.defaultAgent === "") selectLocalDefault(offer.target)
-      Util.execArgv(["omarchy-agent", "--local-model", offer.target])
+      Util.execArgv(["sigmaos-agent", "--local-model", offer.target])
     } else {
       settingUpLocal = offer.target
       localModelsService.setUp(offer.recipe)
@@ -746,7 +746,7 @@ Panel {
     addReauth = false
     addResult = ""
     addStage = "running"
-    addProcess.command = ["omarchy-agent-account-add", "--events", addProvider].concat(label !== "" ? [label] : [])
+    addProcess.command = ["sigmaos-agent-account-add", "--events", addProvider].concat(label !== "" ? [label] : [])
     addProcess.running = true
   }
 
@@ -765,8 +765,8 @@ Panel {
   // Every other provider OpenCode signs in to, in its own picker.
   function openOpenCodeLogin() {
     root.close()
-    Util.execArgv(["omarchy-launch-floating-terminal-with-presentation",
-                   'opencode auth login && { [[ -n $(omarchy-default-agent) ]] || omarchy-default-agent --select opencode; }'])
+    Util.execArgv(["sigmaos-launch-floating-terminal-with-presentation",
+                   'opencode auth login && { [[ -n $(sigmaos-default-agent) ]] || sigmaos-default-agent --select opencode; }'])
   }
 
   function submitPaste(code) {
@@ -782,7 +782,7 @@ Panel {
   // browser (Grok, Muse, OpenCode), and an invitation to paste one back (Claude).
   function handleAddLine(line) {
     var text = String(line).replace(/\u001b\[[0-9;]*m/g, "")
-    var tagged = text.match(/^@@omarchy (status|progress|paste|key|done|error) (.*)$/)
+    var tagged = text.match(/^@@sigmaos (status|progress|paste|key|done|error) (.*)$/)
     if (tagged) {
       if (tagged[1] === "paste" || tagged[1] === "key") {
         addPasteHint = tagged[2]
@@ -847,11 +847,11 @@ Panel {
 
   function reopenSignIn() {
     if (addUrl === "") return
-    Util.execArgv(addPrivate ? ["omarchy-launch-browser", "--private", addUrl] : ["omarchy-launch-browser", addUrl])
+    Util.execArgv(addPrivate ? ["sigmaos-launch-browser", "--private", addUrl] : ["sigmaos-launch-browser", addUrl])
   }
 
-  // A few ways into making Omarchy your own, handed to the default agent. The
-  // prompts live in omarchy-agent-make.
+  // A few ways into making SigmaOS your own, handed to the default agent. The
+  // prompts live in sigmaos-agent-make.
   readonly property var starterPrompts: [
     { glyph: "󰏘", label: Commons.I18n.t("agents.theme"), kind: "theme" },
     { glyph: "󰐱", label: Commons.I18n.t("agents.plugin"), kind: "plugin" },
@@ -881,12 +881,12 @@ Panel {
 
   function startPrompt(kind) {
     root.close()
-    Util.execArgv(["omarchy-agent-make", kind])
+    Util.execArgv(["sigmaos-agent-make", kind])
   }
 
   function renameAccount(p, account, label) {
     if (!p || !account) return
-    Util.execArgv(["omarchy-agent-account-rename", p.providerId, String(account.id), label])
+    Util.execArgv(["sigmaos-agent-account-rename", p.providerId, String(account.id), label])
   }
 
   // A line's name: the agent's, and its account's when it's one of several.
@@ -935,7 +935,7 @@ Panel {
     for (var win of ToplevelManager.toplevels.values) {
       var appId = win.appId.toLowerCase()
       // ChatGPT also uses the Codex app id. The harness lives in a terminal
-      // with its own id (org.omarchy.codex), which must never claim this.
+      // with its own id (org.sigmaos.codex), which must never claim this.
       if (!win.parent && appId && (appId === id || appId === startupClass || (id === "chatgpt" && appId === "codex"))) {
         win.activate()
         return
@@ -948,13 +948,13 @@ Panel {
   // switching to the line's account when it isn't the one in use.
   function runLine(line, kind) {
     if (!launches(line)) return
-    var command = [kind ? "omarchy-agent-make" : "omarchy-agent"]
+    var command = [kind ? "sigmaos-agent-make" : "sigmaos-agent"]
     if (line.localModel) command.push("--local-model", line.localModel.target)
     else if (opensInAgent(line)) command.push("--provider", line.providerId)
     else command.push("--agent", harnessFor(line))
     if (kind) command.push(kind)
     if (command[1] === "--agent" && line.account && !line.account.active)
-      command = ["bash", "-c", 'omarchy-agent-account-use "$1" "$2" >/dev/null && exec "${@:3}"',
+      command = ["bash", "-c", 'sigmaos-agent-account-use "$1" "$2" >/dev/null && exec "${@:3}"',
                  "run-line", line.providerId, String(line.account.id)].concat(command)
     Util.execArgv(command)
     root.close()
@@ -962,7 +962,7 @@ Panel {
 
   function useAccount(p, account) {
     if (!p || !account || account.active) return
-    Util.execArgv(["omarchy-agent-account-use", p.providerId, String(account.id)])
+    Util.execArgv(["sigmaos-agent-account-use", p.providerId, String(account.id)])
   }
 
   function activateSelection() {
@@ -1022,7 +1022,7 @@ Panel {
     if (panel.loadedContent) panel.loadedContent.forceActiveFocus()
   }
 
-  // Only the agents `omarchy-agent-account-add` signs in get the link; any
+  // Only the agents `sigmaos-agent-account-add` signs in get the link; any
   // other agent's sign-in trouble stays text, with its own help to follow.
   function supportsSignIn(p) {
     for (var i = 0; i < signInProviders.length; i++)
@@ -1076,7 +1076,7 @@ Panel {
     addReauth = true
     addResult = ""
     addStage = "running"
-    addProcess.command = ["omarchy-agent-account-add", "--events", "--reauth",
+    addProcess.command = ["sigmaos-agent-account-add", "--events", "--reauth",
       account && account.primary !== true ? String(account.id) : ":primary", p.providerId]
     addProcess.running = true
   }
@@ -1103,7 +1103,7 @@ Panel {
   }
 
   function launchAgent() {
-    if (root.bar) root.bar.run("omarchy-agent --pick")
+    if (root.bar) root.bar.run("sigmaos-agent --pick")
     root.close()
   }
 
@@ -1171,7 +1171,7 @@ Panel {
     if (account && !account.active) useAccount(provider, account)
     if (usage.defaultAgent === id) return
     usage.defaultAgent = id
-    selectDefault.command = ["omarchy-default-agent", "--select", id]
+    selectDefault.command = ["sigmaos-default-agent", "--select", id]
     selectDefault.running = true
   }
 
@@ -1587,7 +1587,7 @@ Panel {
 
   function editInstructions() {
     root.close()
-    Util.execArgv(["omarchy-agent-instructions", "--edit"])
+    Util.execArgv(["sigmaos-agent-instructions", "--edit"])
   }
 
   // Adding takes over the hero's line, and the cursor starts over.
@@ -1664,7 +1664,7 @@ Panel {
   Process {
     id: checkProcess
     running: false
-    command: ["omarchy-agent-account-add", "--check"]
+    command: ["sigmaos-agent-account-add", "--check"]
     stdout: SplitParser {
       onRead: function(line) {
         var parts = String(line).trim().split(" ")

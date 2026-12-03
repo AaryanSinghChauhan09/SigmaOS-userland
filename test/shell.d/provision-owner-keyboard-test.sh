@@ -7,7 +7,7 @@ source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/base-test.sh"
 # First-boot setup's keyboard step. The owner types the disk password at boot in
 # the layout /etc/vconsole.conf names, so a layout that did not load, did not
 # persist, or does not read back must be asked for again before the password
-# form. keyboard_form and apply_keyboard run as omarchy-provision-owner defines
+# form. keyboard_form and apply_keyboard run as sigmaos-provision-owner defines
 # them, against a fixture root, with loadkeys, localectl and systemd-firstboot
 # faked.
 
@@ -71,20 +71,20 @@ chmod +x "$stub_bin"/*
 export PATH="$stub_bin:$PATH"
 
 {
-  sed -n '/^keyboard_form() {/,/^}/p; /^keyboard_xkb_settings() {/,/^}/p; /^apply_keyboard() {/,/^}/p' "$ROOT/bin/omarchy-provision-owner"
-  sed -n '/^omarchy_persist_input_selection() {/,/^}/p' "$ROOT/install/provisioning/setup-form.sh"
+  sed -n '/^keyboard_form() {/,/^}/p; /^keyboard_xkb_settings() {/,/^}/p; /^apply_keyboard() {/,/^}/p' "$ROOT/bin/sigmaos-provision-owner"
+  sed -n '/^sigmaos_persist_input_selection() {/,/^}/p' "$ROOT/install/provisioning/setup-form.sh"
   cat "$ROOT/install/provisioning/kmscon.sh"
 } | sed "s|/etc/|$root/etc/|g" >"$tmp/keyboard.sh"
 grep -q '^keyboard_form() {' "$tmp/keyboard.sh" && grep -q '^apply_keyboard() {' "$tmp/keyboard.sh" ||
-  fail "omarchy-provision-owner defines the keyboard step"
+  fail "sigmaos-provision-owner defines the keyboard step"
 
 # The owner's answers, one "label|keymap" per prompt. Running out means the step
 # asked once more than the test answered.
 cat >"$tmp/form.sh" <<SH
 set -euo pipefail
 LOG_FILE=$tmp/log
-OMARCHY_PATH=$ROOT
-OMARCHY_FORM_DEFAULTS=$tmp/no-defaults
+SIGMAOS_PATH=$ROOT
+SIGMAOS_FORM_DEFAULTS=$tmp/no-defaults
 source "$ROOT/install/provisioning/setup-form.sh"
 source "$tmp/keyboard.sh"
 language=en
@@ -93,7 +93,7 @@ step() { clear_logo; }
 notice() { echo "notice: \$1" >>"$tmp/screen"; }
 log_step() { echo "\$1" >>"\$LOG_FILE"; }
 confirm_reboot() { exit 5; }
-omarchy_prompt_keyboard() {
+sigmaos_prompt_keyboard() {
   local answer
   answer=\$("$stub_bin/next-mode" "$tmp/answers")
   [[ \$answer != normal ]] || { echo "asked again" >>"$tmp/screen"; exit 9; }
@@ -150,8 +150,8 @@ form || fail "a known layout is set" "$(cat "$tmp/screen" "$tmp/log")"
 grep -qx 'loadkeys dk' "$tmp/calls" && grep -qx 'systemd-firstboot --keymap=dk --force' "$tmp/calls" ||
   fail "the layout is loaded on the console and persisted" "$(cat "$tmp/calls")"
 assert_layout dk "a known layout"
-[[ $(<"$root/etc/omarchy/input-method") == $'INPUT_METHOD=none\nXKB_LAYOUT=' ]] ||
-  fail "a known layout records no input method" "$(cat "$root/etc/omarchy/input-method" 2>&1)"
+[[ $(<"$root/etc/sigmaos/input-method") == $'INPUT_METHOD=none\nXKB_LAYOUT=' ]] ||
+  fail "a known layout records no input method" "$(cat "$root/etc/sigmaos/input-method" 2>&1)"
 pass "a layout that loads, persists and reads back goes straight to the password form"
 
 # systemd-firstboot writes only KEYMAP= for a keymap kbd-model-map lacks, as it
@@ -204,7 +204,7 @@ if [[ -r $model_map ]]; then
     awk -v k="$keymap" '$1 == k { found = 1 } END { exit !found }' "$model_map" ||
       { declare -F keyboard_xkb_settings >/dev/null && keyboard_xkb_settings "$keymap" >/dev/null; } ||
       fail "the $label layout ($keymap) gets an XKB layout"
-  done <<<"$OMARCHY_KEYBOARD_LAYOUTS"
+  done <<<"$SIGMAOS_KEYBOARD_LAYOUTS"
   pass "every layout the form offers gets an XKB layout"
 else
   echo "ok - # SKIP no $model_map to check the form's layouts against"
@@ -309,7 +309,7 @@ form || status=$?
   fail "the keyboard step gives up after three failures, and says so" "$(cat "$tmp/screen")"
 ! grep -q 'password form' "$tmp/screen" || fail "a layout that can never be set never reaches the password form" "$(cat "$tmp/screen")"
 grep -q 'no keyboard layout could be set after 3 attempts' "$tmp/log" || fail "the log records giving up" "$(cat "$tmp/log")"
-sed -n '/^run_setup() {/,/^}/p' "$ROOT/bin/omarchy-provision-owner" | grep -qE '^ +keyboard_form \|\| return 1$' ||
+sed -n '/^run_setup() {/,/^}/p' "$ROOT/bin/sigmaos-provision-owner" | grep -qE '^ +keyboard_form \|\| return 1$' ||
   fail "a failed keyboard step fails the setup attempt, which offers retry or a console"
 pass "a machine that can't set any layout fails the attempt after three tries, reaching setup's retry-or-console screen"
 
@@ -395,27 +395,27 @@ pass "off a virtual console the layout is persisted and checked without loadkeys
 
 # The steps around the keyboard: the language first boot opens in and applies,
 # the order of the account questions, and the console font that decides what
-# can be read. Functions as omarchy-provision-owner defines them, unrewritten.
+# can be read. Functions as sigmaos-provision-owner defines them, unrewritten.
 lang=$tmp/language
 mkdir -p "$lang"
-export OMARCHY_FORM_DEFAULTS=$lang/no-defaults
+export SIGMAOS_FORM_DEFAULTS=$lang/no-defaults
 source "$ROOT/install/provisioning/setup-form.sh"
 # No kmscon here: setup is on the console, with no relaunch to carry on from.
 KMSCON_RESUME=$tmp/no-kmscon-resume
 source <(sed -n '/^fit_console_font() {/,/^}/p; /^initial_language() {/,/^}/p; /^configure_language() {/,/^}/p; /^keyboard_form() {/,/^}/p; /^user_form() {/,/^}/p; /^clear_logo() {/,/^}/p; /^brand_logo() {/,/^}/p; /^brand_console_font() {/,/^}/p; /^confirm_shutdown() {/,/^}/p; /^eula_form() {/,/^}/p; /^run_setup() {/,/^}/p' \
-  "$ROOT/bin/omarchy-provision-owner")
+  "$ROOT/bin/sigmaos-provision-owner")
 
 LANGUAGE_FILE=$lang/attempt-language
-LANGUAGE_MARKER=$lang/etc/omarchy/language
+LANGUAGE_MARKER=$lang/etc/sigmaos/language
 mkdir -p "${LANGUAGE_MARKER%/*}"
 initial_language
 [[ $language == "en" ]] || fail "no earlier choice or media marker means English"
 printf 'ja\n' >"$LANGUAGE_MARKER"
 initial_language
-[[ $language == "ja" && $OMARCHY_FORM_LANGUAGE == "en" ]] || fail "the install media supplies the initial language"
+[[ $language == "ja" && $SIGMAOS_FORM_LANGUAGE == "en" ]] || fail "the install media supplies the initial language"
 printf 'de\n' >"$LANGUAGE_FILE"
 initial_language
-[[ $language == "de" && $OMARCHY_FORM_LANGUAGE == "de" ]] || fail "an earlier attempt wins over the media marker"
+[[ $language == "de" && $SIGMAOS_FORM_LANGUAGE == "de" ]] || fail "an earlier attempt wins over the media marker"
 printf 'unknown\n' >"$LANGUAGE_FILE"
 initial_language
 [[ $language == "en" ]] || fail "an unknown earlier choice falls back to English"
@@ -425,16 +425,16 @@ initial_language
 [[ $language == "en" ]] || fail "an unknown media choice falls back to English"
 pass "initial language prefers the earlier attempt, then media, then English, validating both files"
 
-mkdir -p "$lang/runtime/bin" "$lang/home/.config/omarchy" "$lang/home/.config/uwsm/env.d"
-cat >"$lang/runtime/bin/omarchy-locale-generate" <<'EOF'
+mkdir -p "$lang/runtime/bin" "$lang/home/.config/sigmaos" "$lang/home/.config/uwsm/env.d"
+cat >"$lang/runtime/bin/sigmaos-locale-generate" <<'EOF'
 #!/bin/bash
 printf '%s\n' "$*" >>"$LOCALE_CALLS"
 [[ ! -e $LOCALE_CALLS.fail ]]
 EOF
-chmod +x "$lang/runtime/bin/omarchy-locale-generate"
+chmod +x "$lang/runtime/bin/sigmaos-locale-generate"
 export LOCALE_CALLS=$lang/locale-calls
 (
-  OMARCHY_PATH=$lang/runtime
+  SIGMAOS_PATH=$lang/runtime
   username=owner
   getent() { echo "owner:x:1000:1000::$lang/home:/bin/bash"; }
   log_step() { echo "$1" >>"$lang/language-log"; }
@@ -443,13 +443,13 @@ export LOCALE_CALLS=$lang/locale-calls
   [[ $(<"$LANGUAGE_MARKER") == "de" && $(<"$LOCALE_CALLS") == "de" ]] || fail "a non-English choice generates its locale and writes its marker"
 
   # An attempt that got as far as seeding German, then a retry that picks English.
-  echo de >"$lang/home/.config/omarchy/language"
-  echo 'export LANG=de_DE.UTF-8' >"$lang/home/.config/uwsm/env.d/50-omarchy-language"
+  echo de >"$lang/home/.config/sigmaos/language"
+  echo 'export LANG=de_DE.UTF-8' >"$lang/home/.config/uwsm/env.d/50-sigmaos-language"
   : >"$LOCALE_CALLS"
   language=en
   configure_language
   [[ ! -e $LANGUAGE_MARKER && ! -s $LOCALE_CALLS ]] || fail "English removes the marker without generating a locale"
-  [[ ! -e $lang/home/.config/omarchy/language && ! -e $lang/home/.config/uwsm/env.d/50-omarchy-language ]] ||
+  [[ ! -e $lang/home/.config/sigmaos/language && ! -e $lang/home/.config/uwsm/env.d/50-sigmaos-language ]] ||
     fail "a retry in another language forgets what the earlier attempt seeded for the account"
 
   # A locale that cannot be generated must not be named as anyone's language.
@@ -474,23 +474,23 @@ pass "language configuration generates before it persists, forgets an earlier at
   log_step() { :; }
   notice() { fail "keyboard prompt unexpectedly failed" "$*"; }
   confirm_reboot() { fail "keyboard Esc must return to language selection"; }
-  omarchy_persist_input_selection() { :; }
+  sigmaos_persist_input_selection() { :; }
   apply_keyboard() { printf 'apply %s\n' "$1" >>"$lang/order"; }
-  language_form() { echo language >>"$lang/order"; omarchy_form_use_language ja; }
-  omarchy_prompt_keyboard() {
+  language_form() { echo language >>"$lang/order"; sigmaos_form_use_language ja; }
+  sigmaos_prompt_keyboard() {
     echo keyboard >>"$lang/order"
     if [[ ! -f $lang/escaped ]]; then
       touch "$lang/escaped"
-      return "$OMARCHY_FORM_BACK"
+      return "$SIGMAOS_FORM_BACK"
     fi
     keyboard=jp106
   }
-  omarchy_form_use_language de
+  sigmaos_form_use_language de
   keyboard_form >"$lang/output"
   [[ $(<"$lang/order") == $'keyboard\nlanguage\nkeyboard\napply jp106' ]] || fail "Esc visits the language picker before asking for the keyboard again" "$(cat "$lang/order")"
-  [[ $(<"$lang/screen") == '--foreground 8 Setup stays in English. Omarchy will be in Japanese once set up.' ]] || fail "only the undrawn language gets the English notice" "$(cat "$lang/screen")"
+  [[ $(<"$lang/screen") == '--foreground 8 Setup stays in English. SigmaOS will be in Japanese once set up.' ]] || fail "only the undrawn language gets the English notice" "$(cat "$lang/screen")"
   : >"$lang/screen"
-  omarchy_form_use_language de
+  sigmaos_form_use_language de
   keyboard_form >"$lang/output"
   [[ ! -s $lang/screen ]] || fail "a drawn language has no English notice"
 )
@@ -501,10 +501,10 @@ pass "keyboard Esc returns to the language picker and only undrawn languages get
   mkdir -p "$PROVISIONING_DIR"
   step() { :; }
   say() { printf '%s\n' "$*" >"$lang/continuing"; }
-  omarchy_prompt_timezone() { echo timezone >>"$lang/questions"; }
-  omarchy_prompt_username() { echo username >>"$lang/questions"; username=chosen; }
-  omarchy_prompt_password() { echo password >>"$lang/questions"; }
-  omarchy_generate_hostname() { echo hostname >>"$lang/questions"; }
+  sigmaos_prompt_timezone() { echo timezone >>"$lang/questions"; }
+  sigmaos_prompt_username() { echo username >>"$lang/questions"; username=chosen; }
+  sigmaos_prompt_password() { echo password >>"$lang/questions"; }
+  sigmaos_generate_hostname() { echo hostname >>"$lang/questions"; }
   user_form >"$lang/output"
   [[ $(<"$lang/questions") == $'timezone\nusername\npassword\nhostname' ]] || fail "account questions follow the installer's order" "$(cat "$lang/questions")"
   : >"$lang/questions"
@@ -521,9 +521,9 @@ drawn_languages() {
   local console=$1 terminus=$2
   (
     tty() { echo "$console"; }
-    omarchy_console_font() { return "$terminus"; }
+    sigmaos_console_font() { return "$terminus"; }
     fit_console_font
-    echo "$OMARCHY_FORM_CONSOLE_LANGUAGES"
+    echo "$SIGMAOS_FORM_CONSOLE_LANGUAGES"
   )
 }
 [[ $(drawn_languages /dev/tty1 0) == *" de "* ]] || fail "Terminus on the console keeps every language it draws"
@@ -531,10 +531,10 @@ drawn_languages() {
 [[ $(drawn_languages /dev/pts/3 1) == *" de "* ]] || fail "a terminal that is not the console is not limited by the console font"
 (
   tty() { echo /dev/tty1; }
-  omarchy_console_font() { return 1; }
+  sigmaos_console_font() { return 1; }
   fit_console_font
-  omarchy_form_use_language ru
-  [[ $language == "ru" && $OMARCHY_FORM_LANGUAGE == "en" && $(omarchy_form_language_label ru) == "Russian" ]] ||
+  sigmaos_form_use_language ru
+  [[ $language == "ru" && $SIGMAOS_FORM_LANGUAGE == "en" && $(sigmaos_form_language_label ru) == "Russian" ]] ||
     fail "without Terminus a language is still chosen, but listed and asked in English"
 )
 pass "setup is translated only on a console set in the font that draws the translation"
@@ -558,7 +558,7 @@ pass "setup is translated only on a console set in the font that draws the trans
     echo agreement >>"$lang/setup-order"
     [[ -e $lang/agreed ]] && return 0
     touch "$lang/agreed"
-    return "$OMARCHY_FORM_BACK"
+    return "$SIGMAOS_FORM_BACK"
   }
   load_tips() { exit 0; }
   run_setup
@@ -583,12 +583,12 @@ pass "setup asks language, keyboard, account, review, then the agreement, and pr
 oem=$tmp/oem
 mkdir -p "$oem/bundle" "$oem/state"
 source "$ROOT/install/provisioning/oem.sh"
-source <(sed -n '/^record_eula() {/,/^}/p' "$ROOT/bin/omarchy-provision-owner" | sed "s|/var/lib/omarchy/oem|$oem/state|g")
-export OMARCHY_OEM_DIR=$oem/bundle
-omarchy_oem_tty=/dev/null
+source <(sed -n '/^record_eula() {/,/^}/p' "$ROOT/bin/sigmaos-provision-owner" | sed "s|/var/lib/sigmaos/oem|$oem/state|g")
+export SIGMAOS_OEM_DIR=$oem/bundle
+sigmaos_oem_tty=/dev/null
 
-omarchy_oem_load
-[[ -z $OMARCHY_OEM_NAME$OMARCHY_OEM_COLOR$OMARCHY_OEM_LOGO$OMARCHY_OEM_EULA ]] || fail "a machine no OEM prepared has no branding and no agreement"
+sigmaos_oem_load
+[[ -z $SIGMAOS_OEM_NAME$SIGMAOS_OEM_COLOR$SIGMAOS_OEM_LOGO$SIGMAOS_OEM_EULA ]] || fail "a machine no OEM prepared has no branding and no agreement"
 printf '{"name":"Acme","tagline":"Built by Acme","color":"#ff6a00","eula_title":"Acme Agreement"}\n' >"$oem/bundle/oem.json"
 printf 'ACME\n' >"$oem/bundle/logo.txt"
 {
@@ -596,14 +596,14 @@ printf 'ACME\n' >"$oem/bundle/logo.txt"
   printf 'wrapped %.0s' {1..40}
   printf '\nLine 40\n'
 } >"$oem/bundle/eula.txt"
-omarchy_oem_load
-[[ $OMARCHY_OEM_NAME == "Acme" && $OMARCHY_OEM_TAGLINE == "Built by Acme" && $OMARCHY_OEM_COLOR == "#ff6a00" && $OMARCHY_OEM_EULA_TITLE == "Acme Agreement" ]] ||
+sigmaos_oem_load
+[[ $SIGMAOS_OEM_NAME == "Acme" && $SIGMAOS_OEM_TAGLINE == "Built by Acme" && $SIGMAOS_OEM_COLOR == "#ff6a00" && $SIGMAOS_OEM_EULA_TITLE == "Acme Agreement" ]] ||
   fail "the bundle names the OEM, its tagline, its colour and its agreement's title"
-[[ $OMARCHY_OEM_LOGO == "$oem/bundle/logo.txt" && $OMARCHY_OEM_EULA == "$oem/bundle/eula.txt" ]] || fail "the bundle's logo and agreement are found beside it"
+[[ $SIGMAOS_OEM_LOGO == "$oem/bundle/logo.txt" && $SIGMAOS_OEM_EULA == "$oem/bundle/eula.txt" ]] || fail "the bundle's logo and agreement are found beside it"
 # The colour is written into a console escape, so only a colour may pass.
 printf '{"name":"Acme","color":"#ff6a00]P0000000","eula_title":"Acme Agreement"}\n' >"$oem/bundle/oem.json"
-omarchy_oem_load
-[[ -z $OMARCHY_OEM_COLOR ]] || fail "a colour that is not #RRGGBB is not used"
+sigmaos_oem_load
+[[ -z $SIGMAOS_OEM_COLOR ]] || fail "a colour that is not #RRGGBB is not used"
 pass "the OEM bundle supplies setup's branding and agreement, and only a real colour"
 
 # A 24-row console: the logo gives way, leaving 13 rows of the agreement, whose
@@ -615,12 +615,12 @@ agreement() {
     measure_terminal() { :; }
     clear_logo() { fail "a 24-row console has no room for the logo above the agreement"; }
     keys=("$@")
-    omarchy_oem_read_key() {
+    sigmaos_oem_read_key() {
       ((${#keys[@]})) || fail "the agreement waited for a key the test did not send"
-      OMARCHY_OEM_KEY=${keys[0]}
+      SIGMAOS_OEM_KEY=${keys[0]}
       keys=("${keys[@]:1}")
     }
-    omarchy_oem_eula >"$oem/screen"
+    sigmaos_oem_eula >"$oem/screen"
   ) || status=$?
   return "$status"
 }
@@ -629,7 +629,7 @@ shown() { grep -oF -- "$1" "$oem/screen" | wc -l; }
 agreement enter || fail "Return on the agreement accepts it, the answer in focus"
 (($(shown "Line 13") == 1 && $(shown "Line 14") == 0)) || fail "the agreement opens on its first rows"
 grep -qF "Acme Agreement" "$oem/screen" || fail "the agreement is shown under the OEM's title"
-OMARCHY_OEM_EULA_TITLE="" agreement enter
+SIGMAOS_OEM_EULA_TITLE="" agreement enter
 grep -qF "Acme License Agreement" "$oem/screen" || fail "an agreement without a title is named for the OEM"
 agreement up pagedown enter || fail "paging keeps the agreement accepted on Return"
 (($(shown "Line 25") == 1 && $(shown "Line 26") == 0)) || fail "a page down keeps one row of the page before, and up stops at the top"
@@ -638,12 +638,12 @@ agreement end pagedown down enter || fail "reading to the end and past it still 
 ! grep -qE '(wrapped ){11}' "$oem/screen" || fail "a long paragraph is wrapped to the column"
 
 status=0; agreement tab enter || status=$?
-((status == OMARCHY_OEM_DECLINED)) || fail "Tab then Return declines" "$status"
+((status == SIGMAOS_OEM_DECLINED)) || fail "Tab then Return declines" "$status"
 agreement right left enter || fail "moving to Decline and back accepts"
 status=0; agreement down escape || status=$?
-((status == OMARCHY_FORM_BACK)) || fail "Esc goes back, as on every other step"
+((status == SIGMAOS_FORM_BACK)) || fail "Esc goes back, as on every other step"
 status=0; agreement interrupt || status=$?
-((status == OMARCHY_FORM_SIGNAL)) || fail "Ctrl+C is the form's signal, not the end of setup"
+((status == SIGMAOS_FORM_SIGNAL)) || fail "Ctrl+C is the form's signal, not the end of setup"
 pass "the agreement scrolls within its text, wraps it, and reports accept, decline, Esc and Ctrl+C"
 
 # The keys as the Linux console sends them, through the reader itself: the
@@ -653,10 +653,10 @@ pass "the agreement scrolls within its text, wraps it, and reports accept, decli
   read_keys() {
     local names=() count=$1
     exec 9< <(printf "$2")
-    omarchy_oem_tty=/dev/fd/9
+    sigmaos_oem_tty=/dev/fd/9
     while ((count-- > 0)); do
-      omarchy_oem_read_key
-      names+=("${OMARCHY_OEM_KEY:-none}")
+      sigmaos_oem_read_key
+      names+=("${SIGMAOS_OEM_KEY:-none}")
     done
     exec 9<&-
     echo "${names[*]}"
@@ -671,15 +671,15 @@ pass "the agreement scrolls within its text, wraps it, and reports accept, decli
 (
   LINES=24 LOGO_WIDTH=81 LOGO_HEIGHT=10 PADDING_LEFT=0
   measure_terminal() { :; }
-  eval "typed_$(declare -f omarchy_oem_read_key)"
-  omarchy_oem_read_key() {
+  eval "typed_$(declare -f sigmaos_oem_read_key)"
+  sigmaos_oem_read_key() {
     kill -INT "$BASHPID"
-    typed_omarchy_oem_read_key
+    typed_sigmaos_oem_read_key
   }
   trap : INT
   status=0
-  omarchy_oem_eula >/dev/null || status=$?
-  [[ $status == "$OMARCHY_FORM_SIGNAL" && $(trap -p INT) == "trap -- ':' SIGINT" ]] ||
+  sigmaos_oem_eula >/dev/null || status=$?
+  [[ $status == "$SIGMAOS_FORM_SIGNAL" && $(trap -p INT) == "trap -- ':' SIGINT" ]] ||
     fail "Ctrl+C on the agreement is its signal status, and leaves the caller's trap in place" "$status $(trap -p INT)"
 )
 pass "the agreement reads the console's own key sequences, and takes Ctrl+C as a signal"
@@ -706,8 +706,8 @@ SH
 chmod +x "$stub_bin/systemctl"
 # eula_form as setup runs it, with the console's font left alone.
 agreement_form() {
-  PADDING_LEFT=0 LOGO_WIDTH=81 LOGO_PATH=$oem/omarchy-logo.txt LOGO_HEIGHT=10 LOGO_COLOR=2 EULA_ACCEPTED_AT=""
-  BRAND_LOGO_PATH=$OMARCHY_OEM_LOGO BRAND_LOGO_HEIGHT=1 BRAND_LOGO_COLOR=9
+  PADDING_LEFT=0 LOGO_WIDTH=81 LOGO_PATH=$oem/sigmaos-logo.txt LOGO_HEIGHT=10 LOGO_COLOR=2 EULA_ACCEPTED_AT=""
+  BRAND_LOGO_PATH=$SIGMAOS_OEM_LOGO BRAND_LOGO_HEIGHT=1 BRAND_LOGO_COLOR=9
   brand_console_font() { :; }
   fit_console_font() { echo form-font >>"$oem/calls"; }
 }
@@ -717,8 +717,8 @@ agreement_form() {
   clear_logo() { :; }
   step() { :; }
   say() { :; }
-  answers=("$OMARCHY_OEM_DECLINED" "$OMARCHY_OEM_DECLINED" 0)
-  omarchy_oem_eula() {
+  answers=("$SIGMAOS_OEM_DECLINED" "$SIGMAOS_OEM_DECLINED" 0)
+  sigmaos_oem_eula() {
     local answer=${answers[0]}
     answers=("${answers[@]:1}")
     return "$answer"
@@ -736,7 +736,7 @@ agreement_form() {
 
   username=owner
   record_eula
-  [[ $(jq -r '.accepted_by, .oem, .sha256' "$oem/state/eula-accepted.json") == $'owner\nAcme\n'"$(sha256sum <"$OMARCHY_OEM_EULA" | cut -d' ' -f1)" ]] ||
+  [[ $(jq -r '.accepted_by, .oem, .sha256' "$oem/state/eula-accepted.json") == $'owner\nAcme\n'"$(sha256sum <"$SIGMAOS_OEM_EULA" | cut -d' ' -f1)" ]] ||
     fail "accepting records who accepted whose agreement"
 )
 : >"$oem/calls"
@@ -746,7 +746,7 @@ agreement_form() {
   clear_logo() { :; }
   step() { :; }
   say() { :; }
-  omarchy_oem_eula() { return "$OMARCHY_OEM_DECLINED"; }
+  sigmaos_oem_eula() { return "$SIGMAOS_OEM_DECLINED"; }
   gum() { return 0; }
   eula_form >/dev/null
   fail "choosing to shut down ends setup"
@@ -757,8 +757,8 @@ agreement_form() {
   # back, and Esc from it is the form's step back with nothing accepted.
   agreement_form
   fit_console_font() { :; }
-  answers=("$OMARCHY_FORM_SIGNAL" "$OMARCHY_FORM_BACK")
-  omarchy_oem_eula() {
+  answers=("$SIGMAOS_FORM_SIGNAL" "$SIGMAOS_FORM_BACK")
+  sigmaos_oem_eula() {
     local answer=${answers[0]}
     answers=("${answers[@]:1}")
     return "$answer"
@@ -766,13 +766,13 @@ agreement_form() {
   confirm_reboot() { echo reboot-offered >>"$oem/calls"; return 1; }
   status=0
   eula_form >/dev/null || status=$?
-  [[ $status == "$OMARCHY_FORM_BACK" && -z $EULA_ACCEPTED_AT && $(<"$oem/calls") == $'systemctl poweroff\nreboot-offered' ]] ||
+  [[ $status == "$SIGMAOS_FORM_BACK" && -z $EULA_ACCEPTED_AT && $(<"$oem/calls") == $'systemctl poweroff\nreboot-offered' ]] ||
     fail "Ctrl+C on the agreement offers a reboot and Esc goes back, accepting nothing" "$status $(cat "$oem/calls")"
 )
 (
   agreement_form
-  OMARCHY_OEM_EULA=""
-  omarchy_oem_eula() { fail "a machine without an agreement is not asked to accept one"; }
+  SIGMAOS_OEM_EULA=""
+  sigmaos_oem_eula() { fail "a machine without an agreement is not asked to accept one"; }
   eula_form
   rm -f "$oem/state/eula-accepted.json"
   record_eula
@@ -781,48 +781,48 @@ agreement_form() {
 pass "a declined agreement comes back until it is accepted or the machine is shut down, and acceptance is recorded"
 
 # The brand is on the screens setup opens and ends on. The steps between are
-# under Omarchy's logo, and the form's own font is back once the agreement is
+# under SigmaOS's logo, and the form's own font is back once the agreement is
 # answered.
-printf 'OMARCHY\n' >"$oem/omarchy-logo.txt"
+printf 'SIGMAOS\n' >"$oem/sigmaos-logo.txt"
 printf '⣿⣷⣄ ⢀⣴⣿\n' >"$oem/bundle/logo.txt"
 (
   agreement_form
   : >"$oem/calls"
   gum() { printf '%s\n' "${*: -1}" >>"$oem/drawn"; }
   measure_terminal() { :; }
-  omarchy_oem_eula() { clear_logo >/dev/null; }
+  sigmaos_oem_eula() { clear_logo >/dev/null; }
 
   clear_logo >/dev/null
   eula_form >/dev/null
   clear_logo >/dev/null
-  [[ $(<"$oem/drawn") == $'OMARCHY\n⣿⣷⣄ ⢀⣴⣿\nOMARCHY' ]] || fail "only the agreement is under the OEM's logo" "$(cat "$oem/drawn")"
+  [[ $(<"$oem/drawn") == $'SIGMAOS\n⣿⣷⣄ ⢀⣴⣿\nSIGMAOS' ]] || fail "only the agreement is under the OEM's logo" "$(cat "$oem/drawn")"
   [[ $(<"$oem/calls") == "form-font" ]] || fail "the form's font is back after the agreement" "$(cat "$oem/calls")"
 )
 # A logo in braille dots needs them added to the console font, beside the text
-# that screen shows. A console that cannot take them shows Omarchy's logo.
+# that screen shows. A console that cannot take them shows SigmaOS's logo.
 (
   agreement_form
-  source <(sed -n '/^brand_console_font() {/,/^}/p' "$ROOT/bin/omarchy-provision-owner")
-  OMARCHY_PATH=$ROOT OMARCHY_FORM_LANGUAGE=de
+  source <(sed -n '/^brand_console_font() {/,/^}/p' "$ROOT/bin/sigmaos-provision-owner")
+  SIGMAOS_PATH=$ROOT SIGMAOS_FORM_LANGUAGE=de
   tty() { echo /dev/tty1; }
-  omarchy_console_font() { printf '%s\n' "$@" >"$oem/font-asked"; return "$font_status"; }
+  sigmaos_console_font() { printf '%s\n' "$@" >"$oem/font-asked"; return "$font_status"; }
 
   font_status=0
-  brand_logo "$OMARCHY_OEM_LOGO"
+  brand_logo "$SIGMAOS_OEM_LOGO"
   brand_console_font
-  [[ $BRAND_LOGO_PATH == "$OMARCHY_OEM_LOGO" && $BRAND_LOGO_WIDTH == 7 ]] || fail "a console given the dots draws the OEM's logo"
-  [[ $(<"$oem/font-asked") == "/dev/tty1"$'\n'"$OMARCHY_OEM_LOGO"$'\n'"$OMARCHY_OEM_DIR/oem.json"$'\n'"$OMARCHY_OEM_EULA"$'\n'"$ROOT/default/i18n/en/cli.json"$'\n'"$ROOT/default/i18n/de/cli.json" ]] ||
+  [[ $BRAND_LOGO_PATH == "$SIGMAOS_OEM_LOGO" && $BRAND_LOGO_WIDTH == 7 ]] || fail "a console given the dots draws the OEM's logo"
+  [[ $(<"$oem/font-asked") == "/dev/tty1"$'\n'"$SIGMAOS_OEM_LOGO"$'\n'"$SIGMAOS_OEM_DIR/oem.json"$'\n'"$SIGMAOS_OEM_EULA"$'\n'"$ROOT/default/i18n/en/cli.json"$'\n'"$ROOT/default/i18n/de/cli.json" ]] ||
     fail "the font keeps what the branded screens say: the bundle's text and setup's own in this language" "$(cat "$oem/font-asked")"
 
   font_status=1
   brand_console_font
-  [[ $BRAND_LOGO_PATH == "$LOGO_PATH" && $BRAND_LOGO_WIDTH == 7 ]] || fail "a console that cannot draw the dots shows Omarchy's logo"
+  [[ $BRAND_LOGO_PATH == "$LOGO_PATH" && $BRAND_LOGO_WIDTH == 7 ]] || fail "a console that cannot draw the dots shows SigmaOS's logo"
 
   printf '█▀█\n' >"$oem/bundle/logo.txt"
   rm "$oem/font-asked"
-  brand_logo "$OMARCHY_OEM_LOGO"
+  brand_logo "$SIGMAOS_OEM_LOGO"
   brand_console_font
-  [[ ! -e $oem/font-asked && $BRAND_LOGO_PATH == "$OMARCHY_OEM_LOGO" ]] || fail "a logo the font already draws needs nothing added to it"
+  [[ ! -e $oem/font-asked && $BRAND_LOGO_PATH == "$SIGMAOS_OEM_LOGO" ]] || fail "a logo the font already draws needs nothing added to it"
 )
 pass "the OEM's logo heads the greeter and the agreement only, with its dots added to the console font for them"
 
@@ -880,7 +880,7 @@ pass "the console font draws a logo's dots in glyphs the screen has no other use
 
 source "$ROOT/install/provisioning/console-font.sh"
 status=0
-omarchy_console_font /dev/pts/3 || status=$?
+sigmaos_console_font /dev/pts/3 || status=$?
 (( status == 1 )) || fail "a pseudoterminal cannot have its console font changed"
 pass "console font rejects non-VT paths"
 
@@ -893,14 +893,14 @@ kms=$tmp/kmscon
 mkdir -p "$kms/bin"
 source "$ROOT/install/provisioning/kmscon.sh"
 
-[[ $(omarchy_keymap_xkb us) == "us pc105+inet - terminate:ctrl_alt_bksp" ]] || fail "a US keymap types US in kmscon" "$(omarchy_keymap_xkb us)"
-[[ $(omarchy_keymap_xkb de-latin1-nodeadkeys) == "de pc105 nodeadkeys terminate:ctrl_alt_bksp" ]] ||
-  fail "kmscon types the layout systemd pairs with a keymap" "$(omarchy_keymap_xkb de-latin1-nodeadkeys)"
-[[ $(omarchy_keymap_xkb ua) == "ua,us - - grp:shifts_toggle,grp_led:scroll" && $(omarchy_keymap_xkb cz) == "cz,us - qwerty, grp:shifts_toggle,grp_led:scroll" ]] ||
-  fail "kmscon types the form's own layout for a keymap systemd lacks" "$(omarchy_keymap_xkb ua) / $(omarchy_keymap_xkb cz)"
-[[ $(omarchy_keymap_xkb no-such-keymap) == "us - - -" ]] || fail "an unknown keymap types US" "$(omarchy_keymap_xkb no-such-keymap)"
-[[ $(omarchy_kmscon_face ja) == "Noto Sans Mono CJK JP" && $(omarchy_kmscon_face ko) == "Noto Sans Mono CJK KR" &&
-  $(omarchy_kmscon_face zh-TW) == "Noto Sans Mono CJK TC" && $(omarchy_kmscon_face da) == "Noto Sans Mono CJK SC" ]] ||
+[[ $(sigmaos_keymap_xkb us) == "us pc105+inet - terminate:ctrl_alt_bksp" ]] || fail "a US keymap types US in kmscon" "$(sigmaos_keymap_xkb us)"
+[[ $(sigmaos_keymap_xkb de-latin1-nodeadkeys) == "de pc105 nodeadkeys terminate:ctrl_alt_bksp" ]] ||
+  fail "kmscon types the layout systemd pairs with a keymap" "$(sigmaos_keymap_xkb de-latin1-nodeadkeys)"
+[[ $(sigmaos_keymap_xkb ua) == "ua,us - - grp:shifts_toggle,grp_led:scroll" && $(sigmaos_keymap_xkb cz) == "cz,us - qwerty, grp:shifts_toggle,grp_led:scroll" ]] ||
+  fail "kmscon types the form's own layout for a keymap systemd lacks" "$(sigmaos_keymap_xkb ua) / $(sigmaos_keymap_xkb cz)"
+[[ $(sigmaos_keymap_xkb no-such-keymap) == "us - - -" ]] || fail "an unknown keymap types US" "$(sigmaos_keymap_xkb no-such-keymap)"
+[[ $(sigmaos_kmscon_face ja) == "Noto Sans Mono CJK JP" && $(sigmaos_kmscon_face ko) == "Noto Sans Mono CJK KR" &&
+  $(sigmaos_kmscon_face zh-TW) == "Noto Sans Mono CJK TC" && $(sigmaos_kmscon_face da) == "Noto Sans Mono CJK SC" ]] ||
   fail "Han characters are drawn in the language's forms"
 pass "kmscon types the XKB layout of the console keymap and draws the language's Han forms"
 
@@ -908,9 +908,9 @@ pass "kmscon types the XKB layout of the console keymap and draws the language's
 # installed system's own table or the form gives it.
 while IFS='|' read -r _ keymap _; do
   [[ -n $keymap ]] || continue
-  omarchy_keymap_xkb_extra "$keymap" >/dev/null || awk -v k="$keymap" '$1 == k { found = 1 } END { exit !found }' /usr/share/systemd/kbd-model-map ||
+  sigmaos_keymap_xkb_extra "$keymap" >/dev/null || awk -v k="$keymap" '$1 == k { found = 1 } END { exit !found }' /usr/share/systemd/kbd-model-map ||
     fail "the form's keymap $keymap has an XKB layout"
-done <<<"$OMARCHY_KEYBOARD_LAYOUTS"
+done <<<"$SIGMAOS_KEYBOARD_LAYOUTS"
 pass "every keyboard layout of the form has an XKB layout for kmscon"
 
 cat >"$kms/bin/kmscon" <<SH
@@ -920,23 +920,23 @@ env >"$kms/env"
 echo "kmscon said this"
 SH
 chmod +x "$kms/bin/kmscon"
-PATH="$kms/bin:$PATH" omarchy_kmscon "$kms/log" de-latin1-nodeadkeys ja "#00ff80" /usr/bin/setup --attempt
+PATH="$kms/bin:$PATH" sigmaos_kmscon "$kms/log" de-latin1-nodeadkeys ja "#00ff80" /usr/bin/setup --attempt
 grep -qx -- '--xkb-layout=de' "$kms/args" && grep -qx -- '--xkb-variant=nodeadkeys' "$kms/args" && grep -qx -- '--xkb-model=pc105' "$kms/args" ||
   fail "kmscon is started with the keymap's layout" "$(cat "$kms/args")"
 grep -qx -- '--font-name=JetBrainsMono Nerd Font,Noto Sans Mono CJK JP,monospace' "$kms/args" || fail "kmscon is started with the language's font" "$(cat "$kms/args")"
 grep -qx -- '--palette-light-red=0, 255, 128' "$kms/args" || fail "an OEM's colour is the palette's bright red" "$(cat "$kms/args")"
 [[ $(tail -n2 "$kms/args") == $'/usr/bin/setup\n--attempt' ]] || fail "kmscon runs the command it was given" "$(cat "$kms/args")"
-grep -qx 'OMARCHY_KMSCON=1' "$kms/env" && grep -qx 'OMARCHY_KMSCON_XKB=de pc105 nodeadkeys terminate:ctrl_alt_bksp' "$kms/env" &&
-  grep -qx 'OMARCHY_KMSCON_FACE=Noto Sans Mono CJK JP' "$kms/env" ||
+grep -qx 'SIGMAOS_KMSCON=1' "$kms/env" && grep -qx 'SIGMAOS_KMSCON_XKB=de pc105 nodeadkeys terminate:ctrl_alt_bksp' "$kms/env" &&
+  grep -qx 'SIGMAOS_KMSCON_FACE=Noto Sans Mono CJK JP' "$kms/env" ||
   fail "the command learns it is in kmscon, under which layout and in which font" "$(grep KMSCON "$kms/env")"
 [[ $(<"$kms/log") == "kmscon said this" ]] || fail "what kmscon says goes to its log"
-[[ -z ${OMARCHY_KMSCON:-} ]] || fail "starting kmscon leaves the caller's environment alone"
+[[ -z ${SIGMAOS_KMSCON:-} ]] || fail "starting kmscon leaves the caller's environment alone"
 
-PATH="$kms/bin:$PATH" omarchy_kmscon "$kms/log" us en "" /usr/bin/setup
+PATH="$kms/bin:$PATH" sigmaos_kmscon "$kms/log" us en "" /usr/bin/setup
 grep -qx -- '--palette-light-red=247, 118, 142' "$kms/args" || fail "without an OEM colour bright red is Tokyo Night's" "$(cat "$kms/args")"
 pass "kmscon is started under the keymap's layout, in the language's font and an OEM's colour"
 
-sed -n '/^keyboard_form() {/,/^}/p' "$ROOT/bin/omarchy-provision-owner" >"$kms/keyboard.sh"
+sed -n '/^keyboard_form() {/,/^}/p' "$ROOT/bin/sigmaos-provision-owner" >"$kms/keyboard.sh"
 cat >"$kms/form.sh" <<SH
 set -euo pipefail
 source "$ROOT/install/provisioning/kmscon.sh"
@@ -946,10 +946,10 @@ KMSCON_RELAUNCH=75
 language=\$1 chosen=\$2 keyboard_label=German keyboard_input_method=none keyboard_xkb_layout=""
 clear_logo() { :; }
 step() { :; }
-omarchy_form_text() { :; }
-omarchy_form_language_drawn() { :; }
-omarchy_persist_input_selection() { :; }
-omarchy_prompt_keyboard() { keyboard=\$chosen; }
+sigmaos_form_text() { :; }
+sigmaos_form_language_drawn() { :; }
+sigmaos_persist_input_selection() { :; }
+sigmaos_prompt_keyboard() { keyboard=\$chosen; }
 apply_keyboard() { :; }
 keyboard_form
 echo "password form"
@@ -958,7 +958,7 @@ SH
 kmscon_form() {
   local status=0
   rm -f "$kms/resume"
-  out=$(OMARCHY_KMSCON=1 OMARCHY_KMSCON_XKB="$(omarchy_keymap_xkb us)" OMARCHY_KMSCON_FACE="Noto Sans Mono CJK SC" bash "$kms/form.sh" "$1" "$2") || status=$?
+  out=$(SIGMAOS_KMSCON=1 SIGMAOS_KMSCON_XKB="$(sigmaos_keymap_xkb us)" SIGMAOS_KMSCON_FACE="Noto Sans Mono CJK SC" bash "$kms/form.sh" "$1" "$2") || status=$?
   return "$status"
 }
 
@@ -1010,22 +1010,22 @@ cat >"$lang/bin/setfont" <<'EOF'
 printf 'set %s\n' "$*" >>"$FONT_CALLS"
 EOF
 chmod +x "$lang/bin/"*
-export PATH="$lang/bin:$PATH" FONT_CALLS=$lang/font-calls OMARCHY_CONSOLE_FONT_DIR=$lang/fonts
+export PATH="$lang/bin:$PATH" FONT_CALLS=$lang/font-calls SIGMAOS_CONSOLE_FONT_DIR=$lang/fonts
 # The last two are one 2560x1104 display in either font: the answer must not depend on which.
 for geometry in '50 160 8 16 ter-v16b' '100 320 8 16 ter-v32b' '50 160 16 32 ter-v32b' '69 320 8 16 ter-v16b' '34 160 16 32 ter-v16b'; do
   read -r FONT_ROWS FONT_COLS FONT_WIDTH FONT_HEIGHT expected <<<"$geometry"
   export FONT_ROWS FONT_COLS FONT_WIDTH FONT_HEIGHT
-  rm -rf "$OMARCHY_CONSOLE_FONT_DIR"
+  rm -rf "$SIGMAOS_CONSOLE_FONT_DIR"
   : >"$FONT_CALLS"
-  omarchy_console_font "$font_tty" || fail "console font can be built for $geometry"
-  [[ $(<"$FONT_CALLS") == "build /usr/share/kbd/consolefonts/$expected.psf.gz"$'\n'"set -C $font_tty $OMARCHY_CONSOLE_FONT_DIR/$expected.psf" ]] ||
+  sigmaos_console_font "$font_tty" || fail "console font can be built for $geometry"
+  [[ $(<"$FONT_CALLS") == "build /usr/share/kbd/consolefonts/$expected.psf.gz"$'\n'"set -C $font_tty $SIGMAOS_CONSOLE_FONT_DIR/$expected.psf" ]] ||
     fail "console font sizes from pixels for $geometry" "$(cat "$FONT_CALLS")"
 done
 pass "console font uses 16px for 160x50 and 32px for large displays, and one display gets one size from either font"
 
-rm -rf "$OMARCHY_CONSOLE_FONT_DIR"
+rm -rf "$SIGMAOS_CONSOLE_FONT_DIR"
 : >"$FONT_CALLS"
 status=0
-FONT_BUILD_FAIL=1 omarchy_console_font "$font_tty" || status=$?
+FONT_BUILD_FAIL=1 sigmaos_console_font "$font_tty" || status=$?
 (( status == 1 )) && ! grep -q '^set ' "$FONT_CALLS" || fail "a font that cannot be built fails without applying it"
 pass "console font reports a failed build without calling setfont"

@@ -1,5 +1,5 @@
-echo "Install Gliff on aarch64, now that Omarchy's repositories build it there"
+echo "Install Gliff on aarch64, now that SigmaOS's repositories build it there"
 
-if omarchy-hw-aarch64; then
-  omarchy-pkg-add gliff
+if sigmaos-hw-aarch64; then
+  sigmaos-pkg-add gliff
 fi

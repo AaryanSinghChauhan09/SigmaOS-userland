@@ -1,1 +1,1 @@
-omarchy-apply-lock
+sigmaos-apply-lock

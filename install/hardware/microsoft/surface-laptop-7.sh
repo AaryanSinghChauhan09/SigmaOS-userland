@@ -2,9 +2,9 @@
 # model gets all of it. The 13.8" model runs another device tree and gets its
 # keyboard at disk unlock, the one part an owner has reported on.
 
-mkinitcpio_dir=${OMARCHY_SURFACE_LAPTOP7_MKINITCPIO_DIR:-/etc/mkinitcpio.conf.d}
+mkinitcpio_dir=${SIGMAOS_SURFACE_LAPTOP7_MKINITCPIO_DIR:-/etc/mkinitcpio.conf.d}
 
-if omarchy-hw-aarch64-qualcomm && omarchy-hw-match-device-tree microsoft,romulus15; then
+if sigmaos-hw-aarch64-qualcomm && sigmaos-hw-match-device-tree microsoft,romulus15; then
   echo "Detected Microsoft Surface Laptop 7 15\", applying board-specific support..."
 
   # Bring up the panel and the keyboard before disk unlock. Without this the
@@ -28,8 +28,8 @@ MODULES+=(msm? dispcc_x1e80100? gpucc_x1e80100? phy_qcom_edp? panel_edp?
 # Search like the kernel does: each suffix in every directory, then the next.
 for firmware in qcom/gen70500_sqe.fw qcom/gen70500_gmu.bin; do
   for suffix in '' .zst .xz; do
-    for directory in "${OMARCHY_SURFACE_LAPTOP7_FIRMWARE_ROOT:-/usr/lib/firmware}/updates" \
-      "${OMARCHY_SURFACE_LAPTOP7_FIRMWARE_ROOT:-/usr/lib/firmware}"; do
+    for directory in "${SIGMAOS_SURFACE_LAPTOP7_FIRMWARE_ROOT:-/usr/lib/firmware}/updates" \
+      "${SIGMAOS_SURFACE_LAPTOP7_FIRMWARE_ROOT:-/usr/lib/firmware}"; do
       if [[ -f $directory/$firmware$suffix ]]; then
         FILES+=("$directory/$firmware$suffix")
         break 2
@@ -45,14 +45,14 @@ CONF
   # every boot and Bluetooth has no controller. iptsd gives the touchpad
   # two-finger scroll, pinch and two-finger tap, which the kernel alone, running
   # the pad as a mouse, does not; pressing the pad stops registering as a click.
-  omarchy-pkg-add microsoft-surface-snapdragon-addresses iptsd
+  sigmaos-pkg-add microsoft-surface-snapdragon-addresses iptsd
 fi
 
 # The 13.8" model's keyboard is a HID device behind the Surface Aggregator
 # Module too, and its unlock prompt takes no keys from it until that loads
 # early. Its screen comes up through qualcomm/hamoa-display.sh. The 15" model's
 # addresses and touchpad setup has not been tried on it.
-if omarchy-hw-aarch64-qualcomm && omarchy-hw-match-device-tree microsoft,romulus13; then
+if sigmaos-hw-aarch64-qualcomm && sigmaos-hw-match-device-tree microsoft,romulus13; then
   echo "Detected Microsoft Surface Laptop 7 13.8\", loading its keyboard for disk unlock..."
 
   mkdir -p "$mkinitcpio_dir"

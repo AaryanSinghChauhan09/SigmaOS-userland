@@ -3,11 +3,11 @@ echo "Install the fingerprint resume hook on existing fingerprint setups"
 # Existing enrolled machines never rerun setup. Install only missing files
 # so administrator changes survive an upgrade.
 
-hook_src="${OMARCHY_FPRINTD_RESUME_SRC:-$OMARCHY_PATH/default/systemd/system-sleep/fprintd-resume}"
-hook_dst="${OMARCHY_FPRINTD_RESUME_DST:-/usr/lib/systemd/system-sleep/fprintd-resume}"
-stop_timeout_src="${OMARCHY_FPRINTD_STOP_TIMEOUT_SRC:-$OMARCHY_PATH/default/systemd/system/fprintd.service.d/10-stop-timeout.conf}"
-stop_timeout_dst="${OMARCHY_FPRINTD_STOP_TIMEOUT_DST:-/etc/systemd/system/fprintd.service.d/10-stop-timeout.conf}"
-lock_pam="${OMARCHY_LOCK_FINGERPRINT_PAM:-/etc/pam.d/omarchy-lock-fingerprint}"
+hook_src="${SIGMAOS_FPRINTD_RESUME_SRC:-$SIGMAOS_PATH/default/systemd/system-sleep/fprintd-resume}"
+hook_dst="${SIGMAOS_FPRINTD_RESUME_DST:-/usr/lib/systemd/system-sleep/fprintd-resume}"
+stop_timeout_src="${SIGMAOS_FPRINTD_STOP_TIMEOUT_SRC:-$SIGMAOS_PATH/default/systemd/system/fprintd.service.d/10-stop-timeout.conf}"
+stop_timeout_dst="${SIGMAOS_FPRINTD_STOP_TIMEOUT_DST:-/etc/systemd/system/fprintd.service.d/10-stop-timeout.conf}"
+lock_pam="${SIGMAOS_LOCK_FINGERPRINT_PAM:-/etc/pam.d/sigmaos-lock-fingerprint}"
 
 [[ -f $lock_pam ]] || exit 0
 

@@ -1,3 +1,3 @@
 echo "Install titlebars for floating workspaces"
 
-omarchy-pkg-add omarchy-hyprland-titlebars
+sigmaos-pkg-add sigmaos-hyprland-titlebars

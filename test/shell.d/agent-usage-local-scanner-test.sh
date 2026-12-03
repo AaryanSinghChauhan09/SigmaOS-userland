@@ -71,7 +71,7 @@ def turn(name, provider, model):
 
 
 def local_config(*providers):
-  write_json(config_home() / "omarchy" / "agents" / "local.json", {"providers": list(providers)})
+  write_json(config_home() / "sigmaos" / "agents" / "local.json", {"providers": list(providers)})
 
 
 def local(*args):
@@ -244,7 +244,7 @@ expect("Local counts a Codex turn with an untrusted time nowhere, and one with n
 
 # ------------------------------------------------------------- pi and opencode
 
-# Runtimes known by name, whatever their case, are local, as are Omarchy's own
+# Runtimes known by name, whatever their case, are local, as are SigmaOS's own
 # models here and on paired machines; Ollama's cloud models and provider,
 # another provider, and pi driving the Codex API are not.
 use_home()
@@ -254,8 +254,8 @@ write_pi_session(home() / ".pi" / "agent" / "sessions" / "--work--" / "one.jsonl
   pi_reply("LMStudio", 200, id="b", model="qwen3:8b"),
   pi_reply("vllm", 300, id="c", model="llama-70b"),
   pi_reply("llamacpp", 40, id="d", model="gemma"),
-  pi_reply("omarchy-local", 7, id="h", model="tf-here"),
-  pi_reply("omarchy-local-box", 3, id="i", model="tf-box"),
+  pi_reply("sigmaos-local", 7, id="h", model="tf-here"),
+  pi_reply("sigmaos-local-box", 3, id="i", model="tf-box"),
   pi_reply("ollama", 999, id="e", model="glm-4.6:cloud"),
   pi_reply("ollama-cloud", 999, id="f", model="qwen3:30b"),
   pi_reply("anthropic", 999, id="g", model="claude"),
@@ -275,8 +275,8 @@ expect("Local counts pi and opencode replies on self-hosted runtimes and configu
 # A paired machine's models alone, in a pi file and an opencode database
 # naming no other local provider, still count: its ids share only a prefix.
 use_home()
-write_pi_session(home() / ".pi" / "agent" / "sessions" / "--paired--" / "one.jsonl", [pi_reply("omarchy-local-box", 11, id="p1", model="tf-box")])
-opencode_db(message=[("m1", "ses_1", oc_v1("omarchy-local-lab", 22, model="tf-lab"))])
+write_pi_session(home() / ".pi" / "agent" / "sessions" / "--paired--" / "one.jsonl", [pi_reply("sigmaos-local-box", 11, id="p1", model="tf-box")])
+opencode_db(message=[("m1", "ses_1", oc_v1("sigmaos-local-lab", 22, model="tf-lab"))])
 record = local()
 expect("Local counts a paired machine's pi and opencode replies with no other local provider beside them",
        [record["todayTotalTokens"], models(record)], [33, ["tf-box", "tf-lab"]], record)

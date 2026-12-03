@@ -5,16 +5,16 @@ set -euo pipefail
 source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/base-test.sh"
 
 leaf="$ROOT/install/hardware/apple/fix-facetimehd.sh"
-hw="$ROOT/bin/omarchy-hw-facetimehd"
+hw="$ROOT/bin/sigmaos-hw-facetimehd"
 all="$ROOT/install/hardware/all.sh"
 manual="$ROOT/manual/44-mac-support.md"
-other_packages="$ROOT/install/omarchy-other.packages"
-guard="$ROOT/bin/omarchy-system-sleep-facetimehd"
-dropin="$ROOT/default/systemd/system/omarchy-facetimehd-hibernate.conf"
+other_packages="$ROOT/install/sigmaos-other.packages"
+guard="$ROOT/bin/sigmaos-system-sleep-facetimehd"
+dropin="$ROOT/default/systemd/system/sigmaos-facetimehd-hibernate.conf"
 
 grep -q 'apple/fix-facetimehd.sh' "$all" ||
   fail "the FaceTime HD fix runs during hardware setup"
-grep -q 'omarchy-hw-facetimehd' "$leaf" ||
+grep -q 'sigmaos-hw-facetimehd' "$leaf" ||
   fail "the install leaf keys off the FaceTime HD detector"
 grep -q 'facetimehd-dkms' "$leaf" ||
   fail "the install leaf installs facetimehd-dkms"
@@ -28,8 +28,8 @@ grep -q '14e4:1570' "$hw" ||
   fail "the detector matches the Broadcom 1570 PCI ID"
 grep -q 'FaceTime HD' "$manual" ||
   fail "Mac support documents the FaceTime HD camera"
-{ grep -Fxq 'ExecStartPre=/usr/bin/omarchy-system-sleep-facetimehd pre' "$dropin" &&
-  grep -Fxq 'ExecStopPost=/usr/bin/omarchy-system-sleep-facetimehd post' "$dropin" &&
+{ grep -Fxq 'ExecStartPre=/usr/bin/sigmaos-system-sleep-facetimehd pre' "$dropin" &&
+  grep -Fxq 'ExecStopPost=/usr/bin/sigmaos-system-sleep-facetimehd post' "$dropin" &&
   grep -Fxq 'TimeoutStopSec=30s' "$dropin"; } ||
   fail "the hibernation drop-in runs the guard before the sleep and after it"
 pass "the FaceTime HD fix is wired into hardware setup"
@@ -56,10 +56,10 @@ for _ in {1..4096}; do
 done
 SH
 
-cat >"$stub_bin/omarchy-pkg-add" <<'SH'
+cat >"$stub_bin/sigmaos-pkg-add" <<'SH'
 #!/bin/bash
 
-printf 'omarchy-pkg-add' >>"$TEST_LOG"
+printf 'sigmaos-pkg-add' >>"$TEST_LOG"
 printf '\t%s' "$@" >>"$TEST_LOG"
 printf '\n' >>"$TEST_LOG"
 printf '%s\n' "$@" >>"$TEST_INSTALLED"
@@ -97,15 +97,15 @@ printf '\t%s' "$@" >>"$TEST_LOG"
 printf '\n' >>"$TEST_LOG"
 SH
 
-install -m0755 "$hw" "$stub_bin/omarchy-hw-facetimehd"
+install -m0755 "$hw" "$stub_bin/sigmaos-hw-facetimehd"
 chmod +x "$stub_bin"/*
 
 # Detector: present
-FACETIMEHD_HARDWARE=1 PATH="$stub_bin:$PATH" "$stub_bin/omarchy-hw-facetimehd"
+FACETIMEHD_HARDWARE=1 PATH="$stub_bin:$PATH" "$stub_bin/sigmaos-hw-facetimehd"
 pass "detector matches PCI 14e4:1570"
 
 # Detector: absent
-if FACETIMEHD_HARDWARE=0 PATH="$stub_bin:$PATH" "$stub_bin/omarchy-hw-facetimehd"; then
+if FACETIMEHD_HARDWARE=0 PATH="$stub_bin:$PATH" "$stub_bin/sigmaos-hw-facetimehd"; then
   fail "detector ignores machines without a FaceTime HD camera"
 fi
 pass "detector skips machines without a FaceTime HD camera"
@@ -117,7 +117,7 @@ run_leaf() {
   : >"$calls"
   : >"$installed"
   FACETIMEHD_HARDWARE="$hardware" FACETIMEHD_PROVIDED="$provided" PATH="$stub_bin:$PATH" TEST_LOG="$calls" \
-    TEST_INSTALLED="$installed" OMARCHY_PATH="$ROOT" bash -euo pipefail -c 'source "$1"' _ "$leaf"
+    TEST_INSTALLED="$installed" SIGMAOS_PATH="$ROOT" bash -euo pipefail -c 'source "$1"' _ "$leaf"
 }
 
 fetcher_enabled=$'sudo\tsystemctl\tenable\tfacetimehd-firmware-fetcher.service'
@@ -125,14 +125,14 @@ fetcher_enabled=$'sudo\tsystemctl\tenable\tfacetimehd-firmware-fetcher.service'
 guarded() {
   local unit
   for unit in systemd-hibernate systemd-hybrid-sleep systemd-suspend-then-hibernate; do
-    grep -Fxq "sudo"$'\t'"install"$'\t'"-Dm644"$'\t'"$dropin"$'\t'"/etc/systemd/system/$unit.service.d/omarchy-facetimehd.conf" "$calls" ||
+    grep -Fxq "sudo"$'\t'"install"$'\t'"-Dm644"$'\t'"$dropin"$'\t'"/etc/systemd/system/$unit.service.d/sigmaos-facetimehd.conf" "$calls" ||
       return 1
   done
   grep -Fxq $'sudo\tsystemctl\tdaemon-reload' "$calls"
 }
 
 run_leaf 1
-grep -Fxq $'omarchy-pkg-add\tfacetimehd-dkms\tfacetimehd-firmware-fetcher' "$calls" ||
+grep -Fxq $'sigmaos-pkg-add\tfacetimehd-dkms\tfacetimehd-firmware-fetcher' "$calls" ||
   fail "leaf installs the DKMS module and the firmware fetcher" "$(cat "$calls")"
 grep -Fxq "$fetcher_enabled" "$calls" ||
   fail "leaf enables the fetch for a first boot with a network" "$(cat "$calls")"
@@ -141,28 +141,28 @@ guarded || fail "leaf guards every hibernating sleep" "$(cat "$calls")"
   fail "an install leaves the fetch to the boot that follows it" "$(cat "$calls")"
 pass "leaf installs the DKMS module and the firmware fetcher, enables the fetch, and guards hibernation"
 
-OMARCHY_IMAGE_DEFERRED_HARDWARE=1 run_leaf 1
+SIGMAOS_IMAGE_DEFERRED_HARDWARE=1 run_leaf 1
 grep -Fxq $'sudo\tsystemctl\tstart\t--no-block\tfacetimehd-firmware-fetcher.service' "$calls" ||
   fail "an image's first boot starts the fetch it enabled" "$(cat "$calls")"
 pass "an image's first boot starts the fetch it enabled"
 
 run_leaf 1 facetimehd-dkms
-grep -Fxq $'omarchy-pkg-add\tfacetimehd-firmware-fetcher' "$calls" ||
+grep -Fxq $'sigmaos-pkg-add\tfacetimehd-firmware-fetcher' "$calls" ||
   fail "leaf keeps a driver the AUR already provides" "$(cat "$calls")"
 pass "leaf keeps a driver the AUR already provides"
 
 run_leaf 1 bcwc-pcie
-grep -Fxq $'omarchy-pkg-add\tfacetimehd-firmware-fetcher' "$calls" ||
+grep -Fxq $'sigmaos-pkg-add\tfacetimehd-firmware-fetcher' "$calls" ||
   fail "leaf keeps the legacy bcwc-pcie driver" "$(cat "$calls")"
 pass "leaf keeps the legacy bcwc-pcie driver"
 
 run_leaf 1 facetimehd-data
-grep -Fxq $'omarchy-pkg-add\tfacetimehd-dkms\tfacetimehd-firmware-fetcher' "$calls" ||
+grep -Fxq $'sigmaos-pkg-add\tfacetimehd-dkms\tfacetimehd-firmware-fetcher' "$calls" ||
   fail "calibration from the AUR does not stand in for the firmware" "$(cat "$calls")"
 pass "calibration from the AUR does not stand in for the firmware"
 
 run_leaf 1 "facetimehd-dkms facetimehd-firmware"
-! grep -q -e omarchy-pkg-add -e "$fetcher_enabled" "$calls" ||
+! grep -q -e sigmaos-pkg-add -e "$fetcher_enabled" "$calls" ||
   fail "leaf installs nothing where the driver and firmware are already provided" "$(cat "$calls")"
 guarded || fail "a Mac keeping its AUR driver still has hibernation guarded" "$(cat "$calls")"
 pass "leaf installs nothing where the driver and firmware are already provided, and still guards hibernation"
@@ -204,9 +204,9 @@ chmod +x "$stub_bin"/*
 
 run_guard() {
   : >"$calls"
-  PATH="$stub_bin:$PATH" TEST_LOG="$calls" OMARCHY_FACETIMEHD_MODULE="$guard_root/$1" \
-    OMARCHY_FACETIMEHD_RUN="$guard_root/run" OMARCHY_FACETIMEHD_PROC="$guard_root/proc" \
-    OMARCHY_FACETIMEHD_PCI="$guard_root/pci" OMARCHY_FACETIMEHD_PROBE_WAIT=0 \
+  PATH="$stub_bin:$PATH" TEST_LOG="$calls" SIGMAOS_FACETIMEHD_MODULE="$guard_root/$1" \
+    SIGMAOS_FACETIMEHD_RUN="$guard_root/run" SIGMAOS_FACETIMEHD_PROC="$guard_root/proc" \
+    SIGMAOS_FACETIMEHD_PCI="$guard_root/pci" SIGMAOS_FACETIMEHD_PROBE_WAIT=0 \
     MODULE_BUSY="${3:-}" MODULE_LOAD_FAILS="${4:-}" "$guard" "$2" 2>"$test_tmp/guard.err"
 }
 mkdir -p "$guard_root/run"
@@ -274,7 +274,7 @@ run_guard module pre
 flock "$guard_root/run/facetimehd.lock" sleep 2 &
 holder=$!
 sleep 0.5
-OMARCHY_FACETIMEHD_LOCK_WAIT=0 run_guard module post
+SIGMAOS_FACETIMEHD_LOCK_WAIT=0 run_guard module post
 wait "$holder"
 { ! grep -q modprobe "$calls" && [[ -e $activate && -e $unloaded && -e $sleeping ]] && grep -Fxq "$fetch_started" "$calls"; } ||
   fail "a post that cannot get the lock leaves the markers and hands the restore to the fetcher" "$(cat "$calls")"
@@ -285,7 +285,7 @@ if run_guard module pre busy; then
   fail "the guard cancels hibernation while the camera is in use"
 fi
 grep -q 'chromium' "$test_tmp/guard.err" || fail "the refusal names the app using the camera" "$(cat "$test_tmp/guard.err")"
-grep -q $'^runuser\t-u\tmac\t.*omarchy-notification-send\t-u\tcritical\tHibernation cancelled\tClose chromium' "$calls" ||
+grep -q $'^runuser\t-u\tmac\t.*sigmaos-notification-send\t-u\tcritical\tHibernation cancelled\tClose chromium' "$calls" ||
   fail "the refusal notifies the person at the seat" "$(cat "$calls")"
 [[ $(grep -c '^runuser' "$calls") == 1 && ! -e $unloaded && ! -e $sleeping ]] ||
   fail "only the seat session is notified, and no sleep is left marked" "$(cat "$calls")"

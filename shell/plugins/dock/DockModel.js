@@ -50,8 +50,8 @@ function isMinimizedWorkspace(name) {
 
 // A terminal app's window carries the app id its launcher gave the terminal,
 // which no desktop entry names as its class. The entry that passes that app id
-// claims it, and so does a terminal entry for the command Omarchy's TUI
-// launcher named it after (org.omarchy.nvim for nvim). Entries are
+// claims it, and so does a terminal entry for the command SigmaOS's TUI
+// launcher named it after (org.sigmaos.nvim for nvim). Entries are
 // { id, execString, command, runInTerminal }.
 function claimingEntryId(appId, entries) {
   var id = String(appId || "")
@@ -62,8 +62,8 @@ function claimingEntryId(appId, entries) {
     var words = String(list[i].execString || "").split(/\s+/)
     if (words.indexOf(flag) >= 0) return list[i].id
   }
-  if (id.indexOf("org.omarchy.") !== 0) return ""
-  var command = id.slice("org.omarchy.".length)
+  if (id.indexOf("org.sigmaos.") !== 0) return ""
+  var command = id.slice("org.sigmaos.".length)
   for (var j = 0; j < list.length; j++) {
     var program = String((list[j].command || [])[0] || "")
     if (list[j].runInTerminal && program.slice(program.lastIndexOf("/") + 1) === command) return list[j].id
@@ -75,8 +75,8 @@ function claimingEntryId(appId, entries) {
 // whose windows carry that app's own id. A pinned Terminal or Browser claims
 // the windows of any app in its category, unless that app is pinned itself.
 var STAND_INS = [
-  { id: "omarchy-terminal", category: "TerminalEmulator" },
-  { id: "omarchy-browser", category: "WebBrowser" }
+  { id: "sigmaos-terminal", category: "TerminalEmulator" },
+  { id: "sigmaos-browser", category: "WebBrowser" }
 ]
 
 function standInKey(key, categories, pinned) {
@@ -191,7 +191,7 @@ function pickWindow(windows, workspaceId) {
 
 
 // The window a click on the app brings forward, or -1 to launch it instead.
-// The mode is the app's X-Omarchy-Dock-Click: "new" launches, since each
+// The mode is the app's X-SigmaOS-Dock-Click: "new" launches, since each
 // window is wanted fresh, and "workspace" brings back a window only from the
 // workspace in front of the user, since one elsewhere was opened for other
 // work. Either way a minimized window comes back first, since the dock is

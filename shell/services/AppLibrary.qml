@@ -11,14 +11,14 @@ import "AppSearch.js" as AppSearch
 Item {
   id: root
 
-  property string omarchyPath: Quickshell.env("OMARCHY_PATH")
+  property string sigmaosPath: Quickshell.env("SIGMAOS_PATH")
   // The shell that owns this library; launch feedback drives the OSD plugin
-  // through it in-process rather than through a spawned omarchy-shell call.
+  // through it in-process rather than through a spawned sigmaos-shell call.
   property var shell: null
 
   property var configuredHiddenEntryIds: ({})
   property var desktopHiddenEntryIds: ({})
-  // Desktop id -> X-Omarchy-Dock-Click, which Quickshell doesn't parse.
+  // Desktop id -> X-SigmaOS-Dock-Click, which Quickshell doesn't parse.
   property var dockClickModes: ({})
 
   // Maps an icon name to a file on disk (e.g. "omacut" -> ".../apps/omacut.svg").
@@ -29,7 +29,7 @@ Item {
   property var pendingIconIndex: ({})
   property bool iconRescanQueued: false
 
-  // Omarchy's own app icons are linked into the user's icon dir and redrawn in
+  // SigmaOS's own app icons are linked into the user's icon dir and redrawn in
   // place after each theme switch, which then writes icons.revision. The
   // revision goes on their URLs to make images reload instead of showing the
   // cached previous theme, and the rescan picks up links created for the first
@@ -115,12 +115,12 @@ Item {
     var id = String(desktopId || "")
     if (!id) return
     root.beginLaunchFeedback(name)
-    // A terminal app goes through Omarchy's TUI launcher, which names its
-    // terminal window after the command (org.omarchy.nvim), so the dock and
+    // A terminal app goes through SigmaOS's TUI launcher, which names its
+    // terminal window after the command (org.sigmaos.nvim), so the dock and
     // titlebars can tell Neovim from the terminal it runs in.
     var command = root.terminalCommand(DesktopEntries.byId(id))
     if (command.length > 0) {
-      Util.execDetached("omarchy-launch-tui " + command.map(function(word) { return Util.shellQuote(word) }).join(" "))
+      Util.execDetached("sigmaos-launch-tui " + command.map(function(word) { return Util.shellQuote(word) }).join(" "))
       return
     }
     // Start gtk-launch inside a scope under app-graphical.slice so apps do not
@@ -142,7 +142,7 @@ Item {
     if (!id) return
     // The login shell gives the removal commands the session PATH.
     removal.createObject(root, {
-      command: ["bash", "-lc", 'exec "$@"', "bash", root.omarchyPath + "/bin/omarchy-remove-launcher-entry", id, String(name || id)],
+      command: ["bash", "-lc", 'exec "$@"', "bash", root.sigmaosPath + "/bin/sigmaos-remove-launcher-entry", id, String(name || id)],
       running: true
     })
   }
@@ -228,7 +228,7 @@ Item {
 
   function desktopEntryScanCommand() {
     var desktop = [Quickshell.env("XDG_CURRENT_DESKTOP"), Quickshell.env("XDG_SESSION_DESKTOP"), Quickshell.env("DESKTOP_SESSION")].filter(function(v) { return String(v || "").length > 0 }).join(":")
-    var script = root.omarchyPath + "/shell/services/desktop-entries.sh"
+    var script = root.sigmaosPath + "/shell/services/desktop-entries.sh"
     return Util.shellQuote(script) + " " + Util.shellQuote(desktop)
   }
 
@@ -250,7 +250,7 @@ Item {
     launchDelay.stop()
     launchTimeout.stop()
     if (root.launchOsdOpen) {
-      root.shell.hide("omarchy.osd")
+      root.shell.hide("sigmaos.osd")
       root.launchOsdOpen = false
     }
   }
@@ -296,7 +296,7 @@ Item {
 
   Process {
     id: versionScan
-    command: [root.omarchyPath + "/bin/omarchy-launch-versions"]
+    command: [root.sigmaosPath + "/bin/sigmaos-launch-versions"]
     stdout: SplitParser {
       onRead: function(line) {
         var tab = line.indexOf("\t")
@@ -316,7 +316,7 @@ Item {
   }
 
   FileView {
-    path: root.home + "/.local/state/omarchy/current/icons.revision"
+    path: root.home + "/.local/state/sigmaos/current/icons.revision"
     watchChanges: true
     printErrors: false
     onFileChanged: {
@@ -326,7 +326,7 @@ Item {
   }
 
   FileView {
-    path: root.omarchyPath + "/default/omarchy/launcher.hides"
+    path: root.sigmaosPath + "/default/sigmaos/launcher.hides"
     watchChanges: true
     printErrors: false
     onLoaded: root.loadConfiguredHides(text())
@@ -350,7 +350,7 @@ Item {
     onTriggered: {
       if (root.toplevelCount() > root.launchToplevelCount || ToplevelManager.activeToplevel !== root.launchActiveToplevel) return
       root.launchOsdOpen = true
-      root.shell.summon("omarchy.osd", JSON.stringify({ icon: "󱓞", message: root.launchOsdMessage, duration: launchTimeout.interval - launchDelay.interval }))
+      root.shell.summon("sigmaos.osd", JSON.stringify({ icon: "󱓞", message: root.launchOsdMessage, duration: launchTimeout.interval - launchDelay.interval }))
     }
   }
 

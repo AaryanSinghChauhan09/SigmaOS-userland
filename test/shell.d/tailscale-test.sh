@@ -185,8 +185,8 @@ assertEqual(
   'tailscale labels connections by tailnet when nickname is missing'
 )
 assertEqual(
-  tailscale.accountLabel({ nickname: 'dhh@github', tailnet: 'Omacom', account: 'dhh@github', id: 'dd30' }),
-  'Omacom',
+  tailscale.accountLabel({ nickname: 'dhh@github', tailnet: 'AaryanSinghChauhan09', account: 'dhh@github', id: 'dd30' }),
+  'AaryanSinghChauhan09',
   'tailscale labels connections by tailnet when nickname mirrors the account'
 )
 

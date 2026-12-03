@@ -11,11 +11,11 @@ assert_packages() {
   actual=$(TEST_ARCH="$architecture" TEST_DRIVER="$driver" \
     bash -euo pipefail -c '
       lspci() { printf "%s\n" "3D controller: NVIDIA Corporation"; }
-      omarchy-hw-aarch64-n1x() { return 1; }
-      omarchy-hw-x86() { [[ $TEST_ARCH == "x86_64" ]]; }
-      omarchy-hw-nvidia-gsp() { [[ $TEST_DRIVER == "gsp" ]]; }
-      omarchy-hw-nvidia-without-gsp() { [[ $TEST_DRIVER == "legacy" ]]; }
-      omarchy-pkg-add() {
+      sigmaos-hw-aarch64-n1x() { return 1; }
+      sigmaos-hw-x86() { [[ $TEST_ARCH == "x86_64" ]]; }
+      sigmaos-hw-nvidia-gsp() { [[ $TEST_DRIVER == "gsp" ]]; }
+      sigmaos-hw-nvidia-without-gsp() { [[ $TEST_DRIVER == "legacy" ]]; }
+      sigmaos-pkg-add() {
         printf "%s\n" "$*"
         exit 0
       }
@@ -26,12 +26,12 @@ assert_packages() {
 }
 
 assert_packages "ARM GSP selection uses native packages" aarch64 gsp \
-  'linux-omarchy-nvidia-open nvidia-utils libva-nvidia-driver nvidia-container-toolkit'
+  'linux-sigmaos-nvidia-open nvidia-utils libva-nvidia-driver nvidia-container-toolkit'
 assert_packages "ARM legacy selection omits x86 multilib" aarch64 legacy \
   'nvidia-580xx-dkms nvidia-580xx-utils nvidia-container-toolkit'
 # The 32-bit libraries are the game launchers' to install
-# (omarchy-install-gaming-gpu-lib32), so x86 selects what ARM does.
+# (sigmaos-install-gaming-gpu-lib32), so x86 selects what ARM does.
 assert_packages "x86 GSP selection leaves multilib to the game launchers" x86_64 gsp \
-  'linux-omarchy-nvidia-open nvidia-utils libva-nvidia-driver nvidia-container-toolkit'
+  'linux-sigmaos-nvidia-open nvidia-utils libva-nvidia-driver nvidia-container-toolkit'
 assert_packages "x86 legacy selection leaves multilib to the game launchers" x86_64 legacy \
   'nvidia-580xx-dkms nvidia-580xx-utils nvidia-container-toolkit'

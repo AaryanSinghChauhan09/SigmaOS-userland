@@ -5,7 +5,7 @@
 #   hidden<TAB><id>
 #     the entry stays out of the launcher
 #   dock-click<TAB><mode><TAB><id>
-#     its X-Omarchy-Dock-Click: how a dock click on the running app answers,
+#     its X-SigmaOS-Dock-Click: how a dock click on the running app answers,
 #     with a new window (new) or one on this workspace if any (workspace)
 
 desktop_names=${1:-}
@@ -66,7 +66,7 @@ read_desktop_file() {
       NotShowIn)
         not_show_in=$value
         ;;
-      X-Omarchy-Dock-Click)
+      X-SigmaOS-Dock-Click)
         dock_click=$value
         ;;
     esac

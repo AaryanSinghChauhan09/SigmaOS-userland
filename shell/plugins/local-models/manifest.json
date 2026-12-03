@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "id": "omarchy.local-models",
+  "id": "sigmaos.local-models",
   "name": "Local Models",
   "version": "1.0.0",
-  "author": "Omarchy",
+  "author": "SigmaOS",
   "license": "MIT",
-  "description": "Models running on hardware you own, and the memory they run in, in a native Omarchy bar panel.",
+  "description": "Models running on hardware you own, and the memory they run in, in a native SigmaOS bar panel.",
   "kinds": [
     "service",
     "bar-widget"
@@ -17,7 +17,7 @@
   },
   "barWidget": {
     "displayName": "Local Models",
-    "description": "One bar icon and one panel: this machine's memory split between Omarchy and running models, and a line per model to start, stop, share, update or open.",
+    "description": "One bar icon and one panel: this machine's memory split between SigmaOS and running models, and a line per model to start, stop, share, update or open.",
     "category": "AI",
     "allowMultiple": false,
     "defaults": {

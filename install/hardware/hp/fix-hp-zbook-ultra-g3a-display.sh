@@ -1,6 +1,6 @@
 # Display glitches on the HP ZBook Ultra G3a 16 (Ryzen AI Max+ PRO 495).
 
-limine_config_dir=${OMARCHY_ZBOOK_ULTRA_G3A_LIMINE_CONFIG_DIR:-/etc/limine-entry-tool.d}
+limine_config_dir=${SIGMAOS_ZBOOK_ULTRA_G3A_LIMINE_CONFIG_DIR:-/etc/limine-entry-tool.d}
 
 # The built-in panel flashes horizontal lines as soon as the GPU saturates
 # memory bandwidth (local image generation), and now and then at idle. The
@@ -12,7 +12,7 @@ limine_config_dir=${OMARCHY_ZBOOK_ULTRA_G3A_LIMINE_CONFIG_DIR:-/etc/limine-entry
 # (amdgpu.sg_display=0), so Replay stays on. Stutter off costs some idle power;
 # drop this once amdgpu programs the watermarks so the panel doesn't underflow.
 # The 14 inch G3a reports another product name and has not been tested.
-if omarchy-hw-x86 && omarchy-hw-match "ZBook Ultra G3a 16"; then
+if sigmaos-hw-x86 && sigmaos-hw-match "ZBook Ultra G3a 16"; then
   mkdir -p "$limine_config_dir"
   cat >"$limine_config_dir/hp-zbook-ultra-g3a-display.conf" <<'CONF'
 KERNEL_CMDLINE[default]+=" amdgpu.dcdebugmask=0x2"

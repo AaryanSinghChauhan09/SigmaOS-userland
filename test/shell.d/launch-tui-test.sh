@@ -24,11 +24,11 @@ chmod +x "$test_tmp/bin"/*
 
 launch() {
   rm -f "$test_tmp/window"
-  env -u NO_COLOR -u PAGER -u GIT_PAGER "$@" PATH="$test_tmp/bin:$PATH" bash "$ROOT/bin/omarchy-launch-tui" --app-id=org.omarchy.test btop --utf-force
+  env -u NO_COLOR -u PAGER -u GIT_PAGER "$@" PATH="$test_tmp/bin:$PATH" bash "$ROOT/bin/sigmaos-launch-tui" --app-id=org.sigmaos.test btop --utf-force
   cat "$test_tmp/window"
 }
 
-[[ $(launch NO_COLOR=1 PAGER=cat GIT_PAGER=cat) == "NO_COLOR=unset PAGER=unset GIT_PAGER=unset args=--app-id=org.omarchy.test -e btop --utf-force" ]] ||
+[[ $(launch NO_COLOR=1 PAGER=cat GIT_PAGER=cat) == "NO_COLOR=unset PAGER=unset GIT_PAGER=unset args=--app-id=org.sigmaos.test -e btop --utf-force" ]] ||
   fail "a window opened from an agent's command gets its colors and pager back" "$(cat "$test_tmp/window")"
 pass "a window opened from an agent's command gets its colors and pager back"
 

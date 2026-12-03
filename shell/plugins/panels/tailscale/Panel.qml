@@ -9,8 +9,8 @@ import qs.Ui
 
 Panel {
   id: root
-  moduleName: "omarchy.tailscale"
-  ipcTarget: "omarchy.tailscale"
+  moduleName: "sigmaos.tailscale"
+  ipcTarget: "sigmaos.tailscale"
   manageIpc: false
 
   // Items inside the panel's lazily built content, null until it first

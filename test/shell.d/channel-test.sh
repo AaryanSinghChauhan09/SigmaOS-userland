@@ -7,12 +7,12 @@ source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/base-test.sh"
 source "$SHELL_TEST_DIR/fixtures/sudo-boundary-test.sh"
 test_tmp="$boundary_tmp"
 package_root="$SUDO_TEST_ROOT"
-copy_boundary_file bin/omarchy-channel-set
-python3 - "$SUDO_TEST_ROOT/bin/omarchy-channel-set" "$package_root" <<'PYTHON'
+copy_boundary_file bin/sigmaos-channel-set
+python3 - "$SUDO_TEST_ROOT/bin/sigmaos-channel-set" "$package_root" <<'PYTHON'
 import sys
 from pathlib import Path
 p = Path(sys.argv[1])
-p.write_text(p.read_text().replace("/usr/share/omarchy", sys.argv[2]))
+p.write_text(p.read_text().replace("/usr/share/sigmaos", sys.argv[2]))
 PYTHON
 
 stub_bin="$SUDO_TEST_ROOT/bin"
@@ -28,51 +28,51 @@ write_stub() {
   chmod +x "$stub_bin/$name"
 }
 
-write_stub omarchy-refresh-pacman '#!/bin/bash
-printf "refresh" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+write_stub sigmaos-refresh-pacman '#!/bin/bash
+printf "refresh" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 '
 
 write_stub sudo '#!/bin/bash
-printf "sudo" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+printf "sudo" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 '
 
 /usr/bin/cp "$stub_bin/sudo" "$SUDO_TEST_ROOT/mock/sudo"
 
-write_stub omarchy-dev-unlink '#!/bin/bash
-printf "unlink" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+write_stub sigmaos-dev-unlink '#!/bin/bash
+printf "unlink" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 '
 
-write_stub omarchy-state '#!/bin/bash
-printf "state" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+write_stub sigmaos-state '#!/bin/bash
+printf "state" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 '
 
-write_stub omarchy-update '#!/bin/bash
-printf "update" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\tOMARCHY_PATH=%s" "$OMARCHY_PATH" >>"$OMARCHY_CHANNEL_TEST_LOG"
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
-printf "path-at-update\t%s\n" "$PATH" >>"$OMARCHY_CHANNEL_TEST_LOG"
+write_stub sigmaos-update '#!/bin/bash
+printf "update" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\tSIGMAOS_PATH=%s" "$SIGMAOS_PATH" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+printf "path-at-update\t%s\n" "$PATH" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 '
 
 write_stub gum '#!/bin/bash
-printf "gum" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+printf "gum" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 exit 0
 '
 
 write_stub git '#!/bin/bash
-printf "git" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+printf "git" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 if [[ $1 == "clone" ]]; then
   dest="${@: -1}"
   /usr/bin/cp -a "$SUDO_TEST_ROOT" "$dest"
@@ -80,34 +80,34 @@ if [[ $1 == "clone" ]]; then
 fi
 '
 
-write_stub omarchy-dev-link '#!/bin/bash
-printf "link" >>"$OMARCHY_CHANNEL_TEST_LOG"
-for arg in "$@"; do printf "\t%s" "$arg" >>"$OMARCHY_CHANNEL_TEST_LOG"; done
-printf "\n" >>"$OMARCHY_CHANNEL_TEST_LOG"
+write_stub sigmaos-dev-link '#!/bin/bash
+printf "link" >>"$SIGMAOS_CHANNEL_TEST_LOG"
+for arg in "$@"; do printf "\t%s" "$arg" >>"$SIGMAOS_CHANNEL_TEST_LOG"; done
+printf "\n" >>"$SIGMAOS_CHANNEL_TEST_LOG"
 '
 
-write_stub omarchy-version-channel '#!/bin/bash
-printf "%s\n" "${OMARCHY_TEST_VERSION_CHANNEL:-unknown}"
+write_stub sigmaos-version-channel '#!/bin/bash
+printf "%s\n" "${SIGMAOS_TEST_VERSION_CHANNEL:-unknown}"
 '
 
 write_stub pacman '#!/bin/bash
 [[ $1 == "-Q" ]] || exit 1
 shift
-case "${OMARCHY_TEST_PACKAGES:-}" in
-  stable) [[ $* == "omarchy omarchy-settings" ]] ;;
-  dev) [[ $* == "omarchy-dev omarchy-settings-dev" ]] ;;
+case "${SIGMAOS_TEST_PACKAGES:-}" in
+  stable) [[ $* == "sigmaos sigmaos-settings" ]] ;;
+  dev) [[ $* == "sigmaos-dev sigmaos-settings-dev" ]] ;;
   *) exit 1 ;;
 esac
 '
 
 run_channel() {
   : >"$log_file"
-  OMARCHY_CHANNEL_TEST_LOG="$log_file" \
-    OMARCHY_PATH="${OMARCHY_TEST_PATH:-$package_root}" \
-    OMARCHY_REGION_FILE="${OMARCHY_TEST_REGION_FILE:-$test_tmp/no-region}" \
+  SIGMAOS_CHANNEL_TEST_LOG="$log_file" \
+    SIGMAOS_PATH="${SIGMAOS_TEST_PATH:-$package_root}" \
+    SIGMAOS_REGION_FILE="${SIGMAOS_TEST_REGION_FILE:-$test_tmp/no-region}" \
     HOME="$test_tmp/home" \
-    PATH="${OMARCHY_TEST_PATH_PREFIX:+$OMARCHY_TEST_PATH_PREFIX:}$stub_bin:$ROOT/bin:$PATH" \
-    "${OMARCHY_TEST_PATH:-$package_root}/bin/omarchy-channel-set" "$@"
+    PATH="${SIGMAOS_TEST_PATH_PREFIX:+$SIGMAOS_TEST_PATH_PREFIX:}$stub_bin:$ROOT/bin:$PATH" \
+    "${SIGMAOS_TEST_PATH:-$package_root}/bin/sigmaos-channel-set" "$@"
 }
 
 assert_log_line() {
@@ -120,9 +120,9 @@ assert_log_line() {
 
 run_channel stable
 assert_log_line $'refresh\tstable' "stable refreshes the stable pacman channel"
-assert_log_line $'sudo\tenv\tOMARCHY_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tomarchy\tomarchy-settings' "stable installs stable Omarchy packages"
-assert_log_line $'unlink\t--no-reboot' "stable restores the package-backed Omarchy path without an early reboot prompt"
-assert_log_line $'update\t-y\tOMARCHY_PATH='"$package_root" "stable runs the normal update pipeline from the package-backed path"
+assert_log_line $'sudo\tenv\tSIGMAOS_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tsigmaos\tsigmaos-settings' "stable installs stable SigmaOS packages"
+assert_log_line $'unlink\t--no-reboot' "stable restores the package-backed SigmaOS path without an early reboot prompt"
+assert_log_line $'update\t-y\tSIGMAOS_PATH='"$package_root" "stable runs the normal update pipeline from the package-backed path"
 if grep -q $'^state\tset\treboot-required$' "$log_file"; then
   fail "stable does not require reboot when already package-backed" "$(cat "$log_file")"
 fi
@@ -130,21 +130,21 @@ pass "stable does not require reboot when already package-backed"
 
 run_channel rc
 assert_log_line $'refresh\trc' "rc refreshes the rc pacman channel"
-assert_log_line $'sudo\tenv\tOMARCHY_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tomarchy\tomarchy-settings' "rc installs rc Omarchy packages"
-assert_log_line $'unlink\t--no-reboot' "rc restores the package-backed Omarchy path without an early reboot prompt"
-assert_log_line $'update\t-y\tOMARCHY_PATH='"$package_root" "rc runs the normal update pipeline from the package-backed path"
+assert_log_line $'sudo\tenv\tSIGMAOS_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tsigmaos\tsigmaos-settings' "rc installs rc SigmaOS packages"
+assert_log_line $'unlink\t--no-reboot' "rc restores the package-backed SigmaOS path without an early reboot prompt"
+assert_log_line $'update\t-y\tSIGMAOS_PATH='"$package_root" "rc runs the normal update pipeline from the package-backed path"
 
 active_checkout="$test_tmp/active-checkout"
 /usr/bin/cp -a "$package_root" "$active_checkout"
 # A dev-linked login has the checkout's bin first on PATH, here twice and once
 # with a trailing slash.
-OMARCHY_TEST_PATH="$active_checkout" OMARCHY_TEST_PATH_PREFIX="$active_checkout/bin:$active_checkout/bin/:$active_checkout/bin" run_channel edge
+SIGMAOS_TEST_PATH="$active_checkout" SIGMAOS_TEST_PATH_PREFIX="$active_checkout/bin:$active_checkout/bin/:$active_checkout/bin" run_channel edge
 assert_log_line $'refresh\tedge' "edge refreshes the edge pacman channel"
-assert_log_line $'sudo\tenv\tOMARCHY_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tomarchy-dev\tomarchy-settings-dev' "edge installs development Omarchy packages"
+assert_log_line $'sudo\tenv\tSIGMAOS_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tsigmaos-dev\tsigmaos-settings-dev' "edge installs development SigmaOS packages"
 assert_log_line $'unlink\t--no-reboot' "edge unlinks dev without an early reboot prompt"
 assert_log_line $'state\tset\treboot-required' "edge marks reboot required when leaving dev"
-assert_log_line $'update\t-y\tOMARCHY_PATH='"$package_root" "edge runs the normal update pipeline from the package-backed path"
-[[ $(grep -E $'^(unlink|state|update)\t' "$log_file") == $'unlink\t--no-reboot\nstate\tset\treboot-required\nupdate\t-y\tOMARCHY_PATH='"$package_root" ]] ||
+assert_log_line $'update\t-y\tSIGMAOS_PATH='"$package_root" "edge runs the normal update pipeline from the package-backed path"
+[[ $(grep -E $'^(unlink|state|update)\t' "$log_file") == $'unlink\t--no-reboot\nstate\tset\treboot-required\nupdate\t-y\tSIGMAOS_PATH='"$package_root" ]] ||
   fail "edge defers the reboot prompt until the update restart stage" "$(cat "$log_file")"
 if grep -E $'^path-at-update\t' "$log_file" | grep -Fq "$active_checkout/bin"; then
   fail "leaving dev hands the update a PATH without the unlinked checkout" "$(cat "$log_file")"
@@ -152,7 +152,7 @@ fi
 pass "leaving dev hands the update a PATH without the unlinked checkout"
 pass "edge defers the reboot prompt until the update restart stage"
 
-checkout="$test_tmp/home/omarchy"
+checkout="$test_tmp/home/sigmaos"
 mkdir -p "$checkout"
 if run_channel dev >"$test_tmp/occupied.out" 2>"$test_tmp/occupied.err"; then
   fail "dev refuses to use an occupied non-checkout path"
@@ -168,16 +168,16 @@ rmdir "$checkout"
 run_channel dev
 assert_log_line $'gum\tconfirm\t--default=false\tSwitch to dev channel?' "dev asks for confirmation"
 assert_log_line $'refresh\tedge' "dev refreshes the edge pacman channel"
-assert_log_line $'sudo\tenv\tOMARCHY_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tomarchy-dev\tomarchy-settings-dev' "dev installs development Omarchy packages"
-assert_log_line $'git\tclone\t--filter=blob:none\thttps://github.com/omacom/omarchy.git\t'"$checkout" "dev clones the source checkout to ~/omarchy"
-assert_log_line $'link\t'"$checkout"$'\t--no-reboot' "dev links ~/omarchy without an early reboot prompt"
+assert_log_line $'sudo\tenv\tSIGMAOS_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tsigmaos-dev\tsigmaos-settings-dev' "dev installs development SigmaOS packages"
+assert_log_line $'git\tclone\t--filter=blob:none\thttps://github.com/AaryanSinghChauhan09/sigmaos.git\t'"$checkout" "dev clones the source checkout to ~/sigmaos"
+assert_log_line $'link\t'"$checkout"$'\t--no-reboot' "dev links ~/sigmaos without an early reboot prompt"
 assert_log_line $'state\tset\treboot-required' "dev defers the reboot prompt to the update pipeline"
-assert_log_line $'update\t-y\tOMARCHY_PATH='"$checkout" "dev runs the normal update pipeline from the source checkout"
-[[ $(grep -E '^(git|link|state|refresh|sudo|update)' "$log_file") == $'git\tclone\t--filter=blob:none\thttps://github.com/omacom/omarchy.git\t'"$checkout"$'\nlink\t'"$checkout"$'\t--no-reboot\nstate\tset\treboot-required\nrefresh\tedge\nsudo\tenv\tOMARCHY_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tomarchy-dev\tomarchy-settings-dev\nupdate\t-y\tOMARCHY_PATH='"$checkout" ]] ||
+assert_log_line $'update\t-y\tSIGMAOS_PATH='"$checkout" "dev runs the normal update pipeline from the source checkout"
+[[ $(grep -E '^(git|link|state|refresh|sudo|update)' "$log_file") == $'git\tclone\t--filter=blob:none\thttps://github.com/AaryanSinghChauhan09/sigmaos.git\t'"$checkout"$'\nlink\t'"$checkout"$'\t--no-reboot\nstate\tset\treboot-required\nrefresh\tedge\nsudo\tenv\tSIGMAOS_UPDATE_PACMAN=1\tpacman\t-S\t--needed\t--noconfirm\t--ask\t4\tsigmaos-dev\tsigmaos-settings-dev\nupdate\t-y\tSIGMAOS_PATH='"$checkout" ]] ||
   fail "dev activates the checkout before changing or updating packages" "$(cat "$log_file")"
 pass "dev activates the checkout before changing or updating packages"
 
-OMARCHY_TEST_PATH="$checkout" run_channel stable
+SIGMAOS_TEST_PATH="$checkout" run_channel stable
 assert_log_line $'unlink\t--no-reboot' "switching from dev to stable unlinks without an early reboot prompt"
 assert_log_line $'state\tset\treboot-required' "switching from dev to stable marks reboot required"
 
@@ -185,11 +185,11 @@ run_channel dev
 if grep -q $'^git\tclone\t' "$log_file"; then
   fail "dev reuses an existing checkout" "$(cat "$log_file")"
 fi
-assert_log_line $'link\t'"$checkout"$'\t--no-reboot' "switching back to dev links ~/omarchy"
-pass "switching back to dev reuses the existing ~/omarchy checkout"
+assert_log_line $'link\t'"$checkout"$'\t--no-reboot' "switching back to dev links ~/sigmaos"
+pass "switching back to dev reuses the existing ~/sigmaos checkout"
 
 printf 'cn\n' >"$test_tmp/region"
-if OMARCHY_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
+if SIGMAOS_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
   fail "dev refuses a checkout without this machine's region"
 fi
 grep -q "does not support the 'cn' region" "$test_tmp/region.err" || fail "dev explains the missing region" "$(cat "$test_tmp/region.err")"
@@ -201,16 +201,16 @@ pass "dev refuses a checkout without the region before touching pacman"
 # A directory with the region's name, or a helper that cannot run, is not
 # support: the refresh after linking would fail with dev already linked.
 mkdir -p "$checkout/default/regions/cn"
-touch "$checkout/bin/omarchy-apply-pacman"
-chmod +x "$checkout/bin/omarchy-apply-pacman"
-if OMARCHY_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
+touch "$checkout/bin/sigmaos-apply-pacman"
+chmod +x "$checkout/bin/sigmaos-apply-pacman"
+if SIGMAOS_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
   fail "dev refuses an empty region profile"
 fi
 if grep -Eq $'^(link|refresh)\t' "$log_file"; then
   fail "dev refuses an empty region profile before linking or refreshing pacman" "$(cat "$log_file")"
 fi
 mkdir -p "$checkout/default/regions/cn/pacman"
-cn_fragments=(omarchy-stable.prepend omarchy-rc.prepend omarchy-edge.prepend mirrorlist-stable.prepend mirrorlist-rc.prepend mirrorlist-edge.prepend)
+cn_fragments=(sigmaos-stable.prepend sigmaos-rc.prepend sigmaos-edge.prepend mirrorlist-stable.prepend mirrorlist-rc.prepend mirrorlist-edge.prepend)
 for missing in "${cn_fragments[@]}"; do
   for fragment in "${cn_fragments[@]}"; do
     if [[ $fragment == "$missing" ]]; then
@@ -219,7 +219,7 @@ for missing in "${cn_fragments[@]}"; do
       touch "$checkout/default/regions/cn/pacman/$fragment"
     fi
   done
-  if OMARCHY_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
+  if SIGMAOS_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
     fail "dev refuses a region profile without $missing"
   fi
   if grep -Eq $'^(link|refresh)\t' "$log_file"; then
@@ -227,8 +227,8 @@ for missing in "${cn_fragments[@]}"; do
   fi
 done
 touch "${cn_fragments[@]/#/$checkout/default/regions/cn/pacman/}"
-chmod -x "$checkout/bin/omarchy-apply-pacman"
-if OMARCHY_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
+chmod -x "$checkout/bin/sigmaos-apply-pacman"
+if SIGMAOS_TEST_REGION_FILE="$test_tmp/region" run_channel dev >"$test_tmp/region.out" 2>"$test_tmp/region.err"; then
   fail "dev refuses a checkout whose pacman helper cannot run"
 fi
 if grep -Eq $'^(link|refresh)\t' "$log_file"; then
@@ -236,26 +236,26 @@ if grep -Eq $'^(link|refresh)\t' "$log_file"; then
 fi
 pass "dev refuses a region profile missing any fragment or a helper that cannot run"
 
-chmod +x "$checkout/bin/omarchy-apply-pacman"
-OMARCHY_TEST_REGION_FILE="$test_tmp/region" run_channel dev
+chmod +x "$checkout/bin/sigmaos-apply-pacman"
+SIGMAOS_TEST_REGION_FILE="$test_tmp/region" run_channel dev
 assert_log_line $'refresh\tedge' "dev proceeds with a checkout that supports the region"
 
 current_channel() {
-  OMARCHY_TEST_VERSION_CHANNEL="$1" \
-    OMARCHY_TEST_PACKAGES="$2" \
-    OMARCHY_PATH="$3" \
+  SIGMAOS_TEST_VERSION_CHANNEL="$1" \
+    SIGMAOS_TEST_PACKAGES="$2" \
+    SIGMAOS_PATH="$3" \
     PATH="$stub_bin:$ROOT/bin:$PATH" \
-    "$ROOT/bin/omarchy-channel-current"
+    "$ROOT/bin/sigmaos-channel-current"
 }
 
-[[ $(current_channel stable stable /usr/share/omarchy) == "stable" ]] || fail "current channel detects stable"
+[[ $(current_channel stable stable /usr/share/sigmaos) == "stable" ]] || fail "current channel detects stable"
 pass "current channel detects stable"
 
-[[ $(current_channel rc stable /usr/share/omarchy) == "rc" ]] || fail "current channel detects rc"
+[[ $(current_channel rc stable /usr/share/sigmaos) == "rc" ]] || fail "current channel detects rc"
 pass "current channel detects rc"
 
-[[ $(current_channel edge dev /usr/share/omarchy) == "edge" ]] || fail "current channel detects package-backed edge"
+[[ $(current_channel edge dev /usr/share/sigmaos) == "edge" ]] || fail "current channel detects package-backed edge"
 pass "current channel detects package-backed edge"
 
-[[ $(current_channel edge dev "$test_tmp/dev-checkout") == "dev" ]] || fail "current channel detects dev from OMARCHY_PATH"
-pass "current channel honors a dev link outside ~/omarchy"
+[[ $(current_channel edge dev "$test_tmp/dev-checkout") == "dev" ]] || fail "current channel detects dev from SIGMAOS_PATH"
+pass "current channel honors a dev link outside ~/sigmaos"

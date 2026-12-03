@@ -16,11 +16,11 @@ run_setup() (
   set -eE
   local dir=$1
   PATH="$ROOT/bin:$PATH"
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { printf 'add %s\n' "$*" >>"$dir/packages.log"; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { printf 'add %s\n' "$*" >>"$dir/packages.log"; }
 
-  OMARCHY_PROC_ROOT="$dir/proc" \
-    OMARCHY_SURFACE_LAPTOP7_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
+  SIGMAOS_PROC_ROOT="$dir/proc" \
+    SIGMAOS_SURFACE_LAPTOP7_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
     source "$setup"
 )
 
@@ -40,7 +40,7 @@ run_setup "$matching" >/dev/null
   mkdir -p "$firmware_root/qcom" "$firmware_root/updates/qcom"
   touch "$firmware_root/qcom/gen70500_sqe.fw.zst" "$firmware_root/updates/qcom/gen70500_sqe.fw"
   MODULES=() FILES=()
-  OMARCHY_SURFACE_LAPTOP7_FIRMWARE_ROOT="$firmware_root" \
+  SIGMAOS_SURFACE_LAPTOP7_FIRMWARE_ROOT="$firmware_root" \
     source "$matching/mkinitcpio.conf.d/surface-laptop-7-initramfs.conf"
 
   for module in "${MODULES[@]}"; do

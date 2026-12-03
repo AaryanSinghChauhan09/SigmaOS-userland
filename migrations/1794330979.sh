@@ -1,6 +1,6 @@
 echo "Replace Nautilus with Files as the file manager"
 
-omarchy-pkg-add folio
+sigmaos-pkg-add folio
 
 # The packaged mimeapps.list now names Files, but a personal one in ~/.config
 # still wins, so point any Nautilus association there at Files too.
@@ -10,7 +10,7 @@ if [[ -f $user_mimeapps ]] && grep -q "org.gnome.Nautilus.desktop" "$user_mimeap
 fi
 
 # A dock that still pins Nautilus pins Files instead.
-shell_json="$HOME/.config/omarchy/shell.json"
+shell_json="$HOME/.config/sigmaos/shell.json"
 if [[ -f $shell_json ]] && grep -q '"org.gnome.Nautilus"' "$shell_json"; then
   sed --follow-symlinks -i 's/"org\.gnome\.Nautilus"/"folio"/' "$shell_json"
 fi
@@ -18,7 +18,7 @@ fi
 # Nautilus goes, with its extensions and its previewer. nautilus-dropbox
 # depends on it, so it goes too. Only these: removing their dependencies as
 # well (pacman -s) would take whatever arrived with them first, which on some
-# installs is Papers and xdg-user-dirs, both Omarchy defaults.
+# installs is Papers and xdg-user-dirs, both SigmaOS defaults.
 nautilus_packages=()
 for package_name in nautilus nautilus-python nautilus-dropbox sushi; do
   pacman -Qq "$package_name" &>/dev/null && nautilus_packages+=("$package_name")

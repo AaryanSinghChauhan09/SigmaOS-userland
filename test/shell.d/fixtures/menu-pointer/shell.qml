@@ -6,7 +6,7 @@ import Quickshell
 ShellRoot {
   id: root
 
-  readonly property string resultPath: Quickshell.env("OMARCHY_QML_TEST_RESULT")
+  readonly property string resultPath: Quickshell.env("SIGMAOS_QML_TEST_RESULT")
   property var menu: null
   property var list: null
   property int waited: 0
@@ -34,7 +34,7 @@ ShellRoot {
   }
 
   Component.onCompleted: {
-    var component = Qt.createComponent(Quickshell.env("OMARCHY_PATH") + "/shell/plugins/menu/Menu.qml", Component.PreferSynchronous)
+    var component = Qt.createComponent(Quickshell.env("SIGMAOS_PATH") + "/shell/plugins/menu/Menu.qml", Component.PreferSynchronous)
     menu = component.createObject(root)
     if (!menu) finish("Menu.qml failed to load: " + component.errorString())
   }

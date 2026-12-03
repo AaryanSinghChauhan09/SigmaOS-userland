@@ -20,29 +20,29 @@ require_command jq
 TMPDIR=$(mktemp -d)
 
 parse_result=$(bash -c '
-  OMARCHY_PATH="$3"
+  SIGMAOS_PATH="$3"
   source "$1"
   parse_url "$2"
-' bash "$ROOT/bin/omarchy-chromium-ytdlp-host" '{"url":"https://example.test/watch?v=\"quoted\"&name=a\\b"}' "$ROOT")
+' bash "$ROOT/bin/sigmaos-chromium-ytdlp-host" '{"url":"https://example.test/watch?v=\"quoted\"&name=a\\b"}' "$ROOT")
 
 [[ $parse_result == "https://example.test/watch?v=\"quoted\"&name=a\\b" ]] ||
   fail "yt-dlp native host parses escaped JSON URLs" "$parse_result"
 pass "yt-dlp native host parses escaped JSON URLs"
 
 bash -c '
-  OMARCHY_PATH="$3"
+  SIGMAOS_PATH="$3"
   source "$1"
   valid_url "$2"
-' bash "$ROOT/bin/omarchy-chromium-ytdlp-host" "javascript:alert(1)" "$ROOT" &&
+' bash "$ROOT/bin/sigmaos-chromium-ytdlp-host" "javascript:alert(1)" "$ROOT" &&
   fail "yt-dlp native host rejects non-web URLs"
 pass "yt-dlp native host rejects non-web URLs"
 
 host_fn() {
-  OMARCHY_PATH="$ROOT" OMARCHY_YTDLP_DIR="${download_dir:-$TMPDIR}" bash -c '
+  SIGMAOS_PATH="$ROOT" SIGMAOS_YTDLP_DIR="${download_dir:-$TMPDIR}" bash -c '
     source "$1"
     shift
     "$@"
-  ' bash "$ROOT/bin/omarchy-chromium-ytdlp-host" "$@"
+  ' bash "$ROOT/bin/sigmaos-chromium-ytdlp-host" "$@"
 }
 
 download_dir="$TMPDIR/videos"
@@ -70,7 +70,7 @@ host_fn resolve_download_file "$download_dir/escape.mp4" &&
   fail "yt-dlp native host rejects a symlink that escapes the download dir"
 pass "yt-dlp native host rejects a symlink that escapes the download dir"
 
-host_fn resolve_download_file $'clip.mp4\nOMARCHY_FILE\t--include=not-a-file' &&
+host_fn resolve_download_file $'clip.mp4\nSIGMAOS_FILE\t--include=not-a-file' &&
   fail "yt-dlp native host rejects a path containing control characters"
 pass "yt-dlp native host rejects a path containing control characters"
 
@@ -100,7 +100,7 @@ decoded_title=$(host_fn decode_title '"My Great Clip"')
   fail "yt-dlp native host shows the page title on the toast" "$decoded_title"
 pass "yt-dlp native host shows the page title on the toast"
 
-forged_title=$(host_fn decode_title '"Clip\nOMARCHY_FILE\tPlay me\t--include=not-a-file"')
+forged_title=$(host_fn decode_title '"Clip\nSIGMAOS_FILE\tPlay me\t--include=not-a-file"')
 [[ $forged_title == "Clip" ]] ||
   fail "yt-dlp native host keeps only the readable part of a forged title" "$forged_title"
 pass "yt-dlp native host keeps only the readable part of a forged title"
@@ -127,8 +127,8 @@ source "$1"
 filepath=""
 while IFS= read -r line; do
   case $line in
-  OMARCHY_FILE*)
-    resolved=$(resolve_download_file "${line#OMARCHY_FILE$'\t'}") || continue
+  SIGMAOS_FILE*)
+    resolved=$(resolve_download_file "${line#SIGMAOS_FILE$'\t'}") || continue
     filepath=$resolved
     ;;
   esac
@@ -140,22 +140,22 @@ EOF
 # last one and the real path lands on a line the loop ignores.
 poisoned=$(
   printf '%s\n' \
-    $'OMARCHY_FILE\t'"$good_file" \
-    $'OMARCHY_FILE\tPlay me\t--include=not-a-file' \
+    $'SIGMAOS_FILE\t'"$good_file" \
+    $'SIGMAOS_FILE\tPlay me\t--include=not-a-file' \
     $'\t'"$good_file" |
-    OMARCHY_PATH="$ROOT" OMARCHY_YTDLP_DIR="$download_dir" bash "$parse_script" "$ROOT/bin/omarchy-chromium-ytdlp-host"
+    SIGMAOS_PATH="$ROOT" SIGMAOS_YTDLP_DIR="$download_dir" bash "$parse_script" "$ROOT/bin/sigmaos-chromium-ytdlp-host"
 )
 
 [[ $poisoned == "$expected" ]] ||
-  fail "yt-dlp native host keeps a real file after a forged OMARCHY_FILE record" "$poisoned"
-pass "yt-dlp native host keeps a real file after a forged OMARCHY_FILE record"
+  fail "yt-dlp native host keeps a real file after a forged SIGMAOS_FILE record" "$poisoned"
+pass "yt-dlp native host keeps a real file after a forged SIGMAOS_FILE record"
 
 # Everything above tests the helpers in isolation. Drive the real download_url with
 # stubbed tools so the yt-dlp invocation and the toast's click command are covered
 # too: a record template that carried the title again would pass every test above.
 fake_root="$TMPDIR/fake"
 mkdir -p "$fake_root/bin" "$fake_root/default"
-# A real install root carries the i18n catalogs omarchy-i18n reads.
+# A real install root carries the i18n catalogs sigmaos-i18n reads.
 ln -s "$ROOT/default/i18n" "$fake_root/default/i18n"
 fake_dir="$TMPDIR/fake-videos"
 mkdir -p "$fake_dir"
@@ -172,29 +172,29 @@ for arg in "$@"; do
     if [[ -n ${YTDLP_PROGRESS:-} ]]; then
       # What YouTube serves: an HLS video whose first report is a bogus 100%,
       # then a separate audio stream. Paced past the host's redraw throttle.
-      printf 'OMARCHY_PARTS\t616+251\n'
+      printf 'SIGMAOS_PARTS\t616+251\n'
       for record in 'downloading 616 100.0%' 'downloading 616   0.2%' 'downloading 616  50.0%' \
         'downloading 616  40.0%' 'finished 616 100.0%' 'downloading 251   0.0%' \
         'downloading 251  50.0%' 'finished 251 100.0%'; do
         read -r status format pct <<<"$record"
-        printf 'OMARCHY_PROG\t%s\t%s\t%s\n' "$status" "$format" "$pct"
+        printf 'SIGMAOS_PROG\t%s\t%s\t%s\n' "$status" "$format" "$pct"
         sleep 0.3
       done
     fi
-    printf 'OMARCHY_FILE\t%s\n' "$YTDLP_FAKE_FILE"
-    [[ -n ${YTDLP_SKIP_TITLE:-} ]] || printf 'OMARCHY_TITLE\t%s\n' '"My Great Clip"'
+    printf 'SIGMAOS_FILE\t%s\n' "$YTDLP_FAKE_FILE"
+    [[ -n ${YTDLP_SKIP_TITLE:-} ]] || printf 'SIGMAOS_TITLE\t%s\n' '"My Great Clip"'
     exit 0
   fi
 done
 exit 0
 EOF
 
-cat >"$fake_root/bin/omarchy-notification-send" <<'EOF'
+cat >"$fake_root/bin/sigmaos-notification-send" <<'EOF'
 #!/bin/bash
 printf '%s\n' "$*" >>"$NOTIFY_ARGV_LOG"
 EOF
 
-cat >"$fake_root/bin/omarchy-osd" <<'EOF'
+cat >"$fake_root/bin/sigmaos-osd" <<'EOF'
 #!/bin/bash
 while (($#)); do
   [[ $1 == -p ]] && printf '%s\n' "$2" >>"${OSD_LOG:-/dev/null}"
@@ -202,17 +202,17 @@ while (($#)); do
 done
 EOF
 
-for stub in omarchy-shell ffmpeg; do
+for stub in sigmaos-shell ffmpeg; do
   printf '#!/bin/bash\nexit 0\n' >"$fake_root/bin/$stub"
 done
 chmod +x "$fake_root/bin/"*
 
 YTDLP_ARGV_LOG="$ytdlp_argv" NOTIFY_ARGV_LOG="$notify_argv" YTDLP_FAKE_FILE="$fake_file" \
-  OMARCHY_PATH="$fake_root" OMARCHY_YTDLP_DIR="$fake_dir" \
+  SIGMAOS_PATH="$fake_root" SIGMAOS_YTDLP_DIR="$fake_dir" \
   bash -c '
     source "$1"
     download_url "$2"
-  ' bash "$ROOT/bin/omarchy-chromium-ytdlp-host" "https://example.test/watch" >/dev/null 2>&1
+  ' bash "$ROOT/bin/sigmaos-chromium-ytdlp-host" "https://example.test/watch" >/dev/null 2>&1
 
 (($(grep -c -- '--no-exec-before-download' "$ytdlp_argv") == 2)) ||
   fail "yt-dlp native host disarms configured exec hooks on both yt-dlp runs" "$(cat "$ytdlp_argv")"
@@ -220,7 +220,7 @@ pass "yt-dlp native host disarms configured exec hooks on both yt-dlp runs"
 
 # The stub answers with a title record whatever it is asked for, so assert the request
 # as well as the reply: without this the template could be dropped and nothing notice.
-grep -qF -- $'OMARCHY_TITLE\t%(title)j' "$ytdlp_argv" ||
+grep -qF -- $'SIGMAOS_TITLE\t%(title)j' "$ytdlp_argv" ||
   fail "yt-dlp native host asks for the title JSON-encoded" "$(cat "$ytdlp_argv")"
 pass "yt-dlp native host asks for the title JSON-encoded"
 
@@ -232,7 +232,7 @@ grep -q -- '--restrict-filenames' "$ytdlp_argv" &&
   fail "yt-dlp native host keeps spaces in the saved filename" "$(cat "$ytdlp_argv")"
 pass "yt-dlp native host keeps spaces in the saved filename"
 
-grep -qF -- $'OMARCHY_FILE\t%(title)s' "$ytdlp_argv" &&
+grep -qF -- $'SIGMAOS_FILE\t%(title)s' "$ytdlp_argv" &&
   fail "yt-dlp native host never prints the title into the file record" "$(cat "$ytdlp_argv")"
 pass "yt-dlp native host never prints the title into the file record"
 
@@ -248,11 +248,11 @@ pass "yt-dlp native host toasts the page title, not the sanitised filename"
 : >"$notify_argv"
 : >"$ytdlp_argv"
 YTDLP_ARGV_LOG="$ytdlp_argv" NOTIFY_ARGV_LOG="$notify_argv" YTDLP_FAKE_FILE="$fake_file" \
-  YTDLP_SKIP_TITLE=1 OMARCHY_PATH="$fake_root" OMARCHY_YTDLP_DIR="$fake_dir" \
+  YTDLP_SKIP_TITLE=1 SIGMAOS_PATH="$fake_root" SIGMAOS_YTDLP_DIR="$fake_dir" \
   bash -c '
     source "$1"
     download_url "$2"
-  ' bash "$ROOT/bin/omarchy-chromium-ytdlp-host" "https://example.test/watch" >/dev/null 2>&1
+  ' bash "$ROOT/bin/sigmaos-chromium-ytdlp-host" "https://example.test/watch" >/dev/null 2>&1
 
 grep -qF -- "Download complete Real_Clip [id]" "$notify_argv" ||
   fail "yt-dlp native host falls back to the filename when no title record arrives" "$(cat "$notify_argv")"
@@ -262,11 +262,11 @@ pass "yt-dlp native host falls back to the filename when no title record arrives
 # with a bogus 100%. The OSD shows them as one bar that only moves forward.
 osd_log="$TMPDIR/osd-log"
 YTDLP_ARGV_LOG="$ytdlp_argv" NOTIFY_ARGV_LOG="$notify_argv" YTDLP_FAKE_FILE="$fake_file" \
-  YTDLP_PROGRESS=1 OSD_LOG="$osd_log" OMARCHY_PATH="$fake_root" OMARCHY_YTDLP_DIR="$fake_dir" \
+  YTDLP_PROGRESS=1 OSD_LOG="$osd_log" SIGMAOS_PATH="$fake_root" SIGMAOS_YTDLP_DIR="$fake_dir" \
   bash -c '
     source "$1"
     download_url "$2"
-  ' bash "$ROOT/bin/omarchy-chromium-ytdlp-host" "https://example.test/watch" >/dev/null 2>&1
+  ' bash "$ROOT/bin/sigmaos-chromium-ytdlp-host" "https://example.test/watch" >/dev/null 2>&1
 
 shown=$(paste -sd' ' "$osd_log")
 [[ $shown == "0 45 90 95 100" ]] ||
@@ -274,10 +274,10 @@ shown=$(paste -sd' ' "$osd_log")
 pass "yt-dlp native host shows video and audio as one bar that only moves forward"
 
 # The stub replays progress records whatever it is asked for, so assert the requests.
-grep -qF -- $'video:OMARCHY_PARTS\t%(format_id)s' "$ytdlp_argv" ||
+grep -qF -- $'video:SIGMAOS_PARTS\t%(format_id)s' "$ytdlp_argv" ||
   fail "yt-dlp native host asks which streams make up the download" "$(cat "$ytdlp_argv")"
 pass "yt-dlp native host asks which streams make up the download"
 
-grep -qF -- $'download:OMARCHY_PROG\t%(progress.status)s\t%(info.format_id)s\t%(progress._percent_str)s' "$ytdlp_argv" ||
+grep -qF -- $'download:SIGMAOS_PROG\t%(progress.status)s\t%(info.format_id)s\t%(progress._percent_str)s' "$ytdlp_argv" ||
   fail "yt-dlp native host tags each progress report with its status and stream" "$(cat "$ytdlp_argv")"
 pass "yt-dlp native host tags each progress report with its status and stream"

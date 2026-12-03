@@ -1,9 +1,9 @@
-mkdir -p ~/.config/omarchy
+mkdir -p ~/.config/sigmaos
 
-cat >~/.config/omarchy/agent.conf <<EOF
-helper=$HOME/.local/share/omarchy/bin/omarchy-agent
+cat >~/.config/sigmaos/agent.conf <<EOF
+helper=$HOME/.local/share/sigmaos/bin/sigmaos-agent
 EOF
 
-cat >"$HOME/.local/bin/omarchy-shim" <<EOF
-exec "$OMARCHY_PATH/bin/omarchy-agent" "$@"
+cat >"$HOME/.local/bin/sigmaos-shim" <<EOF
+exec "$SIGMAOS_PATH/bin/sigmaos-agent" "$@"
 EOF

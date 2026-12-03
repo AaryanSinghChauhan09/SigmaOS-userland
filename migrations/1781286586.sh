@@ -1,4 +1,4 @@
 echo "Replace Satty with Tensaku"
 
-omarchy-pkg-add tensaku
-omarchy-pkg-drop satty
+sigmaos-pkg-add tensaku
+sigmaos-pkg-drop satty

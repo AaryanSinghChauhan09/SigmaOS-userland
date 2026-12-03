@@ -8,9 +8,9 @@ trap 'rm -rf "$test_tmp"' EXIT
 mock_bin="$test_tmp/bin"
 call_log="$test_tmp/calls.log"
 mkdir -p "$mock_bin"
-export PATH="$mock_bin:$PATH" CALL_LOG="$call_log" OMARCHY_PATH="$ROOT"
+export PATH="$mock_bin:$PATH" CALL_LOG="$call_log" SIGMAOS_PATH="$ROOT"
 export HYPRLAND_INSTANCE_SIGNATURE="test-session"
-export EXPECTED_PATH="$PATH" EXPECTED_OMARCHY_PATH="$OMARCHY_PATH"
+export EXPECTED_PATH="$PATH" EXPECTED_SIGMAOS_PATH="$SIGMAOS_PATH"
 
 cat >"$mock_bin/systemd-run" <<'SH'
 #!/bin/bash
@@ -40,18 +40,18 @@ trap 'rm -f "$CALL_LOG.inhibited"' EXIT
 "$@"
 SH
 
-for command in uwsm omarchy-state omarchy-hyprland-window-close-all omarchy-osd omarchy-shell omarchy-notification-send sleep timeout systemctl; do
+for command in uwsm sigmaos-state sigmaos-hyprland-window-close-all sigmaos-osd sigmaos-shell sigmaos-notification-send sleep timeout systemctl; do
   cat >"$mock_bin/$command" <<'SH'
 #!/bin/bash
 
 command=${0##*/}
 printf '%s %s\n' "$command" "$*" >>"$CALL_LOG"
 case $command in
-  omarchy-osd)
-    [[ $PATH == "$EXPECTED_PATH" && $OMARCHY_PATH == "$EXPECTED_OMARCHY_PATH" && $HYPRLAND_INSTANCE_SIGNATURE == "test-session" ]] || exit 38
+  sigmaos-osd)
+    [[ $PATH == "$EXPECTED_PATH" && $SIGMAOS_PATH == "$EXPECTED_SIGMAOS_PATH" && $HYPRLAND_INSTANCE_SIGNATURE == "test-session" ]] || exit 38
     touch "$CALL_LOG.environment"
     ;;
-  omarchy-hyprland-window-close-all)
+  sigmaos-hyprland-window-close-all)
     if [[ ${BLOCK_WINDOW_CLOSE:-false} == "true" ]]; then
       /usr/bin/sleep 10
     fi
@@ -59,7 +59,7 @@ case $command in
   sleep)
     /usr/bin/sleep 0.3
     ;;
-  omarchy-notification-send)
+  sigmaos-notification-send)
     [[ ${FAIL_NOTIFICATION:-false} != "true" ]] || exit 42
     ;;
   timeout)
@@ -88,14 +88,14 @@ run_power_command() {
 
   : >"$call_log"
   rm -f "$CALL_LOG.grace" "$CALL_LOG.worker" "$CALL_LOG.environment"
-  "$ROOT/bin/omarchy-system" "$action"
+  "$ROOT/bin/sigmaos-system" "$action"
 }
 
 # The OSD waits so a quick exit doesn't flash it, and the exit never waits for the OSD.
 assert_delayed_osd() {
   local label="$1" exit_line osd_line
   exit_line=$(grep -n -m1 -E '^(systemctl|uwsm) ' "$CALL_LOG" | cut -d: -f1)
-  osd_line=$(grep -n -m1 '^omarchy-osd ' "$CALL_LOG" | cut -d: -f1)
+  osd_line=$(grep -n -m1 '^sigmaos-osd ' "$CALL_LOG" | cut -d: -f1)
   grep -q '^sleep 2$' "$CALL_LOG" && (( exit_line < osd_line )) || fail "$label shows its OSD only after the exit request"
 }
 
@@ -104,59 +104,59 @@ for action in reboot logout; do
   (( $(wc -l <"$call_log") == 1 )) || fail "$action preparation runs outside the launching terminal"
   [[ -s $CALL_LOG.worker ]] || fail "$action schedules its worker"
   grep -q -- '--property=RuntimeMaxSec=30s' "$CALL_LOG" || fail "$action bounds the worker lifetime"
-  PATH=/stale/bin OMARCHY_PATH=/stale/checkout HYPRLAND_INSTANCE_SIGNATURE=stale /bin/bash "$CALL_LOG.worker" || fail "$action worker succeeds"
+  PATH=/stale/bin SIGMAOS_PATH=/stale/checkout HYPRLAND_INSTANCE_SIGNATURE=stale /bin/bash "$CALL_LOG.worker" || fail "$action worker succeeds"
   [[ -f $CALL_LOG.environment ]] || fail "$action forwards the caller environment over stale manager values"
-  grep -q '^timeout 2s omarchy-hyprland-window-close-all --wait$' "$CALL_LOG" || fail "$action waits for application exit with a deadline"
+  grep -q '^timeout 2s sigmaos-hyprland-window-close-all --wait$' "$CALL_LOG" || fail "$action waits for application exit with a deadline"
   assert_delayed_osd "$action"
   rm -f "$CALL_LOG.grace"
   BLOCK_WINDOW_CLOSE=true bash "$CALL_LOG.worker" || fail "$action proceeds after the close deadline"
-  ! grep -q '^omarchy-notification-send ' "$CALL_LOG" || fail "$action does not report a close timeout as failure"
+  ! grep -q '^sigmaos-notification-send ' "$CALL_LOG" || fail "$action does not report a close timeout as failure"
   : >"$call_log"
   rm -f "$CALL_LOG.grace"
   if FAIL_EXIT=true bash "$CALL_LOG.worker"; then
     fail "$action propagates a rejected exit request"
   fi
-  grep -q "^omarchy-notification-send -u critical ${action^} failed " "$CALL_LOG" || fail "$action reports a rejected exit request"
-  ! grep -q '^omarchy-osd ' "$CALL_LOG" || fail "$action shows no OSD when the exit is rejected quickly"
-  grep -q '^omarchy-shell -q osd close$' "$CALL_LOG" || fail "$action closes its OSD when the exit is rejected"
+  grep -q "^sigmaos-notification-send -u critical ${action^} failed " "$CALL_LOG" || fail "$action reports a rejected exit request"
+  ! grep -q '^sigmaos-osd ' "$CALL_LOG" || fail "$action shows no OSD when the exit is rejected quickly"
+  grep -q '^sigmaos-shell -q osd close$' "$CALL_LOG" || fail "$action closes its OSD when the exit is rejected"
   pass "$action waits outside the launching terminal and delays its OSD"
 done
 
 run_power_command shutdown || fail "shutdown service is scheduled"
 grep -q '^systemd-run --user --collect --quiet --property=Type=exec --property=RuntimeMaxSec=30s .* shutdown --execute$' "$CALL_LOG" || fail "shutdown uses a bounded service outside the launching terminal"
-PATH=/stale/bin OMARCHY_PATH=/stale/checkout HYPRLAND_INSTANCE_SIGNATURE=stale /bin/bash "$CALL_LOG.worker" || fail "protected shutdown succeeds"
+PATH=/stale/bin SIGMAOS_PATH=/stale/checkout HYPRLAND_INSTANCE_SIGNATURE=stale /bin/bash "$CALL_LOG.worker" || fail "protected shutdown succeeds"
 [[ -f $CALL_LOG.environment ]] || fail "shutdown forwards the caller environment over stale manager values"
 grep -q '^systemd-inhibit --what=sleep:idle:handle-lid-switch .* --mode=block .* --inhibited$' "$CALL_LOG" || fail "shutdown blocks sleep and lid handling"
 inhibit_line=$(grep -n '^systemd-inhibit ' "$CALL_LOG" | cut -d: -f1)
-osd_line=$(grep -n '^omarchy-osd ' "$CALL_LOG" | cut -d: -f1)
+osd_line=$(grep -n '^sigmaos-osd ' "$CALL_LOG" | cut -d: -f1)
 (( inhibit_line < osd_line )) || fail "inhibition precedes preparation"
-grep -q '^omarchy-state clear re\*-required$' "$CALL_LOG" || fail "shutdown clears restart state"
-grep -q '^timeout 2s omarchy-hyprland-window-close-all --wait$' "$CALL_LOG" || fail "shutdown waits for applications with a deadline"
+grep -q '^sigmaos-state clear re\*-required$' "$CALL_LOG" || fail "shutdown clears restart state"
+grep -q '^timeout 2s sigmaos-hyprland-window-close-all --wait$' "$CALL_LOG" || fail "shutdown waits for applications with a deadline"
 assert_delayed_osd shutdown
 grep -q '^systemctl poweroff --no-wall$' "$CALL_LOG" || fail "poweroff runs after the grace period while inhibited"
 [[ ! -f $CALL_LOG.inhibited ]] || fail "accepted poweroff releases inhibition"
-! grep -q '^omarchy-notification-send ' "$CALL_LOG" || fail "successful shutdown sends no failure notification"
+! grep -q '^sigmaos-notification-send ' "$CALL_LOG" || fail "successful shutdown sends no failure notification"
 pass "shutdown stays inhibited through preparation and the poweroff request"
 
 : >"$call_log"
 rm -f "$CALL_LOG.grace" "$CALL_LOG.poweroff"
 # Dev link/unlink can leave the user manager pointing at a removed checkout.
-OMARCHY_PATH="$test_tmp/removed-checkout" bash "$CALL_LOG.worker" || fail "shutdown uses its own script when the service environment is stale"
+SIGMAOS_PATH="$test_tmp/removed-checkout" bash "$CALL_LOG.worker" || fail "shutdown uses its own script when the service environment is stale"
 [[ -f $CALL_LOG.poweroff ]] || fail "shutdown reaches poweroff with a stale service environment"
 [[ ! -f $CALL_LOG.inhibited ]] || fail "shutdown releases inhibition with a stale service environment"
-! grep -q '^omarchy-notification-send ' "$CALL_LOG" || fail "stale service environment sends no failure notification"
+! grep -q '^sigmaos-notification-send ' "$CALL_LOG" || fail "stale service environment sends no failure notification"
 pass "shutdown uses its own script when the service environment is stale"
 
 : >"$call_log"
 rm -f "$CALL_LOG.grace" "$CALL_LOG.poweroff"
 BLOCK_WINDOW_CLOSE=true bash "$CALL_LOG.worker" || fail "shutdown proceeds while window closing is blocked"
 [[ -f $CALL_LOG.poweroff ]] || fail "poweroff follows the window-close deadline"
-! grep -q '^omarchy-notification-send ' "$CALL_LOG" || fail "shutdown does not report a close timeout as failure"
+! grep -q '^sigmaos-notification-send ' "$CALL_LOG" || fail "shutdown does not report a close timeout as failure"
 pass "blocked window closing cannot prevent poweroff"
 
 for action in reboot shutdown logout; do
   : >"$call_log"
-  if FAIL_SYSTEMD_RUN=true "$ROOT/bin/omarchy-system" "$action"; then
+  if FAIL_SYSTEMD_RUN=true "$ROOT/bin/sigmaos-system" "$action"; then
     fail "$action aborts when scheduling fails"
   fi
 
@@ -176,7 +176,7 @@ for failure in FAIL_INHIBIT FAIL_POWEROFF; do
   if (( status != expected_status )); then
     fail "$failure propagates to the service"
   fi
-  grep -q '^omarchy-notification-send -u critical Shutdown failed Could not complete shutdown. Please try again.$' "$CALL_LOG" || fail "$failure notifies the user"
+  grep -q '^sigmaos-notification-send -u critical Shutdown failed Could not complete shutdown. Please try again.$' "$CALL_LOG" || fail "$failure notifies the user"
   [[ ! -f $CALL_LOG.inhibited ]] || fail "$failure releases inhibition"
   if [[ $failure == "FAIL_INHIBIT" ]]; then
     (( $(wc -l <"$call_log") == 2 )) || fail "inhibitor failure leaves applications alone"
@@ -195,10 +195,10 @@ for action in logout reboot shutdown; do
   for route in "$action" "system $action"; do
     : >"$call_log"
     read -ra args <<<"$route"
-    "$ROOT/bin/omarchy" "${args[@]}" || fail "$route dispatches"
-    grep -q "omarchy-system $action --execute$" "$call_log" || fail "$route forwards the action"
+    "$ROOT/bin/sigmaos" "${args[@]}" || fail "$route dispatches"
+    grep -q "sigmaos-system $action --execute$" "$call_log" || fail "$route forwards the action"
     : >"$call_log"
-    "$ROOT/bin/omarchy" "${args[@]}" --help >/dev/null || fail "$route help succeeds"
+    "$ROOT/bin/sigmaos" "${args[@]}" --help >/dev/null || fail "$route help succeeds"
     [[ ! -s $call_log ]] || fail "$route help never schedules a session exit"
   done
   pass "$action aliases and system routes forward the action safely"
@@ -206,17 +206,17 @@ done
 
 for action in logout reboot shutdown; do
   : >"$call_log"
-  "$ROOT/bin/omarchy-system" "$action" --help >/dev/null || fail "direct $action help succeeds"
-  if "$ROOT/bin/omarchy-system" "$action" --typo >/dev/null 2>&1; then
+  "$ROOT/bin/sigmaos-system" "$action" --help >/dev/null || fail "direct $action help succeeds"
+  if "$ROOT/bin/sigmaos-system" "$action" --typo >/dev/null 2>&1; then
     fail "direct $action rejects an unknown mode"
   fi
-  if "$ROOT/bin/omarchy-system" "$action" --execute unexpected >/dev/null 2>&1; then
+  if "$ROOT/bin/sigmaos-system" "$action" --execute unexpected >/dev/null 2>&1; then
     fail "direct $action rejects extra arguments"
   fi
   [[ ! -s $call_log ]] || fail "direct $action help and invalid arguments never schedule an exit"
   pass "direct $action help and invalid arguments are safe"
 done
-"$ROOT/bin/omarchy" system lock --help | grep -q 'omarchy-system-lock' || fail "system lock remains routed to its own command"
+"$ROOT/bin/sigmaos" system lock --help | grep -q 'sigmaos-system-lock' || fail "system lock remains routed to its own command"
 pass "existing system subcommands keep their routes"
 
 cat >"$mock_bin/busctl" <<'SH'
@@ -230,8 +230,8 @@ run_power_command firmware || fail "firmware reboot service is scheduled"
 if FIRMWARE_SETUP=no bash "$CALL_LOG.worker"; then
   fail "firmware reboot fails without firmware setup support"
 fi
-! grep -q 'omarchy-hyprland-window-close-all' "$CALL_LOG" || fail "unsupported firmware reboot leaves applications open"
-grep -q '^omarchy-notification-send -u critical Reboot to BIOS failed ' "$CALL_LOG" || fail "unsupported firmware reboot is reported"
+! grep -q 'sigmaos-hyprland-window-close-all' "$CALL_LOG" || fail "unsupported firmware reboot leaves applications open"
+grep -q '^sigmaos-notification-send -u critical Reboot to BIOS failed ' "$CALL_LOG" || fail "unsupported firmware reboot is reported"
 : >"$call_log"
 FIRMWARE_SETUP=yes bash "$CALL_LOG.worker" || fail "supported firmware reboot succeeds"
 grep -q '^systemctl reboot --firmware-setup --no-wall$' "$CALL_LOG" || fail "firmware reboot asks for the firmware setup"

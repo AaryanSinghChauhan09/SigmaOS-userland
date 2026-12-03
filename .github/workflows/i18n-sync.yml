@@ -5,7 +5,7 @@ name: Sync translations
 # vets and publishes it to the i18n-sync branch; one credential-less Muse
 # runner per pending language translates; a single collect job validates
 # everything and land merges it as one pull request. Modeled on
-# omarchy-site's translate-news workflow; keep the Muse install pin in step
+# sigmaos-site's translate-news workflow; keep the Muse install pin in step
 # with it.
 #
 # Repository settings this needs: the MUSE_API_KEY Actions secret (and an
@@ -19,7 +19,7 @@ on:
     branches: [quattro]
     paths:
       - 'default/i18n/en/**'
-      - 'default/omarchy/omarchy-menu.jsonc'
+      - 'default/sigmaos/sigmaos-menu.jsonc'
       - 'default/hypr/bindings/**'
       - 'manual/*.md'
       - 'shell/**'

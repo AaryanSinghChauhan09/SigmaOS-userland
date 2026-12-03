@@ -21,7 +21,7 @@ if ! command -v google-chrome-stable >/dev/null; then
 fi
 
 look_theme() {
-  "$ROOT/bin/omarchy-agent-look-theme" "$1" --out "$test_tmp/preview.png"
+  "$ROOT/bin/sigmaos-agent-look-theme" "$1" --out "$test_tmp/preview.png"
 }
 
 # A stock theme is what a good theme looks like: nothing to report.
@@ -57,17 +57,17 @@ if output=$(look_theme "$test_tmp/typo"); then
 fi
 [[ $output == *"aren't #rrggbb: "*"red #ffffff-typo"*"blue #GGGGGG"* ]] || fail "the theme check names the unreadable colors" "$output"
 
-# Omarchy reads a color between single quotes as well as double, and ignores
+# SigmaOS reads a color between single quotes as well as double, and ignores
 # a comment after it.
 cp -r "$ROOT/themes/kanagawa" "$test_tmp/single"
 sed -i -E -e "s/^(accent = )\"(.*)\"/\\1'\\2'/" -e 's/^(blue = .*)$/\1 # the links/' "$test_tmp/single/colors.toml"
 grep -q "^accent = '#" "$test_tmp/single/colors.toml" && grep -q '^blue = "#.*" # the links$' "$test_tmp/single/colors.toml" ||
   fail "the fixture has a single-quoted color and a commented one"
-output=$(look_theme "$test_tmp/single") || fail "a single-quoted or commented color is read as Omarchy reads it" "$output"
+output=$(look_theme "$test_tmp/single") || fail "a single-quoted or commented color is read as SigmaOS reads it" "$output"
 pass "the theme check names a color that isn't #rrggbb"
 
 look_page() {
-  "$ROOT/bin/omarchy-agent-look-page" "$@" 2>&1
+  "$ROOT/bin/sigmaos-agent-look-page" "$@" 2>&1
 }
 
 # A game reads a key two ways: once per press, and held across frames. The
@@ -93,7 +93,7 @@ output=$(look_page "$test_tmp/keys.html" --keys "ArrowLeft ArrowRight" --out "$t
 pass "look page presses each key once, holds it across frames, and releases it"
 
 # A file keeps its fragment, and --theme puts that theme's palette in it, in
-# place of one already there, as omarchy-games-vibes-launch does for the current theme.
+# place of one already there, as sigmaos-games-vibes-launch does for the current theme.
 cat >"$test_tmp/hash.html" <<'EOF'
 <!doctype html><html><body><script>
 const hash = new URLSearchParams(location.hash.slice(1));
@@ -127,15 +127,15 @@ pass "look page never reports an earlier screenshot as a new one"
 pass "look page runs without the browser's sandbox only where the browser can't start one"
 
 look_app() {
-  PATH="$test_tmp/bin:$PATH" "$ROOT/bin/omarchy-agent-look-app" "$@" 2>&1
+  PATH="$test_tmp/bin:$PATH" "$ROOT/bin/sigmaos-agent-look-app" "$@" 2>&1
 }
 
 # An app with the template's hook draws itself, at the size asked for.
 mkdir -p "$test_tmp/bin"
 cat >"$test_tmp/hooked" <<EOF
 #!/bin/bash
-echo "\$OMARCHY_LOOK_SIZE" >"$test_tmp/size"
-magick -size 8x8 xc:red "\$OMARCHY_LOOK_SCREENSHOT"
+echo "\$SIGMAOS_LOOK_SIZE" >"$test_tmp/size"
+magick -size 8x8 xc:red "\$SIGMAOS_LOOK_SCREENSHOT"
 EOF
 chmod +x "$test_tmp/hooked"
 output=$(look_app --size 640x480 --out "$test_tmp/app.png" -- "$test_tmp/hooked") || fail "look app captures an app that draws itself" "$output"
@@ -147,7 +147,7 @@ pass "look app passes --size to an app that draws itself"
 cat >"$test_tmp/gpuless" <<EOF
 #!/bin/bash
 echo -n "\$QT_QUICK_BACKEND " >>"$test_tmp/backends"
-[[ \$QT_QUICK_BACKEND == "software" ]] && magick -size 8x8 xc:red "\$OMARCHY_LOOK_SCREENSHOT"
+[[ \$QT_QUICK_BACKEND == "software" ]] && magick -size 8x8 xc:red "\$SIGMAOS_LOOK_SCREENSHOT"
 exit 0
 EOF
 chmod +x "$test_tmp/gpuless"
@@ -157,19 +157,19 @@ pass "look app draws on the GPU and falls back to software without one"
 
 # Another theme and language reach the app through a home of its own, and
 # the user's stay as they were.
-mkdir -p "$test_tmp/home/.config/omarchy/themes/paper" "$test_tmp/home/.local/state/omarchy/current/theme"
-echo 'accent = "#000001"' >"$test_tmp/home/.config/omarchy/themes/paper/colors.toml"
-echo 'accent = "#ffffff"' >"$test_tmp/home/.local/state/omarchy/current/theme/colors.toml"
-echo en >"$test_tmp/home/.config/omarchy/language"
+mkdir -p "$test_tmp/home/.config/sigmaos/themes/paper" "$test_tmp/home/.local/state/sigmaos/current/theme"
+echo 'accent = "#000001"' >"$test_tmp/home/.config/sigmaos/themes/paper/colors.toml"
+echo 'accent = "#ffffff"' >"$test_tmp/home/.local/state/sigmaos/current/theme/colors.toml"
+echo en >"$test_tmp/home/.config/sigmaos/language"
 cat >"$test_tmp/themed" <<EOF
 #!/bin/bash
-cat "\$HOME/.local/state/omarchy/current/theme/colors.toml" "\$HOME/.config/omarchy/language" >"$test_tmp/seen"
-magick -size 8x8 xc:red "\$OMARCHY_LOOK_SCREENSHOT"
+cat "\$HOME/.local/state/sigmaos/current/theme/colors.toml" "\$HOME/.config/sigmaos/language" >"$test_tmp/seen"
+magick -size 8x8 xc:red "\$SIGMAOS_LOOK_SCREENSHOT"
 EOF
 chmod +x "$test_tmp/themed"
 output=$(HOME="$test_tmp/home" look_app --theme Paper --language da --out "$test_tmp/app.png" -- "$test_tmp/themed") || fail "look app shows an app in another theme and language" "$output"
 [[ $(<"$test_tmp/seen") == $'accent = "#000001"\nda' ]] || fail "look app hands the app the theme and language asked for" "$(<"$test_tmp/seen")"
-[[ $(<"$test_tmp/home/.config/omarchy/language") == "en" ]] || fail "look app leaves the user's language alone"
+[[ $(<"$test_tmp/home/.config/sigmaos/language") == "en" ]] || fail "look app leaves the user's language alone"
 output=$(HOME="$test_tmp/home" look_app --language da --out "$test_tmp/app.png" -- "$test_tmp/themed") || fail "look app shows an app in another language" "$output"
 [[ $(<"$test_tmp/seen") == $'accent = "#ffffff"\nda' ]] || fail "look app keeps the user's theme when only the language changes" "$(<"$test_tmp/seen")"
 pass "look app shows an app in another theme or language without changing the user's"
@@ -251,8 +251,8 @@ pass "look app finds a window a wrapper started before exiting"
 # started as itself with its own arguments.
 cat >"$test_tmp/undrawn" <<EOF
 #!/bin/bash
-# OMARCHY_LOOK_SCREENSHOT
-[[ -n \${OMARCHY_LOOK_SCREENSHOT:-} ]] && exit 0
+# SIGMAOS_LOOK_SCREENSHOT
+[[ -n \${SIGMAOS_LOOK_SCREENSHOT:-} ]] && exit 0
 echo "\$*" >"$test_tmp/undrawn.args"
 sleep 60 &
 echo \$! >"$test_tmp/plain.pid"

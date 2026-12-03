@@ -26,10 +26,10 @@ cat >"$test_tmp/bin/systemctl" <<'SH'
 #!/bin/bash
 exit 1
 SH
-for command in omarchy-pkg-present pacman; do
+for command in sigmaos-pkg-present pacman; do
   printf '#!/bin/bash\nexit 0\n' >"$test_tmp/bin/$command"
 done
-cat >"$test_tmp/bin/omarchy-pkg-drop" <<'SH'
+cat >"$test_tmp/bin/sigmaos-pkg-drop" <<'SH'
 #!/bin/bash
 touch "$CUPS_TEST_DIR/dropped"
 SH
@@ -64,7 +64,7 @@ run_case() {
   rm -f "$test_tmp/dropped" "$test_tmp/marker" "$test_tmp/privileged-read"
   printf '%s\n' "$contents" >"$test_tmp/printers.conf"
   local status=0
-  CUPS_TEST_MODE="$mode" OMARCHY_CUPS_BROWSED_REMOVAL_MARKER="$test_tmp/marker" \
+  CUPS_TEST_MODE="$mode" SIGMAOS_CUPS_BROWSED_REMOVAL_MARKER="$test_tmp/marker" \
     PATH="$test_tmp/bin:$PATH" bash -euo pipefail "$ROOT/migrations/1788009111.sh" >"$test_tmp/output" 2>&1 || status=$?
   (( status == expected )) || fail "$label returns the expected status" "$(/bin/cat "$test_tmp/output")"
   [[ -e $test_tmp/privileged-read ]] || fail "$label reads queues with privilege"
@@ -91,7 +91,7 @@ rm -f "$test_tmp/dropped" "$test_tmp/marker" "$test_tmp/privileged-read"
 status=0
 CUPS_TEST_RESPONSE=empty CUPS_TEST_MODE=denied \
   LC_ALL=C LC_MESSAGES=de_DE.UTF-8 LANGUAGE=de \
-  OMARCHY_CUPS_BROWSED_REMOVAL_MARKER="$test_tmp/marker" \
+  SIGMAOS_CUPS_BROWSED_REMOVAL_MARKER="$test_tmp/marker" \
   PATH="$test_tmp/bin:$PATH" bash -euo pipefail "$ROOT/migrations/1788009111.sh" >"$test_tmp/output" 2>&1 || status=$?
 (( status == 0 )) || fail "empty queues under a non-English locale permit removal" "$(/bin/cat "$test_tmp/output")"
 [[ -e $test_tmp/dropped && -e $test_tmp/marker ]] || fail "empty queues complete removal"

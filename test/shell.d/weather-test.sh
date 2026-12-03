@@ -33,7 +33,7 @@ assertEqual(weather.wttrLocationQuery('  ', null, null), '', 'weather treats a b
 
 const unset = weather.parseLocationFile('')
 const detected = weather.parseLocationFile('{"name":"Amsterdam","latitude":52.37403,"longitude":4.88969,"country":"NL","timezone":"Europe/Amsterdam"}')
-assertDeepEqual(detected, { name: 'Amsterdam', latitude: 52.37403, longitude: 4.88969 }, 'weather reads a geo.omarchy.org answer with the weather.json parser')
+assertDeepEqual(detected, { name: 'Amsterdam', latitude: 52.37403, longitude: 4.88969 }, 'weather reads a geo.sigmaos.org answer with the weather.json parser')
 assertDeepEqual(weather.effectiveLocation(unset, detected), detected, 'weather reports for the detected place when none is stored')
 assertDeepEqual(weather.effectiveLocation({ name: 'New York', latitude: null, longitude: null }, detected).name, 'New York', 'weather keeps a stored name over the detected place')
 assertDeepEqual(weather.effectiveLocation({ name: '', latitude: 34.02577, longitude: -118.7804 }, detected).latitude, 34.02577, 'weather keeps stored coordinates over the detected place')
@@ -130,18 +130,18 @@ test_tmp=$(mktemp -d)
 trap 'rm -rf "$test_tmp"' EXIT
 
 weather_location() {
-  HOME="$test_tmp" "$ROOT/bin/omarchy-weather-location" "$@"
+  HOME="$test_tmp" "$ROOT/bin/sigmaos-weather-location" "$@"
 }
 
 weather_location --set "Malibu" "34.02577,-118.7804"
-[[ $(jq -c . "$test_tmp/.local/state/omarchy/settings/weather.json") == '{"name":"Malibu","latitude":34.02577,"longitude":-118.7804}' ]] || fail "weather location stores name and coordinates as JSON"
+[[ $(jq -c . "$test_tmp/.local/state/sigmaos/settings/weather.json") == '{"name":"Malibu","latitude":34.02577,"longitude":-118.7804}' ]] || fail "weather location stores name and coordinates as JSON"
 pass "weather location stores name and coordinates as JSON"
 
 [[ $(weather_location) == "Malibu" ]] || fail "weather location returns the stored name"
 pass "weather location returns the stored name"
 
 weather_location --set "New York"
-[[ $(jq -c . "$test_tmp/.local/state/omarchy/settings/weather.json") == '{"name":"New York"}' ]] || fail "weather location stores a bare name as JSON"
+[[ $(jq -c . "$test_tmp/.local/state/sigmaos/settings/weather.json") == '{"name":"New York"}' ]] || fail "weather location stores a bare name as JSON"
 [[ $(weather_location) == "New York" ]] || fail "weather location returns a bare stored name"
 pass "weather location stores and returns a bare name"
 
@@ -151,18 +151,18 @@ fi
 pass "weather location rejects malformed coordinates"
 
 weather_location --set "Malibu" "34.02577,-118.7804"
-stored=$(cat "$test_tmp/.local/state/omarchy/settings/weather.json")
+stored=$(cat "$test_tmp/.local/state/sigmaos/settings/weather.json")
 for coords in 91,0 0,-180.01; do
   if weather_location --set "Nowhere" "$coords" 2>/dev/null; then
     fail "weather location rejects coordinates off the globe: $coords"
   fi
 done
-[[ $(cat "$test_tmp/.local/state/omarchy/settings/weather.json") == "$stored" ]] || fail "weather location keeps the stored location when coordinates are off the globe"
+[[ $(cat "$test_tmp/.local/state/sigmaos/settings/weather.json") == "$stored" ]] || fail "weather location keeps the stored location when coordinates are off the globe"
 weather_location --set "Pole" "-90,180" || fail "weather location accepts coordinates on the edge of the globe"
 pass "weather location rejects coordinates off the globe"
 
 weather_location --clear
-[[ ! -e "$test_tmp/.local/state/omarchy/settings/weather.json" ]] || fail "weather location clear removes the state file"
+[[ ! -e "$test_tmp/.local/state/sigmaos/settings/weather.json" ]] || fail "weather location clear removes the state file"
 pass "weather location clear removes the state file"
 
 mkdir -p "$test_tmp/bin"
@@ -172,6 +172,6 @@ printf '%s\n' "${@: -1}" >>"$HOME/curl-urls"
 printf '%s\n' '{"name":"Amsterdam","latitude":52.37403,"longitude":4.88969,"country":"NL","timezone":"Europe/Amsterdam"}'
 EOF
 chmod +x "$test_tmp/bin/curl"
-[[ $(PATH="$test_tmp/bin:$PATH" weather_location) == "Amsterdam" ]] || fail "weather location names the place geo.omarchy.org detected"
-[[ $(cat "$test_tmp/curl-urls") == "https://geo.omarchy.org/" ]] || fail "weather location asks only geo.omarchy.org" "$(cat "$test_tmp/curl-urls")"
-pass "weather location names the place geo.omarchy.org detected when none is stored"
+[[ $(PATH="$test_tmp/bin:$PATH" weather_location) == "Amsterdam" ]] || fail "weather location names the place geo.sigmaos.org detected"
+[[ $(cat "$test_tmp/curl-urls") == "https://geo.sigmaos.org/" ]] || fail "weather location asks only geo.sigmaos.org" "$(cat "$test_tmp/curl-urls")"
+pass "weather location names the place geo.sigmaos.org detected when none is stored"

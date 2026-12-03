@@ -31,17 +31,17 @@ case "$*" in
 esac
 SH
 
-cat >"$work/bin/omarchy-brightness-keyboard-mute" <<'SH'
+cat >"$work/bin/sigmaos-brightness-keyboard-mute" <<'SH'
 #!/bin/bash
-printf 'omarchy-brightness-keyboard-mute %s\n' "$*" >>"$CALLS"
+printf 'sigmaos-brightness-keyboard-mute %s\n' "$*" >>"$CALLS"
 SH
 
-cat >"$work/bin/omarchy-osd" <<'SH'
+cat >"$work/bin/sigmaos-osd" <<'SH'
 #!/bin/bash
-printf 'omarchy-osd %s\n' "$*" >>"$CALLS"
+printf 'sigmaos-osd %s\n' "$*" >>"$CALLS"
 SH
 
-cat >"$work/bin/omarchy-audio-tuning" <<'SH'
+cat >"$work/bin/sigmaos-audio-tuning" <<'SH'
 #!/bin/bash
 case ${1:-} in
   fronted-sink) exit 1 ;;
@@ -114,7 +114,7 @@ calls() {
 # --- pactl output is parsed in the C locale, whatever the caller's ---
 
 : >"$CALLS"
-LC_ALL=en_US.UTF-8 omarchy-audio-output-set-default 42 alsa_output.speakers 2>/dev/null || true
+LC_ALL=en_US.UTF-8 sigmaos-audio-output-set-default 42 alsa_output.speakers 2>/dev/null || true
 grep -qx 'C pactl list sink-inputs' "$CALLS" ||
   fail 'audio-output-set-default reads sink-inputs in the C locale' "$(calls)"
 grep -q 'pactl move-sink-input 42 alsa_output.speakers' "$CALLS" ||
@@ -122,13 +122,13 @@ grep -q 'pactl move-sink-input 42 alsa_output.speakers' "$CALLS" ||
 pass 'audio-output-set-default reads sink-inputs in the C locale'
 
 : >"$CALLS"
-LC_ALL=en_US.UTF-8 omarchy-audio-output-sink "virtual_sink" >/dev/null 2>&1
+LC_ALL=en_US.UTF-8 sigmaos-audio-output-sink "virtual_sink" >/dev/null 2>&1
 grep -qx 'C pactl list sink-inputs' "$CALLS" ||
   fail 'audio-output-sink reads sink-inputs in the C locale' "$(calls)"
 pass 'audio-output-sink reads sink-inputs in the C locale'
 
 : >"$CALLS"
-LC_ALL=en_US.UTF-8 omarchy-audio-output-switch 2>/dev/null || true
+LC_ALL=en_US.UTF-8 sigmaos-audio-output-switch 2>/dev/null || true
 grep -qx 'C pactl -f json list sinks' "$CALLS" ||
   fail 'audio-output-switch reads sinks in the C locale' "$(calls)"
 grep -qx 'C pactl get-sink-volume alsa_output.headphones' "$CALLS" ||
@@ -138,7 +138,7 @@ grep -qx 'C pactl get-sink-mute alsa_output.headphones' "$CALLS" ||
 pass 'audio-output-switch reads pactl outputs in the C locale'
 
 : >"$CALLS"
-LC_ALL=en_US.UTF-8 omarchy-audio-output-volume +5 2>/dev/null || true
+LC_ALL=en_US.UTF-8 sigmaos-audio-output-volume +5 2>/dev/null || true
 grep -qx 'C pactl get-sink-volume alsa_output.speakers' "$CALLS" ||
   fail 'audio-output-volume reads sink volume in the C locale' "$(calls)"
 grep -qx 'C pactl get-sink-mute alsa_output.speakers' "$CALLS" ||
@@ -147,22 +147,22 @@ pass 'audio-output-volume reads pactl outputs in the C locale'
 
 : >"$CALLS"
 (
-  eval "$(sed -n '/^app_streams() {/,/^}/p' "$ROOT/bin/omarchy-audio-tuning")"
+  eval "$(sed -n '/^app_streams() {/,/^}/p' "$ROOT/bin/sigmaos-audio-tuning")"
   LC_ALL=en_US.UTF-8 app_streams 2>/dev/null >/dev/null
 )
 grep -qx 'C pactl list sink-inputs' "$CALLS" ||
   fail 'audio-tuning app_streams reads sink-inputs in the C locale' "$(calls)"
 pass 'audio-tuning app_streams reads sink-inputs in the C locale'
 
-# --- omarchy-audio-input-mute ---
+# --- sigmaos-audio-input-mute ---
 
 rm -f "$MIC_STATE"
 : >"$CALLS"
-if omarchy-audio-input-mute 2>"$work/err"; then
+if sigmaos-audio-input-mute 2>"$work/err"; then
   fail 'input mute with no microphone fails' "$(calls)"
 fi
 grep -qx 'No microphone found.' "$work/err" || fail 'input mute with no microphone says so' "$(cat "$work/err")"
-grep -qx 'omarchy-osd -i microphone-off -m No microphone found' "$CALLS" ||
+grep -qx 'sigmaos-osd -i microphone-off -m No microphone found' "$CALLS" ||
   fail 'input mute with no microphone shows it' "$(calls)"
 ! grep -qE 'set-mute|keyboard-mute' "$CALLS" ||
   fail 'input mute with no microphone toggles nothing' "$(calls)"
@@ -170,20 +170,20 @@ pass 'input mute says there is no microphone, and toggles nothing'
 
 echo on >"$MIC_STATE"
 : >"$CALLS"
-omarchy-audio-input-mute || fail 'input mute with a microphone succeeds' "$(calls)"
+sigmaos-audio-input-mute || fail 'input mute with a microphone succeeds' "$(calls)"
 [[ $(cat "$MIC_STATE") == "muted" ]] || fail 'input mute toggles the microphone' "$(calls)"
-grep -qx 'omarchy-brightness-keyboard-mute on' "$CALLS" &&
-  grep -qx 'omarchy-osd -i microphone-muted -m Microphone muted' "$CALLS" ||
+grep -qx 'sigmaos-brightness-keyboard-mute on' "$CALLS" &&
+  grep -qx 'sigmaos-osd -i microphone-muted -m Microphone muted' "$CALLS" ||
   fail 'input mute shows the microphone muted after muting it' "$(calls)"
 : >"$CALLS"
-omarchy-audio-input-mute || fail 'input mute with a muted microphone succeeds' "$(calls)"
+sigmaos-audio-input-mute || fail 'input mute with a muted microphone succeeds' "$(calls)"
 [[ $(cat "$MIC_STATE") == "on" ]] || fail 'input mute unmutes a muted microphone' "$(calls)"
-grep -qx 'omarchy-brightness-keyboard-mute off' "$CALLS" &&
-  grep -qx 'omarchy-osd -i microphone -m Microphone on' "$CALLS" ||
+grep -qx 'sigmaos-brightness-keyboard-mute off' "$CALLS" &&
+  grep -qx 'sigmaos-osd -i microphone -m Microphone on' "$CALLS" ||
   fail 'input mute shows the microphone on after unmuting it' "$(calls)"
 pass 'input mute still toggles a microphone and shows what it became'
 
-# --- omarchy-audio-sink-availability ---
+# --- sigmaos-audio-sink-availability ---
 
 # A headset jack input with nothing plugged in, a virtual source (no ports)
 # and a filter's source (one port of unknown availability).
@@ -215,18 +215,18 @@ OUT
 
 : >"$CALLS"
 expected=$'alsa_input.pci-0000_00_1f.3.analog-stereo\t0\neasyeffects_source\t1\neffect_output.mic-filter\t1'
-actual=$(omarchy-audio-sink-availability sources)
+actual=$(sigmaos-audio-sink-availability sources)
 [[ $actual == "$expected" ]] || fail 'source availability reports an empty jack input unavailable' "$actual"
 grep -qx 'C pactl list sources' "$CALLS" || fail 'source availability reads pactl in the C locale' "$(calls)"
 pass 'source availability reports an empty jack input unavailable'
 
 : >"$CALLS"
-actual=$(LC_ALL=de_DE.UTF-8 omarchy-audio-sink-availability)
+actual=$(LC_ALL=de_DE.UTF-8 sigmaos-audio-sink-availability)
 [[ $actual == $'alsa_output.pci-0000_00_1f.3.analog-stereo\t0' ]] || fail 'sink availability reports an empty headphone jack unavailable' "$actual"
 grep -qx 'C pactl list sinks' "$CALLS" || fail 'sink availability reads pactl in the C locale whatever the caller'"'"'s' "$(calls)"
 pass 'sink availability reports an empty headphone jack unavailable, in the C locale'
 
-# --- omarchy-audio-input-set-default ---
+# --- sigmaos-audio-input-set-default ---
 
 moved() {
   grep ' pactl move-source-output ' "$CALLS" | awk '{ print $4 }' | tr '\n' ' '
@@ -253,7 +253,7 @@ Source Output #91
 		media.name = "node.link-group = in a title"
 OUT
 : >"$CALLS"
-LC_ALL=en_US.UTF-8 omarchy-audio-input-set-default 113 virtual_mic
+LC_ALL=en_US.UTF-8 sigmaos-audio-input-set-default 113 virtual_mic
 grep -qx 'wpctl set-default 113' "$CALLS" || fail 'input set-default selects the node' "$(calls)"
 grep -q ' pactl set-default-source virtual_mic$' "$CALLS" || fail 'input set-default names the default source' "$(calls)"
 grep -qx 'C pactl list source-outputs' "$CALLS" || fail 'input set-default reads the recordings in the C locale' "$(calls)"
@@ -274,6 +274,6 @@ Source Output #14
 		node.group = "pipewire.dummy"
 OUT
 : >"$CALLS"
-omarchy-audio-input-set-default 43 alsa_input.pci-0000_00_1f.3.analog-stereo
+sigmaos-audio-input-set-default 43 alsa_input.pci-0000_00_1f.3.analog-stereo
 [[ $(moved) == "12 13 14 " ]] || fail 'input set-default still moves every other recording' "$(moved)"
 pass 'input set-default still moves every other recording'

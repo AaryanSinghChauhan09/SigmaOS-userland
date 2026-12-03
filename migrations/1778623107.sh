@@ -1,3 +1,3 @@
 echo "Install MPRIS support for mpv"
 
-omarchy-pkg-add mpv-mpris
+sigmaos-pkg-add mpv-mpris

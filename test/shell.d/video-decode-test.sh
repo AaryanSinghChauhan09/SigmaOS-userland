@@ -4,18 +4,18 @@ set -euo pipefail
 
 source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/base-test.sh"
 
-helper="$ROOT/bin/omarchy-install-video-decode"
+helper="$ROOT/bin/sigmaos-install-video-decode"
 test_tmp=$(mktemp -d)
 trap 'rm -rf "$test_tmp"' EXIT
 
 # The Snapdragon check answers from a file, so each case picks the platform.
 mkdir -p "$test_tmp/bin"
-cat >"$test_tmp/bin/omarchy-hw-aarch64-qualcomm" <<'STUB'
+cat >"$test_tmp/bin/sigmaos-hw-aarch64-qualcomm" <<'STUB'
 #!/bin/bash
-[[ -e $OMARCHY_TEST_QUALCOMM ]]
+[[ -e $SIGMAOS_TEST_QUALCOMM ]]
 STUB
-chmod +x "$test_tmp/bin/omarchy-hw-aarch64-qualcomm"
-export OMARCHY_TEST_QUALCOMM="$test_tmp/qualcomm"
+chmod +x "$test_tmp/bin/sigmaos-hw-aarch64-qualcomm"
+export SIGMAOS_TEST_QUALCOMM="$test_tmp/qualcomm"
 export PATH="$test_tmp/bin:$ROOT/bin:$PATH"
 
 new_home() {
@@ -31,7 +31,7 @@ run_helper() {
 shipped="$ROOT/config/chromium-flags.conf"
 features=$(grep -- '^--enable-features=' "$shipped")
 
-touch "$OMARCHY_TEST_QUALCOMM"
+touch "$SIGMAOS_TEST_QUALCOMM"
 home=$(new_home shipped)
 cp "$shipped" "$home/.config/chromium-flags.conf"
 cp "$shipped" "$home/.config/chrome-flags.conf"
@@ -45,14 +45,14 @@ for conf in "$home/.config/chromium-flags.conf" "$home/.config/chrome-flags.conf
 done
 pass "a Snapdragon laptop gets the Chrome and Chromium settings once, even when the helper runs twice"
 
-rm "$OMARCHY_TEST_QUALCOMM"
+rm "$SIGMAOS_TEST_QUALCOMM"
 home=$(new_home other)
 cp "$shipped" "$home/.config/chromium-flags.conf"
 run_helper "$home"
 cmp -s "$shipped" "$home/.config/chromium-flags.conf" || fail "other machines keep Chromium's flags" "$(cat "$home/.config/chromium-flags.conf")"
 pass "other machines keep Chromium's flags"
 
-touch "$OMARCHY_TEST_QUALCOMM"
+touch "$SIGMAOS_TEST_QUALCOMM"
 home=$(new_home user-choices)
 printf '%s\n' '--use-angle=vulkan' '--enable-features=AcceleratedVideoDecoder' >"$home/.config/chromium-flags.conf"
 run_helper "$home"

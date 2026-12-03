@@ -16,12 +16,12 @@ run_setup() (
   set -eE
   local dir=$1
   PATH="$ROOT/bin:$PATH"
-  omarchy-hw-aarch64-qualcomm() { return 0; }
-  omarchy-pkg-add() { printf 'add %s\n' "$*" >>"$dir/packages.log"; }
+  sigmaos-hw-aarch64-qualcomm() { return 0; }
+  sigmaos-pkg-add() { printf 'add %s\n' "$*" >>"$dir/packages.log"; }
   surface-laptop8-usb4-firmware() { printf 'usb4 %s\n' "$*" >>"$dir/packages.log"; return 2; }
 
-  OMARCHY_PROC_ROOT="$dir/proc" \
-    OMARCHY_SURFACE_LAPTOP8_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
+  SIGMAOS_PROC_ROOT="$dir/proc" \
+    SIGMAOS_SURFACE_LAPTOP8_MKINITCPIO_DIR="$dir/mkinitcpio.conf.d" \
     source "$setup"
 )
 
@@ -46,7 +46,7 @@ done
     "$firmware_root/$board/qcadsp8480.mbn" "$firmware_root/updates/$board/qcadsp8480.mbn" \
     "$firmware_root/updates/$board/adsp_dtbs.elf" "$firmware_root/$board/cdsp_dtbs.elf"
   MODULES=() FILES=()
-  OMARCHY_SURFACE_LAPTOP8_FIRMWARE_ROOT="$firmware_root" \
+  SIGMAOS_SURFACE_LAPTOP8_FIRMWARE_ROOT="$firmware_root" \
     source "$matching/mkinitcpio.conf.d/surface-laptop8-initramfs.conf"
 
   for module in "${MODULES[@]}"; do

@@ -1,3 +1,3 @@
-if omarchy-hw-asus-rog; then
-  omarchy-pkg-add asusctl
+if sigmaos-hw-asus-rog; then
+  sigmaos-pkg-add asusctl
 fi

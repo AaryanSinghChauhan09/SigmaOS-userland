@@ -13,54 +13,54 @@ trap 'rm -rf "$tmpdir"' EXIT
 stub_dir="$tmpdir/bin"
 home_dir="$tmpdir/home"
 state_home="$tmpdir/state"
-toggles_dir="$state_home/omarchy/toggles/hypr"
+toggles_dir="$state_home/sigmaos/toggles/hypr"
 mkdir -p "$stub_dir" "$home_dir"
 
-for command in hyprctl omarchy-notification-send omarchy-restart-terminal omarchy-theme-set-foot omarchy-restart-btop; do
+for command in hyprctl sigmaos-notification-send sigmaos-restart-terminal sigmaos-theme-set-foot sigmaos-restart-btop; do
   printf '#!/bin/bash\nprintf "%%s\\n" "%s $*" >>"%s/commands.log"\n' "$command" "$tmpdir" >"$stub_dir/$command"
 done
 chmod +x "$stub_dir"/*
 
 run() {
-  HOME="$home_dir" XDG_RUNTIME_DIR="$tmpdir" XDG_STATE_HOME="$state_home" XDG_CONFIG_HOME="$home_dir/.config" OMARCHY_PATH="$ROOT" PATH="$stub_dir:$ROOT/bin:$PATH" "$@"
+  HOME="$home_dir" XDG_RUNTIME_DIR="$tmpdir" XDG_STATE_HOME="$state_home" XDG_CONFIG_HOME="$home_dir/.config" SIGMAOS_PATH="$ROOT" PATH="$stub_dir:$ROOT/bin:$PATH" "$@"
 }
 
-[[ $(run omarchy-hyprland-window-transparency) == "transparent" ]] || fail "windows start out transparent"
+[[ $(run sigmaos-hyprland-window-transparency) == "transparent" ]] || fail "windows start out transparent"
 pass "windows start out transparent"
 
-run omarchy-hyprland-window-transparency glassy
-[[ $(run omarchy-hyprland-window-transparency) == "glassy" ]] || fail "glassy windows are reported"
+run sigmaos-hyprland-window-transparency glassy
+[[ $(run sigmaos-hyprland-window-transparency) == "glassy" ]] || fail "glassy windows are reported"
 cmp -s "$ROOT/default/hypr/toggles/window-glassy.lua" "$toggles_dir/window-glassy.lua" || fail "glassy windows are loaded after the theme"
 grep -qx 'hyprctl reload' "$tmpdir/commands.log" || fail "new transparency reloads Hyprland"
-grep -q '^omarchy-restart-btop ' "$tmpdir/commands.log" || fail "new transparency reloads running btop windows"
-! grep -q '^omarchy-notification-send' "$tmpdir/commands.log" || fail "new transparency is shown, not announced"
+grep -q '^sigmaos-restart-btop ' "$tmpdir/commands.log" || fail "new transparency reloads running btop windows"
+! grep -q '^sigmaos-notification-send' "$tmpdir/commands.log" || fail "new transparency is shown, not announced"
 pass "glassy windows override the theme"
 
-run omarchy-hyprland-window-transparency opaque
-[[ $(run omarchy-hyprland-window-transparency) == "opaque" ]] || fail "opaque windows are reported"
+run sigmaos-hyprland-window-transparency opaque
+[[ $(run sigmaos-hyprland-window-transparency) == "opaque" ]] || fail "opaque windows are reported"
 [[ ! -e $toggles_dir/window-glassy.lua ]] || fail "opaque windows replace glassy ones"
 pass "opaque windows replace glassy ones"
 
-run omarchy-hyprland-window-transparency transparent
-[[ $(run omarchy-hyprland-window-transparency) == "transparent" ]] || fail "transparent windows are reported"
+run sigmaos-hyprland-window-transparency transparent
+[[ $(run sigmaos-hyprland-window-transparency) == "transparent" ]] || fail "transparent windows are reported"
 [[ ! -e $toggles_dir/window-opaque.lua ]] || fail "transparent windows drop the override"
 pass "transparent windows drop the override"
 
-if run omarchy-hyprland-window-transparency frosted 2>/dev/null; then
+if run sigmaos-hyprland-window-transparency frosted 2>/dev/null; then
   fail "unknown transparency is refused"
 fi
 pass "unknown transparency is refused"
 
 # A failed save keeps the transparency already chosen.
-run omarchy-hyprland-window-transparency glassy
+run sigmaos-hyprland-window-transparency glassy
 chmod a-w "$toggles_dir"
-if run omarchy-hyprland-window-transparency opaque 2>/dev/null; then
+if run sigmaos-hyprland-window-transparency opaque 2>/dev/null; then
   chmod u+w "$toggles_dir"
   fail "a failed save is reported"
 fi
 chmod u+w "$toggles_dir"
-[[ $(run omarchy-hyprland-window-transparency) == "glassy" ]] || fail "a failed save keeps the transparency already chosen"
-run omarchy-hyprland-window-transparency transparent
+[[ $(run sigmaos-hyprland-window-transparency) == "glassy" ]] || fail "a failed save keeps the transparency already chosen"
+run sigmaos-hyprland-window-transparency transparent
 pass "a failed save keeps the transparency already chosen"
 
 # GTK apps only ask Hyprland for blur under a CSS backdrop-filter, so glassy
@@ -68,29 +68,29 @@ pass "a failed save keeps the transparency already chosen"
 gtk_css="$home_dir/.config/gtk-4.0/gtk.css"
 mkdir -p "${gtk_css%/*}"
 printf 'label { color: red; }\n' >"$gtk_css"
-run omarchy-hyprland-window-transparency glassy
+run sigmaos-hyprland-window-transparency glassy
 grep -qxF "@import url(\"file://$ROOT/default/gtk/glass.css\");" "$gtk_css" || fail "glassy GTK apps import the backdrop blur"
 grep -qx 'label { color: red; }' "$gtk_css" || fail "glassy keeps the user's own GTK CSS"
-run omarchy-hyprland-window-transparency glassy
-(( $(grep -c 'omarchy-glass begin' "$gtk_css") == 1 )) || fail "glassy GTK apps import the backdrop blur once"
-run omarchy-hyprland-window-transparency transparent
+run sigmaos-hyprland-window-transparency glassy
+(( $(grep -c 'sigmaos-glass begin' "$gtk_css") == 1 )) || fail "glassy GTK apps import the backdrop blur once"
+run sigmaos-hyprland-window-transparency transparent
 [[ $(<"$gtk_css") == 'label { color: red; }' ]] || fail "leaving glassy restores the user's GTK CSS"
 printf 'label { color: red; }' >"$gtk_css"
-run omarchy-hyprland-window-transparency glassy
-run omarchy-hyprland-window-transparency transparent
+run sigmaos-hyprland-window-transparency glassy
+run sigmaos-hyprland-window-transparency transparent
 [[ $(od -An -c "$gtk_css" | tr -d ' \n') == 'label{color:red;}' ]] || fail "leaving glassy restores GTK CSS without a final newline"
 
 # A GTK config that cannot be written fails the change.
 printf 'label { color: red; }\n' >"$gtk_css"
 chmod a-w "$gtk_css"
 : >"$tmpdir/commands.log"
-if run omarchy-hyprland-window-transparency glassy 2>/dev/null; then
+if run sigmaos-hyprland-window-transparency glassy 2>/dev/null; then
   chmod u+w "$gtk_css"
   fail "a GTK config that cannot be written fails the change"
 fi
 chmod u+w "$gtk_css"
-[[ $(run omarchy-hyprland-window-transparency) == "transparent" ]] || fail "a failed change keeps the previous choice"
-run omarchy-hyprland-window-transparency transparent
+[[ $(run sigmaos-hyprland-window-transparency) == "transparent" ]] || fail "a failed change keeps the previous choice"
+run sigmaos-hyprland-window-transparency transparent
 pass "glassy GTK apps get a backdrop blur, and leaving glassy takes it out"
 
 # Glassy fades terminals with the window, so their theme files only ask for
@@ -104,12 +104,12 @@ printf 'background = #000000' >"$theme_dir/ghostty.conf"
 printf 'theme[main_bg]="#102030"\n' >"$theme_dir/btop.theme"
 cp -r "$theme_dir" "$tmpdir/theme-before"
 
-run omarchy-hyprland-window-transparency glassy
-run omarchy-theme-set-glass "$theme_dir"
-run omarchy-theme-set-glass "$theme_dir"
+run sigmaos-hyprland-window-transparency glassy
+run sigmaos-theme-set-glass "$theme_dir"
+run sigmaos-theme-set-glass "$theme_dir"
 grep -qx 'blur=yes' "$theme_dir/foot.ini" || fail "glassy foot asks for blur"
 (( $(grep -c '^\[colors-dark\]' "$theme_dir/foot.ini") == 1 )) || fail "glassy foot joins the section the theme already has"
-(( $(grep -c 'omarchy-glass begin' "$theme_dir/foot.ini") == 1 )) || fail "glassy terminals get the glass once"
+(( $(grep -c 'sigmaos-glass begin' "$theme_dir/foot.ini") == 1 )) || fail "glassy terminals get the glass once"
 ! grep -q '^alpha' "$theme_dir/foot.ini" || fail "glassy foot keeps a solid background, as the window fades it"
 grep -qx "gtk-custom-css = $ROOT/default/gtk/glass.css" "$theme_dir/ghostty.conf" || fail "glassy ghostty loads the GTK backdrop blur"
 grep -qx 'background = #000000' "$theme_dir/ghostty.conf" || fail "glassy ends the line before its block"
@@ -124,15 +124,15 @@ pass "glassy terminals ask for blur and leave their background to the window"
 
 # A see-through background an earlier glassy gave a terminal would double up
 # with the window fade, so it comes out.
-printf '# omarchy-glass begin\n[window]\nopacity = 0.65\n# omarchy-glass end\n' >>"$theme_dir/alacritty.toml"
-run omarchy-theme-set-glass "$theme_dir"
+printf '# sigmaos-glass begin\n[window]\nopacity = 0.65\n# sigmaos-glass end\n' >>"$theme_dir/alacritty.toml"
+run sigmaos-theme-set-glass "$theme_dir"
 cmp -s "$tmpdir/theme-before/alacritty.toml" "$theme_dir/alacritty.toml" || fail "an earlier glassy background comes out"
 pass "an earlier glassy background comes out"
 
 # A file without a final newline gets one with the glass, and loses it again
 # when the glass comes out, so leaving glassy restores every file byte for byte.
-run omarchy-hyprland-window-transparency transparent
-run omarchy-theme-set-glass "$theme_dir"
+run sigmaos-hyprland-window-transparency transparent
+run sigmaos-theme-set-glass "$theme_dir"
 diff -r "$tmpdir/theme-before" "$theme_dir" || fail "leaving glassy restores the terminal files"
 pass "leaving glassy restores the terminal files byte for byte"
 
@@ -142,7 +142,7 @@ pass "leaving glassy restores the terminal files byte for byte"
 # typescript.
 if command -v script >/dev/null; then
   foot_home="$tmpdir/foot-home"
-  foot_theme="$foot_home/.local/state/omarchy/current/theme"
+  foot_theme="$foot_home/.local/state/sigmaos/current/theme"
   mkdir -p "$foot_theme" "$tmpdir/foot-bin"
   printf 'background = "#102030"\nforeground = "#ffffff"\n' >"$foot_theme/colors.toml"
   printf '[colors-dark]\nbackground=102030\n' >"$foot_theme/foot.ini"
@@ -159,7 +159,7 @@ if command -v script >/dev/null; then
 
   set_foot() {
     : >"$tmpdir/pgrep.log"
-    HOME="$foot_home" PATH="$tmpdir/foot-bin:$ROOT/bin:$PATH" omarchy-theme-set-foot
+    HOME="$foot_home" PATH="$tmpdir/foot-bin:$ROOT/bin:$PATH" sigmaos-theme-set-foot
     sleep 0.3
     # A kernel without CONFIG_PROC_CHILDREN needs a second scan for the shells.
     scans=1
@@ -169,7 +169,7 @@ if command -v script >/dev/null; then
 
   set_foot
   grep -qF $'\e]11;[100]#102030' "$tmpdir/typescript" || fail "running foot terminals stay opaque without glass"
-  printf '# omarchy-glass begin\n[colors-dark]\nalpha=0.65\nblur=yes\n# omarchy-glass end\n' >>"$foot_theme/foot.ini"
+  printf '# sigmaos-glass begin\n[colors-dark]\nalpha=0.65\nblur=yes\n# sigmaos-glass end\n' >>"$foot_theme/foot.ini"
   set_foot
   grep -qF $'\e]11;[65]#102030' "$tmpdir/typescript" || fail "running foot terminals turn glassy"
   pass "running foot terminals take the theme's background alpha, found in one process scan"
@@ -184,7 +184,7 @@ if command -v script >/dev/null; then
       "$missing_pid" "$missing_pid" "$shell_pid" >"$tmpdir/no-children-bin/pgrep"
     chmod +x "$tmpdir/no-children-bin/pgrep"
     printf 'background = "#203040"\nforeground = "#ffffff"\n' >"$foot_theme/colors.toml"
-    HOME="$foot_home" PATH="$tmpdir/no-children-bin:$ROOT/bin:$PATH" omarchy-theme-set-foot
+    HOME="$foot_home" PATH="$tmpdir/no-children-bin:$ROOT/bin:$PATH" sigmaos-theme-set-foot
     sleep 0.3
     grep -qF '#203040' "$tmpdir/typescript" || fail "foot terminals retint without the kernel's children list"
     pass "foot terminals retint without the kernel's children list"

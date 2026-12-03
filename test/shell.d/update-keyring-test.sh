@@ -12,9 +12,9 @@ log_file="$test_tmp/keyring.log"
 mkdir -p "$stub_bin"
 
 # Behavior is driven by env vars so each case can pick its failure point:
-# KEYRING_TEST_PKG_MISSING     exit status of omarchy-pkg-missing (default 1: installed)
+# KEYRING_TEST_PKG_MISSING     exit status of sigmaos-pkg-missing (default 1: installed)
 # KEYRING_TEST_LIST_FAIL_ON    which --list-keys call fails, counted per run (default: none)
-# KEYRING_TEST_WKD_STATUS      exit status of the WKD lookup of Omarchy's key (default 0)
+# KEYRING_TEST_WKD_STATUS      exit status of the WKD lookup of SigmaOS's key (default 0)
 # KEYRING_TEST_REINSTALL_STATUS exit status of the archlinux-keyring refresh (default 0)
 # KEYRING_TEST_WARN=1          pacman prints --needed's notice and another warning
 # KEYRING_TEST_ALARM_TRUST     starting validity of the SigmaOS ARM key: f (trusted),
@@ -89,7 +89,7 @@ if [[ $1 == "pacman" && $* == *archlinux-keyring* ]]; then
   # warning that must still reach the person running the update.
   if [[ ${KEYRING_TEST_WARN:-0} == 1 ]]; then
     echo "warning: archlinux-keyring-20260909-1 is up to date -- skipping" >&2
-    echo "warning: omarchy-keyring-20251027-1 is up to date -- skipping" >&2
+    echo "warning: sigmaos-keyring-20251027-1 is up to date -- skipping" >&2
     echo "warning: some other warning" >&2
     echo " there is nothing to do"
   fi
@@ -100,38 +100,38 @@ exit 0
 SH
 chmod +x "$stub_bin/sudo"
 
-cat >"$stub_bin/omarchy-pkg-missing" <<'SH'
+cat >"$stub_bin/sigmaos-pkg-missing" <<'SH'
 #!/bin/bash
 
 exit "${KEYRING_TEST_PKG_MISSING:-1}"
 SH
-chmod +x "$stub_bin/omarchy-pkg-missing"
+chmod +x "$stub_bin/sigmaos-pkg-missing"
 
 # KEYRING_TEST_ARM=1: SigmaOS ARM's keyring is installed.
 # KEYRING_TEST_PLATFORM: the platform (default x86).
-cat >"$stub_bin/omarchy-pkg-present" <<'SH'
+cat >"$stub_bin/sigmaos-pkg-present" <<'SH'
 #!/bin/bash
 
 [[ ($* == "archlinuxarm-keyring" && ${KEYRING_TEST_ARM:-0} == 1) || " ${KEYRING_TEST_INSTALLED:-} " == *" $* "* ]]
 SH
-chmod +x "$stub_bin/omarchy-pkg-present"
+chmod +x "$stub_bin/sigmaos-pkg-present"
 
-cat >"$stub_bin/omarchy-hw-aarch64" <<'SH'
+cat >"$stub_bin/sigmaos-hw-aarch64" <<'SH'
 #!/bin/bash
 
 [[ ${KEYRING_TEST_PLATFORM:-x86} == aarch64* ]]
 SH
-chmod +x "$stub_bin/omarchy-hw-aarch64"
+chmod +x "$stub_bin/sigmaos-hw-aarch64"
 
-cat >"$stub_bin/omarchy-pkg-add" <<'SH'
+cat >"$stub_bin/sigmaos-pkg-add" <<'SH'
 #!/bin/bash
 
 printf 'pkg-add\t%s\n' "$1" >>"$KEYRING_TEST_LOG"
 exit 0
 SH
-chmod +x "$stub_bin/omarchy-pkg-add"
+chmod +x "$stub_bin/sigmaos-pkg-add"
 
-# Omarchy's key comes from its WKD, looked up by an unprivileged gpg.
+# SigmaOS's key comes from its WKD, looked up by an unprivileged gpg.
 cat >"$stub_bin/gpg" <<'SH'
 #!/bin/bash
 
@@ -148,16 +148,16 @@ chmod +x "$stub_bin/gpg" "$stub_bin/gpgconf"
 # The platform's keyrings list is read at a fixed path; the test runs a copy
 # rewritten to read a fixture there.
 platform_keyrings="$test_tmp/platform-keyrings"
-sed "s|/usr/share/omarchy-platform/keyrings|$platform_keyrings|" "$ROOT/bin/omarchy-update-keyring" >"$test_tmp/omarchy-update-keyring"
-chmod +x "$test_tmp/omarchy-update-keyring"
+sed "s|/usr/share/sigmaos-platform/keyrings|$platform_keyrings|" "$ROOT/bin/sigmaos-update-keyring" >"$test_tmp/sigmaos-update-keyring"
+chmod +x "$test_tmp/sigmaos-update-keyring"
 
 run_keyring() {
   printf '%s\n' "${KEYRING_TEST_ALARM_TRUST-f}" >"$test_tmp/alarm-trust"
   KEYRING_TEST_LOG="$log_file" \
     KEYRING_TEST_DIR="$test_tmp" \
-    OMARCHY_PATH="$ROOT" \
+    SIGMAOS_PATH="$ROOT" \
     PATH="$stub_bin:$PATH" \
-    "$test_tmp/omarchy-update-keyring" "$@"
+    "$test_tmp/sigmaos-update-keyring" "$@"
 }
 
 # Everything healthy: the key and package are present, the reinstall works.
@@ -171,9 +171,9 @@ grep -F "Keys are correct" "$test_tmp/ok.out" >/dev/null ||
   fail "update-keyring reports success when the keyring is healthy" "$(cat "$test_tmp/ok.out")"
 pass "update-keyring reports success when the keyring is healthy"
 
-grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring$' "$log_file" ||
-  fail "update-keyring refreshes the Arch and Omarchy keyrings, installing only newer ones" "$(cat "$log_file")"
-pass "update-keyring refreshes the Arch and Omarchy keyrings, installing only newer ones"
+grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring$' "$log_file" ||
+  fail "update-keyring refreshes the Arch and SigmaOS keyrings, installing only newer ones" "$(cat "$log_file")"
+pass "update-keyring refreshes the Arch and SigmaOS keyrings, installing only newer ones"
 
 if grep -F "is up to date" "$test_tmp/ok.err" >/dev/null || ! grep -Fx "warning: some other warning" "$test_tmp/ok.err" >/dev/null; then
   fail "update-keyring hides only the up-to-date notice of a current keyring" "$(cat "$test_tmp/ok.err")"
@@ -187,13 +187,13 @@ for platform in aarch64-apple aarch64; do
   : >"$log_file"
   rm -f "$test_tmp/list-calls"
   KEYRING_TEST_ARM=1 KEYRING_TEST_PLATFORM=$platform run_keyring >"$test_tmp/arm.out"
-  grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring\tarchlinuxarm-keyring$' "$log_file" ||
+  grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring\tarchlinuxarm-keyring$' "$log_file" ||
     fail "update-keyring also refreshes SigmaOS ARM's keyring on $platform" "$(cat "$log_file")"
 done
 : >"$log_file"
 rm -f "$test_tmp/list-calls"
 KEYRING_TEST_ARM=1 run_keyring >"$test_tmp/x86.out"
-grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring$' "$log_file" ||
+grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring$' "$log_file" ||
   fail "x86 refreshes only Arch's keyring, even with SigmaOS ARM's installed" "$(cat "$log_file")"
 pass "aarch64 machines also refresh SigmaOS ARM's keyring where it is installed, x86 never"
 
@@ -204,7 +204,7 @@ printf 'asahi-alarm-keyring' >>"$platform_keyrings"
 : >"$log_file"
 rm -f "$test_tmp/list-calls"
 KEYRING_TEST_ARM=1 KEYRING_TEST_PLATFORM=aarch64-apple KEYRING_TEST_INSTALLED=asahi-alarm-keyring run_keyring >"$test_tmp/platform.out"
-grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring\tarchlinuxarm-keyring\tasahi-alarm-keyring$' "$log_file" ||
+grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring\tarchlinuxarm-keyring\tasahi-alarm-keyring$' "$log_file" ||
   fail "update-keyring refreshes the installed keyrings the platform names, once each" "$(cat "$log_file")"
 pass "update-keyring refreshes the installed keyrings the platform names, once each"
 
@@ -216,7 +216,7 @@ for listed in 'asahi-alarm-keyring;reboot' '../asahi-alarm-keyring' 'asahi-alarm
     fail "update-keyring carries on past a platform list line naming $listed" "$(cat "$test_tmp/invalid.out")"
   grep -qF "skipping $listed" "$test_tmp/invalid.out" ||
     fail "update-keyring warns about $listed" "$(cat "$test_tmp/invalid.out")"
-  grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring\tasahi-alarm-keyring$' "$log_file" ||
+  grep -Eq $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring\tasahi-alarm-keyring$' "$log_file" ||
     fail "update-keyring skips $listed and still refreshes the valid keyrings, and nothing else" "$(cat "$log_file")"
 done
 rm -f "$platform_keyrings"
@@ -231,7 +231,7 @@ KEYRING_TEST_PKG_MISSING=0 KEYRING_TEST_GPGCONF_STATUS=1 run_keyring >"$test_tmp
 
 grep -F "Keys are correct" "$test_tmp/populate.out" >/dev/null ||
   fail "update-keyring populates a missing keyring and reports success" "$(cat "$test_tmp/populate.out")"
-for expected in $'^wkd\tpkgs@omarchy.org$' $'pacman-key\t--add' 'lsign-key' $'pkg-add\tomarchy-keyring'; do
+for expected in $'^wkd\tpkgs@sigmaos.org$' $'pacman-key\t--add' 'lsign-key' $'pkg-add\tsigmaos-keyring'; do
   grep -Eq "$expected" "$log_file" ||
     fail "update-keyring populates a missing keyring and reports success" "$(cat "$log_file")"
 done
@@ -303,13 +303,13 @@ KEYRING_TEST_ARM=1 KEYRING_TEST_PLATFORM=aarch64 KEYRING_TEST_ALARM_TRUST= run_k
 grep -F "Keys are correct" "$test_tmp/arm-populate.out" >/dev/null ||
   fail "update-keyring populates an installed SigmaOS ARM keyring" "$(cat "$test_tmp/arm-populate.out")"
 populate_line=$(grep -nE $'^sudo\tpacman-key\t--populate\tarchlinuxarm$' "$log_file" | cut -d: -f1 || true)
-refresh_line=$(grep -nE $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring\tarchlinuxarm-keyring$' "$log_file" | cut -d: -f1 || true)
+refresh_line=$(grep -nE $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring\tarchlinuxarm-keyring$' "$log_file" | cut -d: -f1 || true)
 [[ -n $populate_line && -n $refresh_line ]] && (( populate_line < refresh_line )) ||
   fail "update-keyring populates an installed SigmaOS ARM keyring before the refresh" "$(cat "$log_file")"
 pass "update-keyring populates an installed SigmaOS ARM keyring before the refresh"
 
 # aarch64, package missing and the key only imported by pacman's prompt: add
-# the copy Omarchy ships, sign it, then install the package with the refresh.
+# the copy SigmaOS ships, sign it, then install the package with the refresh.
 : >"$log_file"
 rm -f "$test_tmp/list-calls"
 KEYRING_TEST_PLATFORM=aarch64 KEYRING_TEST_ALARM_TRUST=- run_keyring >"$test_tmp/arm-recv.out"
@@ -317,7 +317,7 @@ grep -F "Keys are correct" "$test_tmp/arm-recv.out" >/dev/null ||
   fail "update-keyring bootstraps a missing SigmaOS ARM keyring" "$(cat "$test_tmp/arm-recv.out")"
 for expected in $'^sudo\tpacman-key\t--add\t'"$ROOT/default/pacman/keys/$alarm_key"'\.asc$' \
   $'^sudo\tpacman-key\t--lsign-key\t'"$alarm_key"'$' \
-  $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tomarchy-keyring\tarchlinuxarm-keyring$'; do
+  $'^sudo\tpacman\t-Sy\t--needed\t--noconfirm\tarchlinux-keyring\tsigmaos-keyring\tarchlinuxarm-keyring$'; do
   grep -Eq "$expected" "$log_file" ||
     fail "update-keyring bootstraps a missing SigmaOS ARM keyring" "$(cat "$log_file")"
 done

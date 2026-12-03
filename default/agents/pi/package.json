@@ -1,8 +1,8 @@
 {
-  "name": "omarchy",
+  "name": "sigmaos",
   "private": true,
   "type": "module",
-  "description": "Omarchy's defaults for pi: web_fetch, todo_write, subagents, the Omarchy mark behind a new session, the folder in the editor border and a one-line footer",
+  "description": "SigmaOS's defaults for pi: web_fetch, todo_write, subagents, the SigmaOS mark behind a new session, the folder in the editor border and a one-line footer",
   "pi": {
     "extensions": [
       "./extensions/web-fetch.ts",

@@ -12,19 +12,19 @@ trap 'rm -rf "$test_tmp"' EXIT
 
 mkdir -p "$test_tmp/bin" "$test_tmp/home/.claude"
 notifications="$test_tmp/notifications"
-cat >"$test_tmp/bin/omarchy-notification-send" <<'SH'
+cat >"$test_tmp/bin/sigmaos-notification-send" <<'SH'
 #!/bin/bash
-printf '%s\n' "$*" >>"$OMARCHY_TEST_NOTIFICATIONS"
+printf '%s\n' "$*" >>"$SIGMAOS_TEST_NOTIFICATIONS"
 SH
-chmod +x "$test_tmp/bin/omarchy-notification-send"
+chmod +x "$test_tmp/bin/sigmaos-notification-send"
 
 export HOME="$test_tmp/home"
 export XDG_STATE_HOME="$test_tmp/state"
 export PATH="$test_tmp/bin:$ROOT/bin:$PATH"
-export OMARCHY_TEST_NOTIFICATIONS="$notifications"
+export SIGMAOS_TEST_NOTIFICATIONS="$notifications"
 
-accounts="$XDG_STATE_HOME/omarchy/agents/accounts"
-usage="$XDG_STATE_HOME/omarchy/agents/usage"
+accounts="$XDG_STATE_HOME/sigmaos/agents/accounts"
+usage="$XDG_STATE_HOME/sigmaos/agents/usage"
 mkdir -p "$accounts/claude/work" "$usage"
 
 soon=$(python3 -c 'import datetime as dt; print((dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=72)).isoformat())')
@@ -58,12 +58,12 @@ record() {
 
 alert() {
   : >"$notifications"
-  omarchy-agent-account-state alert claude
+  sigmaos-agent-account-state alert claude
 }
 
 # The account the notification's click would switch to.
 offered() {
-  sed -n 's/.*--exec omarchy-agent-account-use claude //p' "$notifications"
+  sed -n 's/.*--exec sigmaos-agent-account-use claude //p' "$notifications"
 }
 
 active() {
@@ -76,7 +76,7 @@ registry main
 record 0.97 "$soon" 0.12 "$later"
 alert
 [[ $(active) == "main" ]] || fail "an alert never moves the active account"
-grep -q "Main is at 97% of a Claude limit Work is at 12%. Click to switch new sessions to it. --exec omarchy-agent-account-use claude work" "$notifications" ||
+grep -q "Main is at 97% of a Claude limit Work is at 12%. Click to switch new sessions to it. --exec sigmaos-agent-account-use claude work" "$notifications" ||
   fail "the alert offers the switch as the notification's click" "$(cat "$notifications")"
 pass "an account at its threshold notifies with a one-click switch"
 
@@ -202,7 +202,7 @@ pass "a stale account with room wins over a fresh one near the limit"
 # usage refresh that follows must not offer to switch straight back.
 registry work
 record 0.99 "$later" 0.12 "$soon"
-omarchy-agent-account-state use claude main >/dev/null
+sigmaos-agent-account-state use claude main >/dev/null
 alert
 [[ $(active) == "main" && ! -s $notifications ]] || fail "an account chosen by hand is left alone, however full" "$(active) $(cat "$notifications")"
 pass "an account chosen by hand is left alone, however full"
@@ -218,7 +218,7 @@ pass "the hold lasts only until the account has room again"
 
 # A signed-out or unchecked account says nothing about room, so it keeps the hold.
 registry work
-omarchy-agent-account-state use claude main >/dev/null
+sigmaos-agent-account-state use claude main >/dev/null
 record 0.99 "$later" 0.12 "$soon"
 jq '.accounts[0].limits = null' "$usage/claude.json" >"$test_tmp/record.json"
 mv "$test_tmp/record.json" "$usage/claude.json"
@@ -228,7 +228,7 @@ pass "unknown usage keeps the hold"
 
 # A stale reading may predate the choice, so only a fresh one releases the hold.
 registry work
-omarchy-agent-account-state use claude main >/dev/null
+sigmaos-agent-account-state use claude main >/dev/null
 record 0.20 "$later" 0.12 "$soon"
 jq '.accounts[0].stale = true' "$usage/claude.json" >"$test_tmp/record.json"
 mv "$test_tmp/record.json" "$usage/claude.json"
@@ -238,8 +238,8 @@ pass "only a fresh reading releases the hold"
 
 # Renaming the held account keeps it held.
 registry work
-omarchy-agent-account-state use claude work >/dev/null
-omarchy-agent-account-state rename claude work Office >/dev/null
+sigmaos-agent-account-state use claude work >/dev/null
+sigmaos-agent-account-state rename claude work Office >/dev/null
 record 0.12 "$soon" 0.99 "$later"
 jq '.accounts[1].id = "office"' "$usage/claude.json" >"$test_tmp/record.json"
 mv "$test_tmp/record.json" "$usage/claude.json"

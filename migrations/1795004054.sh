@@ -1,3 +1,3 @@
 echo "Use theme intros from the external package"
 
-omarchy-pkg-add omarchy-themes-intros
+sigmaos-pkg-add sigmaos-themes-intros

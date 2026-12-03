@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# omarchy_compression.conf picks zstd where nothing sets COMPRESSION, so an
+# sigmaos_compression.conf picks zstd where nothing sets COMPRESSION, so an
 # aarch64 build no longer takes SigmaOS ARM's gzip fallback, and leaves a
 # compressor the machine set itself alone.
 
@@ -8,7 +8,7 @@ set -euo pipefail
 
 source "$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)/base-test.sh"
 
-conf="$ROOT/etc/mkinitcpio.conf.d/omarchy_compression.conf"
+conf="$ROOT/etc/mkinitcpio.conf.d/sigmaos_compression.conf"
 
 # The compressor mkinitcpio uses once mkinitcpio.conf ($1, shell code) and the
 # drop-in are sourced, with SigmaOS ARM's fallback: COMPRESSION or gzip.

@@ -116,7 +116,7 @@ const showLocalLogs = new Function('Util', 'engine', 'root', 'pairFailure', 'mod
 const logRuns = [], dismissedPairs = []
 const logsOf = (failure) => showLocalLogs({ shellQuote: (text) => "'" + text + "'", execArgv: (argv) => logRuns.push(argv[1]) }, { dismissPairFailure: (id) => dismissedPairs.push(id) }, { close() {} }, () => failure, modelId)
 logsOf(null)({ recipe: 'm', unit: 'failed', error: 'Stopped unexpectedly' })
-assertEqual(logRuns[0], "omarchy-models logs 'm'; logs=$?; omarchy-models dismiss 'm' >/dev/null 2>&1; (exit $logs)", 'a model\'s logs print its failure before it is dismissed, and keep their own status')
+assertEqual(logRuns[0], "sigmaos-models logs 'm'; logs=$?; sigmaos-models dismiss 'm' >/dev/null 2>&1; (exit $logs)", 'a model\'s logs print its failure before it is dismissed, and keep their own status')
 assertDeepEqual(dismissedPairs, [], 'a model\'s failure is the engine\'s to forget')
 logsOf({ output: 'refused' })({ host: 'box', recipe: 'm', unit: 'inactive' })
 assertDeepEqual(dismissedPairs, ['box/m'], 'a failed pairing is forgotten once its output has been opened')
@@ -135,7 +135,7 @@ assertDeepEqual(launched, [
   ['uwsm-app', '--', 'fantasi', 'open', '--model', 'box/pic'],
   ['uwsm-app', '--', 'fantasi', 'open', '--model', 'clip'],
   ['uwsm-app', '--', 'fantasi', 'open', '--model', 'song'],
-  ['omarchy-agent', '--local-model', 'm']
+  ['sigmaos-agent', '--local-model', 'm']
 ], 'an image, video or music model opens Fantasi on itself, a paired host\'s too, and a text model starts an agent')
 assertDeepEqual(localActions({ host: 'box', recipe: 'pic', kind: 'image', unit: 'active', paired: true, offline: '' }), ['disconnect', 'launch'], 'a paired host\'s image model can be opened in Fantasi')
 const landing = { landAfterPair: 'box/m', engine: { pairingId: '', pairFailures: {}, canShare: false }, root: { opened: true }, lines: [], localActions, modelId, pointed: null }
@@ -163,46 +163,46 @@ JS
 # installs them through polkit first, and otherwise starts at once.
 wrapper_dir=$(mktemp -d)
 trap 'rm -rf "$wrapper_dir"' EXIT
-for stub in omarchy-hw-nvidia omarchy-pkg-add omarchy-local-ai omarchy-models-launchers omarchy-launch-floating-terminal-with-presentation; do
+for stub in sigmaos-hw-nvidia sigmaos-pkg-add sigmaos-local-ai sigmaos-models-launchers sigmaos-launch-floating-terminal-with-presentation; do
   printf '#!/bin/bash\nprintf "%%s\\n" "%s $*" >>"%s/calls"\n' "$stub" "$wrapper_dir" >"$wrapper_dir/$stub"
 done
-printf '#!/bin/bash\nexit 1\n' >"$wrapper_dir/omarchy-hw-nvidia"
+printf '#!/bin/bash\nexit 1\n' >"$wrapper_dir/sigmaos-hw-nvidia"
 # pkexec installs the packages unless its dialog is dismissed (126).
 printf '#!/bin/bash\nprintf "%%s\\n" "pkexec $*" >>"%s/calls"\nstatus=$(cat "%s/pkexec-status")\n(( status == 0 )) && touch "%s/installed"\nexit $status\n' "$wrapper_dir" "$wrapper_dir" "$wrapper_dir" >"$wrapper_dir/pkexec"
-chmod +x "$wrapper_dir"/omarchy-* "$wrapper_dir/pkexec"
+chmod +x "$wrapper_dir"/sigmaos-* "$wrapper_dir/pkexec"
 run_wrapper() {
   rm -f "$wrapper_dir/calls" "$wrapper_dir/installed"
-  printf '#!/bin/bash\n[[ -e "%s/installed" ]] && exit 1\nexit %s\n' "$wrapper_dir" "$1" >"$wrapper_dir/omarchy-pkg-missing"
-  chmod +x "$wrapper_dir/omarchy-pkg-missing"
+  printf '#!/bin/bash\n[[ -e "%s/installed" ]] && exit 1\nexit %s\n' "$wrapper_dir" "$1" >"$wrapper_dir/sigmaos-pkg-missing"
+  chmod +x "$wrapper_dir/sigmaos-pkg-missing"
   shift
-  PATH="$wrapper_dir:$PATH" "$ROOT/bin/omarchy-models" "$@" >/dev/null || printf 'exit %s\n' "$?" >>"$wrapper_dir/calls"
+  PATH="$wrapper_dir:$PATH" "$ROOT/bin/sigmaos-models" "$@" >/dev/null || printf 'exit %s\n' "$?" >>"$wrapper_dir/calls"
   cat "$wrapper_dir/calls"
 }
 echo 0 >"$wrapper_dir/pkexec-status"
 calls=$(run_wrapper 0 use --detach nemotron-3.5-bolt-tensorfold)
-[[ $calls == $'pkexec /usr/bin/pacman -S --noconfirm --needed -- podman crun\nomarchy-local-ai use --detach nemotron-3.5-bolt-tensorfold\nomarchy-models-launchers ' ]] || fail "a detached setup missing its packages installs them through polkit first" "$calls"
+[[ $calls == $'pkexec /usr/bin/pacman -S --noconfirm --needed -- podman crun\nsigmaos-local-ai use --detach nemotron-3.5-bolt-tensorfold\nsigmaos-models-launchers ' ]] || fail "a detached setup missing its packages installs them through polkit first" "$calls"
 pass "a detached setup missing its packages installs them through polkit first"
 echo 126 >"$wrapper_dir/pkexec-status"
 calls=$(run_wrapper 0 use --detach nemotron-3.5-bolt-tensorfold)
 [[ $calls == $'pkexec /usr/bin/pacman -S --noconfirm --needed -- podman crun\nexit 126' ]] || fail "a dismissed password dialog stops the setup as cancelled" "$calls"
 pass "a dismissed password dialog stops the setup as cancelled"
 calls=$(run_wrapper 1 use --detach nemotron-3.5-bolt-tensorfold)
-[[ $calls == $'omarchy-local-ai use --detach nemotron-3.5-bolt-tensorfold\nomarchy-models-launchers ' ]] || fail "a detached setup with its packages starts without a terminal" "$calls"
+[[ $calls == $'sigmaos-local-ai use --detach nemotron-3.5-bolt-tensorfold\nsigmaos-models-launchers ' ]] || fail "a detached setup with its packages starts without a terminal" "$calls"
 pass "a detached setup with its packages starts without a terminal"
 calls=$(run_wrapper 1 use nemotron-3.5-bolt-tensorfold)
-[[ $calls == $'omarchy-pkg-add podman crun\nomarchy-local-ai use nemotron-3.5-bolt-tensorfold\nomarchy-models-launchers ' ]] || fail "a setup in a terminal installs its packages there" "$calls"
+[[ $calls == $'sigmaos-pkg-add podman crun\nsigmaos-local-ai use nemotron-3.5-bolt-tensorfold\nsigmaos-models-launchers ' ]] || fail "a setup in a terminal installs its packages there" "$calls"
 pass "a setup in a terminal installs its packages there"
 
 # A model set up gets a launcher of its own and one removed loses it, so the
 # launchers are brought up to date after either; the other commands leave them.
 calls=$(run_wrapper 1 remove nemotron-3.5-bolt-tensorfold)
-[[ $calls == $'omarchy-local-ai remove nemotron-3.5-bolt-tensorfold\nomarchy-models-launchers ' ]] || fail "removing a model brings the launchers up to date" "$calls"
+[[ $calls == $'sigmaos-local-ai remove nemotron-3.5-bolt-tensorfold\nsigmaos-models-launchers ' ]] || fail "removing a model brings the launchers up to date" "$calls"
 calls=$(run_wrapper 1 stop nemotron-3.5-bolt-tensorfold)
-[[ $calls == "omarchy-local-ai stop nemotron-3.5-bolt-tensorfold" ]] || fail "stopping a model leaves the launchers alone" "$calls"
-printf '#!/bin/bash\nexit 7\n' >"$wrapper_dir/omarchy-local-ai"
+[[ $calls == "sigmaos-local-ai stop nemotron-3.5-bolt-tensorfold" ]] || fail "stopping a model leaves the launchers alone" "$calls"
+printf '#!/bin/bash\nexit 7\n' >"$wrapper_dir/sigmaos-local-ai"
 calls=$(run_wrapper 1 remove nemotron-3.5-bolt-tensorfold)
-[[ $calls == $'omarchy-models-launchers \nexit 7' ]] || fail "a removal that fails still reports its own exit status" "$calls"
-printf '#!/bin/bash\nprintf "%%s\\n" "omarchy-local-ai $*" >>"%s/calls"\n' "$wrapper_dir" >"$wrapper_dir/omarchy-local-ai"
+[[ $calls == $'sigmaos-models-launchers \nexit 7' ]] || fail "a removal that fails still reports its own exit status" "$calls"
+printf '#!/bin/bash\nprintf "%%s\\n" "sigmaos-local-ai $*" >>"%s/calls"\n' "$wrapper_dir" >"$wrapper_dir/sigmaos-local-ai"
 pass "setting up or removing a model brings its launcher up to date"
 
 # Sharing needs the SSH server other machines pair over: the panel's Share
@@ -210,14 +210,14 @@ pass "setting up or removing a model brings its launcher up to date"
 printf '#!/bin/bash\nexit %s\n' 3 >"$wrapper_dir/systemctl"
 chmod +x "$wrapper_dir/systemctl"
 calls=$(run_wrapper 1 share nemotron-3.5-bolt-tensorfold </dev/null)
-[[ $calls == "omarchy-launch-floating-terminal-with-presentation omarchy-setup-security-sshd && omarchy-local-ai 'share' 'nemotron-3.5-bolt-tensorfold'" ]] || fail "sharing without an SSH server sets one up in a terminal first" "$calls"
+[[ $calls == "sigmaos-launch-floating-terminal-with-presentation sigmaos-setup-security-sshd && sigmaos-local-ai 'share' 'nemotron-3.5-bolt-tensorfold'" ]] || fail "sharing without an SSH server sets one up in a terminal first" "$calls"
 pass "sharing without an SSH server sets one up in a terminal first"
 calls=$(run_wrapper 1 share nemotron-3.5-bolt-tensorfold --off </dev/null)
-[[ $calls == "omarchy-local-ai share nemotron-3.5-bolt-tensorfold --off" ]] || fail "stopping a share never asks for an SSH server" "$calls"
+[[ $calls == "sigmaos-local-ai share nemotron-3.5-bolt-tensorfold --off" ]] || fail "stopping a share never asks for an SSH server" "$calls"
 pass "stopping a share never asks for an SSH server"
 printf '#!/bin/bash\nexit 0\n' >"$wrapper_dir/systemctl"
 calls=$(run_wrapper 1 share nemotron-3.5-bolt-tensorfold </dev/null)
-[[ $calls == "omarchy-local-ai share nemotron-3.5-bolt-tensorfold" ]] || fail "sharing with the SSH server running shares at once" "$calls"
+[[ $calls == "sigmaos-local-ai share nemotron-3.5-bolt-tensorfold" ]] || fail "sharing with the SSH server running shares at once" "$calls"
 pass "sharing with the SSH server running shares at once"
 
 # A setup from the panel has its line before status.json lists it: starting,

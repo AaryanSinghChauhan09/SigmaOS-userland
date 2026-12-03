@@ -40,13 +40,13 @@ for (const state of ['full', 'unknown', 'none', undefined]) {
 }
 const url = new URL(network.captivePortalUrl)
 assertEqual(url.protocol, 'http:', 'browser entry point uses plain HTTP so a portal can intercept it')
-assertEqual(url.hostname, 'ping.omacom.io', 'browser entry point is fixed rather than portal-supplied')
+assertEqual(url.hostname, 'ping.AaryanSinghChauhan09.io', 'browser entry point is fixed rather than portal-supplied')
 assertEqual(url.username + url.password, '', 'browser entry point contains no credentials')
 JS
 
 # The browser must open the URL NetworkManager probes, or a portal that only
 # intercepts the probed host would never show its sign-in page.
-nm_conf="$ROOT/etc/NetworkManager/conf.d/omarchy-connectivity.conf"
+nm_conf="$ROOT/etc/NetworkManager/conf.d/sigmaos-connectivity.conf"
 nm_uri=$(sed -n 's/^uri=//p' "$nm_conf")
 panel_uri=$(sed -n 's/^var captivePortalUrl = "\(.*\)"$/\1/p' "$ROOT/shell/plugins/panels/network/Model.js")
 [[ -n $nm_uri && $nm_uri == "$panel_uri" ]] || fail "NetworkManager probes the URL the panel opens ($nm_uri vs $panel_uri)"

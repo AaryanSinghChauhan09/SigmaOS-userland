@@ -5,6 +5,6 @@
 # carry, so without the package it never registers and there is no speaker or
 # microphone. alsa-ucm-conf's ThinkPad T14s profile already matches it.
 
-if omarchy-hw-aarch64-qualcomm && omarchy-hw-match "OmniBook 3 Laptop"; then
-  omarchy-pkg-add hp-omnibook-3-audio
+if sigmaos-hw-aarch64-qualcomm && sigmaos-hw-match "OmniBook 3 Laptop"; then
+  sigmaos-pkg-add hp-omnibook-3-audio
 fi
