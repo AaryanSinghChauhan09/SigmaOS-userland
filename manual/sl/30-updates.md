@@ -2,7 +2,7 @@
 
 Omarchy in tvoje pakete posodabljaš prek _Posodobitev > Omarchy_ v meniju Omarchy (`Super + Space`).
 
-Sam Omarchy je nameščen kot običajni paketi pacman iz [repozitorija paketov Omarchy](https://github.com/omacom-io/omarchy-pkgs), zato posodobitev namesti [najnovejšo izdajo Omarchy](https://github.com/omacom/omarchy/releases), zažene vse čakajoče migracije, da tvoj sistem uskladi z najnovejšo različico, in posodobi vse sistemske pakete iz [zrcala Omarchy Arch](https://github.com/omacom-io/omarchy-mirror) in [AUR](https://aur.archlinux.org/) (če si namestil kakšne pakete AUR).
+Sam Omarchy je nameščen kot običajni paketi pacman iz [repozitorija paketov Omarchy](https://github.com/omacom-io/omarchy-pkgs), zato posodobitev namesti [najnovejšo izdajo Omarchy](https://github.com/omacom/omarchy/releases), zažene vse čakajoče migracije, da tvoj sistem uskladi z najnovejšo različico, in posodobi vse sistemske pakete iz [zrcala Omarchy Arch](https://github.com/omacom-io/omarchy-mirror) in [AUR](https://aur.mirror.sigmaos.org/) (če si namestil kakšne pakete AUR).
 
 Ko izidejo nove izdaje, se bo desno od tvoje ure prikazala ikona krožne puščice. Klikni jo in postopek posodobitve se bo začel.
 

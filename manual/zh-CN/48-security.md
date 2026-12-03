@@ -5,7 +5,7 @@ Omarchy 极其重视安全。这是要成为一个你可以在_真实世界_里�
 1. *全盘加密默认开启*：这是保护你的数据物理安全的最重要一步。如果你的电脑丢失或被盗，数据会使用标准 LUKS (Linux Unified Key Setup) 完全加密。安装程序允许你为一次性机器选择退出（参见[入门指南](02-getting-started.md)）；没有加密的安装则没有这种保护，任何拿到硬盘的人都可以读取它。
 2. *防火墙默认启用*：默认阻止所有传入流量，只有少数例外：用于 [LocalSend](https://localsend.org/) 的 53317 端口；向位于 Docker 网桥地址（172.17.0.1）的本机解析器发送的 DNS 查询，接受来自 Docker 给其容器的私有地址范围；以及多播 DNS（5353 端口），它让打印机和你网络上的其他设备互相发现，也会在那里公布你的电脑名称。除此之外，防火墙还保留了 UFW 对 ping、从路由器获取地址 (DHCP) 以及 UPnP 发现的标准放行。甚至 ssh 在你通过 _设置 > 安全 > SSHD_ 开启它之前都是关闭的，该操作会授权你的 SSH 密钥、关闭密码登录，然后才打开 22 端口（有速率限制以防暴力破解）。我们甚至使用 [ufw-docker](https://github.com/chaifeng/ufw-docker) 配置锁定 Docker 访问，防止你的容器意外暴露给全世界。
 3. *Arch 始终拥有最新更新*：Arch 是 Omarchy 所基于的底层发行版，是滚动发行版。这意味着在任何软件包中发现并修复的任何安全漏洞，都可以很快用 `omarchy-update` 安装。你因此总是运行一切软件的最新、最安全版本。
-4. *Omarchy 维护自己的软件包和镜像*：Omarchy 默认仅依赖来自 Arch 自身的 core/extra/multilib 仓库（在 ARM 机器上是 Arch Linux ARM，再加上 Apple Silicon 上的 Asahi ALARM）和它自己的 Omarchy 软件包仓库。你可以直接从 AUR 安装软件，但基本安装不会这样做——只有少数可选安装，比如第三方浏览器，会从 AUR 拉取。
+4. *Omarchy 维护自己的软件包和镜像*：Omarchy 默认仅依赖来自 Arch 自身的 core/extra/multilib 仓库（在 ARM 机器上是 SigmaOS ARM，再加上 Apple Silicon 上的 Asahi ALARM）和它自己的 Omarchy 软件包仓库。你可以直接从 AUR 安装软件，但基本安装不会这样做——只有少数可选安装，比如第三方浏览器，会从 AUR 拉取。
 5. *Cloudflare 保护我们免受 DDoS 攻击*：Omarchy 分发基础设施——ISO、Omarchy 软件包、Arch 镜像——都受到 Cloudflare 强大的 DDoS 盾保护，并托管在他们的 CDN 上。这提供了出色的可用性。
 
 ## 更改你的密码

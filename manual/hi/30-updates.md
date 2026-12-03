@@ -2,7 +2,7 @@
 
 Omarchy और आपके पैकेजों को Omarchy मेनू (`Super + Space`) में _अपडेट > Omarchy_ के माध्यम से अप टू डेट रखा जाता है।
 
-Omarchy खुद [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs) से नियमित pacman पैकेजों के रूप में इंस्टॉल होता है, इसलिए कोई अपडेट [नवीनतम Omarchy रिलीज़](https://github.com/omacom/omarchy/releases) को इंस्टॉल करता है, आपके सिस्टम को नवीनतम संस्करण के साथ सिंक में लाने के लिए लंबित माइग्रेशन चलाता है, और [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) और [AUR](https://aur.archlinux.org/) से सभी सिस्टम पैकेज अपडेट करता है (यदि आपने कोई AUR पैकेज इंस्टॉल किए हों)।
+Omarchy खुद [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs) से नियमित pacman पैकेजों के रूप में इंस्टॉल होता है, इसलिए कोई अपडेट [नवीनतम Omarchy रिलीज़](https://github.com/omacom/omarchy/releases) को इंस्टॉल करता है, आपके सिस्टम को नवीनतम संस्करण के साथ सिंक में लाने के लिए लंबित माइग्रेशन चलाता है, और [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) और [AUR](https://aur.mirror.sigmaos.org/) से सभी सिस्टम पैकेज अपडेट करता है (यदि आपने कोई AUR पैकेज इंस्टॉल किए हों)।
 
 जब नई रिलीज़ आती हैं, तो आपकी घड़ी के दाईं ओर एक गोलाकार तीर का आइकन दिखाई देगा। उस पर क्लिक करें और अपडेट की प्रक्रिया शुरू हो जाएगी।
 

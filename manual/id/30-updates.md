@@ -2,7 +2,7 @@
 
 Omarchy dan paket-paket Anda tetap diperbarui melalui _Pembaruan > Omarchy_ di menu Omarchy (`Super + Space`).
 
-Omarchy sendiri terpasang sebagai paket pacman biasa dari [Repositori Paket Omarchy](https://github.com/omacom-io/omarchy-pkgs), jadi pembaruan akan memasang [rilis Omarchy terbaru](https://github.com/omacom/omarchy/releases), menjalankan migrasi apa pun yang tertunda agar sistem Anda selaras dengan versi terbaru, dan memperbarui semua paket sistem dari [Mirror Arch Omarchy](https://github.com/omacom-io/omarchy-mirror) dan [AUR](https://aur.archlinux.org/) (jika Anda telah memasang paket AUR apa pun).
+Omarchy sendiri terpasang sebagai paket pacman biasa dari [Repositori Paket Omarchy](https://github.com/omacom-io/omarchy-pkgs), jadi pembaruan akan memasang [rilis Omarchy terbaru](https://github.com/omacom/omarchy/releases), menjalankan migrasi apa pun yang tertunda agar sistem Anda selaras dengan versi terbaru, dan memperbarui semua paket sistem dari [Mirror Arch Omarchy](https://github.com/omacom-io/omarchy-mirror) dan [AUR](https://aur.mirror.sigmaos.org/) (jika Anda telah memasang paket AUR apa pun).
 
 Ketika rilis baru dibuat, ikon panah melingkar akan muncul di sebelah kanan jam Anda. Klik ikon tersebut dan proses pembaruan akan dimulai.
 

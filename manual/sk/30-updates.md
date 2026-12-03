@@ -2,7 +2,7 @@
 
 Omarchy a svoje balíčky udržiavate aktuálne cez _Update > Omarchy_ v ponuke Omarchy (`Super + Space`).
 
-Samotné Omarchy sa inštaluje ako bežné balíčky pacman z [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), takže aktualizácia nainštaluje [najnovšie vydanie Omarchy](https://github.com/omacom/omarchy/releases), spustí všetky čakajúce migrácie, aby bol váš systém zosúladený s najnovšou verziou, a aktualizuje všetky systémové balíčky z [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) a [AUR](https://aur.archlinux.org/) (ak máte nainštalované nejaké balíčky z AUR).
+Samotné Omarchy sa inštaluje ako bežné balíčky pacman z [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), takže aktualizácia nainštaluje [najnovšie vydanie Omarchy](https://github.com/omacom/omarchy/releases), spustí všetky čakajúce migrácie, aby bol váš systém zosúladený s najnovšou verziou, a aktualizuje všetky systémové balíčky z [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) a [AUR](https://aur.mirror.sigmaos.org/) (ak máte nainštalované nejaké balíčky z AUR).
 
 Keď vyjdú nové vydania, napravo od vašich hodín sa objaví ikona kruhovej šípky. Kliknite na ňu a proces aktualizácie sa spustí.
 

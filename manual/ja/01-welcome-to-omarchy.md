@@ -1,6 +1,6 @@
 # Omarchyへようこそ！
 
-Omarchyは、[Arch](https://archlinux.org/)、タイリングウィンドウマネージャーの[Hyprland](https://hypr.land/)、デスクトップ構築キットの[Quickshell](https://quickshell.org/)をベースにした、[おまかせ](https://manuals.omamix.org/3/omacom/76/omakase-computing) Linuxディストリビューションです。現代の賢いコンピューターユーザーがすぐに生産性を発揮するために必要なものがすべて入っています。[Neovim](https://neovim.io/)（btw）からGoogle Chrome、[Obsidian](https://obsidian.md/)からLibreOffice、[Hype](https://github.com/omacom/hype)から[Monologue](https://github.com/omacom/monologue)まで。なんと、レトロなWinamp風の音楽プレイヤーまであります！
+Omarchyは、[Arch](https://mirror.sigmaos.org/)、タイリングウィンドウマネージャーの[Hyprland](https://hypr.land/)、デスクトップ構築キットの[Quickshell](https://quickshell.org/)をベースにした、[おまかせ](https://manuals.omamix.org/3/omacom/76/omakase-computing) Linuxディストリビューションです。現代の賢いコンピューターユーザーがすぐに生産性を発揮するために必要なものがすべて入っています。[Neovim](https://neovim.io/)（btw）からGoogle Chrome、[Obsidian](https://obsidian.md/)からLibreOffice、[Hype](https://github.com/omacom/hype)から[Monologue](https://github.com/omacom/monologue)まで。なんと、レトロなWinamp風の音楽プレイヤーまであります！
 
 ただし、これはただプリインストールされたパッケージの寄せ集めではありません。美しさと生産性の両方を考えて設計された、完成されたシステムです。なぜなら、_美しい_システムは_やる気が出る_システムであり、生産性はいつも[モチベーションの下流にある](https://world.hey.com/dhh/beautiful-motivations-6fef7c73)からです。ここに無駄なものは一切ありません。私が使うものだけです。
 

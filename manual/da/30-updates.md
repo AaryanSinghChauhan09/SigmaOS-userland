@@ -2,7 +2,7 @@
 
 Omarchy og dine pakker holdes opdaterede via _Update > Omarchy_ i Omarchy-menuen (`Super + Space`).
 
-Omarchy selv installeres som almindelige pacman-pakker fra [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), så en opdatering installerer [den nyeste Omarchy-udgivelse](https://github.com/omacom/omarchy/releases), kører eventuelle ventende migrationer for at få dit system i overensstemmelse med den nyeste version og opdaterer alle systempakker fra [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) og [AUR](https://aur.archlinux.org/) (hvis du har installeret nogen AUR-pakker).
+Omarchy selv installeres som almindelige pacman-pakker fra [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), så en opdatering installerer [den nyeste Omarchy-udgivelse](https://github.com/omacom/omarchy/releases), kører eventuelle ventende migrationer for at få dit system i overensstemmelse med den nyeste version og opdaterer alle systempakker fra [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) og [AUR](https://aur.mirror.sigmaos.org/) (hvis du har installeret nogen AUR-pakker).
 
 Når der kommer nye udgivelser, vises et ikon med en cirkelpil til højre for dit ur. Klik på det, så starter opdateringsprocessen.
 

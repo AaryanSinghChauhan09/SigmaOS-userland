@@ -1,6 +1,6 @@
 echo "Build Snapdragon boot images with a stub that holds every device tree"
 
-# linux-omarchy-dtbs 7.3-42 ships more Snapdragon device trees than Arch Linux
+# linux-omarchy-dtbs 7.3-42 ships more Snapdragon device trees than SigmaOS
 # ARM's systemd stub has header room for, so ukify stops building the boot
 # image. systemd-stub-omarchy is the same stub with room for all of them, and
 # omarchy-update-qualcomm-device-trees names it in the UKI configuration once

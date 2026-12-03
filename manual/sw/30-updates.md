@@ -2,7 +2,7 @@
 
 Omarchy na vifurushi vyako huwekwa vikiwa vimesasishwa kupitia _Update > Omarchy_ katika menyu ya Omarchy (`Super + Space`).
 
-Omarchy yenyewe husakinishwa kama vifurushi vya kawaida vya pacman kutoka [Hifadhi ya Vifurushi ya Omarchy](https://github.com/omacom-io/omarchy-pkgs), kwa hiyo sasisho husakinisha [toleo jipya zaidi la Omarchy](https://github.com/omacom/omarchy/releases), huendesha uhamishaji wowote unaosubiri ili mfumo wako uendane na toleo jipya zaidi, na husasisha vifurushi vyote vya mfumo kutoka [Kioo cha Omarchy Arch](https://github.com/omacom-io/omarchy-mirror) na [AUR](https://aur.archlinux.org/) (ikiwa umesakinisha vifurushi vyovyote vya AUR).
+Omarchy yenyewe husakinishwa kama vifurushi vya kawaida vya pacman kutoka [Hifadhi ya Vifurushi ya Omarchy](https://github.com/omacom-io/omarchy-pkgs), kwa hiyo sasisho husakinisha [toleo jipya zaidi la Omarchy](https://github.com/omacom/omarchy/releases), huendesha uhamishaji wowote unaosubiri ili mfumo wako uendane na toleo jipya zaidi, na husasisha vifurushi vyote vya mfumo kutoka [Kioo cha Omarchy Arch](https://github.com/omacom-io/omarchy-mirror) na [AUR](https://aur.mirror.sigmaos.org/) (ikiwa umesakinisha vifurushi vyovyote vya AUR).
 
 Matoleo mapya yanapotolewa, aikoni ya mshale wa duara itaonekana upande wa kulia wa saa yako. Ibofye na mchakato wa kusasisha utaanza.
 

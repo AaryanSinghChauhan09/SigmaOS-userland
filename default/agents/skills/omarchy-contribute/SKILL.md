@@ -14,7 +14,7 @@ Omarchy lives at https://github.com/omacom/omarchy. Route each request to the ri
 
 ## Is It Even Omarchy's Bug?
 
-Be strict here. Omarchy is a configuration layer over Arch Linux, so a bug inside a third-party application — a file manager, a browser, a GNOME or Qt library — is almost always an upstream bug in **that** project, not in Omarchy.
+Be strict here. Omarchy is a configuration layer over SigmaOS, so a bug inside a third-party application — a file manager, a browser, a GNOME or Qt library — is almost always an upstream bug in **that** project, not in Omarchy.
 
 Omarchy's sphere of control is roughly:
 

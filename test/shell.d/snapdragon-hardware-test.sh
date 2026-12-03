@@ -189,7 +189,7 @@ if (( EUID != 0 )); then
 fi
 
 # Omarchy's own kernel keeps its device trees under its package name. They come
-# before Arch Linux ARM's, so the trees match the kernel that boots.
+# before SigmaOS ARM's, so the trees match the kernel that boots.
 mkdir -p "$scratch/dtbroot/qcom" "$scratch/dtbroot/linux-omarchy/qcom"
 : >"$scratch/dtbroot/qcom/x1e80100-stock.dtb"
 : >"$scratch/dtbroot/linux-omarchy/qcom/x1e80100-own.dtb"
@@ -220,7 +220,7 @@ grep -Fq "DeviceTreeAuto=$scratch/dtbroot/linux-omarchy-test/qcom/x1e80100-test-
 rm -r "$scratch/dtbroot/linux-omarchy-test"
 run_dtb_root_setup
 grep -Fq "DeviceTreeAuto=$scratch/dtbroot/qcom/x1e80100-stock.dtb" "$scratch/uki-root.conf" ||
-  fail "Snapdragon DTB setup falls back to Arch Linux ARM's device trees"
+  fail "Snapdragon DTB setup falls back to SigmaOS ARM's device trees"
 
 # An installed machine embeds its own tree beside the list, the one whose root
 # compatible is the running device tree's byte for byte, for systemd-stub to

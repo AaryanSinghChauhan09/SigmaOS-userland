@@ -2,7 +2,7 @@
 
 يتم تحديث Omarchy وحزمك باستمرار عبر _التحديث > Omarchy_ في قائمة Omarchy (`Super + Space`).
 
-يتم تثبيت Omarchy نفسه كحزم pacman عادية من [مستودع حزم Omarchy](https://github.com/omacom-io/omarchy-pkgs)، لذا يثبّت التحديث [أحدث إصدار من Omarchy](https://github.com/omacom/omarchy/releases)، ويشغّل أي عمليات ترحيل معلّقة لمزامنة نظامك مع الأحدث، ويحدّث جميع حزم النظام من [مرآة Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) و[AUR](https://aur.archlinux.org/) (إذا كنت قد ثبّت أي حزم AUR).
+يتم تثبيت Omarchy نفسه كحزم pacman عادية من [مستودع حزم Omarchy](https://github.com/omacom-io/omarchy-pkgs)، لذا يثبّت التحديث [أحدث إصدار من Omarchy](https://github.com/omacom/omarchy/releases)، ويشغّل أي عمليات ترحيل معلّقة لمزامنة نظامك مع الأحدث، ويحدّث جميع حزم النظام من [مرآة Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) و[AUR](https://aur.mirror.sigmaos.org/) (إذا كنت قد ثبّت أي حزم AUR).
 
 عند صدور إصدارات جديدة، ستظهر أيقونة سهم دائري إلى يمين ساعتك. انقر عليها وستبدأ عملية التحديث.
 

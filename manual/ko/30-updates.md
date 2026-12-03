@@ -2,7 +2,7 @@
 
 Omarchy와 패키지는 Omarchy 메뉴(`Super + Space`)의 _Update > Omarchy_를 통해 최신 상태로 유지됩니다.
 
-Omarchy 자체는 [Omarchy 패키지 저장소](https://github.com/omacom-io/omarchy-pkgs)에서 일반 pacman 패키지로 설치되므로, 업데이트를 하면 [최신 Omarchy 릴리스](https://github.com/omacom/omarchy/releases)가 설치되고, 시스템을 최신 상태와 동기화하기 위해 보류 중인 마이그레이션이 실행되며, [Omarchy Arch 미러](https://github.com/omacom-io/omarchy-mirror)와 [AUR](https://aur.archlinux.org/)에서 모든 시스템 패키지가 업데이트됩니다(AUR 패키지를 설치한 경우).
+Omarchy 자체는 [Omarchy 패키지 저장소](https://github.com/omacom-io/omarchy-pkgs)에서 일반 pacman 패키지로 설치되므로, 업데이트를 하면 [최신 Omarchy 릴리스](https://github.com/omacom/omarchy/releases)가 설치되고, 시스템을 최신 상태와 동기화하기 위해 보류 중인 마이그레이션이 실행되며, [Omarchy Arch 미러](https://github.com/omacom-io/omarchy-mirror)와 [AUR](https://aur.mirror.sigmaos.org/)에서 모든 시스템 패키지가 업데이트됩니다(AUR 패키지를 설치한 경우).
 
 새 릴리스가 나오면 시계 오른쪽에 원형 화살표 아이콘이 나타납니다. 이를 클릭하면 업데이트 과정이 시작됩니다.
 

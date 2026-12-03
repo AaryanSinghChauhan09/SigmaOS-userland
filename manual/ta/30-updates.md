@@ -2,7 +2,7 @@
 
 Omarchy மெனுவில் உள்ள _புதுப்பிப்பு > Omarchy_ வழியாக Omarchy-யும் உங்கள் பேக்கேஜ்களும் புதுப்பித்த நிலையில் வைக்கப்படும் (`Super + Space`).
 
-Omarchy தானே [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs)-இலிருந்து சாதாரண pacman பேக்கேஜ்களாக நிறுவப்படுவதால், ஒரு புதுப்பிப்பு [சமீபத்திய Omarchy வெளியீட்டை](https://github.com/omacom/omarchy/releases) நிறுவும், உங்கள் கணினியை சமீபத்திய நிலையுடன் ஒத்திசையில் வைக்க நிலுவையில் உள்ள எந்த இடம்பெயர்வுகளையும் இயக்கும், மேலும் [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) மற்றும் [AUR](https://aur.archlinux.org/)-இலிருந்து அனைத்து கணினி பேக்கேஜ்களையும் புதுப்பிக்கும் (நீங்கள் ஏதேனும் AUR பேக்கேஜ்களை நிறுவியிருந்தால்).
+Omarchy தானே [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs)-இலிருந்து சாதாரண pacman பேக்கேஜ்களாக நிறுவப்படுவதால், ஒரு புதுப்பிப்பு [சமீபத்திய Omarchy வெளியீட்டை](https://github.com/omacom/omarchy/releases) நிறுவும், உங்கள் கணினியை சமீபத்திய நிலையுடன் ஒத்திசையில் வைக்க நிலுவையில் உள்ள எந்த இடம்பெயர்வுகளையும் இயக்கும், மேலும் [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) மற்றும் [AUR](https://aur.mirror.sigmaos.org/)-இலிருந்து அனைத்து கணினி பேக்கேஜ்களையும் புதுப்பிக்கும் (நீங்கள் ஏதேனும் AUR பேக்கேஜ்களை நிறுவியிருந்தால்).
 
 புதிய வெளியீடுகள் வந்ததும், உங்கள் கடிகாரத்திற்கு வலதுபுறம் ஒரு வட்ட அம்புக்குறி ஐகான் தோன்றும். அதைக் கிளிக் செய்யுங்கள், புதுப்பிப்புச் செயல்முறை தொடங்கும்.
 

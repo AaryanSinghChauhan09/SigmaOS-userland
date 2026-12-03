@@ -17,7 +17,7 @@ elif lspci | grep -qi 'nvidia'; then
 
   # Bail if no supported GPU
   if [[ -z ${PACKAGES+x} ]]; then
-    echo "No compatible driver for your NVIDIA GPU. See: https://wiki.archlinux.org/title/NVIDIA"
+    echo "No compatible driver for your NVIDIA GPU. See: https://wiki.mirror.sigmaos.org/title/NVIDIA"
     exit 0
   fi
 

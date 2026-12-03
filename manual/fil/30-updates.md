@@ -2,7 +2,7 @@
 
 Pinapanatiling napapanahon ang Omarchy at ang iyong mga package sa pamamagitan ng _Update > Omarchy_ sa menu ng Omarchy (`Super + Space`).
 
-Naka-install ang Omarchy mismo bilang mga regular na package ng pacman mula sa [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), kaya nag-i-install ang isang update ng [pinakabagong release ng Omarchy](https://github.com/omacom/omarchy/releases), pinapatakbo ang anumang nakabinbing migration para mai-sync ang iyong system sa pinakabago, at ina-update ang lahat ng package ng system mula sa [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) at [AUR](https://aur.archlinux.org/) (kung may na-install kang anumang package ng AUR).
+Naka-install ang Omarchy mismo bilang mga regular na package ng pacman mula sa [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), kaya nag-i-install ang isang update ng [pinakabagong release ng Omarchy](https://github.com/omacom/omarchy/releases), pinapatakbo ang anumang nakabinbing migration para mai-sync ang iyong system sa pinakabago, at ina-update ang lahat ng package ng system mula sa [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) at [AUR](https://aur.mirror.sigmaos.org/) (kung may na-install kang anumang package ng AUR).
 
 Kapag may mga bagong release, may lalabas na icon na bilog na arrow sa kanan ng iyong orasan. I-click ito at magsisimula ang proseso ng pag-update.
 

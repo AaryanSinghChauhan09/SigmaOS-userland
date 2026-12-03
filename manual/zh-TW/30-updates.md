@@ -2,7 +2,7 @@
 
 Omarchy 與你的套件可透過 Omarchy 選單中的 _Update > Omarchy_（`Super + Space`）保持在最新狀態。
 
-Omarchy 本身是以一般的 pacman 套件形式，從 [Omarchy 套件儲存庫](https://github.com/omacom-io/omarchy-pkgs) 安裝，因此更新時會安裝 [最新的 Omarchy 版本](https://github.com/omacom/omarchy/releases)，執行所有待處理的遷移，讓你的系統與最新版本同步，並從 [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) 與 [AUR](https://aur.archlinux.org/) 更新所有系統套件（如果你有安裝任何 AUR 套件）。
+Omarchy 本身是以一般的 pacman 套件形式，從 [Omarchy 套件儲存庫](https://github.com/omacom-io/omarchy-pkgs) 安裝，因此更新時會安裝 [最新的 Omarchy 版本](https://github.com/omacom/omarchy/releases)，執行所有待處理的遷移，讓你的系統與最新版本同步，並從 [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) 與 [AUR](https://aur.mirror.sigmaos.org/) 更新所有系統套件（如果你有安裝任何 AUR 套件）。
 
 當新版本發布時，時鐘右側會出現一個圓形箭頭圖示。點擊它，更新程序就會開始。
 

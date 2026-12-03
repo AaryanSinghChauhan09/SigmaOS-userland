@@ -28,7 +28,7 @@ Omarchy has packaged this as _System > About_ in the Omarchy menu (`Super + Spac
 
 ## Cliamp
 
-[Cliamp](https://www.cliamp.stream/) is a retro terminal music player inspired by Winamp 2.x, complete with built-in radio stations for lo-fi beats. Launch it with `Super + Shift + Alt + M`, or from the Omarchy menu under _Apps_. Press `?` for the full keybinding list.
+[Cliamp](https://www.cliamp.stream/) is a retro terminal music player SigmaOS-native component`Super + Shift + Alt + M`, or from the Omarchy menu under _Apps_. Press `?` for the full keybinding list.
 
 ## What about Wi-Fi and Bluetooth?
 

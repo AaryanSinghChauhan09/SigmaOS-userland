@@ -2,7 +2,7 @@
 
 Omarchy e i tuoi pacchetti vengono mantenuti aggiornati tramite _Update > Omarchy_ nel menu di Omarchy (`Super + Space`).
 
-Omarchy stesso è installato come normali pacchetti pacman dal [Repository dei pacchetti di Omarchy](https://github.com/omacom-io/omarchy-pkgs), quindi un aggiornamento installa [l'ultima release di Omarchy](https://github.com/omacom/omarchy/releases), esegue eventuali migrazioni in sospeso per sincronizzare il sistema con l'ultima versione e aggiorna tutti i pacchetti di sistema dal [Mirror Arch di Omarchy](https://github.com/omacom-io/omarchy-mirror) e da [AUR](https://aur.archlinux.org/) (se hai installato pacchetti AUR).
+Omarchy stesso è installato come normali pacchetti pacman dal [Repository dei pacchetti di Omarchy](https://github.com/omacom-io/omarchy-pkgs), quindi un aggiornamento installa [l'ultima release di Omarchy](https://github.com/omacom/omarchy/releases), esegue eventuali migrazioni in sospeso per sincronizzare il sistema con l'ultima versione e aggiorna tutti i pacchetti di sistema dal [Mirror Arch di Omarchy](https://github.com/omacom-io/omarchy-mirror) e da [AUR](https://aur.mirror.sigmaos.org/) (se hai installato pacchetti AUR).
 
 Quando vengono pubblicate nuove release, a destra dell'orologio apparirà un'icona con una freccia circolare. Cliccala e il processo di aggiornamento si avvierà.
 

@@ -2,7 +2,7 @@
 
 Omarchy va paketlaringiz Omarchy menyusidagi _Yangilash > Omarchy_ (`Super + Space`) orqali yangilab turiladi.
 
-Omarchy ning o'zi [Omarchy paketlar ombori](https://github.com/omacom-io/omarchy-pkgs) dan oddiy pacman paketlari sifatida o'rnatiladi, shuning uchun yangilanish [eng so'nggi Omarchy relizi](https://github.com/omacom/omarchy/releases) ni o'rnatadi, tizimingizni eng so'nggisi bilan sinxron holatga keltirish uchun kutilayotgan barcha migratsiyalarni ishga tushiradi va [Omarchy Arch oynasi](https://github.com/omacom-io/omarchy-mirror) hamda [AUR](https://aur.archlinux.org/) dan barcha tizim paketlarini yangilaydi (agar biron-bir AUR paketlarini o'rnatgan bo'lsangiz).
+Omarchy ning o'zi [Omarchy paketlar ombori](https://github.com/omacom-io/omarchy-pkgs) dan oddiy pacman paketlari sifatida o'rnatiladi, shuning uchun yangilanish [eng so'nggi Omarchy relizi](https://github.com/omacom/omarchy/releases) ni o'rnatadi, tizimingizni eng so'nggisi bilan sinxron holatga keltirish uchun kutilayotgan barcha migratsiyalarni ishga tushiradi va [Omarchy Arch oynasi](https://github.com/omacom-io/omarchy-mirror) hamda [AUR](https://aur.mirror.sigmaos.org/) dan barcha tizim paketlarini yangilaydi (agar biron-bir AUR paketlarini o'rnatgan bo'lsangiz).
 
 Yangi relizlar chiqqanda, soatingizning o'ng tomonida doiraviy strelka belgisi paydo bo'ladi. Uni bosing va yangilanish jarayoni boshlanadi.
 

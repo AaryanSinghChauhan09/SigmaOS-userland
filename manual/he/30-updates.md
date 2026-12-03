@@ -2,7 +2,7 @@
 
 Omarchy והחבילות שלך נשמרים מעודכנים דרך _Update > Omarchy_ בתפריט Omarchy (`Super + Space`).
 
-Omarchy עצמה מותקנת כחבילות pacman רגילות מ-[מאגר החבילות של Omarchy](https://github.com/omacom-io/omarchy-pkgs), כך שעדכון מתקין את [המהדורה האחרונה של Omarchy](https://github.com/omacom/omarchy/releases), מריץ כל מיגרציה ממתינה כדי לסנכרן את המערכת שלך עם הגרסה האחרונה, ומעדכן את כל חבילות המערכת מ-[מראת ה-Arch של Omarchy](https://github.com/omacom-io/omarchy-mirror) ומ-[AUR](https://aur.archlinux.org/) (אם התקנת חבילות AUR כלשהן).
+Omarchy עצמה מותקנת כחבילות pacman רגילות מ-[מאגר החבילות של Omarchy](https://github.com/omacom-io/omarchy-pkgs), כך שעדכון מתקין את [המהדורה האחרונה של Omarchy](https://github.com/omacom/omarchy/releases), מריץ כל מיגרציה ממתינה כדי לסנכרן את המערכת שלך עם הגרסה האחרונה, ומעדכן את כל חבילות המערכת מ-[מראת ה-Arch של Omarchy](https://github.com/omacom-io/omarchy-mirror) ומ-[AUR](https://aur.mirror.sigmaos.org/) (אם התקנת חבילות AUR כלשהן).
 
 כשמתפרסמות מהדורות חדשות, יופיע סמל של חץ במעגל מימין לשעון שלך. לחץ עליו ותהליך העדכון יתחיל.
 

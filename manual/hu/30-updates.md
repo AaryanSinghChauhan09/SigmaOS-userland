@@ -2,7 +2,7 @@
 
 Az Omarchy és a csomagjaid az Omarchy menüben (`Super + Space`) található _Update > Omarchy_ ponttal tarthatók naprakészen.
 
-Az Omarchy maga hagyományos pacman csomagokként települ az [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs) tárolóból, így egy frissítés telepíti [a legújabb Omarchy kiadást](https://github.com/omacom/omarchy/releases), lefuttat minden függőben lévő migrációt, hogy a rendszered összhangba kerüljön a legújabbal, és frissíti az összes rendszer-csomagot az [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) tükörről és az [AUR](https://aur.archlinux.org/) tárolóból (ha telepítettél bármilyen AUR csomagot).
+Az Omarchy maga hagyományos pacman csomagokként települ az [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs) tárolóból, így egy frissítés telepíti [a legújabb Omarchy kiadást](https://github.com/omacom/omarchy/releases), lefuttat minden függőben lévő migrációt, hogy a rendszered összhangba kerüljön a legújabbal, és frissíti az összes rendszer-csomagot az [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) tükörről és az [AUR](https://aur.mirror.sigmaos.org/) tárolóból (ha telepítettél bármilyen AUR csomagot).
 
 Amikor új kiadások jelennek meg, egy kör alakú nyíl ikon jelenik meg az órádtól jobbra. Kattints rá, és a frissítési folyamat elindul.
 

@@ -2,7 +2,7 @@
 
 Omarchy ja sinu paketid hoitakse ajakohasena Omarchy menüü valiku _Uuendus > Omarchy_ kaudu (`Super + Space`).
 
-Omarchy ise on paigaldatud tavaliste pacman pakettidena [Omarchy pakettide hoidlast](https://github.com/omacom-io/omarchy-pkgs), nii et uuendus paigaldab [uusima Omarchy väljaande](https://github.com/omacom/omarchy/releases), käivitab kõik ootel migratsioonid, et sinu süsteem uusimaga sünkroonis hoida, ja uuendab kõik süsteemipaketid [Omarchy Archi peeglist](https://github.com/omacom-io/omarchy-mirror) ja [AUR](https://aur.archlinux.org/)-ist (kui oled mõne AUR paketi paigaldanud).
+Omarchy ise on paigaldatud tavaliste pacman pakettidena [Omarchy pakettide hoidlast](https://github.com/omacom-io/omarchy-pkgs), nii et uuendus paigaldab [uusima Omarchy väljaande](https://github.com/omacom/omarchy/releases), käivitab kõik ootel migratsioonid, et sinu süsteem uusimaga sünkroonis hoida, ja uuendab kõik süsteemipaketid [Omarchy Archi peeglist](https://github.com/omacom-io/omarchy-mirror) ja [AUR](https://aur.mirror.sigmaos.org/)-ist (kui oled mõne AUR paketi paigaldanud).
 
 Kui uued väljaanded ilmuvad, ilmub sinu kellast paremale ringikujulise noole ikoon. Klõpsa seda ja uuendusprotsess käivitub.
 

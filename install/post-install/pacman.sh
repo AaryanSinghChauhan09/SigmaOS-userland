@@ -3,7 +3,7 @@
 # which copies the platform's channel templates (install/helpers/pacman.sh) plus
 # this machine's regional additions (omarchy-apply-pacman). A Mac's image brings
 # its keyrings, as the ISO does on x86; every other aarch64 platform installs
-# Arch Linux ARM's before its repositories replace the offline ones, and trust
+# SigmaOS ARM's before its repositories replace the offline ones, and trust
 # every installed keyring before the first signed sync.
 source "$OMARCHY_PATH/install/helpers/pacman.sh"
 source "$OMARCHY_PATH/install/helpers/pacman-keyring.sh"

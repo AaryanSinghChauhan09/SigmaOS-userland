@@ -2,7 +2,7 @@
 
 Omarchy و بسته‌های شما از طریق _به‌روزرسانی > Omarchy_ در منوی Omarchy (`Super + Space`) به‌روز نگه داشته می‌شوند.
 
-Omarchy خودش به‌صورت بسته‌های معمولی pacman از [مخزن بسته‌های Omarchy](https://github.com/omacom-io/omarchy-pkgs) نصب می‌شود، پس یک به‌روزرسانی [آخرین نسخه Omarchy](https://github.com/omacom/omarchy/releases) را نصب می‌کند، هر مهاجرت معلقی را اجرا می‌کند تا سیستم شما با آخرین نسخه همگام شود، و همه بسته‌های سیستم را از [آینه Arch Omarchy](https://github.com/omacom-io/omarchy-mirror) و [AUR](https://aur.archlinux.org/) به‌روز می‌کند (اگر هر بسته AUR نصب کرده باشید).
+Omarchy خودش به‌صورت بسته‌های معمولی pacman از [مخزن بسته‌های Omarchy](https://github.com/omacom-io/omarchy-pkgs) نصب می‌شود، پس یک به‌روزرسانی [آخرین نسخه Omarchy](https://github.com/omacom/omarchy/releases) را نصب می‌کند، هر مهاجرت معلقی را اجرا می‌کند تا سیستم شما با آخرین نسخه همگام شود، و همه بسته‌های سیستم را از [آینه Arch Omarchy](https://github.com/omacom-io/omarchy-mirror) و [AUR](https://aur.mirror.sigmaos.org/) به‌روز می‌کند (اگر هر بسته AUR نصب کرده باشید).
 
 وقتی نسخه‌های جدید منتشر می‌شوند، یک آیکون پیکان دایره‌ای در سمت راست ساعت شما ظاهر می‌شود. روی آن کلیک کنید و فرایند به‌روزرسانی شروع می‌شود.
 

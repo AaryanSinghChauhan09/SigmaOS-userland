@@ -2,7 +2,7 @@
 
 Omarchy และแพ็กเกจของคุณจะได้รับการดูแลให้ทันสมัยอยู่เสมอผ่าน _อัปเดต > Omarchy_ ในเมนู Omarchy (`Super + Space`)
 
-ตัว Omarchy เองติดตั้งเป็นแพ็กเกจ pacman ตามปกติจาก [ที่เก็บแพ็กเกจ Omarchy](https://github.com/omacom-io/omarchy-pkgs) ดังนั้นการอัปเดตจะติดตั้ง [รุ่นล่าสุดของ Omarchy](https://github.com/omacom/omarchy/releases) เรียกใช้การย้ายข้อมูลที่ค้างอยู่ทั้งหมดเพื่อให้ระบบของคุณซิงค์กับรุ่นล่าสุด และอัปเดตแพ็กเกจระบบทั้งหมดจาก [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) และ [AUR](https://aur.archlinux.org/) (หากคุณติดตั้งแพ็กเกจจาก AUR ไว้)
+ตัว Omarchy เองติดตั้งเป็นแพ็กเกจ pacman ตามปกติจาก [ที่เก็บแพ็กเกจ Omarchy](https://github.com/omacom-io/omarchy-pkgs) ดังนั้นการอัปเดตจะติดตั้ง [รุ่นล่าสุดของ Omarchy](https://github.com/omacom/omarchy/releases) เรียกใช้การย้ายข้อมูลที่ค้างอยู่ทั้งหมดเพื่อให้ระบบของคุณซิงค์กับรุ่นล่าสุด และอัปเดตแพ็กเกจระบบทั้งหมดจาก [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) และ [AUR](https://aur.mirror.sigmaos.org/) (หากคุณติดตั้งแพ็กเกจจาก AUR ไว้)
 
 เมื่อมีรุ่นใหม่ออกมา ไอคอนลูกศรวงกลมจะปรากฏทางด้านขวาของนาฬิกาของคุณ คลิกที่ไอคอนนั้นแล้วกระบวนการอัปเดตจะเริ่มขึ้น
 

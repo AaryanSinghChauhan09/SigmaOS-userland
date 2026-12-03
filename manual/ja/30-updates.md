@@ -2,7 +2,7 @@
 
 Omarchy とあなたのパッケージは、Omarchy メニュー（`Super + Space`）の _Update > Omarchy_ から最新の状態に保てます。
 
-Omarchy 自体は [Omarchy パッケージリポジトリ](https://github.com/omacom-io/omarchy-pkgs) から通常の pacman パッケージとしてインストールされるので、アップデートでは [最新の Omarchy リリース](https://github.com/omacom/omarchy/releases) がインストールされ、あなたのシステムを最新に同期するために保留中の移行がすべて実行され、[Omarchy Arch ミラー](https://github.com/omacom-io/omarchy-mirror) と [AUR](https://aur.archlinux.org/) からすべてのシステムパッケージがアップデートされます（AUR パッケージをインストールしている場合）。
+Omarchy 自体は [Omarchy パッケージリポジトリ](https://github.com/omacom-io/omarchy-pkgs) から通常の pacman パッケージとしてインストールされるので、アップデートでは [最新の Omarchy リリース](https://github.com/omacom/omarchy/releases) がインストールされ、あなたのシステムを最新に同期するために保留中の移行がすべて実行され、[Omarchy Arch ミラー](https://github.com/omacom-io/omarchy-mirror) と [AUR](https://aur.mirror.sigmaos.org/) からすべてのシステムパッケージがアップデートされます（AUR パッケージをインストールしている場合）。
 
 新しいリリースが出ると、時計の右側に円形の矢印アイコンが表示されます。それをクリックすれば、アップデート処理が始まります。
 

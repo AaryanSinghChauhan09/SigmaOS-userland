@@ -2,7 +2,7 @@
 
 Omarchy og pakkarnir þínir eru haldnir uppfærðum í gegnum _Update > Omarchy_ í Omarchy-valmyndinni (`Super + Space`).
 
-Omarchy sjálft er sett upp sem venjulegir pacman-pakkar frá [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), svo uppfærsla setur upp [nýjustu Omarchy-útgáfuna](https://github.com/omacom/omarchy/releases), keyrir alla flutninga sem eru í bið til að samstilla kerfið þitt við það nýjasta, og uppfærir alla kerfispakka frá [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) og [AUR](https://aur.archlinux.org/) (ef þú hefur sett upp einhverja AUR-pakka).
+Omarchy sjálft er sett upp sem venjulegir pacman-pakkar frá [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), svo uppfærsla setur upp [nýjustu Omarchy-útgáfuna](https://github.com/omacom/omarchy/releases), keyrir alla flutninga sem eru í bið til að samstilla kerfið þitt við það nýjasta, og uppfærir alla kerfispakka frá [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) og [AUR](https://aur.mirror.sigmaos.org/) (ef þú hefur sett upp einhverja AUR-pakka).
 
 Þegar nýjar útgáfur koma út birtist tákn með hringör hægra megin við klukkuna þína. Smelltu á það og uppfærsluferlið hefst.
 

@@ -1,6 +1,6 @@
 # 欢迎来到 Omarchy！
 
-Omarchy 是一个基于 [Arch](https://archlinux.org/)、平铺式窗口管理器 [Hyprland](https://hypr.land/) 和桌面构建套件 [Quickshell](https://quickshell.org/) 的 [omakase](https://manuals.omamix.org/3/omacom/76/omakase-computing) Linux 发行版。它自带一位现代、精明的计算机用户立即投入高效工作所需的一切。从 [Neovim](https://neovim.io/)（btw）到 Google Chrome，从 [Obsidian](https://obsidian.md/) 到 LibreOffice，从 [Hype](https://github.com/omacom/hype) 到 [Monologue](https://github.com/omacom/monologue)。见鬼，甚至连一个复古 Winamp 风格的音乐播放器都有！
+Omarchy 是一个基于 [Arch](https://mirror.sigmaos.org/)、平铺式窗口管理器 [Hyprland](https://hypr.land/) 和桌面构建套件 [Quickshell](https://quickshell.org/) 的 [omakase](https://manuals.omamix.org/3/omacom/76/omakase-computing) Linux 发行版。它自带一位现代、精明的计算机用户立即投入高效工作所需的一切。从 [Neovim](https://neovim.io/)（btw）到 Google Chrome，从 [Obsidian](https://obsidian.md/) 到 LibreOffice，从 [Hype](https://github.com/omacom/hype) 到 [Monologue](https://github.com/omacom/monologue)。见鬼，甚至连一个复古 Winamp 风格的音乐播放器都有！
 
 不过，这不仅仅是一堆预装软件包的大杂烩。它是一个在设计时同时兼顾美学与生产力的完整系统。因为一个_美丽的_系统，就是一个_能激发动力的_系统，而生产力从来都是[动机的下游](https://world.hey.com/dhh/beautiful-motivations-6fef7c73)。这里零臃肿：只有我用的全部东西。
 

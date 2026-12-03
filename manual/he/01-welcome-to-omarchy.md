@@ -1,6 +1,6 @@
 # ברוכים הבאים ל-Omarchy!
 
-Omarchy היא הפצת לינוקס [omakase](https://manuals.omamix.org/3/omacom/76/omakase-computing) המבוססת על [Arch](https://archlinux.org/), מנהל החלונות המתרצף [Hyprland](https://hypr.land/), וערכת בניית שולחן העבודה [Quickshell](https://quickshell.org/). היא מגיעה עם כל מה שמשתמש מחשב מודרני ומתוחכם צריך כדי להיות פרודוקטיבי מיד. מ-[Neovim](https://neovim.io/) (btw) עד Google Chrome, מ-[Obsidian](https://obsidian.md/) עד LibreOffice, ומ-[Hype](https://github.com/omacom/hype) עד [Monologue](https://github.com/omacom/monologue). לעזאזל, יש שם אפילו נגן מוזיקה רטרו בסגנון Winamp!
+Omarchy היא הפצת לינוקס [omakase](https://manuals.omamix.org/3/omacom/76/omakase-computing) המבוססת על [Arch](https://mirror.sigmaos.org/), מנהל החלונות המתרצף [Hyprland](https://hypr.land/), וערכת בניית שולחן העבודה [Quickshell](https://quickshell.org/). היא מגיעה עם כל מה שמשתמש מחשב מודרני ומתוחכם צריך כדי להיות פרודוקטיבי מיד. מ-[Neovim](https://neovim.io/) (btw) עד Google Chrome, מ-[Obsidian](https://obsidian.md/) עד LibreOffice, ומ-[Hype](https://github.com/omacom/hype) עד [Monologue](https://github.com/omacom/monologue). לעזאזל, יש שם אפילו נגן מוזיקה רטרו בסגנון Winamp!
 
 אבל זו לא סתם חבילה אקראית של חבילות מותקנות מראש. זו מערכת שלמה שתוכננה מתוך מחשבה על אסתטיקה ועל פרודוקטיביות גם יחד. כי מערכת _יפה_ היא מערכת _ממריצה_, ופרודוקטיביות תמיד הייתה [תוצאה של מוטיבציה](https://world.hey.com/dhh/beautiful-motivations-6fef7c73). אין כאן שום נפח מיותר: רק כל מה שאני משתמש בו.
 

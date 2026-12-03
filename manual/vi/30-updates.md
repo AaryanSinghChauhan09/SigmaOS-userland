@@ -2,7 +2,7 @@
 
 Omarchy và các gói của bạn được cập nhật qua _Cập nhật > Omarchy_ trong menu Omarchy (`Super + Space`).
 
-Omarchy tự thân được cài đặt dưới dạng các gói pacman thông thường từ [Kho gói Omarchy](https://github.com/omacom-io/omarchy-pkgs), vì vậy một lần cập nhật sẽ cài đặt [bản phát hành Omarchy mới nhất](https://github.com/omacom/omarchy/releases), chạy mọi quá trình di chuyển đang chờ để đồng bộ hệ thống của bạn với bản mới nhất, và cập nhật tất cả các gói hệ thống từ [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) và [AUR](https://aur.archlinux.org/) (nếu bạn đã cài bất kỳ gói AUR nào).
+Omarchy tự thân được cài đặt dưới dạng các gói pacman thông thường từ [Kho gói Omarchy](https://github.com/omacom-io/omarchy-pkgs), vì vậy một lần cập nhật sẽ cài đặt [bản phát hành Omarchy mới nhất](https://github.com/omacom/omarchy/releases), chạy mọi quá trình di chuyển đang chờ để đồng bộ hệ thống của bạn với bản mới nhất, và cập nhật tất cả các gói hệ thống từ [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) và [AUR](https://aur.mirror.sigmaos.org/) (nếu bạn đã cài bất kỳ gói AUR nào).
 
 Khi có bản phát hành mới, một biểu tượng mũi tên vòng tròn sẽ xuất hiện ở phía bên phải đồng hồ của bạn. Nhấp vào đó và quá trình cập nhật sẽ bắt đầu.
 

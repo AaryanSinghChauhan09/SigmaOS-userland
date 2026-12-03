@@ -2,7 +2,7 @@
 
 Omarchy dan pakej anda dikekalkan terkini melalui _Kemas Kini > Omarchy_ dalam menu Omarchy (`Super + Space`).
 
-Omarchy itu sendiri dipasang sebagai pakej pacman biasa daripada [Repositori Pakej Omarchy](https://github.com/omacom-io/omarchy-pkgs), jadi kemas kini akan memasang [keluaran Omarchy terkini](https://github.com/omacom/omarchy/releases), menjalankan sebarang migrasi yang belum selesai untuk menyegerakkan sistem anda dengan versi terkini, dan mengemas kini semua pakej sistem daripada [Cermin Arch Omarchy](https://github.com/omacom-io/omarchy-mirror) dan [AUR](https://aur.archlinux.org/) (jika anda telah memasang sebarang pakej AUR).
+Omarchy itu sendiri dipasang sebagai pakej pacman biasa daripada [Repositori Pakej Omarchy](https://github.com/omacom-io/omarchy-pkgs), jadi kemas kini akan memasang [keluaran Omarchy terkini](https://github.com/omacom/omarchy/releases), menjalankan sebarang migrasi yang belum selesai untuk menyegerakkan sistem anda dengan versi terkini, dan mengemas kini semua pakej sistem daripada [Cermin Arch Omarchy](https://github.com/omacom-io/omarchy-mirror) dan [AUR](https://aur.mirror.sigmaos.org/) (jika anda telah memasang sebarang pakej AUR).
 
 Apabila keluaran baharu dibuat, ikon anak panah bulat akan muncul di sebelah kanan jam anda. Klik ikon tersebut dan proses kemas kini akan bermula.
 

@@ -2,7 +2,7 @@
 
 Omarchy සහ ඔබේ පැකේජ යාවත්කාලීනව පවත්වා ගනු ලබන්නේ Omarchy මෙනුවේ (`Super + Space`) _Update > Omarchy_ හරහාය.
 
-Omarchy, [Omarchy පැකේජ ගබඩාව](https://github.com/omacom-io/omarchy-pkgs) වෙතින් සාමාන්‍ය pacman පැකේජ ලෙසම ස්ථාපනය කර ඇති බැවින්, යාවත්කාලීනයක් මඟින් [නවතම Omarchy නිකුතුව](https://github.com/omacom/omarchy/releases) ස්ථාපනය කරයි, ඔබේ පද්ධතිය නවතම තත්ත්වය සමඟ සමමුහුර්ත කිරීමට බලාපොරොත්තුවෙන් ඇති ඕනෑම සංක්‍රමණයක් ධාවනය කරයි, සහ [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) සහ [AUR](https://aur.archlinux.org/) වෙතින් සියලුම පද්ධති පැකේජ යාවත්කාලීන කරයි (ඔබ යම් AUR පැකේජ ස්ථාපනය කර ඇත්නම්).
+Omarchy, [Omarchy පැකේජ ගබඩාව](https://github.com/omacom-io/omarchy-pkgs) වෙතින් සාමාන්‍ය pacman පැකේජ ලෙසම ස්ථාපනය කර ඇති බැවින්, යාවත්කාලීනයක් මඟින් [නවතම Omarchy නිකුතුව](https://github.com/omacom/omarchy/releases) ස්ථාපනය කරයි, ඔබේ පද්ධතිය නවතම තත්ත්වය සමඟ සමමුහුර්ත කිරීමට බලාපොරොත්තුවෙන් ඇති ඕනෑම සංක්‍රමණයක් ධාවනය කරයි, සහ [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) සහ [AUR](https://aur.mirror.sigmaos.org/) වෙතින් සියලුම පද්ධති පැකේජ යාවත්කාලීන කරයි (ඔබ යම් AUR පැකේජ ස්ථාපනය කර ඇත්නම්).
 
 නව නිකුතු නිකුත් කළ විට, ඔබේ ඔරලෝසුවට දකුණු පසින් රවුම් ඊතල අයිකනයක් දිස් වේ. එය ක්ලික් කරන්න, යාවත්කාලීන කිරීමේ ක්‍රියාවලිය ආරම්භ වේ.
 

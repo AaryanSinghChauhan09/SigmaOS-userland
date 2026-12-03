@@ -2,7 +2,7 @@
 
 Omarchy ve paketleriniz, Omarchy menüsündeki (`Super + Space`) _Update > Omarchy_ üzerinden güncel tutulur.
 
-Omarchy'nin kendisi, [Omarchy Paket Deposu](https://github.com/omacom-io/omarchy-pkgs) üzerinden normal pacman paketleri olarak kurulur; bu yüzden bir güncelleme [en son Omarchy sürümünü](https://github.com/omacom/omarchy/releases) kurar, sisteminizi en son sürümle senkronize etmek için bekleyen tüm geçişleri çalıştırır ve [Omarchy Arch Yansısı](https://github.com/omacom-io/omarchy-mirror) ile [AUR](https://aur.archlinux.org/) üzerinden tüm sistem paketlerini günceller (herhangi bir AUR paketi kurduysanız).
+Omarchy'nin kendisi, [Omarchy Paket Deposu](https://github.com/omacom-io/omarchy-pkgs) üzerinden normal pacman paketleri olarak kurulur; bu yüzden bir güncelleme [en son Omarchy sürümünü](https://github.com/omacom/omarchy/releases) kurar, sisteminizi en son sürümle senkronize etmek için bekleyen tüm geçişleri çalıştırır ve [Omarchy Arch Yansısı](https://github.com/omacom-io/omarchy-mirror) ile [AUR](https://aur.mirror.sigmaos.org/) üzerinden tüm sistem paketlerini günceller (herhangi bir AUR paketi kurduysanız).
 
 Yeni sürümler çıktığında, saatinizin sağında bir dairesel ok simgesi belirecektir. Ona tıklayın, güncelleme süreci başlayacaktır.
 

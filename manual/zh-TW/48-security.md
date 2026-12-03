@@ -5,7 +5,7 @@ Omarchy 對安全性極為重視。這套作業系統就是要讓你能在 _真�
 1. *全磁碟加密預設開啟*：這是保護資料實體安全最重要的一步。如果你的電腦遺失或遭竊，資料會以標準 LUKS（Linux Unified Key Setup）完整加密。安裝程式允許你為用完即丟的機器選擇退出（參見[開始使用](02-getting-started.md)）；未加密的安裝完全沒有這層保護，任何拿到磁碟的人都能讀取其中內容。
 2. *防火牆預設啟用*：所有傳入流量預設都會被阻擋，僅有少數例外：供 [LocalSend](https://localsend.org/) 使用的連接埠 53317；傳送至電腦自身解析器、位於 Docker bridge 位址（172.17.0.1）的 DNS 查詢，這些查詢僅接受來自 Docker 分配給其容器的私有位址範圍；以及多播 DNS（連接埠 5353），它讓印表機與你網路上的其他裝置能彼此發現，也會在該處宣告你電腦的名稱。除此之外，防火牆保留 UFW 對 ping、向路由器取得位址（DHCP）以及 UPnP 探索的標準允許規則。就連 ssh 也處於關閉狀態，直到你透過 _Setup > Security > SSHD_ 將它開啟；該操作會授權你的 SSH 金鑰、關閉密碼登入，然後才開啟連接埠 22（且有速率限制以防禦暴力破解）。我們甚至使用 [ufw-docker](https://github.com/chaifeng/ufw-docker) 設定來鎖定 Docker 存取，防止你的容器意外暴露於外界。
 3. *Arch 永遠擁有最新更新*：Arch 是 Omarchy 所基於的底層發行版，屬於滾動式發行版。這表示任何套件中被發現並修補的安全漏洞，都能很快透過 `omarchy-update` 取得並安裝。如此一來，你永遠都在執行一切軟體的最新、最安全版本。
-4. *Omarchy 維護自己的套件與鏡像站*：Omarchy 預設僅仰賴來自 Arch 自家 core/extra/multilib 儲存庫（在 ARM 機器上則為 Arch Linux ARM 的儲存庫，另在 Apple Silicon 上加上 Asahi ALARM）以及其自家 Omarchy Package Repository 的套件。你可以直接從 AUR 安裝軟體，但基本安裝不會這麼做——只有少數選擇性安裝項目，例如第三方瀏覽器，才會從 AUR 拉取。
+4. *Omarchy 維護自己的套件與鏡像站*：Omarchy 預設僅仰賴來自 Arch 自家 core/extra/multilib 儲存庫（在 ARM 機器上則為 SigmaOS ARM 的儲存庫，另在 Apple Silicon 上加上 Asahi ALARM）以及其自家 Omarchy Package Repository 的套件。你可以直接從 AUR 安裝軟體，但基本安裝不會這麼做——只有少數選擇性安裝項目，例如第三方瀏覽器，才會從 AUR 拉取。
 5. *Cloudflare 保護我們免於 DDoS*：Omarchy 的散布基礎設施——ISO、Omarchy 套件、Arch 鏡像站——都受到 Cloudflare 強大的 DDoS 防護盾保護，並託管於其 CDN 上。這提供了卓越的可用性。
 
 ## 變更你的密碼

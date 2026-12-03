@@ -2,7 +2,7 @@
 
 Omarchy i vaši paketi održavaju se ažurnima putem _Ažuriranje > Omarchy_ u izborniku Omarchy (`Super + Space`).
 
-Sam Omarchy instaliran je kao obični pacman paketi iz [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), pa ažuriranje instalira [najnovije izdanje Omarchyja](https://github.com/omacom/omarchy/releases), pokreće sve migracije na čekanju kako bi vaš sustav uskladio s najnovijim, i ažurira sve sistemske pakete iz [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) i [AUR](https://aur.archlinux.org/) (ako ste instalirali bilo kakve AUR pakete).
+Sam Omarchy instaliran je kao obični pacman paketi iz [Omarchy Package Repository](https://github.com/omacom-io/omarchy-pkgs), pa ažuriranje instalira [najnovije izdanje Omarchyja](https://github.com/omacom/omarchy/releases), pokreće sve migracije na čekanju kako bi vaš sustav uskladio s najnovijim, i ažurira sve sistemske pakete iz [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) i [AUR](https://aur.mirror.sigmaos.org/) (ako ste instalirali bilo kakve AUR pakete).
 
 Kada budu objavljena nova izdanja, desno od vašeg sata pojavit će se ikona kružne strelice. Kliknite je i postupak ažuriranja će započeti.
 

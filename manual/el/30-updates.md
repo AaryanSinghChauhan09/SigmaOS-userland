@@ -2,7 +2,7 @@
 
 Το Omarchy και τα πακέτα σας διατηρούνται ενημερωμένα μέσω του _Ενημέρωση > Omarchy_ στο μενού Omarchy (`Super + Space`).
 
-Το ίδιο το Omarchy εγκαθίσταται ως κανονικά πακέτα pacman από το [αποθετήριο πακέτων Omarchy](https://github.com/omacom-io/omarchy-pkgs), οπότε μια ενημέρωση εγκαθιστά την [τελευταία έκδοση του Omarchy](https://github.com/omacom/omarchy/releases), εκτελεί τυχόν εκκρεμείς μεταβάσεις για να συγχρονίσει το σύστημά σας με την τελευταία έκδοση, και ενημερώνει όλα τα πακέτα συστήματος από το [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) και το [AUR](https://aur.archlinux.org/) (αν έχετε εγκαταστήσει οποιαδήποτε πακέτα AUR).
+Το ίδιο το Omarchy εγκαθίσταται ως κανονικά πακέτα pacman από το [αποθετήριο πακέτων Omarchy](https://github.com/omacom-io/omarchy-pkgs), οπότε μια ενημέρωση εγκαθιστά την [τελευταία έκδοση του Omarchy](https://github.com/omacom/omarchy/releases), εκτελεί τυχόν εκκρεμείς μεταβάσεις για να συγχρονίσει το σύστημά σας με την τελευταία έκδοση, και ενημερώνει όλα τα πακέτα συστήματος από το [Omarchy Arch Mirror](https://github.com/omacom-io/omarchy-mirror) και το [AUR](https://aur.mirror.sigmaos.org/) (αν έχετε εγκαταστήσει οποιαδήποτε πακέτα AUR).
 
 Όταν κυκλοφορούν νέες εκδόσεις, ένα εικονίδιο με κυκλικό βέλος θα εμφανίζεται στα δεξιά του ρολογιού σας. Κάντε κλικ σε αυτό και η διαδικασία ενημέρωσης θα ξεκινήσει.
 
