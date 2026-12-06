@@ -1,4 +1,4 @@
-# Omarchy core package list pacstrapped by the ISO.
+# SigmaOS core package list pacstrapped by the ISO.
 # The ISO builder also reads this file when constructing the offline mirror.
 
 aether
@@ -105,16 +105,16 @@ omacalc
 omacut
 omaview
 omawrite
-omarchy-nvim
-omarchy-hyprland-titlebars
+sigmaos-nvim
+sigmaos-hyprland-titlebars
 # Local model recipes and their engine.
-omarchy-local-ai
+sigmaos-local-ai
 # Stock power-profiles-daemon has no cppc_cpufreq driver, so profiles do nothing
 # on ARM laptops. Back to stock once upstream merges MR !236 and !239.
-omarchy-power-profiles-daemon
-omarchy-screensaver
-omarchy-themes-intros
-omarchy-themes-loops
+sigmaos-power-profiles-daemon
+sigmaos-screensaver
+sigmaos-themes-intros
+sigmaos-themes-loops
 omasnap
 # OWE owns desktop video backgrounds and feeds the lock screen its frames.
 owe
@@ -141,6 +141,7 @@ qemu-user-static-binfmt
 qrencode
 qt6-imageformats
 quickshell
+reflector
 ripgrep
 rtkit
 ruby
