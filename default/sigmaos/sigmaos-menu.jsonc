@@ -251,6 +251,7 @@
   "setup.network.qr": {"icon":"󰐲","label":"QR Code","aliases":["wifi-qr"],"when":"omarchy-network-wifi-connected","action":"omarchy-shell shell summon omarchy.wifiqr"},
   "setup.settings": {"icon":"","label":"Settings","action":"omarchy-launch-floating-terminal-with-presentation sigmaos-settings"},
   "setup.kernels": {"icon":"","label":"Kernels","action":"omarchy-launch-floating-terminal-with-presentation sigmaos-kernel-manager"},
+  "setup.sources": {"icon":"󰓟","label":"Software Sources","action":"omarchy-launch-floating-terminal-with-presentation sigmaos-sources"},
 
   // Install
   "install.package": {"icon":"󰣇","label":"Package","action":"xdg-terminal-exec --app-id=org.omarchy.terminal omarchy-pkg-install"},

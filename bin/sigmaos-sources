@@ -1,0 +1,128 @@
+#!/bin/bash
+
+# omarchy:summary=Software sources: mirrors and pacman repositories
+# omarchy:group=system
+# omarchy:args=[--mirrors|--list|--edit] [--yes]
+# omarchy:examples=sigmaos-sources | sigmaos-sources --mirrors | sigmaos-sources --list
+# omarchy:requires-sudo=true
+
+set -euo pipefail
+
+PACMAN_CONF="${SIGMAOS_SOURCES_PACMAN_CONF:-/etc/pacman.conf}"
+MIRRORLIST="${SIGMAOS_SOURCES_MIRRORLIST:-/etc/pacman.d/mirrorlist}"
+SUDO="${SIGMAOS_SUDO:-sudo}"
+REFLECTOR="${SIGMAOS_SOURCES_REFLECTOR:-reflector}"
+ACTION=""
+
+usage() {
+  cat <<'USAGE'
+Usage: sigmaos-sources [--mirrors|--list|--edit] [--yes]
+
+Software sources manager (gum TUI):
+  --mirrors  Regenerate /etc/pacman.d/mirrorlist with the fastest mirrors
+             (uses reflector; prompts for country and mirror count)
+  --list     List configured pacman repositories
+  --edit     Open pacman.conf in $EDITOR with sudoedit
+  Interactive (no flag): menu with mirrors, repositories, edit
+
+Environment:
+  SIGMAOS_SOURCES_PACMAN_CONF   pacman.conf path (testing)
+  SIGMAOS_SOURCES_MIRRORLIST    mirrorlist path (testing)
+  SIGMAOS_SOURCES_REFLECTOR      reflector command (testing)
+USAGE
+}
+
+while (($#)); do
+  case "$1" in
+    --mirrors) ACTION=mirrors; shift ;;
+    --list) ACTION=list; shift ;;
+    --edit) ACTION=edit; shift ;;
+    --yes|-y) shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+need_gum() {
+  command -v gum >/dev/null 2>&1 || {
+    echo "sigmaos-sources: gum is required for the interactive UI" >&2
+    exit 127
+  }
+}
+
+authorize() { $SUDO -v || exit 1; }
+
+list_repos() {
+  grep -oE '^\[[^]]+\]' "$PACMAN_CONF" | tr -d '[]' | grep -v -e '^options$' || true
+}
+
+show_repos() {
+  local repos
+  repos=$(list_repos)
+  if [[ -z $repos ]]; then
+    echo "No repositories found in $PACMAN_CONF" >&2
+    exit 1
+  fi
+  echo "$repos" | while IFS= read -r repo; do
+    local server
+    server=$(awk -v r="[$repo]" '
+      $0 == r { found=1; next }
+      /^\[/ { found=0 }
+      found && /^Server/ { print $3; exit }
+    ' "$PACMAN_CONF")
+    printf '%-16s %s\n' "$repo" "${server:-<no Server line>}"
+  done
+}
+
+do_mirrors() {
+  [[ -n ${SIGMAOS_SOURCES_NONINTERACTIVE:-} ]] || need_gum
+  command -v "$REFLECTOR" >/dev/null 2>&1 || {
+    echo "reflector is not installed (pacman -S reflector)." >&2
+    exit 1
+  }
+  local country=${SIGMAOS_SOURCES_COUNTRY:-} count=${SIGMAOS_SOURCES_COUNT:-10}
+  if [[ -z ${SIGMAOS_SOURCES_NONINTERACTIVE:-} ]]; then
+    country=$(gum input --prompt "Country code (blank = worldwide, e.g. US, DE, IN): " </dev/tty) || exit 0
+    count=$(gum input --prompt "Number of mirrors [10]: " --value 10 </dev/tty) || exit 0
+    count=${count:-10}
+  fi
+  [[ $count =~ ^[0-9]+$ ]] || { echo "Mirror count must be a number." >&2; exit 2; }
+
+  local -a args=(--sort rate --save "$MIRRORLIST" --protocol https --latest)
+  [[ -n $country ]] && args+=(--country "$country")
+  args+=(--num "$count")
+
+  authorize
+  echo "Testing mirrors and writing $MIRRORLIST ..."
+  $SUDO "$REFLECTOR" "${args[@]}"
+  echo "Done. Run 'sudo pacman -Syyu' to sync."
+}
+
+do_edit() {
+  command -v sudoedit >/dev/null 2>&1 || { echo "sudoedit not available." >&2; exit 1; }
+  authorize
+  sudoedit "$PACMAN_CONF"
+}
+
+case "$ACTION" in
+  mirrors) do_mirrors ;;
+  list) show_repos ;;
+  edit) do_edit ;;
+  "")
+    need_gum
+    while :; do
+      choice=$(gum choose \
+        --header "Software sources" \
+        "Fastest mirrors (reflector)" \
+        "Repositories (list)" \
+        "Edit pacman.conf" \
+        "Quit" </dev/tty) || exit 0
+      case "$choice" in
+        "Fastest mirrors (reflector)") do_mirrors ;;
+        "Repositories (list)") show_repos | gum write --header "Repositories" </dev/tty || show_repos ;;
+        "Edit pacman.conf") do_edit ;;
+        *) exit 0 ;;
+      esac
+    done
+    ;;
+esac
