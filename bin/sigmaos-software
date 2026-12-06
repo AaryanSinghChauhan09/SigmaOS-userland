@@ -1,0 +1,187 @@
+#!/bin/bash
+
+# omarchy:summary=Software manager: search, install, remove, update packages
+# omarchy:group=system
+# omarchy:args=[--install <pkg>|--remove <pkg>|--update|--search <query>] [--yes]
+# omarchy:examples=sigmaos-software | sigmaos-software --install firefox | sigmaos-software --search editor
+# omarchy:requires-sudo=true
+
+set -euo pipefail
+
+AUR_HELPER="${SIGMAOS_AUR_HELPER:-yay}"
+PACMAN="${SIGMAOS_SOFTWARE_PM:-sudo pacman}"
+ASSUME_YES=0
+ACTION=""
+TARGET=""
+
+usage() {
+  cat <<'USAGE'
+Usage: sigmaos-software [--install <pkg>|--remove <pkg>|--update|--search <query>] [--yes]
+
+Interactive software manager (gum TUI), Manjaro Add/Remove Software style:
+  Search & install — find packages in repos and AUR, install selected
+  Remove          — pick an installed package to remove
+  System update   — pacman -Syu through the safe path
+  List installed  — browse explicitly installed packages
+
+Flags:
+  --install <pkg>   Non-interactive install (repo or AUR via yay)
+  --remove <pkg>    Non-interactive remove
+  --update          Non-interactive system update
+  --search <query>  Non-interactive search (prints matches)
+  --yes, -y         Skip confirmation prompts
+  -h, --help        Show this help
+USAGE
+}
+
+while (($#)); do
+  case "$1" in
+    --install) ACTION=install; TARGET="${2:-}"; [[ -n $TARGET ]] || { echo "--install requires a package" >&2; exit 2; }; shift 2 ;;
+    --remove) ACTION=remove; TARGET="${2:-}"; [[ -n $TARGET ]] || { echo "--remove requires a package" >&2; exit 2; }; shift 2 ;;
+    --update) ACTION=update; shift ;;
+    --search) ACTION=search; TARGET="${2:-}"; [[ -n $TARGET ]] || { echo "--search requires a query" >&2; exit 2; }; shift 2 ;;
+    --yes|-y) ASSUME_YES=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+need_gum() {
+  command -v gum >/dev/null 2>&1 || {
+    echo "sigmaos-software: gum is required for the interactive UI" >&2
+    exit 127
+  }
+}
+
+have_yay() { command -v "$AUR_HELPER" >/dev/null 2>&1; }
+
+# Search repos (+AUR when yay exists). Output: "repo/name version desc".
+search_pkgs() {
+  local q=$1
+  if have_yay; then
+    "$AUR_HELPER" -Ss --color never "$q" 2>/dev/null | grep -E '^[^ ]+/' || true
+  else
+    pacman -Ss --color never "$q" 2>/dev/null | grep -E '^[^ ]+/' || true
+  fi
+}
+
+pkg_names() {
+  # "repo/name ver desc" -> name (and repo/name for disambiguation)
+  awk '{print $1}' | sed 's|.*/||'
+}
+
+authorize() { ${SIGMAOS_SUDO:-sudo} -v || exit 1; }
+
+run_pm() {
+  # $1 = pacman args after -S/-Rns etc.; uses yay for installs when present.
+  if [[ -t 0 && -e /dev/tty ]] && command -v gum >/dev/null 2>&1; then
+    gum spin --title "$2" -- $1 </dev/tty
+  else
+    $1
+  fi
+}
+
+do_search_install() {
+  local q pkg
+  q=$(gum input --prompt "Search packages (repos + AUR): " --placeholder "e.g. firefox, neovim, telegram" </dev/tty) || exit 0
+  [[ -n $q ]] || exit 0
+  local -a results=()
+  mapfile -t results < <(search_pkgs "$q" | head -40)
+  ((${#results[@]})) || { echo "No packages matched '$q'."; exit 0; }
+  # Show "name — repo desc"; keep repo/name mapping.
+  local -a labels=() mapfile_names=()
+  local line name
+  for line in "${results[@]}"; do
+    name=${line%% *}
+    labels+=("${name#*/}  (${name%%/*}) — ${line#*  }")
+    mapfile_names+=("$name")
+  done
+  local sel
+  sel=$(gum choose --header "Results for '$q'" "${labels[@]}" </dev/tty) || exit 0
+  [[ -n $sel ]] || exit 0
+  local idx
+  for idx in "${!labels[@]}"; do
+    [[ ${labels[$idx]} == "$sel" ]] && break
+  done
+  pkg=${mapfile_names[$idx]}
+  authorize
+  if have_yay; then
+    if [[ -t 0 && -e /dev/tty ]] && command -v gum >/dev/null 2>&1; then
+      gum spin --title "Installing $pkg" -- ${SIGMAOS_SUDO:-sudo} "$AUR_HELPER" -S --noconfirm "$pkg" </dev/tty
+    else
+      ${SIGMAOS_SUDO:-sudo} "$AUR_HELPER" -S --noconfirm "$pkg"
+    fi
+  else
+    run_pm "$PACMAN -S --needed --noconfirm $pkg" "Installing $pkg"
+  fi
+  echo "Installed $pkg"
+}
+
+do_remove() {
+  local pkg
+  if [[ -z $TARGET ]]; then
+    need_gum; authorize
+    local -a installed=()
+    mapfile -t installed < <(pacman -Qqe 2>/dev/null | sort)
+    ((${#installed[@]})) || { echo "No explicitly installed packages." >&2; exit 1; }
+    pkg=$(gum choose --header "Remove package" "${installed[@]}" </dev/tty) || exit 0
+    [[ -n $pkg ]] || exit 0
+  else
+    pkg=$TARGET
+  fi
+  if (( ASSUME_YES )) || gum confirm "Remove $pkg and its dependencies?" </dev/tty; then
+    authorize
+    run_pm "$PACMAN -Rns --noconfirm $pkg" "Removing $pkg"
+    echo "Removed $pkg"
+  fi
+}
+
+do_update() {
+  authorize
+  run_pm "$PACMAN -Syu --noconfirm" "Updating system"
+  echo "Update complete."
+}
+
+do_list() {
+  pacman -Qqe 2>/dev/null | sort | gum write --header "Installed packages" </dev/tty || pacman -Qqe | sort
+}
+
+case "$ACTION" in
+  install)
+    authorize
+    if have_yay; then
+      if [[ -t 0 && -e /dev/tty ]] && command -v gum >/dev/null 2>&1; then
+        gum spin --title "Installing $TARGET" -- ${SIGMAOS_SUDO:-sudo} "$AUR_HELPER" -S --noconfirm "$TARGET" </dev/tty
+      else
+        ${SIGMAOS_SUDO:-sudo} "$AUR_HELPER" -S --noconfirm "$TARGET"
+      fi
+    else
+      run_pm "$PACMAN -S --needed --noconfirm $TARGET" "Installing $TARGET"
+    fi
+    echo "Installed $TARGET"
+    ;;
+  remove) do_remove ;;
+  update) do_update ;;
+  search)
+    search_pkgs "$TARGET" | head -30
+    ;;
+  "")
+    need_gum
+    while :; do
+      choice=$(gum choose \
+        --header "Software — $(sigmaos-version 2>/dev/null || true)" \
+        "Search & install" \
+        "Remove package" \
+        "System update" \
+        "List installed" \
+        "Quit" </dev/tty) || exit 0
+      case "$choice" in
+        "Search & install") do_search_install ;;
+        "Remove package") do_remove ;;
+        "System update") do_update ;;
+        "List installed") do_list ;;
+        *) exit 0 ;;
+      esac
+    done
+    ;;
+esac
