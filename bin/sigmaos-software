@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Software manager: search, install, remove, update packages
-# omarchy:group=system
-# omarchy:args=[--install <pkg>|--remove <pkg>|--update|--search <query>] [--yes]
-# omarchy:examples=sigmaos-software | sigmaos-software --install firefox | sigmaos-software --search editor
-# omarchy:requires-sudo=true
+# sigmaos:summary=Software manager: search, install, remove, update packages
+# sigmaos:group=system
+# sigmaos:args=[--install <pkg>|--remove <pkg>|--update|--search <query>] [--yes]
+# sigmaos:examples=sigmaos-software | sigmaos-software --install firefox | sigmaos-software --search editor
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 

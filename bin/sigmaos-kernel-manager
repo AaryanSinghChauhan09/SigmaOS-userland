@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Manage kernels: pick the default, install new ones
-# omarchy:group=system
-# omarchy:args=[--list|--set <kernel>|--install <pkg>] [--yes]
-# omarchy:examples=sigmaos-kernel-manager | sigmaos-kernel-manager --set linux-lts | sigmaos-kernel-manager --install linux-zen
-# omarchy:requires-sudo=true
+# sigmaos:summary=Manage kernels: pick the default, install new ones
+# sigmaos:group=system
+# sigmaos:args=[--list|--set <kernel>|--install <pkg>] [--yes]
+# sigmaos:examples=sigmaos-kernel-manager | sigmaos-kernel-manager --set linux-lts | sigmaos-kernel-manager --install linux-zen
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 

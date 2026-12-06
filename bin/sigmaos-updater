@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Update manager: check, review and install system updates
-# omarchy:group=system
-# omarchy:args=[--check|--update|--refresh] [--yes]
-# omarchy:examples=sigmaos-updater | sigmaos-updater --check | sigmaos-updater --update
-# omarchy:requires-sudo=true
+# sigmaos:summary=Update manager: check, review and install system updates
+# sigmaos:group=system
+# sigmaos:args=[--check|--update|--refresh|--status] [--yes]
+# sigmaos:examples=sigmaos-updater | sigmaos-updater --check | sigmaos-updater --update
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 

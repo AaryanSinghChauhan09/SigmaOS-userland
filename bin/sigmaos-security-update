@@ -1,7 +1,7 @@
 #!/bin/bash
 
-# omarchy:hidden=true
-# omarchy:requires-sudo=true
+# sigmaos:hidden=true
+# sigmaos:requires-sudo=true
 #
 # Unattended security-update worker, run by sigmaos-security-update.timer.
 # Debian model: security-channel updates only, snapshot first.

@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=System settings: theme, sound, brightness, network, power
-# omarchy:group=system
-# omarchy:args=[--theme <name>|--nightlight|--volume <raise|lower|mute-toggle|+N|-N>|--brightness <+N%|-N%|N%|off|on>|--bluetooth <on|off|toggle>|--power <profile>]
-# omarchy:examples=sigmaos-settings | sigmaos-settings --theme catppuccin | sigmaos-settings --brightness 50%
+# sigmaos:summary=System settings: theme, sound, brightness, network, power
+# sigmaos:group=system
+# sigmaos:args=[--theme <name>|--nightlight|--volume <raise|lower|mute-toggle|+N|-N>|--brightness <+N%|-N%|N%|off|on>|--bluetooth <on|off|toggle>|--power <profile>]
+# sigmaos:examples=sigmaos-settings | sigmaos-settings --theme catppuccin | sigmaos-settings --brightness 50%
 
 set -euo pipefail
 

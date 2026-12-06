@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Software sources: mirrors and pacman repositories
-# omarchy:group=system
-# omarchy:args=[--mirrors|--list|--edit] [--yes]
-# omarchy:examples=sigmaos-sources | sigmaos-sources --mirrors | sigmaos-sources --list
-# omarchy:requires-sudo=true
+# sigmaos:summary=Software sources: mirrors and pacman repositories
+# sigmaos:group=system
+# sigmaos:args=[--mirrors|--list|--edit] [--yes]
+# sigmaos:examples=sigmaos-sources | sigmaos-sources --mirrors | sigmaos-sources --list
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 
