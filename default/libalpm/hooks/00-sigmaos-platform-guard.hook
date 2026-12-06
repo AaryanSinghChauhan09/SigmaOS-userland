@@ -1,0 +1,12 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = *
+NeedsTargets
+
+[Action]
+Description = Checking packages match this SigmaOS platform...
+When = PreTransaction
+Exec = /usr/share/libalpm/scripts/sigmaos-platform-guard
+AbortOnFail

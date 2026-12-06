@@ -1,0 +1,99 @@
+#!/bin/bash
+
+# sigmaos:summary=Refuse pacman transactions that install packages tagged for another hardware platform.
+
+# Pacman platform guard. alpm runs this PreTransaction with NeedsTargets, so
+# the transaction's package names arrive on stdin. A package that carries a
+# sigmaos-platform-<tag> group installs only on the platform that tag names;
+# everywhere else the transaction is refused. This keeps e.g. Apple Silicon
+# firmware and Snapdragon audio packages off machines they cannot run on,
+# the way Debian's Architecture field or a ports MOVED does for other
+# distros — here the tag is a group, so pacman's own arch check can't see it.
+#
+# The tag -> platform map lives below. A sigmaos-platform-* tag with no
+# mapping fails closed: the package is refused rather than guessed at,
+# matching the fail-closed rule for unqualified hardware elsewhere.
+
+set -u
+
+hw_platform() {
+  # The PKGBUILD ships a private copy of the detector next to this script so
+  # the guard never depends on the runtime package being installed yet.
+  local dir
+  dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+  if [ -x "$dir/sigmaos-hw-platform" ]; then
+    "$dir/sigmaos-hw-platform"
+  elif command -v sigmaos-hw-platform >/dev/null 2>&1; then
+    sigmaos-hw-platform
+  else
+    case "$(uname -m)" in
+      aarch64) printf 'aarch64\n' ;;
+      x86_64) printf 'x86\n' ;;
+      *) uname -m ;;
+    esac
+  fi
+}
+
+# The platform a sigmaos-platform-<tag> group requires. Empty means the tag
+# is unknown and its packages are refused everywhere.
+platform_for_tag() {
+  case "$1" in
+    sigmaos-platform-apple-silicon) printf 'aarch64-apple\n' ;;
+    sigmaos-platform-qualcomm) printf 'aarch64-qualcomm\n' ;;
+    *) printf '\n' ;;
+  esac
+}
+
+command -v pacman >/dev/null 2>&1 || exit 0
+platform=$(hw_platform)
+
+# One sync-db read collects every sigmaos-platform-* group and its members,
+# so a large -Syu doesn't pay a pacman -Si per package.
+declare -A pkg_tags=()
+while read -r grp members; do
+  case "$grp" in
+    sigmaos-platform-*) ;;
+    *) continue ;;
+  esac
+  for m in $members; do
+    pkg_tags[$m]="${pkg_tags[$m]:-} $grp"
+  done
+done < <(pacman -Sg 2>/dev/null)
+
+bad=()
+# NeedsTargets may deliver names one per line or space-separated; normalize
+# to words either way.
+for pkg in $(cat); do
+  [ -n "$pkg" ] || continue
+  tags=${pkg_tags[$pkg]:-}
+  [ -n "$tags" ] || continue
+  matched=0
+  unknown=0
+  wants=""
+  for t in $tags; do
+    want=$(platform_for_tag "$t")
+    if [ -z "$want" ]; then
+      unknown=1
+    else
+      wants="$wants $want"
+      [ "$want" = "$platform" ] && matched=1
+    fi
+  done
+  if [ "$matched" = 0 ]; then
+    if [ "$unknown" = 1 ]; then
+      bad+=("$pkg: ${tags# } has no platform mapping in sigmaos-platform-guard")
+    else
+      bad+=("$pkg: tagged${tags} — needs$(printf '%s' "$wants" | tr ' ' '\n' | sort -u | sed 's/^/ /' | tr -d '\n') but this machine is $platform")
+    fi
+  fi
+done
+
+if ((${#bad[@]})); then
+  {
+    printf 'sigmaos-platform-guard: refusing transaction, platform mismatch:\n'
+    printf '  %s\n' "${bad[@]}"
+    printf 'Remove the packages from the transaction or run on the tagged platform.\n'
+  } >&2
+  exit 1
+fi
+exit 0
