@@ -57,6 +57,11 @@ gnome-themes-extra
 google-chrome
 grim
 gpu-screen-recorder
+gst-libav
+gst-plugins-bad
+gst-plugins-base
+gst-plugins-good
+gst-plugins-ugly
 gum
 gvfs-mtp
 gvfs-nfs

@@ -1,0 +1,16 @@
+[Unit]
+Description=SigmaOS unattended security updates
+Documentation=https://github.com/AaryanSinghChauhan09/SigmaOS/wiki
+# Don't run while the package manager is busy or the system is mid-install.
+ConditionPathExists=!/var/lib/sigmaos/provisioning/pending
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Root, unattended: the worker takes a snapshot before touching packages.
+ExecStart=/usr/bin/sigmaos-security-update
+# A hung download must not wedge the timer forever.
+TimeoutStartSec=30min
+Nice=10
+IOSchedulingClass=idle

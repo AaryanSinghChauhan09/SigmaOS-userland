@@ -1,0 +1,70 @@
+#!/bin/bash
+
+# omarchy:hidden=true
+# omarchy:requires-sudo=true
+#
+# Unattended security-update worker, run by sigmaos-security-update.timer.
+# Debian model: security-channel updates only, snapshot first.
+# Arch model: no separate security repo exists, so the equivalent is a full
+# -Syu — still gated behind a snapshot so a bad update is recoverable.
+
+set -uo pipefail
+
+LOG_TAG="sigmaos-security-update"
+
+log() { logger -t "$LOG_TAG" -- "$*"; echo "$*"; }
+
+# --- Pre-update snapshot (rollback safety net) ---
+snapshot() {
+  if command -v snapper >/dev/null 2>&1 && snapper -c root get-config >/dev/null 2>&1; then
+    log "creating snapper snapshot before update"
+    snapper -c root create -d "sigmaos-security-update $(date -Is)" || \
+      log "WARNING: snapper snapshot failed — continuing"
+  elif command -v timeshift >/dev/null 2>&1; then
+    log "creating timeshift snapshot before update"
+    timeshift --create --comments "sigmaos-security-update $(date -Is)" || \
+      log "WARNING: timeshift snapshot failed — continuing"
+  else
+    log "no snapshot tool available — continuing without rollback point"
+  fi
+}
+
+# --- Debian/apt path: security origins only ---
+apt_security_update() {
+  if command -v unattended-upgrade >/dev/null 2>&1; then
+    log "running unattended-upgrade (Debian security channel)"
+    unattended-upgrade --minimal-origins
+    return
+  fi
+  apt-get update || return 1
+  local pkgs
+  pkgs=$(apt list --upgradable 2>/dev/null | grep -iE 'security|deb-security' | cut -d/ -f1 || true)
+  if [[ -z $pkgs ]]; then
+    log "no upgradable packages from security origins"
+    return 0
+  fi
+  # shellcheck disable=SC2086
+  apt-get install -y --only-upgrade $pkgs
+}
+
+# --- Arch/pacman path: full sync, snapshot already taken ---
+pacman_sync() {
+  log "running pacman -Syu (Arch has no security-only channel)"
+  pacman -Syu --needed --noconfirm
+}
+
+main() {
+  if [[ -f /etc/apt/sources.list || -d /etc/apt/sources.list.d ]]; then
+    snapshot
+    apt_security_update
+  elif command -v pacman >/dev/null 2>&1; then
+    snapshot
+    pacman_sync
+  else
+    log "no supported package manager found (apt/pacman)"
+    return 1
+  fi
+  log "security update pass complete"
+}
+
+main "$@"

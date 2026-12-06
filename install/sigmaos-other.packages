@@ -21,13 +21,13 @@ limine
 limine-mkinitcpio-hook
 limine-snapper-sync
 linux-firmware
-linux-omarchy
-linux-omarchy-headers
+linux-sigmaos
+linux-sigmaos-headers
 macbook12-spi-driver-dkms
 nvidia-580xx-dkms
 nvidia-dkms
 nvidia-open-dkms
-linux-omarchy-nvidia-open
+linux-sigmaos-nvidia-open
 nvidia-580xx-utils
 nvidia-utils
 nvidia-container-toolkit
