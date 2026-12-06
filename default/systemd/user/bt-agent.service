@@ -2,6 +2,9 @@
 Description=Bluetooth pairing agent (auto-accept)
 Documentation=man:bt-agent(1)
 ConditionPathIsDirectory=/sys/class/bluetooth
+# bluez-tools provides the binary; live/VM images can have an adapter and
+# bluetooth.service without it, which would restart-loop the unit.
+ConditionPathExists=/usr/bin/bt-agent
 # bluez must be reachable on the system bus before we can register.
 After=dbus.socket
 Requires=dbus.socket
