@@ -23,7 +23,7 @@ first boot, so scripts that grant group memberships record them in
 USAGE
 }
 
-install_user="${OMARCHY_INSTALL_USER:-}"
+install_user="${SIGMAOS_INSTALL_USER:-${OMARCHY_INSTALL_USER:-}}"
 first_install=0
 upgrade=0
 defer_provisioning=0
@@ -78,11 +78,17 @@ else
 fi
 
 export OMARCHY_INSTALL_USER="$install_user"
+export SIGMAOS_INSTALL_USER="$install_user"
 export OMARCHY_FIRST_INSTALL="$first_install"
+export SIGMAOS_FIRST_INSTALL="$first_install"
 export OMARCHY_UPGRADE="$upgrade"
+export SIGMAOS_UPGRADE="$upgrade"
 export OMARCHY_PATH="${OMARCHY_PATH:-/usr/share/omarchy}"
+export SIGMAOS_PATH="${SIGMAOS_PATH:-$OMARCHY_PATH}"
 export OMARCHY_INSTALL="${OMARCHY_INSTALL:-$OMARCHY_PATH/install}"
+export SIGMAOS_INSTALL="${SIGMAOS_INSTALL:-$OMARCHY_INSTALL}"
 export OMARCHY_INSTALL_LOG_FILE="${OMARCHY_INSTALL_LOG_FILE:-/var/log/omarchy-install.log}"
+export SIGMAOS_INSTALL_LOG_FILE="${SIGMAOS_INSTALL_LOG_FILE:-$OMARCHY_INSTALL_LOG_FILE}"
 export PATH="$OMARCHY_PATH/bin:$PATH"
 
 source "$OMARCHY_INSTALL/helpers/logging.sh"
