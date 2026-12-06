@@ -1,0 +1,128 @@
+#!/bin/bash
+
+# omarchy:summary=Update manager: check, review and install system updates
+# omarchy:group=system
+# omarchy:args=[--check|--update|--refresh] [--yes]
+# omarchy:examples=sigmaos-updater | sigmaos-updater --check | sigmaos-updater --update
+# omarchy:requires-sudo=true
+
+set -euo pipefail
+
+PACMAN="${SIGMAOS_UPDATER_PM:-sudo pacman}"
+ASSUME_YES=0
+ACTION="check"
+
+usage() {
+  cat <<'USAGE'
+Usage: sigmaos-updater [--check|--update|--refresh] [--yes]
+
+Manjaro-style update manager (gum TUI):
+  --check     Print pending update count and list (non-interactive)
+  --update    Run the system update now
+  --refresh   Sync package databases, then show pending updates
+  Interactive (no flag): menu with update count, pending list, refresh
+
+Environment:
+  SIGMAOS_UPDATER_PM   pacman command prefix (default: "sudo pacman")
+  SIGMAOS_SUDO         sudo command (default: sudo)
+USAGE
+}
+
+while (($#)); do
+  case "$1" in
+    --check) ACTION=check; shift ;;
+    --update) ACTION=update; shift ;;
+    --refresh) ACTION=refresh; shift ;;
+    --yes|-y) ASSUME_YES=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+need_gum() {
+  command -v gum >/dev/null 2>&1 || {
+    echo "sigmaos-updater: gum is required for the interactive UI" >&2
+    exit 127
+  }
+}
+
+authorize() { ${SIGMAOS_SUDO:-sudo} -v || exit 1; }
+
+pending_updates() {
+  # checkupdates (pacman-contrib) lists "name old -> new" without touching db.
+  checkupdates --nocolor 2>/dev/null || true
+}
+
+pending_count() {
+  pending_updates | grep -c . || true
+}
+
+notify() {
+  command -v sigmaos-notification-send >/dev/null 2>&1 \
+    && sigmaos-notification-send "$1" "$2" 2>/dev/null \
+    || notify-send "$1" "$2" 2>/dev/null || true
+}
+
+run_update() {
+  authorize
+  if [[ -t 0 && -e /dev/tty ]] && command -v gum >/dev/null 2>&1; then
+    gum spin --title "Updating system" -- $PACMAN -Syu --noconfirm </dev/tty
+  else
+    $PACMAN -Syu --noconfirm
+  fi
+  local remaining
+  remaining=$(pending_count)
+  if (( remaining > 0 )); then
+    notify "SigmaOS update" "$remaining update(s) still pending — run again or check for held packages."
+  else
+    notify "SigmaOS update" "System is up to date."
+  fi
+  echo "Update finished."
+}
+
+case "$ACTION" in
+  check)
+    count=$(pending_count)
+    echo "$count update(s) available"
+    pending_updates | head -50
+    ;;
+  refresh)
+    authorize
+    $PACMAN -Sy --noconfirm
+    pending_updates | head -50
+    ;;
+  update)
+    run_update
+    ;;
+  "")
+    need_gum
+    while :; do
+      count=$(pending_count)
+      if (( count > 0 )); then
+        header="Updates — $count pending"
+      else
+        header="Updates — system is up to date"
+      fi
+      choice=$(gum choose \
+        --header "$header" \
+        "Install updates" \
+        "Show pending list" \
+        "Refresh package lists" \
+        "Quit" </dev/tty) || exit 0
+      case "$choice" in
+        "Install updates")
+          (( count > 0 )) || { echo "Nothing to update."; continue; }
+          run_update
+          ;;
+        "Show pending list")
+          pending_updates | gum write --header "Pending updates" </dev/tty || pending_updates
+          ;;
+        "Refresh package lists")
+          authorize
+          $PACMAN -Sy --noconfirm
+          ;;
+        *) exit 0 ;;
+      esac
+    done
+    ;;
+esac
