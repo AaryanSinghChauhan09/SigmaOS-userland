@@ -2,8 +2,8 @@
 Version=1.0
 Name=Terminal
 Comment=Open the default terminal
-Exec=omarchy-launch-terminal
-Icon=omarchy-terminal
+Exec=sigmaos-launch-terminal
+Icon=sigmaos-terminal
 Terminal=false
 Type=Application
 Categories=System;
