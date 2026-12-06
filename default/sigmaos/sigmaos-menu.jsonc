@@ -249,9 +249,12 @@
   "setup.network.dns.custom": {"icon":"","label":"Custom","checked":"[[ \"$(omarchy-dns)\" == \"Custom\" ]]","action":"omarchy-launch-floating-terminal-with-presentation 'omarchy-dns Custom'"},
   "setup.network.hostname": {"icon":"󰌢","label":"Hostname","action":"omarchy-launch-floating-terminal-with-presentation omarchy-setup-hostname"},
   "setup.network.qr": {"icon":"󰐲","label":"QR Code","aliases":["wifi-qr"],"when":"omarchy-network-wifi-connected","action":"omarchy-shell shell summon omarchy.wifiqr"},
+  "setup.settings": {"icon":"","label":"Settings","action":"omarchy-launch-floating-terminal-with-presentation sigmaos-settings"},
+  "setup.kernels": {"icon":"","label":"Kernels","action":"omarchy-launch-floating-terminal-with-presentation sigmaos-kernel-manager"},
 
   // Install
   "install.package": {"icon":"󰣇","label":"Package","action":"xdg-terminal-exec --app-id=org.omarchy.terminal omarchy-pkg-install"},
+  "install.software": {"icon":"󰣇","label":"Software","action":"omarchy-launch-floating-terminal-with-presentation sigmaos-software"},
   "install.ai": {"icon":"󱚤","label":"AI"},
   "install.service": {"icon":"","label":"Service"},
   "install.development": {"icon":"󰵮","label":"Development"},
