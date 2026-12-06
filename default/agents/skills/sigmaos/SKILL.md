@@ -14,7 +14,7 @@ description: >
 
 # SigmaOS Skill
 
-Manage [SigmaOS](https://omarchy.org/) Linux systems - a beautiful, fun, agentic SigmaOS distribution with Hyprland.
+Manage SigmaOS Linux systems - a beautiful, fun, agentic SigmaOS distribution with Hyprland.
 
 This skill is for end-user customization on installed systems.
 It is not for contributing to SigmaOS source code.

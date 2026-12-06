@@ -71,7 +71,7 @@ if ! sigmaos-update-lock held; then
   exec sigmaos-update-lock run "$0" "$@"
 fi
 
-trap 'echo ""; echo -e "\033[0;31m$(sigmaos-i18n update.failed)\n\n$(sigmaos-i18n update.failedReview)\n\n$(sigmaos-i18n update.failedHelp https://omarchy.org/discord)\033[0m"' ERR
+trap 'echo ""; echo -e "\033[0;31m$(sigmaos-i18n update.failed)\n\n$(sigmaos-i18n update.failedReview)\n\n$(sigmaos-i18n update.failedHelp https://github.com/AaryanSinghChauhan09/SigmaOS-userland/issues)\033[0m"' ERR
 trap cleanup_update EXIT
 trap 'exit 129' HUP
 trap 'exit 130' INT

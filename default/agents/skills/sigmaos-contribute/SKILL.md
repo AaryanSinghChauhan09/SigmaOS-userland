@@ -1,20 +1,20 @@
 ---
 name: sigmaos-contribute
 description: >
-  Report an SigmaOS bug, suggest a feature, or submit a fix upstream to omacom/omarchy: deciding whether it is SigmaOS's bug at all, where it belongs (issue, Discussions, Discord), gathering diagnostics and a capture, searching for duplicates, getting the user's go-ahead, filing or commenting with gh, and opening a pull request from a fork. Triggers: report a bug, file an issue, is this an SigmaOS bug, feature request, suggestion, contribute, submit a fix, open a PR to SigmaOS.
+  Report a SigmaOS bug, suggest a feature, or submit a fix upstream to SigmaOS-userland: deciding whether it is SigmaOS's bug at all, where it belongs (issue, Discussions, Discord), gathering diagnostics and a capture, searching for duplicates, getting the user's go-ahead, filing or commenting with gh, and opening a pull request from a fork. Triggers: report a bug, file an issue, is this a SigmaOS bug, feature request, suggestion, contribute, submit a fix, open a PR to SigmaOS.
 ---
 
 # Contributing to SigmaOS
 
-SigmaOS lives at https://github.com/omacom/omarchy. Route each request to the right place:
+SigmaOS lives at https://github.com/AaryanSinghChauhan09/SigmaOS-userland. Route each request to the right place:
 
 - **Verified bugs** -> GitHub issues. Issues are for validated bugs only, not support requests.
-- **Feature ideas and suggestions** -> https://github.com/omacom/omarchy/discussions/categories/suggestions
-- **Support and "is this a bug?" questions** -> the Discord community at https://omarchy.org/discord. Start here when the problem isn't clearly a bug in SigmaOS itself.
+- **Feature ideas and suggestions** -> https://github.com/AaryanSinghChauhan09/SigmaOS-userland/discussions/categories/suggestions
+- **Support and "is this a bug?" questions** -> the Discord community at https://github.com/AaryanSinghChauhan09/SigmaOS-userland/discussions. Start here when the problem isn't clearly a bug in SigmaOS itself.
 
 ## Is It Even SigmaOS's Bug?
 
-Be strict here. SigmaOS is a configuration layer over SigmaOS, so a bug inside a third-party application — a file manager, a browser, a GNOME or Qt library — is almost always an upstream bug in **that** project, not in SigmaOS.
+Be strict here. SigmaOS is a configuration layer over Arch Linux, so a bug inside a third-party application — a file manager, a browser, a GNOME or Qt library — is almost always an upstream bug in **that** project, not in SigmaOS.
 
 SigmaOS's sphere of control is roughly:
 
@@ -25,7 +25,7 @@ SigmaOS's sphere of control is roughly:
 - its install and migration scripts
 - how it packages and configures what it installs
 
-A bug in a program SigmaOS merely installs is **not** an SigmaOS bug unless SigmaOS's own packaging or configuration is implicated. If it is not SigmaOS's, say so and stop. Suggesting the right upstream project is useful; filing there yourself is not part of this.
+A bug in a program SigmaOS merely installs is **not** a SigmaOS bug unless SigmaOS's own packaging or configuration is implicated. If it is not SigmaOS's, say so and stop. Suggesting the right upstream project is useful; filing there yourself is not part of this.
 
 ## Three Conditions, All Required
 
@@ -44,7 +44,7 @@ sigmaos version
 sigmaos-debug --no-sudo --print
 
 # Interactive variant: `sigmaos-debug` offers to upload the log to
-# logs.omarchy.org (expires after 24h) and prints a shareable URL to
+# logs.sigmaos.org (expires after 24h) and prints a shareable URL to
 # include in the issue.
 ```
 
@@ -57,8 +57,8 @@ For screen-recording failures specifically, rerun with `SIGMAOS_SCREENRECORD_DEB
 A duplicate issue costs a maintainer more time than no report at all.
 
 ```bash
-gh search issues --repo omacom/omarchy "<program> <symptom>"
-gh issue list --repo omacom/omarchy --state all --search "<distinctive words>"
+gh search issues --repo AaryanSinghChauhan09/SigmaOS-userland "<program> <symptom>"
+gh issue list --repo AaryanSinghChauhan09/SigmaOS-userland --state all --search "<distinctive words>"
 ```
 
 Search on the program, the symptom, and distinctive details (an error message, a symbol from a backtrace) — not on the wording of the title you were about to write.
@@ -72,7 +72,7 @@ Include **closed** issues. A matching issue closed as fixed, when the bug still 
 If a plausible match comes back, read it properly first:
 
 ```bash
-gh issue view <number> --repo omacom/omarchy --comments
+gh issue view <number> --repo AaryanSinghChauhan09/SigmaOS-userland --comments
 ```
 
 Confirm it is genuinely the same failure. The same program misbehaving is not the same bug if the trigger or the cause differs.
@@ -80,7 +80,7 @@ Confirm it is genuinely the same failure. The same program misbehaving is not th
 If it is the same, add to that issue rather than opening a new one — but only when you have something the thread does not already contain: a different reproduction, a symbolized stack where it has none, a narrower trigger, a version where it regressed. A comment that only says the bug happens to you too is noise. If that is all you have, tell the user so and file nothing.
 
 ```bash
-gh issue comment <number> --repo omacom/omarchy --body "..." [--attach './bug.png#What the bug looks like']
+gh issue comment <number> --repo AaryanSinghChauhan09/SigmaOS-userland --body "..." [--attach './bug.png#What the bug looks like']
 ```
 
 ## Filing a New Issue
@@ -88,7 +88,7 @@ gh issue comment <number> --repo omacom/omarchy --body "..." [--attach './bug.pn
 Only when the search turns up nothing that matches:
 
 ```bash
-gh issue create --repo omacom/omarchy --title "..." --body "..." [--attach './bug.png#What the bug looks like']
+gh issue create --repo AaryanSinghChauhan09/SigmaOS-userland --title "..." --body "..." [--attach './bug.png#What the bug looks like']
 ```
 
 Include what happened, what was expected, steps to reproduce, system details, and the debug log URL (or the log itself). For a visual problem, attach the screenshot or recording with `--attach` (repeat it for several files; alt text for an image goes after `#`, and a video has none).
@@ -106,8 +106,8 @@ Use your actual model and harness names. If you are not certain of them, say so 
 Never develop against `/usr/share/sigmaos`. Clone a working copy instead:
 
 ```bash
-gh repo fork omacom/omarchy --clone
-cd sigmaos
+gh repo fork AaryanSinghChauhan09/SigmaOS-userland --clone
+cd SigmaOS-userland
 ```
 
 Follow the repository's own `AGENTS.md` for style, testing, and commit conventions — it is the authority on contributions. Keep commits atomic, run `./test/all` before pushing, and open the PR with `gh pr create`. A PR that fixes a visual problem or adds a visual feature includes screenshots or a screencast of it, before and after when something changed, attached with `gh pr create --attach './before.png#Before' --attach './after.png#After'`.

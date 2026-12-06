@@ -44,7 +44,7 @@ case "$1" in
     ;;
   config)
     case "$2" in
-      remote.origin.url) echo https://github.com/AaryanSinghChauhan09/sigmaos.git ;;
+      remote.origin.url) echo https://github.com/AaryanSinghChauhan09/SigmaOS-userland.git ;;
       remote.origin.promisor) [[ ${TEST_GIT_PROMISOR:-no} == "yes" ]] && echo true ;;
       *) exit 1 ;;
     esac

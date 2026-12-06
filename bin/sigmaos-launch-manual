@@ -2,6 +2,12 @@
 
 # sigmaos:summary=Open the SigmaOS manual in the current language
 
-# Each language's manual lives on that language's own site (locales.json).
-site=$(jq -r --arg code "$(sigmaos-language)" '.[$code].site // empty' "$SIGMAOS_PATH/default/i18n/locales.json")
-exec sigmaos-launch-webapp "${site:-https://omarchy.org/}manual/"
+# Per-language manual sites are not deployed yet; the repository's manual/
+# tree is the canonical, always-current copy and renders on GitHub. English
+# lives at the top level; every other locale under manual/<locale>/.
+lang=$(sigmaos-language)
+base="https://github.com/AaryanSinghChauhan09/SigmaOS-userland/tree/main/manual"
+if [[ $lang != "en" ]]; then
+  exec sigmaos-launch-webapp "$base/$lang"
+fi
+exec sigmaos-launch-webapp "$base"
