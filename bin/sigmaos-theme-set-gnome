@@ -1,21 +1,21 @@
 #!/bin/bash
 
-# omarchy:summary=Apply the current theme to GNOME color mode and icon settings
-# omarchy:hidden=true
+# sigmaos:summary=Apply the current theme to GNOME color mode and icon settings
+# sigmaos:hidden=true
 
 # gsettings needs a user DBus session. During ISO installs this command can be
-# reached from arch-chroot while applying the initial Omarchy theme; defer until
+# reached from arch-chroot while applying the initial SigmaOS theme; defer until
 # the user has a real session instead of emitting dconf warnings.
 if [[ -z ${DBUS_SESSION_BUS_ADDRESS:-} ]]; then
   exit 0
 fi
 
-THEME_DIR=$HOME/.local/state/omarchy/current/theme
+THEME_DIR=$HOME/.local/state/sigmaos/current/theme
 COLORS_FILE="$THEME_DIR/colors.toml"
 
-# omarchy-theme-color resolves mode from colors.toml (`mode = "light"`), a
+# sigmaos-theme-color resolves mode from colors.toml (`mode = "light"`), a
 # legacy light.mode marker beside it, or background luminance for user themes.
-mode=$(omarchy-theme-color --file "$COLORS_FILE" mode)
+mode=$(sigmaos-theme-color --file "$COLORS_FILE" mode)
 
 if [[ $mode == "light" ]]; then
   gsettings set org.gnome.desktop.interface color-scheme "prefer-light"

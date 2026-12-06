@@ -1,8 +1,8 @@
 # Temalar
 
-Omarchy, yirmi üç güzel temayla birlikte gelir. Bunlar arasında Omarchy Menüsü'ndeki (`Super + Space`) _Görünüm > Tema_ üzerinden seçim yapabilir veya `Super + Ctrl + T` ile doğrudan tema seçicisine atlayabilirsiniz.
+SigmaOS, yirmi üç güzel temayla birlikte gelir. Bunlar arasında SigmaOS Menüsü'ndeki (`Super + Space`) _Görünüm > Tema_ üzerinden seçim yapabilir veya `Super + Ctrl + T` ile doğrudan tema seçicisine atlayabilirsiniz.
 
-Her tema masaüstünü, terminali, neovim'i, etkinlik ekranını (btop), tarayıcınızı (Chrome, Chromium, Edge veya Brave) ve Omarchy kabuğunun tamamını şekillendirir: üst çubuk, menü, bildirimler, OSD ve kilit ekranı. (Obsidian için Omarchy temasını uygulamanın içindeki _Görünüm > Temalar_ üzerinden elle seçmeniz gerekir).
+Her tema masaüstünü, terminali, neovim'i, etkinlik ekranını (btop), tarayıcınızı (Chrome, Chromium, Edge veya Brave) ve SigmaOS kabuğunun tamamını şekillendirir: üst çubuk, menü, bildirimler, OSD ve kilit ekranı. (Obsidian için SigmaOS temasını uygulamanın içindeki _Görünüm > Temalar_ üzerinden elle seçmeniz gerekir).
 
 Temaların, `Super + Ctrl + W` ile aralarından seçim yapabileceğiniz bir dizi arka plan görseli vardır.
 
@@ -85,9 +85,9 @@ Uygulama başlatıcıdaki ve dock'taki simgeler temanızın renkleriyle çizilir
 - _Arcade_ aynı uygulamaları, eski bir oyun konsolunun yapacağı gibi 8-bit piksel sanatı olarak çizer.
 - _Original_ her uygulamayı, yapımcısının verdiği simgeyle gösterir.
 
-Bir başkasının yaptığı bir simge setini _Yükle > Stil > Simgeler_ ile (veya `omarchy icons install <git url>` ile) kurabilir ve _Kaldır > Simgeler_ altında tekrar kaldırabilirsiniz. _Güncelle > Ekstra Simgeler_ kurduğunuz setlerin en son sürümünü getirir.
+Bir başkasının yaptığı bir simge setini _Yükle > Stil > Simgeler_ ile (veya `sigmaos icons install <git url>` ile) kurabilir ve _Kaldır > Simgeler_ altında tekrar kaldırabilirsiniz. _Güncelle > Ekstra Simgeler_ kurduğunuz setlerin en son sürümünü getirir.
 
-Kendinizinkini yapmak için simgelerinizi `~/.config/omarchy/icons/<name>/` içine, uygulama başına bir dosya olacak şekilde, uygulamanın `.desktop` dosyasının `Icon=` satırına göre adlandırarak koyun. `.svg` ile biten bir dosya olduğu gibi gösterilir. `.svg.tpl` ile biten bir dosya temanın renkleriyle çizilir: bir rengin gideceği yere `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` veya `{{ icon_shadow }}` yazın. `/usr/share/omarchy/icons/papercraft/` içindeki varsayılan set, başlamak için iyi bir yerdir. Setinizi seçicide göstermek için bir `preview.png` ekleyin; onsuz, Omarchy simgelerinizden bir önizleme çizer. Varsayılan setin tek bir simgesini değiştirmek için kendi sürümünüzü `~/.config/omarchy/icons/papercraft/` içine koyun.
+Kendinizinkini yapmak için simgelerinizi `~/.config/sigmaos/icons/<name>/` içine, uygulama başına bir dosya olacak şekilde, uygulamanın `.desktop` dosyasının `Icon=` satırına göre adlandırarak koyun. `.svg` ile biten bir dosya olduğu gibi gösterilir. `.svg.tpl` ile biten bir dosya temanın renkleriyle çizilir: bir rengin gideceği yere `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` veya `{{ icon_shadow }}` yazın. `/usr/share/sigmaos/icons/papercraft/` içindeki varsayılan set, başlamak için iyi bir yerdir. Setinizi seçicide göstermek için bir `preview.png` ekleyin; onsuz, SigmaOS simgelerinizden bir önizleme çizer. Varsayılan setin tek bir simgesini değiştirmek için kendi sürümünüzü `~/.config/sigmaos/icons/papercraft/` içine koyun.
 
 ### Kilit Açma Ekranları
 

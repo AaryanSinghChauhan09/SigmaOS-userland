@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ La barra mostrerà automaticamente il tuo layout di tastiera corrente una volta 
 Fai clic con il pulsante destro sull'orologio nella barra per scorrere i formati più comuni, inclusi quelli a 12 ore. Puoi anche impostare il formato direttamente:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Questo mostrerà Domenica 10:55 AM.
 
 ### Come cambio il mio fuso orario?
 
-Avvia _Configurazione > Regione > Fuso orario_ nel menu Omarchy e scegli dall'elenco. Se il fuso orario è giusto ma l'orologio stesso è andato fuori sincrono, _Aggiorna > Ora_ riavvia per te la sincronizzazione dell'ora.
+Avvia _Configurazione > Regione > Fuso orario_ nel menu SigmaOS e scegli dall'elenco. Se il fuso orario è giusto ma l'orologio stesso è andato fuori sincrono, _Aggiorna > Ora_ riavvia per te la sincronizzazione dell'ora.
 
 ### Come cambio il mio DNS, condivido il mio Wi-Fi o controllo la velocità della mia connessione?
 
@@ -36,7 +36,7 @@ Si trovano tutte in [rete](35-networking.md).
 
 ### Come controllo quanto è veloce il mio disco?
 
-_Attiva > Test di velocità > Test di velocità del disco_ misura in tempo reale la velocità di lettura e scrittura sul tuo disco, oppure `omarchy disk speedtest` dal terminale.
+_Attiva > Test di velocità > Test di velocità del disco_ misura in tempo reale la velocità di lettura e scrittura sul tuo disco, oppure `sigmaos disk speedtest` dal terminale.
 
 ### Come aggiungo una stampante?
 
@@ -56,15 +56,15 @@ Gli screenshot salvati vanno in `~/Pictures/Screenshots` per impostazione predef
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Puoi fare lo stesso per le registrazioni dello schermo usando `OMARCHY_SCREENRECORD_DIR`.
+Puoi fare lo stesso per le registrazioni dello schermo usando `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap crea automaticamente la sua directory per gli screenshot. Crea tu stesso la directory per le registrazioni dello schermo, poi riavvia Omarchy perché qualsiasi modifica all'ambiente abbia effetto.
+Omasnap crea automaticamente la sua directory per gli screenshot. Crea tu stesso la directory per le registrazioni dello schermo, poi riavvia SigmaOS perché qualsiasi modifica all'ambiente abbia effetto.
 
 ### Come faccio a far funzionare altoparlanti + webcam sul mio Apple Studio Display?
 
 Verrebbe da pensare che dovrebbe funzionare tutto semplicemente collegando l'USB C, ma purtroppo non è così. La soluzione che ho trovato per farlo funzionare in modo affidabile è usare [il cavo WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Poi altoparlanti e webcam funzionano alla perfezione.
 
-Ricorda che in Omarchy hai il controllo integrato della luminosità per gli Apple Display (sia Studio che XDR) usando i normali tasti di luminosità della tastiera.
+Ricorda che in SigmaOS hai il controllo integrato della luminosità per gli Apple Display (sia Studio che XDR) usando i normali tasti di luminosità della tastiera.
 
 ### Come mi libero di tutto il software extra?
 
@@ -72,7 +72,7 @@ Se non vuoi programmi come Obsidian o LibreOffice o qualsiasi altra roba preinst
 
 Avvia _Rimuovi > Pacchetto_ per vedere ogni pacchetto installato. Poi puoi selezionare con tab qualsiasi pacchetto che vuoi rimuovere e iniziare a rimuovere tutto ciò che hai selezionato con return.
 
-E puoi usare _Rimuovi > Web App_ dal menu Omarchy per rimuovere qualsiasi web app preinstallata che non vuoi.
+E puoi usare _Rimuovi > Web App_ dal menu SigmaOS per rimuovere qualsiasi web app preinstallata che non vuoi.
 
 Oppure avvia _Rimuovi > Preinstallati_ per spazzare via in un colpo solo tutti gli extra preinstallati — web app, TUI e applicazioni opzionali. Le scorciatoie che le lanciavano spariscono con loro, così ti resta una lavagna pulita di associazioni da riempire con le tue in `~/.config/hypr/bindings.lua`.
 

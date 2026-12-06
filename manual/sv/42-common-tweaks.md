@@ -1,8 +1,8 @@
 # Vanliga justeringar
 
-Det här är en samling vanliga anpassningar av Omarchy-installationen. Tänk på att systemuppdateringar ibland kan behöva återställa vissa konfigurationer till deras ursprungliga skick. Om det händer försvinner inte dina ändringar, utan läggs i en `.bak.<timestamp>`-fil bredvid originalet.
+Det här är en samling vanliga anpassningar av SigmaOS-installationen. Tänk på att systemuppdateringar ibland kan behöva återställa vissa konfigurationer till deras ursprungliga skick. Om det händer försvinner inte dina ändringar, utan läggs i en `.bak.<timestamp>`-fil bredvid originalet.
 
-Om du klantar till något kan du återställa enskilda konfigurationer till deras ursprungliga installation via _Uppdatera > Konfiguration_ i Omarchy-menyn. Om du *verkligen* klantar till allt kan du återställa alla konfigurationer via `omarchy reinstall configs`, eller installera om alla standardpaket och konfigurationer med `omarchy reinstall`.
+Om du klantar till något kan du återställa enskilda konfigurationer till deras ursprungliga installation via _Uppdatera > Konfiguration_ i SigmaOS-menyn. Om du *verkligen* klantar till allt kan du återställa alla konfigurationer via `sigmaos reinstall configs`, eller installera om alla standardpaket och konfigurationer med `sigmaos reinstall`.
 
 ### Visa alla ikoner i systembrickan hela tiden
 
@@ -10,7 +10,7 @@ Som standard är ikoner i systembrickan, som Dropbox, 1password eller Steam, dol
 
 ### Rundade fönsterhörn
 
-Omarchys standarddesign har fyrkantiga hörn, men om du vill mjuka upp det lite väljer du _Utseende > Fönster > Fönsterhörn > Rundade hörn_ i Omarchy-menyn, eller kör `omarchy hyprland corners rounded`. _Temahörn_ går tillbaka till det temat använder. För att välja din egen radie stannar du på _Temahörn_ (`omarchy hyprland corners theme`), eftersom Rundade och Skarpa läses in efter din konfiguration och åsidosätter den, och avkommenterar avrundningen i `~/.config/hypr/looknfeel.lua`:
+SigmaOSs standarddesign har fyrkantiga hörn, men om du vill mjuka upp det lite väljer du _Utseende > Fönster > Fönsterhörn > Rundade hörn_ i SigmaOS-menyn, eller kör `sigmaos hyprland corners rounded`. _Temahörn_ går tillbaka till det temat använder. För att välja din egen radie stannar du på _Temahörn_ (`sigmaos hyprland corners theme`), eftersom Rundade och Skarpa läses in efter din konfiguration och åsidosätter den, och avkommenterar avrundningen i `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

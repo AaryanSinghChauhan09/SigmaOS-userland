@@ -2,23 +2,23 @@
 
 ### Pokvario sam sustav ažuriranjem!
 
-Prvo pokušajte [vratiti sustav](47-system-snapshots.md) na verziju prije nedavnog ažuriranja. Ako to ne uspije, upotrijebite `omarchy-debug` da podijelite svoj problem na #omarchy-help na Discordu. A ako sve to ne uspije, možete ponovno instalirati zadane konfiguracije i pakete pomoću `omarchy-reinstall`.
+Prvo pokušajte [vratiti sustav](47-system-snapshots.md) na verziju prije nedavnog ažuriranja. Ako to ne uspije, upotrijebite `sigmaos-debug` da podijelite svoj problem na #sigmaos-help na Discordu. A ako sve to ne uspije, možete ponovno instalirati zadane konfiguracije i pakete pomoću `sigmaos-reinstall`.
 
 ### Zašto su neke aplikacije tako velike na mom zaslonu?
 
-Omarchy pretpostavlja zaslon visoke rezolucije s faktorom 2x, pa postavlja `GDK_SCALE` na 2 dok ne odaberete faktor skaliranja na ploči monitora. Ako ste na zaslonu s faktorom 1x, a GTK ili X11 aplikacije ispadnu prevelike, odaberite 1x za njega na ploči monitora ili dodajte `hl.env("GDK_SCALE", "1")` u `~/.config/hypr/monitors.lua` (a zatim ponovno pokrenite svaku aplikaciju koja je prevelika). Pogledajte [priručnik o monitorima](33-monitors.md).
+SigmaOS pretpostavlja zaslon visoke rezolucije s faktorom 2x, pa postavlja `GDK_SCALE` na 2 dok ne odaberete faktor skaliranja na ploči monitora. Ako ste na zaslonu s faktorom 1x, a GTK ili X11 aplikacije ispadnu prevelike, odaberite 1x za njega na ploči monitora ili dodajte `hl.env("GDK_SCALE", "1")` u `~/.config/hypr/monitors.lua` (a zatim ponovno pokrenite svaku aplikaciju koja je prevelika). Pogledajte [priručnik o monitorima](33-monitors.md).
 
 Za Spotify možete koristiti `Ctrl + Minus` da smanjite sučelje (a `Ctrl + Plus` da ga povećate).
 
 ### Zašto su sve moje kombinacije tipki sa Super prestale raditi?
 
-Na nekim prijenosnim računalima ASUS ROG i TUF, `Fn + Super` kombinacija je koju je lako previdjeti, a uključuje i isključuje zaključavanje tipke Windows u firmwareu (namijenjeno igranju kako slučajno ne biste izašli iz igre). Ništa na zaslonu ne govori vam da se to dogodilo. Dok je zaključavanje uključeno, Super uopće ništa ne emitira — pa svaka Omarchy kombinacija koja koristi Super jednostavno prestaje raditi i izgleda kao da se Hyprland pokvario.
+Na nekim prijenosnim računalima ASUS ROG i TUF, `Fn + Super` kombinacija je koju je lako previdjeti, a uključuje i isključuje zaključavanje tipke Windows u firmwareu (namijenjeno igranju kako slučajno ne biste izašli iz igre). Ništa na zaslonu ne govori vam da se to dogodilo. Dok je zaključavanje uključeno, Super uopće ništa ne emitira — pa svaka SigmaOS kombinacija koja koristi Super jednostavno prestaje raditi i izgleda kao da se Hyprland pokvario.
 
 Pritisnite `Fn + Super` jednom prije nego što počnete kopati po `~/.config/hypr/`, a ako to ne vrati Super, pritisnite ga ponovno kako ne biste ostavili zaključavanje uključeno. To nije Fn-lock, koji mijenja samo ono što radi red F-tipki.
 
 ### Moj Wi-Fi, Bluetooth, zvuk ili trackpad upravo su prestali raditi
 
-Prije ponovnog pokretanja pokušajte zasebno ponovno pokrenuti problematični podsustav. _Update > Hardware_ u izborniku Omarchy ima Wi-Fi, Bluetooth, Audio i Trackpad, a ponovno učitavanje jednog od njih rješava većinu situacija „radilo je prije pet minuta“ — Bluetooth slušalice koje se ne žele ponovno povezati, trackpad koji je prestao raditi nakon obustave, zvuk koji je nestao kada ste isključili monitor.
+Prije ponovnog pokretanja pokušajte zasebno ponovno pokrenuti problematični podsustav. _Update > Hardware_ u izborniku SigmaOS ima Wi-Fi, Bluetooth, Audio i Trackpad, a ponovno učitavanje jednog od njih rješava većinu situacija „radilo je prije pet minuta“ — Bluetooth slušalice koje se ne žele ponovno povezati, trackpad koji je prestao raditi nakon obustave, zvuk koji je nestao kada ste isključili monitor.
 
 ### Zašto moji vanjski zvučnici ne sviraju?
 
@@ -26,7 +26,7 @@ Vjerojatno zato što nisu postavljeni kao primarni izlaz. Kliknite ikonu zvučni
 
 ### Zvučnici mog prijenosnog računala zvuče čudno
 
-Na nekim prijenosnim računalima Omarchy automatski primjenjuje ugađanje zvučnika koje ispravlja frekvencijski odziv ugrađenih zvučnika. `omarchy audio tuning status` govori vam je li neko ugađanje aktivno na vašem računalu, a `omarchy audio tuning off` isključuje ga ako radije želite čuti zvučnike sirovo.
+Na nekim prijenosnim računalima SigmaOS automatski primjenjuje ugađanje zvučnika koje ispravlja frekvencijski odziv ugrađenih zvučnika. `sigmaos audio tuning status` govori vam je li neko ugađanje aktivno na vašem računalu, a `sigmaos audio tuning off` isključuje ga ako radije želite čuti zvučnike sirovo.
 
 ### Zašto se ne mogu prijaviti ni koristiti sudo sa svojom lozinkom?
 

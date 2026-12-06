@@ -1,10 +1,10 @@
 # Mac desteği
 
-## Apple Silicon için Omarchy
+## Apple Silicon için SigmaOS
 
-Apple Silicon için Omarchy, resmi bir Omacom çözümüdür ve ilk olarak Omarchy 4.5 ile yayınlandı. macOS'un yanına kurulur ve Mac'iniz açıldığında ikisi arasında seçim yaparsınız.
+Apple Silicon için SigmaOS, resmi bir Omacom çözümüdür ve ilk olarak SigmaOS 4.5 ile yayınlandı. macOS'un yanına kurulur ve Mac'iniz açıldığında ikisi arasında seçim yaparsınız.
 
-Omarchy Mac hakkında bir bildirim mi aldınız? [Omarchy Mac'ten geliyorsanız](#coming-from-omarchy-mac) bölümüne gidin.
+SigmaOS Mac hakkında bir bildirim mi aldınız? [SigmaOS Mac'ten geliyorsanız](#coming-from-sigmaos-mac) bölümüne gidin.
 
 Şu Mac'lerde çalışır:
 
@@ -20,39 +20,39 @@ Omarchy Mac hakkında bir bildirim mi aldınız? [Omarchy Mac'ten geliyorsanız]
 
 M4 ve daha yeni Mac'ler henüz desteklenmiyor. M4 desteği edge kanalında test ediliyor ve sırada o var. Yükleyici, herhangi bir değişiklik yapmadan önce Mac'inizi kontrol eder.
 
-M4 ve daha yenileri dahil herhangi bir Apple Silicon Mac'te, Omarchy'yi [Try Omarchy](https://github.com/omacom/try-omarchy) ile bir sanal makinede çalıştırabilirsiniz.
+M4 ve daha yenileri dahil herhangi bir Apple Silicon Mac'te, SigmaOS'yi [Try SigmaOS](https://github.com/omacom/try-sigmaos) ile bir sanal makinede çalıştırabilirsiniz.
 
 ### Neye ihtiyacınız var
 
 - macOS 15 Sequoia veya sonrası ve bir yönetici hesabı
-- Omarchy için boş disk alanı. Yükleyici bir boyut önerir ve değiştirmenize izin verir.
+- SigmaOS için boş disk alanı. Yükleyici bir boyut önerir ve değiştirmenize izin verir.
 - Mac'inizin yedeği, güç bağlantısı ve bir internet bağlantısı. Kurulum birkaç gigabayt indirir.
 
 ### Kurulum
 
-macOS'tan kurarsınız. Omarchy Installer'ı [Homebrew](https://brew.sh) ile kurun:
+macOS'tan kurarsınız. SigmaOS Installer'ı [Homebrew](https://brew.sh) ile kurun:
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Veya en yeni Omarchy Installer'ı [sürümler sayfasından](https://github.com/omacom/omarchy-mac-installer/releases) indirin ve açın.
+Veya en yeni SigmaOS Installer'ı [sürümler sayfasından](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) indirin ve açın.
 
-Yükleyici Mac'inizi kontrol eder, planı size gösterir ve macOS bölümünü küçülterek Omarchy'ye yer açar. macOS diskte kalır ve USB sürücü gerekmez. İlk aşama tamamlandığında, macOS Recovery içinde kurulumu bitirmeniz için size yol gösterir: kapatın, "Loading startup options" görünene kadar güç düğmesini basılı tutun, Omarchy'yi seçin ve adımları izleyin.
+Yükleyici Mac'inizi kontrol eder, planı size gösterir ve macOS bölümünü küçülterek SigmaOS'ye yer açar. macOS diskte kalır ve USB sürücü gerekmez. İlk aşama tamamlandığında, macOS Recovery içinde kurulumu bitirmeniz için size yol gösterir: kapatın, "Loading startup options" görünene kadar güç düğmesini basılı tutun, SigmaOS'yi seçin ve adımları izleyin.
 
-İlk açılışta Omarchy, diskini şifreleyen bir parola ister. Kurtarma anahtarı yoktur: parolayı unutursanız Omarchy dosyalarınız kurtarılamaz.
+İlk açılışta SigmaOS, diskini şifreleyen bir parola ister. Kurtarma anahtarı yoktur: parolayı unutursanız SigmaOS dosyalarınız kurtarılamaz.
 
-Daha sonra Omarchy ile macOS arasında geçiş yapmak için kapatın, ardından başlangıç seçenekleri görünene kadar güç düğmesini basılı tutun ve birini seçin.
+Daha sonra SigmaOS ile macOS arasında geçiş yapmak için kapatın, ardından başlangıç seçenekleri görünene kadar güç düğmesini basılı tutun ve birini seçin.
 
-### Omarchy Mac'ten geliyorsanız
+### SigmaOS Mac'ten geliyorsanız
 
-Omarchy Mac artık Apple Silicon için Omarchy'nin bir parçası ve onu çalıştıran her Mac destekleniyor. Mevcut kurulumunuz çalışmaya devam eder ve sistem paketleri hâlâ güncellenir, ancak artık Omarchy güncellemeleri almaz. Son tarih yok ve yerinde yükseltme yok: yedeklersiniz, eski kurulumu kaldırırsınız, sıfırdan kurarsınız ve geri yüklersiniz. 2 ile 5 arasındaki adımlar macOS'ta gerçekleşir, bu yüzden yeniden başlatmadan önce bu sayfayı telefonunuzda açın.
+SigmaOS Mac artık Apple Silicon için SigmaOS'nin bir parçası ve onu çalıştıran her Mac destekleniyor. Mevcut kurulumunuz çalışmaya devam eder ve sistem paketleri hâlâ güncellenir, ancak artık SigmaOS güncellemeleri almaz. Son tarih yok ve yerinde yükseltme yok: yedeklersiniz, eski kurulumu kaldırırsınız, sıfırdan kurarsınız ve geri yüklersiniz. 2 ile 5 arasındaki adımlar macOS'ta gerçekleşir, bu yüzden yeniden başlatmadan önce bu sayfayı telefonunuzda açın.
 
-1. **Omarchy'den, Mac'in dışına yedekleyin.** Eski kurulumu kaldırmak onu siler ve macOS, Omarchy diskini okuyamaz. SSH ve GPG anahtarları, tarayıcı profilleri ve gönderilmemiş çalışmalar dahil, ev klasörünüzü harici bir sürücüye veya başka bir bilgisayara kopyalayın. Paket listenizi `pacman -Qqe > ~/packages.txt` ile kaydedin. Kaldırma ve kurulum işlemlerinin ikisi de diskini yeniden boyutlandırdığı için macOS'u da yedekleyin.
+1. **SigmaOS'den, Mac'in dışına yedekleyin.** Eski kurulumu kaldırmak onu siler ve macOS, SigmaOS diskini okuyamaz. SSH ve GPG anahtarları, tarayıcı profilleri ve gönderilmemiş çalışmalar dahil, ev klasörünüzü harici bir sürücüye veya başka bir bilgisayara kopyalayın. Paket listenizi `pacman -Qqe > ~/packages.txt` ile kaydedin. Kaldırma ve kurulum işlemlerinin ikisi de diskini yeniden boyutlandırdığı için macOS'u da yedekleyin.
 2. **Mac'inizi macOS'ta başlatın.** Kapatın, başlangıç seçenekleri görünene kadar güç düğmesini basılı tutun ve macOS'u seçin.
-3. **Omarchy Installer'ı kurun**; [Kurulum](#installing) bölümünde gösterildiği gibi.
-4. **Eski kurulumu kaldırın.** Omarchy Installer'ı açın ve Installation > Remove Omarchy'yi seçin. Neyi sileceğini gösterir ve alanı macOS'a geri verir. Kurulumunuzu tanımazsa, diskte değişiklik yapmadan durur. Bölümleri elle silmek yerine, macOS'u silebileceği için [Discord](https://discord.gg/tXFUdasqhY) üzerinden yardım isteyin.
-5. **Apple Silicon için Omarchy'yi kurun**; yükleyici ile.
+3. **SigmaOS Installer'ı kurun**; [Kurulum](#installing) bölümünde gösterildiği gibi.
+4. **Eski kurulumu kaldırın.** SigmaOS Installer'ı açın ve Installation > Remove SigmaOS'yi seçin. Neyi sileceğini gösterir ve alanı macOS'a geri verir. Kurulumunuzu tanımazsa, diskte değişiklik yapmadan durur. Bölümleri elle silmek yerine, macOS'u silebileceği için [Discord](https://discord.gg/tXFUdasqhY) üzerinden yardım isteyin.
+5. **Apple Silicon için SigmaOS'yi kurun**; yükleyici ile.
 6. **Dosyalarınızı geri yükleyin.** Tüm `~/.config` klasörünü yeni varsayılanların üzerine kopyalamak yerine ayarlarınızı parça parça geri getirin, çünkü eski ayarlar onları geçersiz kılabilir.
 
 ### Bilmekte fayda var
@@ -60,17 +60,17 @@ Omarchy Mac artık Apple Silicon için Omarchy'nin bir parçası ve onu çalış
 - M1 ve M2 MacBook'larda, kapağı açarak veya güç düğmesine basarak uykudan uyandırın.
 - Sorular veya sorunlar: [Discord](https://discord.gg/tXFUdasqhY) üzerinden bize sorun.
 
-[yükleyicinin README'si](https://github.com/omacom/omarchy-mac-installer#readme), sürüm kanallarını, yükleyiciyi güncellemeyi ve Omarchy'yi kaldırmayı kapsar.
+[yükleyicinin README'si](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme), sürüm kanallarını, yükleyiciyi güncellemeyi ve SigmaOS'yi kaldırmayı kapsar.
 
 ## Intel Mac'ler
 
-Basit bir testte, 2019 MacBook Pro'da yalnızca Omarchy kurarak %36 performans artışı elde edebildik.
+Basit bir testte, 2019 MacBook Pro'da yalnızca SigmaOS kurarak %36 performans artışı elde edebildik.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Omarchy'yi Mac'e Kurmak
+### SigmaOS'yi Mac'e Kurmak
 
-Omarchy şu anda kurulu **tek** işletim sistemi olmayı destekliyor. Kurulum sırasında sürücü silinecek ve MacOS artık başlatılamayacak.
+SigmaOS şu anda kurulu **tek** işletim sistemi olmayı destekliyor. Kurulum sırasında sürücü silinecek ve MacOS artık başlatılamayacak.
 
 İsterseniz daha sonra Internet Recovery ile onu yine de geri yükleyebilirsiniz.
 
@@ -99,13 +99,13 @@ Yükleyici Mac donanımını algılar ve gereken düzeltmeleri otomatik olarak u
 
 ### Bilinen Sınırlamalar
 
-Topluluk üyeleri bu zorluklara sürekli çözüm üretmek için çalışıyor, bu yüzden bunlar sizin için sorun oluyorsa [Discord](https://discord.gg/tXFUdasqhY) üzerindeki #omarchy-on-other kanalına katılın ve bunları çözmek için güncel yöntemler olup olmadığına bakın.
+Topluluk üyeleri bu zorluklara sürekli çözüm üretmek için çalışıyor, bu yüzden bunlar sizin için sorun oluyorsa [Discord](https://discord.gg/tXFUdasqhY) üzerindeki #sigmaos-on-other kanalına katılın ve bunları çözmek için güncel yöntemler olup olmadığına bakın.
 
 #### FaceTime HD Kamera
 
 Kamera sürücüsü, Mac hazırda beklerken yüklüyse makineyi kilitler, bu yüzden önce kaldırılır. Bir uygulama kamerayı açık tutarken kaldırılamaz, bu yüzden hazırda bekletme, uygulamayı adlandıran bir bildirimle iptal edilir: onu kapatın ve tekrar hazırda bekletin. Buna kritik pil seviyesinde otomatik hazırda bekletme ve askıya almadan önce reddedilen suspend-then-hibernate dahildir. Sıradan askıya alma, kamera açıkken sürücünün kendisi tarafından bildirim olmadan reddedilir.
 
-Kameranın firmware'i Apple'dan indirilir, bu yüzden kamera yalnızca Mac çevrimiçi olduktan sonra çalışır. İndirme açılışta başlar ve sorun ağdaysa her 15 dakikada bir yeniden denenir; Apple'ın dosyası değiştiyse durur ve bir Omarchy güncellemesini bekler. Kamera görünmezse, `journalctl -u facetimehd-firmware-fetcher` nedenini söyler, `sudo systemctl restart facetimehd-firmware-fetcher` tekrar dener ve indirme bittiği halde kamera hâlâ yoksa yeniden başlatmak sürücüyü yükler.
+Kameranın firmware'i Apple'dan indirilir, bu yüzden kamera yalnızca Mac çevrimiçi olduktan sonra çalışır. İndirme açılışta başlar ve sorun ağdaysa her 15 dakikada bir yeniden denenir; Apple'ın dosyası değiştiyse durur ve bir SigmaOS güncellemesini bekler. Kamera görünmezse, `journalctl -u facetimehd-firmware-fetcher` nedenini söyler, `sudo systemctl restart facetimehd-firmware-fetcher` tekrar dener ve indirme bittiği halde kamera hâlâ yoksa yeniden başlatmak sürücüyü yükler.
 
 #### T1 Çipli Aygıtlar
 
@@ -150,4 +150,4 @@ Bu modellerde yükleyici otomatik olarak yamalı `linux-t2` kernel'ını, T2 ses
 - Parlaklık kontrolünün hiçbir etkisi yok
 - Uyku makineyi kilitliyor; yalnızca güç döngüsü onu kurtarıyor
 
-Bu model için bir topluluk yaması ekranı, sesi ve parlaklığı düzeltir: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Bu model için bir topluluk yaması ekranı, sesi ve parlaklığı düzeltir: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

@@ -1,8 +1,8 @@
 # Uobičajene prilagodbe
 
-Ovo je zbirka uobičajenih prilagodbi postavke Omarchyja. Imajte na umu da će ažuriranja sustava povremeno možda morati vratiti određene konfiguracije u izvorno stanje. Ako se to dogodi, vaše promjene neće biti izgubljene, nego će biti pohranjene u datoteku `.bak.<timestamp>` pokraj izvorne.
+Ovo je zbirka uobičajenih prilagodbi postavke SigmaOSja. Imajte na umu da će ažuriranja sustava povremeno možda morati vratiti određene konfiguracije u izvorno stanje. Ako se to dogodi, vaše promjene neće biti izgubljene, nego će biti pohranjene u datoteku `.bak.<timestamp>` pokraj izvorne.
 
-Ako nešto zeznete, pojedinačne konfiguracije možete vratiti na izvornu postavku putem _Update > Config_ u izborniku Omarchyja. Ako _stvarno_ sve zeznete, sve konfiguracije možete resetirati putem `omarchy reinstall configs` ili ponovno instalirati svaki zadani paket i konfiguraciju naredbom `omarchy reinstall`.
+Ako nešto zeznete, pojedinačne konfiguracije možete vratiti na izvornu postavku putem _Update > Config_ u izborniku SigmaOSja. Ako _stvarno_ sve zeznete, sve konfiguracije možete resetirati putem `sigmaos reinstall configs` ili ponovno instalirati svaki zadani paket i konfiguraciju naredbom `sigmaos reinstall`.
 
 ### Stalno prikazuj sve ikone palete
 
@@ -10,7 +10,7 @@ Ikone palete, poput Dropbox, 1password ili Steam, prema zadanim su postavkama sk
 
 ### Zaobljeni kutovi prozora
 
-Zadani dizajn Omarchyja ima četvrtaste kutove, ali ako to želite malo ublažiti, odaberite _Appearance > Windows > Window Corners > Rounded Corners_ u izborniku Omarchyja ili pokrenite `omarchy hyprland corners rounded`. _Theme Corners_ vraća ono što tema koristi. Kako biste odabrali vlastiti polumjer, ostanite na _Theme Corners_ (`omarchy hyprland corners theme`), jer se Rounded i Sharp učitavaju nakon vaše konfiguracije i nadjačavaju je, te uklonite komentar za zaobljenje u `~/.config/hypr/looknfeel.lua`:
+Zadani dizajn SigmaOSja ima četvrtaste kutove, ali ako to želite malo ublažiti, odaberite _Appearance > Windows > Window Corners > Rounded Corners_ u izborniku SigmaOSja ili pokrenite `sigmaos hyprland corners rounded`. _Theme Corners_ vraća ono što tema koristi. Kako biste odabrali vlastiti polumjer, ostanite na _Theme Corners_ (`sigmaos hyprland corners theme`), jer se Rounded i Sharp učitavaju nakon vaše konfiguracije i nadjačavaju je, te uklonite komentar za zaobljenje u `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

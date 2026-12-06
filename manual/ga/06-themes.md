@@ -1,8 +1,8 @@
 # Téamaí
 
-Tagann trí théama is fiche álainn le Omarchy. Is féidir rogha a dhéanamh eatarthu trí _Dealramh > Téama_ i Roghchlár Omarchy (`Super + Space`) nó léim go díreach chuig an roghnóir téamaí le `Super + Ctrl + T`.
+Tagann trí théama is fiche álainn le SigmaOS. Is féidir rogha a dhéanamh eatarthu trí _Dealramh > Téama_ i Roghchlár SigmaOS (`Super + Space`) nó léim go díreach chuig an roghnóir téamaí le `Super + Ctrl + T`.
 
-Stílíonn gach téama an deasc, an teirminéal, neovim, an scáileán gníomhaíochta (btop), do bhrabhsálaí (Chrome, Chromium, Edge nó Brave), agus sliogán iomlán Omarchy: an barra uachtarach, an roghchlár, fógraí, OSD, agus an scáileán glais. (I gcás Obsidian, ní mór duit téama Omarchy a roghnú de láimh trí _Dealramh > Téamaí_ taobh istigh den aip).
+Stílíonn gach téama an deasc, an teirminéal, neovim, an scáileán gníomhaíochta (btop), do bhrabhsálaí (Chrome, Chromium, Edge nó Brave), agus sliogán iomlán SigmaOS: an barra uachtarach, an roghchlár, fógraí, OSD, agus an scáileán glais. (I gcás Obsidian, ní mór duit téama SigmaOS a roghnú de láimh trí _Dealramh > Téamaí_ taobh istigh den aip).
 
 Tá tacar íomhánna cúlra ag téamaí ar féidir rogha a dhéanamh eatarthu le `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Tarraingítear na deilbhíní sa lainseálaí aipeanna agus sa duga i ndathanna 
 - Tarraingíonn _Arcade_ na haipeanna céanna mar ealaín phicteilíní 8-giotán, mar a dhéanfadh seanconsól cluichí.
 - Taispeánann _Original_ gach aip leis an deilbhín a thug a déantóir di.
 
-Is féidir tacar deilbhíní atá déanta ag duine éigin eile a shuiteáil le _Suiteáil > Stíl > Deilbhíní_ (nó `omarchy icons install <git url>`), agus é a bhaint arís faoi _Bain > Deilbhíní_. Faigheann _Nuashonraigh > Deilbhíní Breise_ an leagan is déanaí de na tacair atá suiteáilte agat.
+Is féidir tacar deilbhíní atá déanta ag duine éigin eile a shuiteáil le _Suiteáil > Stíl > Deilbhíní_ (nó `sigmaos icons install <git url>`), agus é a bhaint arís faoi _Bain > Deilbhíní_. Faigheann _Nuashonraigh > Deilbhíní Breise_ an leagan is déanaí de na tacair atá suiteáilte agat.
 
-Chun do thacar féin a dhéanamh, cuir do dheilbhíní i `~/.config/omarchy/icons/<name>/`, comhad amháin in aghaidh na haipe, ainmnithe i ndiaidh líne `Icon=` chomhad `.desktop` na haipe. Taispeántar comhad dar críoch `.svg` mar atá sé. Tarraingítear comhad dar críoch `.svg.tpl` i ndathanna an téama: scríobh `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` nó `{{ icon_shadow }}` san áit a dtéann dath. Is áit mhaith tosaithe é an tacar réamhshocraithe in `/usr/share/omarchy/icons/papercraft/`. Cuir `preview.png` leis chun do thacar a thaispeáint sa roghnóir; gan ceann, tarraingíonn Omarchy réamhamharc ó do dheilbhíní. Chun deilbhín aonair den tacar réamhshocraithe a athrú, cuir do leagan féin i `~/.config/omarchy/icons/papercraft/`.
+Chun do thacar féin a dhéanamh, cuir do dheilbhíní i `~/.config/sigmaos/icons/<name>/`, comhad amháin in aghaidh na haipe, ainmnithe i ndiaidh líne `Icon=` chomhad `.desktop` na haipe. Taispeántar comhad dar críoch `.svg` mar atá sé. Tarraingítear comhad dar críoch `.svg.tpl` i ndathanna an téama: scríobh `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` nó `{{ icon_shadow }}` san áit a dtéann dath. Is áit mhaith tosaithe é an tacar réamhshocraithe in `/usr/share/sigmaos/icons/papercraft/`. Cuir `preview.png` leis chun do thacar a thaispeáint sa roghnóir; gan ceann, tarraingíonn SigmaOS réamhamharc ó do dheilbhíní. Chun deilbhín aonair den tacar réamhshocraithe a athrú, cuir do leagan féin i `~/.config/sigmaos/icons/papercraft/`.
 
 ### Díghlasálacha
 

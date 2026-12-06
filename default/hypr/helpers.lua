@@ -75,7 +75,7 @@ local shell_shortcuts = nil
 local function shell_shortcut_registered(name)
   if not shell_shortcuts then
     shell_shortcuts = {}
-    local file = io.open(paths.omarchy_path .. "/default/omarchy/shortcuts", "r")
+    local file = io.open(paths.sigmaos_path .. "/default/sigmaos/shortcuts", "r")
     if file then
       for line in file:lines() do
         local kind, target = line:match("^(%a+)%s+(%S+)%s*$")
@@ -95,7 +95,7 @@ end
 local function shell_dispatcher(kind, target, command)
   local name = kind .. "." .. target
   if shell_shortcut_registered(name) then
-    return hl.dsp.global("omarchy:" .. name)
+    return hl.dsp.global("sigmaos:" .. name)
   end
 
   return command
@@ -106,20 +106,20 @@ local function command_from(value, description)
     return value
   end
 
-  if value.omarchy then
-    return "omarchy-launch-" .. value.omarchy
+  if value.sigmaos then
+    return "sigmaos-launch-" .. value.sigmaos
   elseif value.menu then
-    return shell_dispatcher("menu", value.menu, "omarchy-menu toggle " .. shell_quote(value.menu))
+    return shell_dispatcher("menu", value.menu, "sigmaos-menu toggle " .. shell_quote(value.menu))
   elseif value.panel then
-    return shell_dispatcher("panel", value.panel, "omarchy-shell shell toggle " .. shell_quote(value.panel))
+    return shell_dispatcher("panel", value.panel, "sigmaos-shell shell toggle " .. shell_quote(value.panel))
   elseif value.audio then
-    return shell_dispatcher("audio", value.audio, "omarchy-audio-output-volume " .. shell_quote(value.audio))
+    return shell_dispatcher("audio", value.audio, "sigmaos-audio-output-volume " .. shell_quote(value.audio))
   elseif value.brightness then
     local step = value.brightness == "raise" and "+5%" or "5%-"
-    return shell_dispatcher("brightness", value.brightness, "omarchy-brightness-display " .. step)
+    return shell_dispatcher("brightness", value.brightness, "sigmaos-brightness-display " .. step)
   elseif value.ipc then
     local target, method = value.ipc:match("^([^.]+)%.(.+)$")
-    return shell_dispatcher("ipc", value.ipc, "omarchy-shell " .. shell_quote(target) .. " " .. shell_quote(method))
+    return shell_dispatcher("ipc", value.ipc, "sigmaos-shell " .. shell_quote(target) .. " " .. shell_quote(method))
   elseif value.focus and value.launch then
     return o.launch_sole(value.focus, value.launch)
   elseif value.launch then
@@ -132,9 +132,9 @@ local function command_from(value, description)
     end
   elseif value.tui then
     if value.focus then
-      return "omarchy-launch-or-focus-tui " .. shell_quote(value.tui)
+      return "sigmaos-launch-or-focus-tui " .. shell_quote(value.tui)
     else
-      return "omarchy-launch-tui " .. shell_quote(value.tui)
+      return "sigmaos-launch-tui " .. shell_quote(value.tui)
     end
   end
 
@@ -142,16 +142,16 @@ local function command_from(value, description)
 end
 
 function o.preinstalled_bindings_enabled()
-  if _G.omarchy_preinstalled_bindings ~= nil then
-    return _G.omarchy_preinstalled_bindings == true
+  if _G.sigmaos_preinstalled_bindings ~= nil then
+    return _G.sigmaos_preinstalled_bindings == true
   end
 
-  return not file_exists((os.getenv("HOME") or "") .. "/.local/state/omarchy/preinstalls-removed")
+  return not file_exists((os.getenv("HOME") or "") .. "/.local/state/sigmaos/preinstalls-removed")
 end
 
 -- The region this machine was installed for (docs/regions.md).
 function o.region()
-  local command = io.popen(shell_quote(paths.omarchy_path .. "/bin/omarchy-region"))
+  local command = io.popen(shell_quote(paths.sigmaos_path .. "/bin/sigmaos-region"))
   local region = command and command:read("*l")
   if command then
     command:close()
@@ -199,13 +199,13 @@ function o.launch_terminal()
   local function launch()
     local window = hl.get_active_window()
     if window and window.pid then
-      hl.exec_cmd("omarchy-launch-terminal --pid=" .. window.pid)
+      hl.exec_cmd("sigmaos-launch-terminal --pid=" .. window.pid)
     else
-      hl.exec_cmd("omarchy-launch-terminal")
+      hl.exec_cmd("sigmaos-launch-terminal")
     end
   end
 
-  o.bind_commands[launch] = "omarchy-launch-terminal"
+  o.bind_commands[launch] = "sigmaos-launch-terminal"
   return launch
 end
 
@@ -220,19 +220,19 @@ function o.launch_on_start(command)
 end
 
 function o.launch_webapp(url)
-  return "omarchy-launch-webapp " .. shell_quote(url)
+  return "sigmaos-launch-webapp " .. shell_quote(url)
 end
 
 function o.launch_webapp_sole(name, url)
-  return "omarchy-launch-or-focus-webapp " .. shell_quote(name) .. " " .. shell_quote(url)
+  return "sigmaos-launch-or-focus-webapp " .. shell_quote(name) .. " " .. shell_quote(url)
 end
 
 function o.launch_sole(match, command)
-  return "omarchy-launch-or-focus " .. shell_quote(match) .. " " .. shell_quote(o.launch(command))
+  return "sigmaos-launch-or-focus " .. shell_quote(match) .. " " .. shell_quote(o.launch(command))
 end
 
 function o.bind_toggle(keys, description, toggle, options)
-  o.bind(keys, description, "omarchy-toggle-" .. toggle, options)
+  o.bind(keys, description, "sigmaos-toggle-" .. toggle, options)
 end
 
 -- Hyprland starts a fresh Lua state on every reload, so a hold binding would
@@ -247,7 +247,7 @@ local function hold_marker(keys)
     return nil
   end
 
-  return runtime .. "/hypr/" .. signature .. "/omarchy-held-" .. keys:gsub("[^%w]", "_")
+  return runtime .. "/hypr/" .. signature .. "/sigmaos-held-" .. keys:gsub("[^%w]", "_")
 end
 
 -- Bind one action to a key's press and another to its release, as for
@@ -322,13 +322,13 @@ function o.bind_hold(keys, press_description, press, release_description, releas
 end
 
 function o.notify(message)
-  return "omarchy-notification-send -u low " .. shell_quote(message)
+  return "sigmaos-notification-send -u low " .. shell_quote(message)
 end
 
 -- Whether this session gets default/hypr/software-rendering.lua's lighter look:
 -- it renders on the CPU (llvmpipe or softpipe), as
--- omarchy-hyprland-software-rendering marks it once Hyprland is up, and the user
--- hasn't turned animations back on there with omarchy-toggle-animations.
+-- sigmaos-hyprland-software-rendering marks it once Hyprland is up, and the user
+-- hasn't turned animations back on there with sigmaos-toggle-animations.
 function o.software_rendering_defaults()
   local runtime = os.getenv("XDG_RUNTIME_DIR")
   local signature = os.getenv("HYPRLAND_INSTANCE_SIGNATURE")
@@ -336,8 +336,8 @@ function o.software_rendering_defaults()
     return false
   end
 
-  return file_exists(runtime .. "/hypr/" .. signature .. "/omarchy-software-rendering")
-    and not file_exists(paths.home .. "/.local/state/omarchy/toggles/animations-without-gpu")
+  return file_exists(runtime .. "/hypr/" .. signature .. "/sigmaos-software-rendering")
+    and not file_exists(paths.home .. "/.local/state/sigmaos/toggles/animations-without-gpu")
 end
 
 -- What makes apps float on their own account, so a floating workspace can
@@ -391,7 +391,7 @@ function o.window(match, rules)
   end
 end
 
--- Opt a window in to Omarchy's standard active/inactive transparency. The tag
+-- Opt a window in to SigmaOS's standard active/inactive transparency. The tag
 -- lets Appearance > Windows > Window Opacity turn these windows opaque or glassy.
 function o.transparent_window(match, opacity)
   o.window(match, { opacity = opacity or "0.985 0.96", tag = "+transparent-window" })

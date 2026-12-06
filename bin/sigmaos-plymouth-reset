@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Restore the default Omarchy Plymouth boot theme and SDDM login screen
-# omarchy:requires-sudo=true
+# sigmaos:summary=Restore the default SigmaOS Plymouth boot theme and SDDM login screen
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 
-"$OMARCHY_PATH/bin/omarchy-refresh-plymouth"
-"$OMARCHY_PATH/bin/omarchy-refresh-sddm"
+"$SIGMAOS_PATH/bin/sigmaos-refresh-plymouth"
+"$SIGMAOS_PATH/bin/sigmaos-refresh-sddm"

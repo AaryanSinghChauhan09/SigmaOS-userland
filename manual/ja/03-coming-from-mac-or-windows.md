@@ -1,12 +1,12 @@
 # Mac や Windows から来た人へ
 
-長年 macOS や Windows を使ってきたなら、指は、脳が覚えたことすら忘れてしまったようなことを何百も覚えている。この章は、その翻訳レイヤーだ：その直感が Omarchy ではどこへ行くのか。機能そのものは他で詳しく扱っている——ここでは地図だけを示す。
+長年 macOS や Windows を使ってきたなら、指は、脳が覚えたことすら忘れてしまったようなことを何百も覚えている。この章は、その翻訳レイヤーだ：その直感が SigmaOS ではどこへ行くのか。機能そのものは他で詳しく扱っている——ここでは地図だけを示す。
 
 ### Super がすべての中心
 
-Cmd や Windows キーを巡って培ってきたすべての筋肉の記憶は、1つのキーに移る：Super だ。それは PC キーボードの Windows キーで、Omarchy のほぼすべてのホットキーの起点になる。
+Cmd や Windows キーを巡って培ってきたすべての筋肉の記憶は、1つのキーに移る：Super だ。それは PC キーボードの Windows キーで、SigmaOS のほぼすべてのホットキーの起点になる。
 
-Spotlight や Raycast やスタートメニューを反射的に開く動きは、`Super + Space` になる。それで Omarchy メニューが開き、アプリの起動、設定の変更、ソフトウェアのインストール、画面のキャプチャ——ほぼ何でもできる。入力し始めれば絞り込める。`Super + Alt + Space` は、Launchpad のように、すべてのアプリを1つのグリッドに表示する。[ナビゲーション](04-navigation.md) を参照。
+Spotlight や Raycast やスタートメニューを反射的に開く動きは、`Super + Space` になる。それで SigmaOS メニューが開き、アプリの起動、設定の変更、ソフトウェアのインストール、画面のキャプチャ——ほぼ何でもできる。入力し始めれば絞り込める。`Super + Alt + Space` は、Launchpad のように、すべてのアプリを1つのグリッドに表示する。[ナビゲーション](04-navigation.md) を参照。
 
 ### デスクトップアイコンはなく、ドックは浮動させたときだけ現れる
 
@@ -22,20 +22,20 @@ Spotlight や Raycast やスタートメニューを反射的に開く動きは�
 
 ### コピー＆ペーストはそのまま使える
 
-Mac ではどこでも Cmd + C だった。Windows ではどこでも Ctrl + C だった——ターミナルを除いて。そこではプログラムが終了してしまう。Omarchy では `Super + C`、`Super + X`、`Super + V` が使え、ターミナルを含めどこでも使える。シェル用に別の反射を覚える必要はない。
+Mac ではどこでも Cmd + C だった。Windows ではどこでも Ctrl + C だった——ターミナルを除いて。そこではプログラムが終了してしまう。SigmaOS では `Super + C`、`Super + X`、`Super + V` が使え、ターミナルを含めどこでも使える。シェル用に別の反射を覚える必要はない。
 
 Windows ユーザーへ：Win + V のクリップボード履歴は `Super + Ctrl + V` にあり、テキストだけでなく画像も保持する。[統合クリップボードと履歴](08-unified-clipboard-history.md) を参照。
 
 ### 翻訳表
 
-| 手が伸びるもの | Omarchy では |
+| 手が伸びるもの | SigmaOS では |
 | ------------- | ---------- |
-| Spotlight / Raycast / スタートメニュー | `Super + Space` — Omarchy メニュー |
+| Spotlight / Raycast / スタートメニュー | `Super + Space` — SigmaOS メニュー |
 | AirDrop | LocalSend、`Super + Ctrl + S` 経由 — [GUI](22-guis.md) を参照 |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` または `Print Screen` — [スクリーンショットと録画](12-screenshots-recording.md) を参照 |
 | 通知センター | 通知履歴は `Super + Shift + Alt + ,` |
 | Time Machine（システム用） | 更新ごとの自動[システムスナップショット](47-system-snapshots.md) |
-| App Store / インストーラーのダウンロード | メニューの _Install_、または `omarchy pkg add` — [その他のパッケージ](29-other-packages.md) を参照 |
+| App Store / インストーラーのダウンロード | メニューの _Install_、または `sigmaos pkg add` — [その他のパッケージ](29-other-packages.md) を参照 |
 | システム設定 / コントロールパネル | メニューの _Setup_。プレーンな設定ファイルを編集する — [dotfiles](31-dotfiles.md) を参照 |
 | Finder / ファイルエクスプローラー | Files、`Super + Shift + F` — [GUI](22-guis.md) を参照 |
 | Safari / Edge | Google Chrome は `Super + Shift + Return`；別のものは _Setup > Defaults > Browser_ で選ぶ — [ブラウザ](23-browsers.md) を参照 |
@@ -46,7 +46,7 @@ Windows ユーザーへ：Win + V のクリップボード履歴は `Super + Ctr
 
 多くの設定は、クリックしていくパネルではなく、編集するテキストファイルにある。地味に聞こえるが、すべての調整が見え、次のマシンにコピーでき、バージョン管理に置けるということだと気づくまではそうだろう。_Setup_ メニューは正しいファイルへ直接連れて行き、終わったら再起動が必要なものを再起動する。
 
-更新は1つのコマンド——_Update > Omarchy_——で来て、Omarchy 自体とシステム上のすべてのパッケージを更新し、まずスナップショットを取る。ランダムに煩わせるアプリごとのアップデーターはない。[アップデート](30-updates.md) を参照。
+更新は1つのコマンド——_Update > SigmaOS_——で来て、SigmaOS 自体とシステム上のすべてのパッケージを更新し、まずスナップショットを取る。ランダムに煩わせるアプリごとのアップデーターはない。[アップデート](30-updates.md) を参照。
 
 ソフトウェアは、ダウンロードしたインストーラーからではなく、パッケージマネージャーから来る。
 
@@ -54,7 +54,7 @@ Windows ユーザーへ：Win + V のクリップボード履歴は `Super + Ctr
 
 ### Mac ハードウェアでは
 
-Omarchy は Intel Mac でよく動作し、M1、M2、M3 Mac では Omarchy for Apple Silicon で動作する。[Mac サポート](44-mac-support.md) を参照。そしてキーボードは優しい：Omarchy は何も再マッピングせず、Linux は Command キーを Super として扱うので、Super は Cmd が常にあった場所にある。親指は引っ越しに気づかないだろう。
+SigmaOS は Intel Mac でよく動作し、M1、M2、M3 Mac では SigmaOS for Apple Silicon で動作する。[Mac サポート](44-mac-support.md) を参照。そしてキーボードは優しい：SigmaOS は何も再マッピングせず、Linux は Command キーを Super として扱うので、Super は Cmd が常にあった場所にある。親指は引っ越しに気づかないだろう。
 
 ### 2週間ください
 

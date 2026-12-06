@@ -2,23 +2,23 @@
 
 ### Atnaujinimu sugadinau sistemą!
 
-Pirmiausia pabandykite [grąžinti ankstesnę sistemos versiją](47-system-snapshots.md) iš laikotarpio prieš naujausią atnaujinimą. Jei tai nepadeda, naudokite `omarchy-debug`, kad pasidalytumėte savo problema kanale #omarchy-help Discord platformoje. O jei nepavyks ir tai, galite iš naujo įdiegti numatytąsias konfigūracijas ir paketus naudodami `omarchy-reinstall`.
+Pirmiausia pabandykite [grąžinti ankstesnę sistemos versiją](47-system-snapshots.md) iš laikotarpio prieš naujausią atnaujinimą. Jei tai nepadeda, naudokite `sigmaos-debug`, kad pasidalytumėte savo problema kanale #sigmaos-help Discord platformoje. O jei nepavyks ir tai, galite iš naujo įdiegti numatytąsias konfigūracijas ir paketus naudodami `sigmaos-reinstall`.
 
 ### Kodėl kai kurios programos mano ekrane tokios didelės?
 
-Omarchy daro prielaidą, kad naudojate 2x didelės raiškos ekraną, todėl nustato `GDK_SCALE` reikšmę 2, kol monitoriaus skydelyje nepasirinksite mastelio. Jei naudojate 1x ekraną, o GTK arba X11 programos rodomos per didelės, monitoriaus skydelyje jam pasirinkite 1x arba į `~/.config/hypr/monitors.lua` įrašykite `hl.env("GDK_SCALE", "1")` (tada iš naujo paleiskite visas per dideles programas). Žr. [monitoriu vadovą](33-monitors.md).
+SigmaOS daro prielaidą, kad naudojate 2x didelės raiškos ekraną, todėl nustato `GDK_SCALE` reikšmę 2, kol monitoriaus skydelyje nepasirinksite mastelio. Jei naudojate 1x ekraną, o GTK arba X11 programos rodomos per didelės, monitoriaus skydelyje jam pasirinkite 1x arba į `~/.config/hypr/monitors.lua` įrašykite `hl.env("GDK_SCALE", "1")` (tada iš naujo paleiskite visas per dideles programas). Žr. [monitoriu vadovą](33-monitors.md).
 
 Jei naudojate Spotify, galite paspausti `Ctrl + Minus`, kad sumažintumėte sąsają (ir `Ctrl + Plus`, kad ją padidintumėte).
 
 ### Kodėl nustojo veikti visi mano Super klavišo susiejimai?
 
-Kai kuriuose ASUS ROG ir TUF nešiojamuosiuose kompiuteriuose `Fn + Super` yra lengvai nepastebimas derinys, kuris perjungia programinės aparatinės įrangos Windows klavišo užraktą (skirtą žaidimams, kad netyčia neišeitumėte iš žaidimo). Ekrane niekas apie tai nepraneša. Kol užraktas įjungtas, Super nieko nesiunčia — todėl kiekvienas Omarchy susiejimas, naudojantis Super, tiesiog nustoja veikti, ir atrodo, kad sugedo Hyprland.
+Kai kuriuose ASUS ROG ir TUF nešiojamuosiuose kompiuteriuose `Fn + Super` yra lengvai nepastebimas derinys, kuris perjungia programinės aparatinės įrangos Windows klavišo užraktą (skirtą žaidimams, kad netyčia neišeitumėte iš žaidimo). Ekrane niekas apie tai nepraneša. Kol užraktas įjungtas, Super nieko nesiunčia — todėl kiekvienas SigmaOS susiejimas, naudojantis Super, tiesiog nustoja veikti, ir atrodo, kad sugedo Hyprland.
 
 Paspauskite `Fn + Super` vieną kartą, prieš pradėdami knistis `~/.config/hypr/`, o jei tai negrąžins Super, paspauskite dar kartą, kad nepaliktumėte įjungto užrakto. Tai nėra Fn-lock, kuris keičia tik F klavišų eilutės veikimą.
 
 ### Mano Wi-Fi, Bluetooth, garsas arba jutiklinis kilimėlis ką tik nustojo veikti
 
-Prieš perkraudami, pabandykite iš naujo paleisti tik sugedusią posistemę. Omarchy meniu _Update > Hardware_ yra Wi-Fi, Bluetooth, Audio ir Trackpad, ir vienos iš jų perkrovimas išsprendžia daugumą situacijų „prieš penkias minutes veikė“ — Bluetooth ausines, kurios nenori vėl prisijungti, jutiklinį kilimėlį, kuris nustojo veikti po miego režimo, garsą, kuris dingo atjungus monitorių.
+Prieš perkraudami, pabandykite iš naujo paleisti tik sugedusią posistemę. SigmaOS meniu _Update > Hardware_ yra Wi-Fi, Bluetooth, Audio ir Trackpad, ir vienos iš jų perkrovimas išsprendžia daugumą situacijų „prieš penkias minutes veikė“ — Bluetooth ausines, kurios nenori vėl prisijungti, jutiklinį kilimėlį, kuris nustojo veikti po miego režimo, garsą, kuris dingo atjungus monitorių.
 
 ### Kodėl negroja mano išorinės garso kolonėlės?
 
@@ -26,7 +26,7 @@ Tikriausiai todėl, kad jos nenustatytos kaip pagrindinis išvesties įrenginys.
 
 ### Mano nešiojamojo kompiuterio garsiakalbiai skamba keistai
 
-Kai kuriuose nešiojamuosiuose kompiuteriuose Omarchy automatiškai pritaiko garsiakalbių derinimą, kuris koreguoja įmontuotų garsiakalbių dažnių atsaką. `omarchy audio tuning status` pasakys, ar toks derinimas aktyvus jūsų kompiuteryje, o `omarchy audio tuning off` jį išjungs, jei verčiau klausytumėte neapdoroto garsiakalbių garso.
+Kai kuriuose nešiojamuosiuose kompiuteriuose SigmaOS automatiškai pritaiko garsiakalbių derinimą, kuris koreguoja įmontuotų garsiakalbių dažnių atsaką. `sigmaos audio tuning status` pasakys, ar toks derinimas aktyvus jūsų kompiuteryje, o `sigmaos audio tuning off` jį išjungs, jei verčiau klausytumėte neapdoroto garsiakalbių garso.
 
 ### Kodėl negaliu prisijungti arba naudoti sudo su savo slaptažodžiu?
 

@@ -10,7 +10,7 @@ Kad menawarkan apa yang dibawanya: _Salin kod_ untuk kod pengesahan (tidak disim
 
 `Super + ,` menolak pemberitahuan terbaharu, atau membuka apa yang ditunjuknya apabila ia menawarkan pilihan itu, `Super + Alt + ,` menolak hanya yang terakhir, `Super + Shift + ,` menolak kesemuanya, dan `Super + Shift + Alt + ,` membuka sejarah. Untuk menggunakannya tanpa tetikus, tekan `Super + Ctrl + ,`. Pemberitahuan terbaharu dipilih dan butangnya dinomborkan: tekan nombor untuk menggunakan salah satu, `Enter` untuk mengklik pemberitahuan, `↑` dan `↓` untuk bergerak antara pemberitahuan, `Delete` untuk menolak satu, dan `Esc` untuk mengembalikan papan kekunci. Ia juga dilepaskan sendiri selepas beberapa saat melahu.
 
-Menyenyapkan pemberitahuan menahannya, kecuali pengesahan Omarchy sendiri, amaran kecemasan, dan kod pengesahan, yang anda minta sebentar tadi. Paparkan semula beberapa yang terakhir pada skrin, sama ada ditahan atau tidak, dengan `Super + Shift + Alt + ,`. Sejarah disimpan selama sehari.
+Menyenyapkan pemberitahuan menahannya, kecuali pengesahan SigmaOS sendiri, amaran kecemasan, dan kod pengesahan, yang anda minta sebentar tadi. Paparkan semula beberapa yang terakhir pada skrin, sama ada ditahan atau tidak, dengan `Super + Shift + Alt + ,`. Sejarah disimpan selama sehari.
 
 ## Notis kekunci pintas
 
@@ -26,7 +26,7 @@ Menyenyapkan pemberitahuan menahannya, kecuali pengesahan Omarchy sendiri, amara
 
  ![notice-weather](images/notice-weather.webp)
 
-Lokasi dikesan daripada alamat IP anda, yang biasanya cukup dekat, tetapi tidak selalu. Anda boleh menetapkannya dengan `omarchy weather location --set Malibu`, atau menjadi tepat mengenainya dengan menambah koordinat: `omarchy weather location --set Malibu 34.0259,-118.7798`. Jalankan `omarchy weather location` dengan sendirinya untuk melihat di mana ia fikir anda berada, dan `--clear` untuk kembali kepada pengesanan automatik.
+Lokasi dikesan daripada alamat IP anda, yang biasanya cukup dekat, tetapi tidak selalu. Anda boleh menetapkannya dengan `sigmaos weather location --set Malibu`, atau menjadi tepat mengenainya dengan menambah koordinat: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Jalankan `sigmaos weather location` dengan sendirinya untuk melihat di mana ia fikir anda berada, dan `--clear` untuk kembali kepada pengesanan automatik.
 
 ### Bateri
 

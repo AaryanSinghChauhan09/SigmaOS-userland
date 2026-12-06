@@ -10,7 +10,7 @@ Kaardid pakuvad seda, mida nad endaga kannavad: kinnituskoodide puhul _Kopeeri k
 
 `Super + ,` sulgeb uusima teavituse või avab selle, millele see viitab, kui see seda võimaldab, `Super + Alt + ,` sulgeb ainult viimase, `Super + Shift + ,` sulgeb need kõik ja `Super + Shift + Alt + ,` avab ajaloo. Ilma hiireta kasutamiseks vajuta `Super + Ctrl + ,`. Uusim teavitus on valitud ja selle nupud nummerdatud: vajuta numbrit, et mõnda kasutada, `Enter`, et teavitust klõpsata, `↑` ja `↓`, et teavituste vahel liikuda, `Delete`, et üks sulgeda, ja `Esc`, et klaviatuur tagasi anda. See laseb mõne jõudeoleku sekundi järel ka ise lahti.
 
-Teavituste vaigistamine hoiab neid tagasi, välja arvatud Omarchy enda kinnitused, hädaolukorra hoiatused ja kinnituskoodid, mida sa just hetk tagasi palusid. Pane viimased paar uuesti ekraanile, kinni hoitud või mitte, klahvikombinatsiooniga `Super + Shift + Alt + ,`. Ajalugu säilitatakse ühe päeva.
+Teavituste vaigistamine hoiab neid tagasi, välja arvatud SigmaOS enda kinnitused, hädaolukorra hoiatused ja kinnituskoodid, mida sa just hetk tagasi palusid. Pane viimased paar uuesti ekraanile, kinni hoitud või mitte, klahvikombinatsiooniga `Super + Shift + Alt + ,`. Ajalugu säilitatakse ühe päeva.
 
 ## Kiirklahvide teated
 
@@ -26,7 +26,7 @@ Teavituste vaigistamine hoiab neid tagasi, välja arvatud Omarchy enda kinnituse
 
  ![notice-weather](images/notice-weather.webp)
 
-Asukoht tuvastatakse sinu IP-aadressi järgi, mis on tavaliselt piisavalt lähedal, kuid mitte alati. Saad selle paika panna käsuga `omarchy weather location --set Malibu` või olla täpne, lisades koordinaadid: `omarchy weather location --set Malibu 34.0259,-118.7798`. Käivita `omarchy weather location` omaette, et näha, kus see sinu arvates oled, ja `--clear`, et minna tagasi automaatse tuvastamise juurde.
+Asukoht tuvastatakse sinu IP-aadressi järgi, mis on tavaliselt piisavalt lähedal, kuid mitte alati. Saad selle paika panna käsuga `sigmaos weather location --set Malibu` või olla täpne, lisades koordinaadid: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Käivita `sigmaos weather location` omaette, et näha, kus see sinu arvates oled, ja `--clear`, et minna tagasi automaatse tuvastamise juurde.
 
 ### Aku
 

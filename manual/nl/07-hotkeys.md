@@ -8,7 +8,7 @@ Elke sneltoets bevindt zich op een vlak, bepaald door de modificatietoetsen erva
 
 | Vlak | Wat daar thuishoort | Voorbeelden |
 | --- | --- | --- |
-| `Super + key` | Het systeem: vensters, werkruimten, lay-outs en kernmenu's | `Super + Space` Omarchy-menu, `Super + W` venster sluiten, `Super + F` volledig scherm |
+| `Super + key` | Het systeem: vensters, werkruimten, lay-outs en kernmenu's | `Super + Space` SigmaOS-menu, `Super + W` venster sluiten, `Super + F` volledig scherm |
 | `Super + Shift + key` | Apps | `Super + Shift + B` browser, `Super + Shift + E` e-mail, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Panelen en systeemmenu's | `Super + Ctrl + A` audio, `Super + Ctrl + N` netwerk, `Super + Ctrl + C` opnamemenu |
 | `Super + Ctrl + Alt + key` | Snelle acties en mededelingen | `Super + Ctrl + Alt + T` tijd tonen, `Super + Ctrl + Alt + B` batterij, `Super + Ctrl + Alt + C` screenshot |
@@ -34,7 +34,7 @@ Als een standaardinstelling je niet bevalt (stel dat je `Super + Shift + S` wilt
 
 | Sneltoets                  | Functie              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy-menu (apps en al het andere)    |
+| `Super + Space`           | SigmaOS-menu (apps en al het andere)    |
 | `Super + Alt + Space` | App-raster |
 | `Super + Escape` | Systeemmenu (slaapstand, herstarten, enz.)  |
 | `Super + Ctrl + L` | Computer vergrendelen |
@@ -123,7 +123,7 @@ Sneltoetsen voor formaatwijziging gebruiken fysieke toetsen `code:20` en `code:2
 | `Super + Ctrl + .` | Media transcoderen |
 | `Super + Shift + Ctrl + A` | Je standaardagent starten |
 | `Power` key | Systeemmenu |
-| `Super + Shift + Copilot` key | Omarchy-menu |
+| `Super + Shift + Copilot` key | SigmaOS-menu |
 
 ## Aanpassingen
 
@@ -189,7 +189,7 @@ Wijzig/voeg bindingen toe in `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Plakken    |
 | `Super + Ctrl + V`           | Klembordbeheerder    |
 
-Meestal heb je op Linux `Ctrl + Shift + C/V` nodig om in de terminal te kopiëren en plakken en `Ctrl + C/V` om dat overal elders te doen. Deze uniforme klembord-sneltoetsen van Omarchy werken overal.
+Meestal heb je op Linux `Ctrl + Shift + C/V` nodig om in de terminal te kopiëren en plakken en `Ctrl + C/V` om dat overal elders te doen. Deze uniforme klembord-sneltoetsen van SigmaOS werken overal.
 
 ## Vastleggen
 
@@ -211,7 +211,7 @@ Meestal heb je op Linux `Ctrl + Shift + C/V` nodig om in de terminal te kopiëre
 
 Bij schermopnames vraagt de sneltoets eerst welke audio je wilt, en start dan de opname. Druk er opnieuw op om te stoppen. Zie [screenshots en opname](12-screenshots-recording.md) voor de details.
 
-Alle opnameopties zijn ook toegankelijk onder _Trigger > Capture_ in het Omarchy-menu (`Super + Space`).
+Alle opnameopties zijn ook toegankelijk onder _Trigger > Capture_ in het SigmaOS-menu (`Super + Space`).
 
 ## Meldingen
 
@@ -233,9 +233,9 @@ Alle opnameopties zijn ook toegankelijk onder _Trigger > Capture_ in het Omarchy
 | `Super + Backspace` | Transparantie op een venster in-/uitschakelen |
 | `Super + Ctrl + Backspace` | Vierkante beeldverhouding voor één venster in-/uitschakelen |
 
-Extra achtergrondafbeeldingen staan in `~/.config/omarchy/backgrounds/<theme name>`. Ook beschikbaar via _Install > Style > Background_ in het Omarchy-menu.
+Extra achtergrondafbeeldingen staan in `~/.config/sigmaos/backgrounds/<theme name>`. Ook beschikbaar via _Install > Style > Background_ in het SigmaOS-menu.
 
-Alle stijlopties zijn ook toegankelijk onder _Appearance_ in het Omarchy-menu (`Super + Space`).
+Alle stijlopties zijn ook toegankelijk onder _Appearance_ in het SigmaOS-menu (`Super + Space`).
 
 ## Schakelaars
 
@@ -336,7 +336,7 @@ Deze functies moeten binnen een Tmux-sessie worden uitgevoerd.
 
 ## Ghostty Terminal
 
-Ghostty-terminal wordt geïnstalleerd met _Install > Terminal_ via het Omarchy-menu.
+Ghostty-terminal wordt geïnstalleerd met _Install > Terminal_ via het SigmaOS-menu.
 
 | Sneltoets                  | Functie              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Je kunt `Super + Ctrl + E` gebruiken om een complete emoji-kiezer te tonen die d
 | `Shift + CapsLock Space N` | Je naam (zoals ingevoerd bij het instellen)  |
 | `Shift + CapsLock Space E` | Je e-mail (zoals ingevoerd bij het instellen)  |
 
-Je kunt er meer van jezelf toevoegen door `~/.XCompose` te bewerken en vervolgens `omarchy restart xcompose` in de terminal uit te voeren om de wijzigingen te laten overnemen.
+Je kunt er meer van jezelf toevoegen door `~/.XCompose` te bewerken en vervolgens `sigmaos restart xcompose` in de terminal uit te voeren om de wijzigingen te laten overnemen.

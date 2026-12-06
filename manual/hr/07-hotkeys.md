@@ -8,7 +8,7 @@ Svaki tipkovnički prečac sjedi na ravnini, određenoj svojim modifikatorima, i
 
 | Ravnina | Što se tamo nalazi | Primjeri |
 | --- | --- | --- |
-| `Super + key` | Sustav: prozori, radni prostori, rasporedi i temeljni izbornici | `Super + Space` izbornik Omarchy, `Super + W` zatvori prozor, `Super + F` cijeli zaslon |
+| `Super + key` | Sustav: prozori, radni prostori, rasporedi i temeljni izbornici | `Super + Space` izbornik SigmaOS, `Super + W` zatvori prozor, `Super + F` cijeli zaslon |
 | `Super + Shift + key` | Aplikacije | `Super + Shift + B` preglednik, `Super + Shift + E` e-pošta, `Super + Shift + N` uređivač |
 | `Super + Ctrl + key` | Ploče i izbornici sustava | `Super + Ctrl + A` zvuk, `Super + Ctrl + N` mreža, `Super + Ctrl + C` izbornik za snimanje |
 | `Super + Ctrl + Alt + key` | Brze radnje i obavijesti | `Super + Ctrl + Alt + T` prikaži vrijeme, `Super + Ctrl + Alt + B` baterija, `Super + Ctrl + Alt + C` snimka zaslona |
@@ -34,7 +34,7 @@ Ako vam zadana postavka ne odgovara (recimo da želite `Super + Shift + S` za sn
 
 | Tipkovnički prečac                  | Funkcija              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Izbornik Omarchy (aplikacije i sve ostalo)    |
+| `Super + Space`           | Izbornik SigmaOS (aplikacije i sve ostalo)    |
 | `Super + Alt + Space` | Mreža aplikacija |
 | `Super + Escape` | Izbornik sustava (obustava, ponovno pokretanje itd.)  |
 | `Super + Ctrl + L` | Zaključaj računalo |
@@ -123,7 +123,7 @@ Prečaci za mijenjanje veličine koriste fizičke tipke `code:20` i `code:21` (X
 | `Super + Ctrl + .` | Transkodiraj medije |
 | `Super + Shift + Ctrl + A` | Pokreni svog zadanog agenta |
 | `Power` key | Izbornik sustava |
-| `Super + Shift + Copilot` key | Izbornik Omarchy |
+| `Super + Shift + Copilot` key | Izbornik SigmaOS |
 
 ## Prilagodbe
 
@@ -189,7 +189,7 @@ Promijenite/dodajte vezove u `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Zalijepi    |
 | `Super + Ctrl + V`           | Upravitelj međuspremnika    |
 
-Obično na Linuxu trebate `Ctrl + Shift + C/V` za kopiranje i lijepljenje u terminalu i `Ctrl + C/V` da to radite posvuda drugdje. Ovi Omarchy ujedinjeni tipkovnički prečaci za međuspremnik rade posvuda.
+Obično na Linuxu trebate `Ctrl + Shift + C/V` za kopiranje i lijepljenje u terminalu i `Ctrl + C/V` da to radite posvuda drugdje. Ovi SigmaOS ujedinjeni tipkovnički prečaci za međuspremnik rade posvuda.
 
 ## Snimanje
 
@@ -211,7 +211,7 @@ Obično na Linuxu trebate `Ctrl + Shift + C/V` za kopiranje i lijepljenje u term
 
 Kod snimanja zaslona, tipkovnički prečac najprije pita koji zvuk želite, zatim započinje snimanje. Pritisnite ga ponovno za zaustavljanje. Pogledajte [snimke zaslona i snimanje](12-screenshots-recording.md) za pojedinosti.
 
-Sve opcije snimanja dostupne su i pod _Trigger > Capture_ u izborniku Omarchy (`Super + Space`).
+Sve opcije snimanja dostupne su i pod _Trigger > Capture_ u izborniku SigmaOS (`Super + Space`).
 
 ## Obavijesti
 
@@ -233,9 +233,9 @@ Sve opcije snimanja dostupne su i pod _Trigger > Capture_ u izborniku Omarchy (`
 | `Super + Backspace` | Uključi/isključi prozirnost na prozoru |
 | `Super + Ctrl + Backspace` | Uključi/isključi kvadratni omjer za jedan prozor |
 
-Dodatne pozadinske slike nalaze se u `~/.config/omarchy/backgrounds/<theme name>`. Dostupno i putem _Install > Style > Background_ u izborniku Omarchy.
+Dodatne pozadinske slike nalaze se u `~/.config/sigmaos/backgrounds/<theme name>`. Dostupno i putem _Install > Style > Background_ u izborniku SigmaOS.
 
-Sve opcije stila dostupne su i pod _Appearance_ u izborniku Omarchy (`Super + Space`).
+Sve opcije stila dostupne su i pod _Appearance_ u izborniku SigmaOS (`Super + Space`).
 
 ## Prekidači
 
@@ -336,7 +336,7 @@ Ove se funkcije moraju pokrenuti unutar Tmux sesije.
 
 ## Ghostty Terminal
 
-Ghostty terminal instalira se pomoću _Install > Terminal_ putem izbornika Omarchy.
+Ghostty terminal instalira se pomoću _Install > Terminal_ putem izbornika SigmaOS.
 
 | Tipkovnički prečac                  | Funkcija              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Možete koristiti `Super + Ctrl + E` da prikažete potpuni birač emojija koji �
 | `Shift + CapsLock Space N` | Vaše ime (kako je uneseno pri postavljanju)  |
 | `Shift + CapsLock Space E` | Vaša e-pošta (kako je unesena pri postavljanju)  |
 
-Možete dodati još svojih uređivanjem `~/.XCompose`, zatim pokretanjem `omarchy restart xcompose` u terminalu da se promjene preuzmu.
+Možete dodati još svojih uređivanjem `~/.XCompose`, zatim pokretanjem `sigmaos restart xcompose` u terminalu da se promjene preuzmu.

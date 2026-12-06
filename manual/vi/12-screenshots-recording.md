@@ -22,7 +22,7 @@ Trình soạn thảo chú thích có thể vẽ mũi tên, đường thẳng, h�
 
 Ảnh chụp màn hình đã lưu mặc định nằm trong `~/Pictures/Screenshots`, với một tên như `screenshot-2026-08-13_14-22-05-firefox.png`. Đặt `OMASNAP_SCREENSHOT_DIR` để dùng một thư mục khác — xem [Câu hỏi thường gặp](46-faq.md) để biết nên đặt các biến môi trường của session ở đâu. Omasnap tạo thư mục khi nó lưu ảnh đầu tiên. Đặt `[output] autosave = false` trong `~/.config/omasnap/omasnap.conf` để tắt lưu tự động; các ảnh chụp khi đó chỉ được sao chép, và được hiển thị trong một bản xem trước trong 7 giây mà bạn có thể giữ trên màn hình bằng nút ghim của nó hoặc `Ctrl + P`.
 
-Từ terminal, `omarchy screenshot` mở cùng một lớp phủ đó, và bạn có thể chọn chế độ khởi đầu của nó: `omarchy capture screenshot region`, `windows`, `fullscreen`, hoặc `scroll`. Đối số thứ hai là `copy` hoặc `save` sẽ gửi ảnh thẳng đến đích đó. Để chỉnh sửa trước khi xuất ra, dùng `omarchy screenshot --editor=overlay` cho một trình soạn thảo toàn màn hình hoặc `omarchy screenshot --editor=window` cho một cửa sổ riêng.
+Từ terminal, `sigmaos screenshot` mở cùng một lớp phủ đó, và bạn có thể chọn chế độ khởi đầu của nó: `sigmaos capture screenshot region`, `windows`, `fullscreen`, hoặc `scroll`. Đối số thứ hai là `copy` hoặc `save` sẽ gửi ảnh thẳng đến đích đó. Để chỉnh sửa trước khi xuất ra, dùng `sigmaos screenshot --editor=overlay` cho một trình soạn thảo toàn màn hình hoặc `sigmaos screenshot --editor=window` cho một cửa sổ riêng.
 
 ### Điều khiển trình chọn bằng bàn phím
 
@@ -41,9 +41,9 @@ Các phím gán này chỉ tồn tại trong khi Omasnap đang mở, nên chúng
 
 ## Quay màn hình
 
-`Alt + Print Screen` mở _Trigger > Capture > Screenrecord_, mục này hỏi bạn muốn gì trên soundtrack: không có âm thanh, âm thanh desktop, desktop cộng với microphone, hoặc desktop cộng với microphone cộng với webcam. Tùy chọn cuối cùng đó chỉ hiện ra nếu bạn thực sự có cắm một camera. Chọn một tùy chọn và trình chọn quay của Omarchy cho phép bạn kéo một vùng hoặc nhấp vào một cửa sổ hoặc màn hình.
+`Alt + Print Screen` mở _Trigger > Capture > Screenrecord_, mục này hỏi bạn muốn gì trên soundtrack: không có âm thanh, âm thanh desktop, desktop cộng với microphone, hoặc desktop cộng với microphone cộng với webcam. Tùy chọn cuối cùng đó chỉ hiện ra nếu bạn thực sự có cắm một camera. Chọn một tùy chọn và trình chọn quay của SigmaOS cho phép bạn kéo một vùng hoặc nhấp vào một cửa sổ hoặc màn hình.
 
-Việc quay chạy trên gpu-screen-recorder, mã hóa trên GPU ở 60fps và lùi về CPU nếu buộc phải vậy; trên các GPU mà nó không hỗ trợ, chẳng hạn như của Apple Silicon, Omarchy thay vào đó quay bằng wf-recorder. Kết quả là một MP4 trong `~/Videos`, có tên `screenrecording-2026-08-13_14-22-05.mp4`. Đặt `OMARCHY_SCREENRECORD_DIR` để thay đổi điều đó — nhưng lưu ý rằng không như thư mục ảnh chụp màn hình, thư mục này phải tồn tại sẵn, nếu không việc quay sẽ từ chối bắt đầu.
+Việc quay chạy trên gpu-screen-recorder, mã hóa trên GPU ở 60fps và lùi về CPU nếu buộc phải vậy; trên các GPU mà nó không hỗ trợ, chẳng hạn như của Apple Silicon, SigmaOS thay vào đó quay bằng wf-recorder. Kết quả là một MP4 trong `~/Videos`, có tên `screenrecording-2026-08-13_14-22-05.mp4`. Đặt `SIGMAOS_SCREENRECORD_DIR` để thay đổi điều đó — nhưng lưu ý rằng không như thư mục ảnh chụp màn hình, thư mục này phải tồn tại sẵn, nếu không việc quay sẽ từ chối bắt đầu.
 
 Trong khi bạn đang quay, một chỉ báo nhỏ xuất hiện trên thanh. Nhấp vào nó để dừng. Bạn cũng có thể dừng bằng `Alt + Print Screen` lần nữa, hoặc bằng mục _Stop Screenrecording_ dưới _Trigger > Capture > Screenrecord_, mục này chỉ xuất hiện trong khi thực sự có thứ gì đó đang được quay.
 
@@ -60,7 +60,7 @@ Khi bạn quay kèm webcam, camera xuất hiện dưới dạng một cửa sổ
 
 Có ba kích thước — nhỏ, vừa, và lớn — và các phím tắt bước qua lại giữa chúng. Vừa là mặc định. Chúng tỷ lệ với bản quay, nên camera chiếm cùng một phần của khung hình cho dù bạn đang quay một màn hình 1080p hay một màn hình 6K. Và nếu bạn đã quay một vùng thay vì toàn bộ màn hình, lớp phủ neo vào góc của vùng đó thay vì của màn hình, nên nó nằm gọn bên trong ảnh chụp.
 
-Bạn cũng có thể gọi nó trực tiếp bằng `omarchy-capture-webcam-resize small`, hoặc `reset` để quay về mức vừa.
+Bạn cũng có thể gọi nó trực tiếp bằng `sigmaos-capture-webcam-resize small`, hoặc `reset` để quay về mức vừa.
 
 ## Văn bản, mã QR và màu sắc
 
@@ -76,7 +76,7 @@ Một bản quay màn hình 4K hoặc một HEIC thô lấy từ điện thoại
 
 Ảnh đi đến jpg hoặc png ở mức cao, trung bình, hoặc thấp, giới hạn chiều rộng ở 3160, 2160, và 1080 pixels. Video đi đến mp4 hoặc một gif động ở 4k, 1080p, hoặc 720p. File đã chuyển đổi được ghi ngay cạnh bản gốc với độ phân giải trong tên — `demo-1080p.mp4` — và đường dẫn được sao chép vào clipboard dưới dạng một file URI, để bạn có thể dán nó trực tiếp vào một app nhận các lần thả file.
 
-Nó cũng hoạt động từ terminal, nếu bạn đã biết mình muốn gì: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Còn có `omarchy transcode ascii`, biến một ảnh thành ASCII art — cái đó chủ yếu dành cho [thương hiệu](41-branding.md).
+Nó cũng hoạt động từ terminal, nếu bạn đã biết mình muốn gì: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Còn có `sigmaos transcode ascii`, biến một ảnh thành ASCII art — cái đó chủ yếu dành cho [thương hiệu](41-branding.md).
 
 ## Gửi nó đi nơi khác
 

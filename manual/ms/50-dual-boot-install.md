@@ -1,6 +1,6 @@
 # Pemasangan Dwi But
 
-Anda boleh memasang Omarchy pada satu partition sahaja di samping Windows atau pemasangan lain.
+Anda boleh memasang SigmaOS pada satu partition sahaja di samping Windows atau pemasangan lain.
 
 Kaedah pemasangan ini masih disertakan dengan penyulitan LUKS untuk partition tersebut secara lalai, jadi pada dasarnya ia tidak berbeza daripada pemasangan pada keseluruhan pemacu dan hanya memerlukan ruang kosong yang tersedia pada cakera.
 
@@ -14,17 +14,17 @@ Cari partition yang sesuai, klik kanan, dan pilih **Shrink Volume**.
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Masukkan jumlah yang anda mahu kecilkan daripada volume tersebut. Ambil perhatian bahawa jumlah ini akan menjadi saiz pemasangan Omarchy anda pada masa hadapan, termasuk partition but.
+ Masukkan jumlah yang anda mahu kecilkan daripada volume tersebut. Ambil perhatian bahawa jumlah ini akan menjadi saiz pemasangan SigmaOS anda pada masa hadapan, termasuk partition but.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Apabila anda selesai, anda sepatutnya melihat sesuatu seperti ini, dengan bahagian 50GB ialah tempat kami akan memasang Omarchy dalam contoh ini.
+Apabila anda selesai, anda sepatutnya melihat sesuatu seperti ini, dengan bahagian 50GB ialah tempat kami akan memasang SigmaOS dalam contoh ini.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Memasang Omarchy
+## Memasang SigmaOS
 
-Proses pemasangan Omarchy pada dasarnya sama seperti biasa. Selepas anda memilih cakera anda, anda akan diberikan pilihan **Free space install**. Pilih pilihan tersebut untuk mengelakkan keseluruhan cakera dipadamkan.
+Proses pemasangan SigmaOS pada dasarnya sama seperti biasa. Selepas anda memilih cakera anda, anda akan diberikan pilihan **Free space install**. Pilih pilihan tersebut untuk mengelakkan keseluruhan cakera dipadamkan.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Sahkan bahawa semuanya kelihatan baik dan tunggu pemasangan selesai seperti bias
 
 ## Menambah Pemasangan Lain pada Bootloader
 
-Apabila anda selesai memasang Omarchy, anda akan mendapati bahawa bootloader Limine kini menjadi lalai. Dengan ini, anda juga boleh menambah pilihan pada Limine untuk pemasangan anda yang lain seperti Windows.
+Apabila anda selesai memasang SigmaOS, anda akan mendapati bahawa bootloader Limine kini menjadi lalai. Dengan ini, anda juga boleh menambah pilihan pada Limine untuk pemasangan anda yang lain seperti Windows.
 
-Untuk menambah sistem pengendalian lain, jalankan `limine-scan` dan ikut gesaan untuk menambah entri yang anda mahu pada konfigurasi Limine anda. Menu but kekal tersembunyi secara lalai dan memulakan Omarchy selepas satu saat. Untuk memilih Windows atau entri lain, tekan sebarang kekunci sebaik sahaja Limine bermula; apabila menu muncul, gunakan kekunci anak panah untuk memilih entri dan tekan Enter. Jika Omarchy bermula sebelum anda sempat menekan kekunci, mulakan semula dan cuba lagi.
+Untuk menambah sistem pengendalian lain, jalankan `limine-scan` dan ikut gesaan untuk menambah entri yang anda mahu pada konfigurasi Limine anda. Menu but kekal tersembunyi secara lalai dan memulakan SigmaOS selepas satu saat. Untuk memilih Windows atau entri lain, tekan sebarang kekunci sebaik sahaja Limine bermula; apabila menu muncul, gunakan kekunci anak panah untuk memilih entri dan tekan Enter. Jika SigmaOS bermula sebelum anda sempat menekan kekunci, mulakan semula dan cuba lagi.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ Penting untuk diambil perhatian bahawa kaedah pemasangan ini tidak serasi dengan
 
 ## Memasang Semula Windows
 
-Jika komputer ini didatangkan dengan Windows, kunci produknya disimpan dalam firmware. Jalankan `omarchy windows key` untuk mencetaknya, supaya anda boleh mengaktifkan Windows semula jika anda memasangnya semula pada mesin ini pada bila-bila masa.
+Jika komputer ini didatangkan dengan Windows, kunci produknya disimpan dalam firmware. Jalankan `sigmaos windows key` untuk mencetaknya, supaya anda boleh mengaktifkan Windows semula jika anda memasangnya semula pada mesin ini pada bila-bila masa.

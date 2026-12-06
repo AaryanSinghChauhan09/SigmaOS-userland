@@ -1,10 +1,10 @@
 # Maci tugi
 
-## Omarchy Apple Siliconile
+## SigmaOS Apple Siliconile
 
-Omarchy Apple Siliconile on Omacomi ametlik lahendus, mis ilmus esimest korda koos Omarchy 4.5-ga. See paigaldatakse macOS-i kõrvale ja sa valid nende kahe vahel, kui sinu Mac käivitub.
+SigmaOS Apple Siliconile on Omacomi ametlik lahendus, mis ilmus esimest korda koos SigmaOS 4.5-ga. See paigaldatakse macOS-i kõrvale ja sa valid nende kahe vahel, kui sinu Mac käivitub.
 
-Said teate Omarchy Maci kohta? Mine jaotisse [Omarchy Macilt tulek](#coming-from-omarchy-mac).
+Said teate SigmaOS Maci kohta? Mine jaotisse [SigmaOS Macilt tulek](#coming-from-sigmaos-mac).
 
 See töötab neil Macidel:
 
@@ -20,39 +20,39 @@ See töötab neil Macidel:
 
 M4 ja uuemaid Mace veel ei toetata. M4 tugi on edge-kanalis testimisel ja tuleb järgmisena. Paigaldaja kontrollib sinu Maci enne, kui see midagi muudab.
 
-Igal Apple Silicon Macil, kaasa arvatud M4 ja uuematel, saad Omarchy't käitada virtuaalmasinas [Try Omarchy](https://github.com/omacom/try-omarchy) abil.
+Igal Apple Silicon Macil, kaasa arvatud M4 ja uuematel, saad SigmaOS't käitada virtuaalmasinas [Try SigmaOS](https://github.com/omacom/try-sigmaos) abil.
 
 ### Mida sul vaja on
 
 - macOS 15 Sequoia või uuem ning administraatori konto
-- Vaba kettaruumi Omarchy jaoks. Paigaldaja soovitab suuruse ja laseb sul seda muuta.
+- Vaba kettaruumi SigmaOS jaoks. Paigaldaja soovitab suuruse ja laseb sul seda muuta.
 - Oma Maci varukoopia, toide ja internetiühendus. Paigaldus laadib alla mitu gigabaiti.
 
 ### Paigaldamine
 
-Paigaldad macOS-ist. Paigalda Omarchy Installer [Homebrew](https://brew.sh) abil:
+Paigaldad macOS-ist. Paigalda SigmaOS Installer [Homebrew](https://brew.sh) abil:
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Või laadi uusim Omarchy Installer alla selle [väljalasete lehelt](https://github.com/omacom/omarchy-mac-installer/releases) ja ava see.
+Või laadi uusim SigmaOS Installer alla selle [väljalasete lehelt](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) ja ava see.
 
-Paigaldaja kontrollib sinu Maci, näitab sulle plaani ja teeb macOS-i partitsiooni kahandades Omarchy jaoks ruumi. macOS jääb kettale alles ja USB-mäluseadet pole vaja. Kui esimene etapp on valmis, juhendab see sind seadistuse lõpetamisel macOS Recovery's: lülita välja, hoia toitenuppu all, kuni ilmub „Loading startup options“, vali Omarchy ja järgi juhiseid.
+Paigaldaja kontrollib sinu Maci, näitab sulle plaani ja teeb macOS-i partitsiooni kahandades SigmaOS jaoks ruumi. macOS jääb kettale alles ja USB-mäluseadet pole vaja. Kui esimene etapp on valmis, juhendab see sind seadistuse lõpetamisel macOS Recovery's: lülita välja, hoia toitenuppu all, kuni ilmub „Loading startup options“, vali SigmaOS ja järgi juhiseid.
 
-Esimesel käivitamisel küsib Omarchy parooli, mis krüpteerib selle ketta. Taastevõtit pole: kui parooli unustad, ei saa sinu Omarchy faile taastada.
+Esimesel käivitamisel küsib SigmaOS parooli, mis krüpteerib selle ketta. Taastevõtit pole: kui parooli unustad, ei saa sinu SigmaOS faile taastada.
 
-Et hiljem Omarchy ja macOS-i vahel vahetada, lülita välja, seejärel hoia toitenuppu all, kuni ilmuvad käivitusvalikud, ja vali üks.
+Et hiljem SigmaOS ja macOS-i vahel vahetada, lülita välja, seejärel hoia toitenuppu all, kuni ilmuvad käivitusvalikud, ja vali üks.
 
-### Omarchy Macilt tulek
+### SigmaOS Macilt tulek
 
-Omarchy Mac on nüüd osa Omarchy Apple Siliconile lahendusest ja iga Mac, millel see töötas, on toetatud. Sinu praegune paigaldus töötab edasi ja selle süsteemipaketid uuenevad endiselt, kuid see ei saa enam Omarchy uuendusi. Tähtaega pole ja kohapealset uuendamist pole: teed varukoopia, eemaldad vana paigalduse, paigaldad puhtalt ja taastad. Sammud 2 kuni 5 toimuvad macOS-is, nii et ava see leht oma telefonis enne taaskäivitamist.
+SigmaOS Mac on nüüd osa SigmaOS Apple Siliconile lahendusest ja iga Mac, millel see töötas, on toetatud. Sinu praegune paigaldus töötab edasi ja selle süsteemipaketid uuenevad endiselt, kuid see ei saa enam SigmaOS uuendusi. Tähtaega pole ja kohapealset uuendamist pole: teed varukoopia, eemaldad vana paigalduse, paigaldad puhtalt ja taastad. Sammud 2 kuni 5 toimuvad macOS-is, nii et ava see leht oma telefonis enne taaskäivitamist.
 
-1. **Tee varukoopia Omarchy'st, Macist välja.** Vana paigalduse eemaldamine kustutab selle ja macOS ei oska Omarchy ketast lugeda. Kopeeri oma kodukataloog välisele kettale või teise arvutisse, kaasa arvatud SSH- ja GPG-võtmed, brauseri profiilid ja push'imata töö. Salvesta oma pakettide loend käsuga `pacman -Qqe > ~/packages.txt`. Tee varukoopia ka macOS-ist, sest nii eemaldamine kui ka paigaldamine muudavad selle ketta suurust.
+1. **Tee varukoopia SigmaOS'st, Macist välja.** Vana paigalduse eemaldamine kustutab selle ja macOS ei oska SigmaOS ketast lugeda. Kopeeri oma kodukataloog välisele kettale või teise arvutisse, kaasa arvatud SSH- ja GPG-võtmed, brauseri profiilid ja push'imata töö. Salvesta oma pakettide loend käsuga `pacman -Qqe > ~/packages.txt`. Tee varukoopia ka macOS-ist, sest nii eemaldamine kui ka paigaldamine muudavad selle ketta suurust.
 2. **Käivita oma Mac macOS-is.** Lülita välja, hoia toitenuppu all, kuni ilmuvad käivitusvalikud, ja vali macOS.
-3. **Paigalda Omarchy Installer** nagu näidatud jaotises [Paigaldamine](#installing).
-4. **Eemalda vana paigaldus.** Ava Omarchy Installer ja vali Installation > Remove Omarchy. See näitab, mida see kustutab, ja tagastab ruumi macOS-ile. Kui see sinu paigaldust ära ei tunne, peatub see ketast muutmata. Küsi abi [Discordis](https://discord.gg/tXFUdasqhY), selle asemel et partitsioone käsitsi kustutada, mis võib macOS-i kustutada.
-5. **Paigalda Omarchy Apple Siliconile** paigaldaja abil.
+3. **Paigalda SigmaOS Installer** nagu näidatud jaotises [Paigaldamine](#installing).
+4. **Eemalda vana paigaldus.** Ava SigmaOS Installer ja vali Installation > Remove SigmaOS. See näitab, mida see kustutab, ja tagastab ruumi macOS-ile. Kui see sinu paigaldust ära ei tunne, peatub see ketast muutmata. Küsi abi [Discordis](https://discord.gg/tXFUdasqhY), selle asemel et partitsioone käsitsi kustutada, mis võib macOS-i kustutada.
+5. **Paigalda SigmaOS Apple Siliconile** paigaldaja abil.
 6. **Taasta oma failid.** Too oma seaded tagasi tükkhaaval, selle asemel et kopeerida kogu `~/.config` uute vaikeseadete peale, sest vanad seaded võivad need üle kirjutada.
 
 ### Hea teada
@@ -60,17 +60,17 @@ Omarchy Mac on nüüd osa Omarchy Apple Siliconile lahendusest ja iga Mac, mille
 - M1 ja M2 MacBookidel ärata unerežiimist kaane avamisega või toitenupu vajutamisega.
 - Küsimused või probleemid: küsi meie [Discordis](https://discord.gg/tXFUdasqhY).
 
-[Paigaldaja README](https://github.com/omacom/omarchy-mac-installer#readme) käsitleb väljalaskekanaleid, paigaldaja uuendamist ja Omarchy eemaldamist.
+[Paigaldaja README](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) käsitleb väljalaskekanaleid, paigaldaja uuendamist ja SigmaOS eemaldamist.
 
 ## Inteli Macid
 
-Lihtsas testis suutsime 2019. aasta MacBook Prol saavutada 36% jõudluse kasvu ainuüksi Omarchy paigaldamisega.
+Lihtsas testis suutsime 2019. aasta MacBook Prol saavutada 36% jõudluse kasvu ainuüksi SigmaOS paigaldamisega.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Omarchy paigaldamine Macile
+### SigmaOS paigaldamine Macile
 
-Omarchy toetab praegu ainult **ainsa** operatsioonisüsteemina paigaldamist. Paigaldamise ajal tühjendatakse ketas ja MacOS ei ole enam käivitatav.
+SigmaOS toetab praegu ainult **ainsa** operatsioonisüsteemina paigaldamist. Paigaldamise ajal tühjendatakse ketas ja MacOS ei ole enam käivitatav.
 
 Soovi korral saad selle hiljem Internet Recovery kaudu siiski taastada.
 
@@ -99,13 +99,13 @@ Paigaldaja tuvastab Maci riistvara ja rakendab vajalikud parandused automaatselt
 
 ### Teadaolevad piirangud
 
-Kogukonna liikmed töötavad pidevalt nende väljakutsete lahenduste kallal, nii et kui need on sinu jaoks probleemsed, liitu meie [Discordis](https://discord.gg/tXFUdasqhY) kanaliga #omarchy-on-other ja vaata, kas nende lahendamiseks on ajakohaseid meetodeid.
+Kogukonna liikmed töötavad pidevalt nende väljakutsete lahenduste kallal, nii et kui need on sinu jaoks probleemsed, liitu meie [Discordis](https://discord.gg/tXFUdasqhY) kanaliga #sigmaos-on-other ja vaata, kas nende lahendamiseks on ajakohaseid meetodeid.
 
 #### FaceTime HD kaamera
 
 Kaamera draiver paneb masina kinni jooksma, kui see on laaditud, kui Mac läheb talveunne, nii et see laaditakse enne maha. Seda ei saa maha laadida, kui mõnel rakendusel on kaamera avatud, nii et talveuni tühistatakse teavitusega, mis nimetab rakenduse: sulge see ja mine uuesti talveunne. See hõlmab automaatset talveunne minekut kriitilise aku korral ja suspend-then-hibernate'i, millest keeldutakse enne unerežiimi minekut. Tavalise unerežiimi keelab draiver ise, kui kaamera on avatud, ilma teavituseta.
 
-Kaamera püsivara laaditakse Apple'ilt alla, nii et kaamera töötab alles siis, kui Mac on võrgus käinud. Allalaadimine algab käivitamisel ja seda proovitakse iga 15 minuti järel uuesti, kui probleem on võrgus; kui Apple'i fail on muutunud, see peatub ja ootab Omarchy uuendust. Kui kaamera ei ilmu, ütleb `journalctl -u facetimehd-firmware-fetcher`, miks, `sudo systemctl restart facetimehd-firmware-fetcher` proovib uuesti ja taaskäivitamine laadib draiveri, kui allalaadimine lõppes, kuid kaamerat ikka pole.
+Kaamera püsivara laaditakse Apple'ilt alla, nii et kaamera töötab alles siis, kui Mac on võrgus käinud. Allalaadimine algab käivitamisel ja seda proovitakse iga 15 minuti järel uuesti, kui probleem on võrgus; kui Apple'i fail on muutunud, see peatub ja ootab SigmaOS uuendust. Kui kaamera ei ilmu, ütleb `journalctl -u facetimehd-firmware-fetcher`, miks, `sudo systemctl restart facetimehd-firmware-fetcher` proovib uuesti ja taaskäivitamine laadib draiveri, kui allalaadimine lõppes, kuid kaamerat ikka pole.
 
 #### T1 kiibiga seadmed
 
@@ -150,4 +150,4 @@ Neil mudelitel seadistab paigaldaja automaatselt paigatud `linux-t2` kerneli, T2
 - Heleduse reguleerimisel pole mõju
 - Unerežiim paneb masina kinni jooksma; sellest taastab ainult toite välja ja uuesti sisse lülitamine
 
-Selle mudeli kogukonna paigaja parandab ekraani, heli ja heleduse: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Selle mudeli kogukonna paigaja parandab ekraani, heli ja heleduse: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

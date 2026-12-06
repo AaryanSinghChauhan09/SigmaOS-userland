@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# omarchy:summary=Detect whether this machine was installed for mainland China (docs/regions.md).
-# omarchy:hidden=true
+# sigmaos:summary=Detect whether this machine was installed for mainland China (docs/regions.md).
+# sigmaos:hidden=true
 
-[[ $(omarchy-region) == "cn" ]]
+[[ $(sigmaos-region) == "cn" ]]

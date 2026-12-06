@@ -8,7 +8,7 @@ Kiekvienas spartusis klavišas yra tam tikroje plokštumoje, kurią nustato jo m
 
 | Plokštuma | Kas joje yra | Pavyzdžiai |
 | --- | --- | --- |
-| `Super + key` | Sistema: langai, darbo sritys, išdėstymai ir pagrindiniai meniu | `Super + Space` Omarchy meniu, `Super + W` uždaryti langą, `Super + F` viso ekrano režimas |
+| `Super + key` | Sistema: langai, darbo sritys, išdėstymai ir pagrindiniai meniu | `Super + Space` SigmaOS meniu, `Super + W` uždaryti langą, `Super + F` viso ekrano režimas |
 | `Super + Shift + key` | Programos | `Super + Shift + B` naršyklė, `Super + Shift + E` el. paštas, `Super + Shift + N` redaktorius |
 | `Super + Ctrl + key` | Skydeliai ir sistemos meniu | `Super + Ctrl + A` garsas, `Super + Ctrl + N` tinklas, `Super + Ctrl + C` fiksavimo meniu |
 | `Super + Ctrl + Alt + key` | Greiti veiksmai ir pranešimai | `Super + Ctrl + Alt + T` rodyti laiką, `Super + Ctrl + Alt + B` akumuliatorius, `Super + Ctrl + Alt + C` ekrano nuotrauka |
@@ -34,7 +34,7 @@ Jei numatytasis variantas jums netinka (tarkime, norite `Super + Shift + S` ekra
 
 | Spartusis klavišas                  | Funkcija              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy meniu (programos ir visa kita)    |
+| `Super + Space`           | SigmaOS meniu (programos ir visa kita)    |
 | `Super + Alt + Space` | Programų tinklelis |
 | `Super + Escape` | Sistemos meniu (pristabdyti, paleisti iš naujo ir kt.)  |
 | `Super + Ctrl + L` | Užrakinti kompiuterį |
@@ -123,7 +123,7 @@ Dydžio keitimo spartieji klavišai naudoja fizinius klavišus `code:20` ir `cod
 | `Super + Ctrl + .` | Transkoduoti mediją |
 | `Super + Shift + Ctrl + A` | Paleisti numatytąjį agentą |
 | `Power` key | Sistemos meniu |
-| `Super + Shift + Copilot` key | Omarchy meniu |
+| `Super + Shift + Copilot` key | SigmaOS meniu |
 
 ## Koregavimai
 
@@ -189,7 +189,7 @@ Keiskite / pridėkite susiejimus faile `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Įklijuoti    |
 | `Super + Ctrl + V`           | Iškarpinės tvarkyklė    |
 
-Paprastai Linux sistemoje terminale kopijuoti ir įklijuoti reikia `Ctrl + Shift + C/V`, o visur kitur – `Ctrl + C/V`. Šie Omarchy suvienodinti iškarpinės spartieji klavišai veikia visur.
+Paprastai Linux sistemoje terminale kopijuoti ir įklijuoti reikia `Ctrl + Shift + C/V`, o visur kitur – `Ctrl + C/V`. Šie SigmaOS suvienodinti iškarpinės spartieji klavišai veikia visur.
 
 ## Fiksavimas
 
@@ -211,7 +211,7 @@ Paprastai Linux sistemoje terminale kopijuoti ir įklijuoti reikia `Ctrl + Shift
 
 Atliekant ekrano įrašymus, spartusis klavišas pirmiausia paklausia, kokio garso norite, tada pradeda įrašyti. Paspauskite dar kartą, kad sustabdytumėte. Išsamesnės informacijos žr. [ekrano nuotraukos ir įrašymas](12-screenshots-recording.md).
 
-Visos fiksavimo parinktys taip pat pasiekiamos Omarchy meniu (`Super + Space`) skiltyje _Trigger > Capture_.
+Visos fiksavimo parinktys taip pat pasiekiamos SigmaOS meniu (`Super + Space`) skiltyje _Trigger > Capture_.
 
 ## Pranešimai
 
@@ -233,9 +233,9 @@ Visos fiksavimo parinktys taip pat pasiekiamos Omarchy meniu (`Super + Space`) s
 | `Super + Backspace` | Perjungti lango skaidrumą |
 | `Super + Ctrl + Backspace` | Perjungti vieno lango kvadratinį kraštinių santykį |
 
-Papildomi fono vaizdai yra `~/.config/omarchy/backgrounds/<theme name>`. Taip pat pasiekiama Omarchy meniu per _Install > Style > Background_.
+Papildomi fono vaizdai yra `~/.config/sigmaos/backgrounds/<theme name>`. Taip pat pasiekiama SigmaOS meniu per _Install > Style > Background_.
 
-Visos stiliaus parinktys taip pat pasiekiamos Omarchy meniu (`Super + Space`) skiltyje _Appearance_.
+Visos stiliaus parinktys taip pat pasiekiamos SigmaOS meniu (`Super + Space`) skiltyje _Appearance_.
 
 ## Perjungimai
 
@@ -336,7 +336,7 @@ Priešdėlio klavišas yra `Ctrl + Space` (taip pat veikia `Ctrl + B`). Šiuos s
 
 ## Ghostty Terminal
 
-Ghostty terminalas įdiegiamas Omarchy meniu per _Install > Terminal_.
+Ghostty terminalas įdiegiamas SigmaOS meniu per _Install > Terminal_.
 
 | Spartusis klavišas                  | Funkcija              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Galite naudoti `Super + Ctrl + E`, kad būtų parodytas visas jaustukų parinkik
 | `Shift + CapsLock Space N` | Jūsų vardas (kaip įvestas sąrankos metu)  |
 | `Shift + CapsLock Space E` | Jūsų el. paštas (kaip įvestas sąrankos metu)  |
 
-Galite pridėti daugiau savųjų redaguodami `~/.XCompose`, tada terminale paleidę `omarchy restart xcompose`, kad pakeitimai būtų pritaikyti.
+Galite pridėti daugiau savųjų redaguodami `~/.XCompose`, tada terminale paleidę `sigmaos restart xcompose`, kad pakeitimai būtų pritaikyti.

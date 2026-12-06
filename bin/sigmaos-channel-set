@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# omarchy:summary=Set the Omarchy package channel.
-# omarchy:args=<stable|rc|edge|dev>
-# omarchy:requires-sudo=true
+# sigmaos:summary=Set the SigmaOS package channel.
+# sigmaos:args=<stable|rc|edge|dev>
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 
@@ -11,14 +11,14 @@ trap 'exit 129' HUP
 trap 'exit 130' INT
 trap 'exit 143' TERM
 
-usage() { echo "Usage: omarchy-channel-set [stable|rc|edge|dev]"; }
+usage() { echo "Usage: sigmaos-channel-set [stable|rc|edge|dev]"; }
 fail() { echo "Error: $*" >&2; exit 1; }
 
 confirm_dev() {
   cat <<'WARNING'
 
-The dev channel links Omarchy directly to a checkout of the source in ~/omarchy.
-It's exclusively intended for developers working on Omarchy itself.
+The dev channel links SigmaOS directly to a checkout of the source in ~/sigmaos.
+It's exclusively intended for developers working on SigmaOS itself.
 
 WARNING
 
@@ -33,14 +33,14 @@ validate_dev_checkout() {
   fi
 
   if [[ -d $checkout/.git && ( ! -d $checkout/bin || ! -d $checkout/default || ! -d $checkout/shell ) ]]; then
-    fail "$checkout is a git checkout, but it does not look like Omarchy."
+    fail "$checkout is a git checkout, but it does not look like SigmaOS."
   fi
 }
 
 # The dev channel refreshes pacman with the checkout's own tools. A checkout
 # without this machine's region profile would silently drop its repositories.
 validate_dev_region() {
-  local checkout="$1" region_file="${OMARCHY_REGION_FILE:-/etc/omarchy/region}" region=global
+  local checkout="$1" region_file="${SIGMAOS_REGION_FILE:-/etc/sigmaos/region}" region=global
 
   [[ -f $region_file ]] && region=$(<"$region_file")
   [[ $region == "global" ]] && return 0
@@ -49,8 +49,8 @@ validate_dev_region() {
   # just a directory with the region's name: dev refreshes edge, and leaving
   # dev later refreshes stable or rc with this checkout's tools.
   local profile="$checkout/default/regions/$region/pacman" fragment supported=true
-  [[ -x $checkout/bin/omarchy-apply-pacman ]] || supported=false
-  for fragment in omarchy-{stable,rc,edge}.prepend mirrorlist-{stable,rc,edge}.prepend; do
+  [[ -x $checkout/bin/sigmaos-apply-pacman ]] || supported=false
+  for fragment in sigmaos-{stable,rc,edge}.prepend mirrorlist-{stable,rc,edge}.prepend; do
     [[ -r $profile/$fragment ]] || supported=false
   done
   if ! $supported; then
@@ -65,32 +65,32 @@ link_dev_checkout() {
   [[ -d $checkout/.git ]] || git clone --filter=blob:none https://github.com/omacom/omarchy.git "$checkout"
   validate_dev_region "$checkout"
 
-  # Check the destination before changing /etc/omarchy.conf or sudo's path.
+  # Check the destination before changing /etc/sigmaos.conf or sudo's path.
   # An existing checkout is not pulled automatically and may be too old.
-  for required in bin/omarchy-update bin/omarchy-refresh-pacman; do
+  for required in bin/sigmaos-update bin/sigmaos-refresh-pacman; do
     if [[ ! -f $checkout/$required || ! -x $checkout/$required ]]; then
       fail "Update the checkout before switching to dev; missing required update support in $required."
     fi
   done
 
   # The checkout's own channel refresh runs next, from its own templates.
-  if [[ ! -f $checkout/${templates#"$OMARCHY_PATH"/}/pacman-$pacman_channel.conf ||
-    ! -f $checkout/${templates#"$OMARCHY_PATH"/}/mirrorlist-$pacman_channel ]]; then
+  if [[ ! -f $checkout/${templates#"$SIGMAOS_PATH"/}/pacman-$pacman_channel.conf ||
+    ! -f $checkout/${templates#"$SIGMAOS_PATH"/}/mirrorlist-$pacman_channel ]]; then
     fail "Update the checkout before switching to dev; it has no $pacman_channel templates for $platform."
   fi
 
   # On aarch64 one from before it had platform templates would replace this
   # machine's repositories with x86's.
   if [[ $platform != "x86" ]]; then
-    for required in bin/omarchy-hw-platform install/helpers/pacman.sh; do
+    for required in bin/sigmaos-hw-platform install/helpers/pacman.sh; do
       if [[ ! -f $checkout/$required || ! -r $checkout/$required ||
-        ( $required == "bin/omarchy-hw-platform" && ! -x $checkout/$required ) ]]; then
+        ( $required == "bin/sigmaos-hw-platform" && ! -x $checkout/$required ) ]]; then
         fail "Update the checkout before switching to dev; on $platform it needs $required for this machine's repositories."
       fi
     done
   fi
 
-  omarchy-dev-link "$checkout" --no-reboot
+  sigmaos-dev-link "$checkout" --no-reboot
 }
 
 (( $# > 0 )) || { usage; exit 1; }
@@ -102,19 +102,19 @@ leaving_dev=0
 case "$channel" in
   stable)
     pacman_channel=stable
-    packages=(omarchy omarchy-settings)
+    packages=(sigmaos sigmaos-settings)
     ;;
   rc)
     pacman_channel=rc
-    packages=(omarchy omarchy-settings)
+    packages=(sigmaos sigmaos-settings)
     ;;
   edge)
     pacman_channel=edge
-    packages=(omarchy-dev omarchy-settings-dev)
+    packages=(sigmaos-dev sigmaos-settings-dev)
     ;;
   dev)
     pacman_channel=edge
-    packages=(omarchy-dev omarchy-settings-dev)
+    packages=(sigmaos-dev sigmaos-settings-dev)
     ;;
   *)
     echo "Unknown channel: $channel" >&2
@@ -125,55 +125,55 @@ esac
 
 # A channel this machine's platform has no templates for is refused before
 # anything changes (install/helpers/pacman.sh).
-source "$OMARCHY_PATH/install/helpers/pacman.sh"
-platform=$(omarchy-hw-platform) || fail "Cannot tell this machine's platform; nothing changed."
-templates=$(omarchy_pacman_templates "$platform") || exit 1
+source "$SIGMAOS_PATH/install/helpers/pacman.sh"
+platform=$(sigmaos-hw-platform) || fail "Cannot tell this machine's platform; nothing changed."
+templates=$(sigmaos_pacman_templates "$platform") || exit 1
 [[ -f $templates/pacman-$pacman_channel.conf && -f $templates/mirrorlist-$pacman_channel ]] ||
-  fail "Omarchy has no $pacman_channel channel for $platform; nothing changed."
+  fail "SigmaOS has no $pacman_channel channel for $platform; nothing changed."
 
 if [[ $channel == "dev" ]]; then
   confirm_dev || { echo "Cancelled."; exit 0; }
-  dev_checkout="$HOME/omarchy"
+  dev_checkout="$HOME/sigmaos"
   validate_dev_checkout "$dev_checkout"
 fi
 
 # A failure past this point leaves the channel switch half-applied, so say how
 # to pick it back up rather than dying silently under set -e.
-trap 'echo -e "\nThe channel switch did not complete. Review the error above, then rerun: omarchy-channel-set '"$channel"'" >&2' ERR
+trap 'echo -e "\nThe channel switch did not complete. Review the error above, then rerun: sigmaos-channel-set '"$channel"'" >&2' ERR
 
-if [[ -z $dev_checkout && $OMARCHY_PATH != "/usr/share/omarchy" ]]; then
+if [[ -z $dev_checkout && $SIGMAOS_PATH != "/usr/share/sigmaos" ]]; then
   leaving_dev=1
 fi
 
 if [[ -n $dev_checkout ]]; then
   link_dev_checkout "$dev_checkout"
-  export OMARCHY_PATH="$dev_checkout"
-  export PATH="$OMARCHY_PATH/bin:$PATH"
-  omarchy-state set reboot-required
+  export SIGMAOS_PATH="$dev_checkout"
+  export PATH="$SIGMAOS_PATH/bin:$PATH"
+  sigmaos-state set reboot-required
 fi
 
-omarchy-refresh-pacman "$pacman_channel"
+sigmaos-refresh-pacman "$pacman_channel"
 # The refresh can have installed an older release without this tree's helpers,
-# so the swap calls pacman itself. --ask 4 accepts omarchy <-> omarchy-dev
+# so the swap calls pacman itself. --ask 4 accepts sigmaos <-> sigmaos-dev
 # replacement prompts without file overwrites.
-sudo env OMARCHY_UPDATE_PACMAN=1 pacman -S --needed --noconfirm --ask 4 "${packages[@]}"
+sudo env SIGMAOS_UPDATE_PACMAN=1 pacman -S --needed --noconfirm --ask 4 "${packages[@]}"
 
 if [[ -z $dev_checkout ]]; then
-  omarchy-dev-unlink --no-reboot
+  sigmaos-dev-unlink --no-reboot
 
   if (( leaving_dev )); then
     # The packaged commands must win over the unlinked checkout's from here on.
     IFS=: read -r -a entries <<<"$PATH"
     path=""
     for entry in "${entries[@]}"; do
-      [[ ${entry%/} == "$OMARCHY_PATH/bin" ]] || path+="${path:+:}$entry"
+      [[ ${entry%/} == "$SIGMAOS_PATH/bin" ]] || path+="${path:+:}$entry"
     done
     export PATH=$path
-    omarchy-state set reboot-required
+    sigmaos-state set reboot-required
   fi
-  export OMARCHY_PATH=/usr/share/omarchy
+  export SIGMAOS_PATH=/usr/share/sigmaos
 fi
 
 # The switch was already confirmed, but the user is still here: keep the
 # reboot prompt interactive.
-OMARCHY_UPDATE_UNATTENDED=0 "$OMARCHY_PATH/bin/omarchy-update" -y
+SIGMAOS_UPDATE_UNATTENDED=0 "$SIGMAOS_PATH/bin/sigmaos-update" -y

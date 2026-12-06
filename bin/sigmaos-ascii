@@ -1,16 +1,16 @@
 #!/bin/bash
 
-# omarchy:summary=Render text as ASCII art in the font the Omarchy logo is drawn in
-# omarchy:args=[text...]
-# omarchy:examples=omarchy ascii Omarchy | omarchy ascii "Hello there"
+# sigmaos:summary=Render text as ASCII art in the font the SigmaOS logo is drawn in
+# sigmaos:args=[text...]
+# sigmaos:examples=sigmaos ascii SigmaOS | sigmaos ascii "Hello there"
 
 set -o pipefail
 
 usage() {
   cat <<'EOF'
-Usage: omarchy-ascii [text...]
+Usage: sigmaos-ascii [text...]
 
-Renders text as ASCII art in Delta Corps Priest 1, the FIGlet font the Omarchy
+Renders text as ASCII art in Delta Corps Priest 1, the FIGlet font the SigmaOS
 logo is drawn in. Reads the text from stdin when given none.
 
 Options:

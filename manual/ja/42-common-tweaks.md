@@ -1,8 +1,8 @@
 # よくある調整
 
-これは Omarchy のセットアップによくあるカスタマイズを集めたものだ。システムアップデートのために、特定の設定を元の状態に戻す必要が時々生じることは知っておいてほしい。そうなった場合でも、変更が失われることはなく、元のファイルの隣に `.bak.<timestamp>` ファイルとして置かれる。
+これは SigmaOS のセットアップによくあるカスタマイズを集めたものだ。システムアップデートのために、特定の設定を元の状態に戻す必要が時々生じることは知っておいてほしい。そうなった場合でも、変更が失われることはなく、元のファイルの隣に `.bak.<timestamp>` ファイルとして置かれる。
 
-何かを台無しにしてしまった場合は、Omarchy メニューの _Update > Config_ から個別の設定を元のセットアップに復元できる。本当にすべてを台無しにしてしまった場合は、`omarchy reinstall configs` で全ての設定をリセットするか、`omarchy reinstall` で全てのデフォルトパッケージと設定を再インストールできる。
+何かを台無しにしてしまった場合は、SigmaOS メニューの _Update > Config_ から個別の設定を元のセットアップに復元できる。本当にすべてを台無しにしてしまった場合は、`sigmaos reinstall configs` で全ての設定をリセットするか、`sigmaos reinstall` で全てのデフォルトパッケージと設定を再インストールできる。
 
 ### 全てのトレイアイコンを常に表示する
 
@@ -10,7 +10,7 @@
 
 ### ウィンドウの角を丸くする
 
-Omarchy のデフォルトデザインは角張ったコーナーだが、少し柔らかくしたい場合は、Omarchy メニューの _Appearance > Windows > Window Corners > Rounded Corners_ を選ぶか、`omarchy hyprland corners rounded` を実行する。_Theme Corners_ にすると、テーマが使うものに戻る。自分で半径を指定するには、_Theme Corners_（`omarchy hyprland corners theme`）のままにしておく。Rounded と Sharp は自分の設定の後に読み込まれて上書きしてしまうからだ。その上で、`~/.config/hypr/looknfeel.lua` の rounding のコメントを解除する：
+SigmaOS のデフォルトデザインは角張ったコーナーだが、少し柔らかくしたい場合は、SigmaOS メニューの _Appearance > Windows > Window Corners > Rounded Corners_ を選ぶか、`sigmaos hyprland corners rounded` を実行する。_Theme Corners_ にすると、テーマが使うものに戻る。自分で半径を指定するには、_Theme Corners_（`sigmaos hyprland corners theme`）のままにしておく。Rounded と Sharp は自分の設定の後に読み込まれて上書きしてしまうからだ。その上で、`~/.config/hypr/looknfeel.lua` の rounding のコメントを解除する：
 
 ```
 hl.config({

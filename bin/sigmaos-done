@@ -1,19 +1,19 @@
 #!/bin/bash
 
-# omarchy:summary=Check or mark completed Omarchy setup tasks
-# omarchy:args=<check|mark|ensure> <name>
-# omarchy:hidden=true
+# sigmaos:summary=Check or mark completed SigmaOS setup tasks
+# sigmaos:args=<check|mark|ensure> <name>
+# sigmaos:hidden=true
 
 set -e
 
 if (( $# != 2 )); then
-  echo "Usage: omarchy-done <check|mark|ensure> <name>" >&2
+  echo "Usage: sigmaos-done <check|mark|ensure> <name>" >&2
   exit 1
 fi
 
 action=$1
 name=$2
-done_dir="$HOME/.local/state/omarchy/done"
+done_dir="$HOME/.local/state/sigmaos/done"
 marker="$done_dir/$name"
 
 if [[ $name == */* || $name == "." || $name == ".." ]]; then
@@ -34,7 +34,7 @@ case "$action" in
     (set -o noclobber; : >"$marker") 2>/dev/null
     ;;
   *)
-    echo "Usage: omarchy-done <check|mark|ensure> <name>" >&2
+    echo "Usage: sigmaos-done <check|mark|ensure> <name>" >&2
     exit 1
     ;;
 esac

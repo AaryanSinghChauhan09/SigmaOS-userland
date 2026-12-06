@@ -1,12 +1,12 @@
 #!/bin/bash
 
-# omarchy:summary=Generate the system locale for an Omarchy language or region
-# omarchy:args=<code>
-# omarchy:hidden=true
+# sigmaos:summary=Generate the system locale for an SigmaOS language or region
+# sigmaos:args=<code>
+# sigmaos:hidden=true
 
 set -euo pipefail
 
-# Runs as root through the passwordless rule in etc/sudoers.d/omarchy-locale-generate,
+# Runs as root through the passwordless rule in etc/sudoers.d/sigmaos-locale-generate,
 # which names each registry code as the whole argument. Under sudo's
 # secure_path a dev link prepends a user-writable checkout bin/ to PATH, and
 # every helper this calls by bare name (grep, sed, localedef) is a system
@@ -19,19 +19,19 @@ fi
 
 # Root reads only the packaged registries (languages, and the regions that
 # Setup > Region > Formats adds) and the real locale.gen; the overrides are for
-# unprivileged tests (same convention as omarchy-language).
-registry=/usr/share/omarchy/default/i18n/locales.json
-regions=/usr/share/omarchy/default/i18n/regions.json
+# unprivileged tests (same convention as sigmaos-language).
+registry=/usr/share/sigmaos/default/i18n/locales.json
+regions=/usr/share/sigmaos/default/i18n/regions.json
 locale_gen=/etc/locale.gen
 if (( EUID != 0 )); then
-  registry=${OMARCHY_LOCALE_REGISTRY:-$registry}
-  regions=${OMARCHY_REGION_REGISTRY:-$regions}
-  locale_gen=${OMARCHY_LOCALE_GEN:-$locale_gen}
+  registry=${SIGMAOS_LOCALE_REGISTRY:-$registry}
+  regions=${SIGMAOS_REGION_REGISTRY:-$regions}
+  locale_gen=${SIGMAOS_LOCALE_GEN:-$locale_gen}
 fi
 
 code=${1:-}
 if (( $# != 1 )) || [[ ! $code =~ ^[a-z]{2,3}(-[A-Za-z]{2})?$ ]]; then
-  echo "Usage: omarchy-locale-generate <code>" >&2
+  echo "Usage: sigmaos-locale-generate <code>" >&2
   exit 1
 fi
 

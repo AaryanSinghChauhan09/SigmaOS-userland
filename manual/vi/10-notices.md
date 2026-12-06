@@ -10,7 +10,7 @@ Thẻ cung cấp những gì chúng mang theo: _Copy code_ cho mã xác minh (đ
 
 `Super + ,` loại bỏ thông báo mới nhất, hoặc mở thứ nó trỏ tới khi nó cung cấp điều đó, `Super + Alt + ,` chỉ loại bỏ thông báo cuối cùng, `Super + Shift + ,` loại bỏ tất cả, và `Super + Shift + Alt + ,` mở lịch sử. Để sử dụng chúng mà không cần chuột, nhấn `Super + Ctrl + ,`. Thông báo mới nhất được chọn và các nút của nó được đánh số: nhấn một số để dùng một nút, `Enter` để nhấp vào thông báo, `↑` và `↓` để di chuyển giữa các thông báo, `Delete` để loại bỏ một thông báo, và `Esc` để trả lại bàn phím. Nó cũng tự nhả ra sau vài giây không hoạt động.
 
-Tắt tiếng thông báo sẽ giữ chúng lại, ngoại trừ các xác nhận của chính Omarchy, cảnh báo khẩn cấp và mã xác minh mà bạn vừa yêu cầu cách đây ít lâu. Đưa vài thông báo gần nhất trở lại màn hình, bị giữ lại hay không, bằng `Super + Shift + Alt + ,`. Lịch sử được giữ trong một ngày.
+Tắt tiếng thông báo sẽ giữ chúng lại, ngoại trừ các xác nhận của chính SigmaOS, cảnh báo khẩn cấp và mã xác minh mà bạn vừa yêu cầu cách đây ít lâu. Đưa vài thông báo gần nhất trở lại màn hình, bị giữ lại hay không, bằng `Super + Shift + Alt + ,`. Lịch sử được giữ trong một ngày.
 
 ## Thông báo phím nóng
 
@@ -26,7 +26,7 @@ Tắt tiếng thông báo sẽ giữ chúng lại, ngoại trừ các xác nhậ
 
  ![notice-weather](images/notice-weather.webp)
 
-Vị trí được phát hiện từ địa chỉ IP của bạn, thường đủ gần, nhưng không phải lúc nào cũng vậy. Bạn có thể ghim nó lại bằng `omarchy weather location --set Malibu`, hoặc chính xác về nó bằng cách thêm tọa độ: `omarchy weather location --set Malibu 34.0259,-118.7798`. Chạy `omarchy weather location` riêng lẻ để xem nó nghĩ bạn đang ở đâu, và `--clear` để quay lại tự động phát hiện.
+Vị trí được phát hiện từ địa chỉ IP của bạn, thường đủ gần, nhưng không phải lúc nào cũng vậy. Bạn có thể ghim nó lại bằng `sigmaos weather location --set Malibu`, hoặc chính xác về nó bằng cách thêm tọa độ: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Chạy `sigmaos weather location` riêng lẻ để xem nó nghĩ bạn đang ở đâu, và `--clear` để quay lại tự động phát hiện.
 
 ### Pin
 

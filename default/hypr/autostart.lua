@@ -3,11 +3,11 @@ hl.on("hyprland.start", function()
   -- starting session services.
   hl.exec_cmd("dbus-update-activation-environment --systemd --all")
 
-  hl.exec_cmd("omarchy-launch-shell")
-  hl.exec_cmd("omarchy-provision-first-run")
-  hl.exec_cmd("omarchy-powerprofiles-init")
-  hl.exec_cmd("omarchy-hyprland-software-rendering")
-  hl.exec_cmd(o.launch("omarchy-hyprland-monitor-watch"))
+  hl.exec_cmd("sigmaos-launch-shell")
+  hl.exec_cmd("sigmaos-provision-first-run")
+  hl.exec_cmd("sigmaos-powerprofiles-init")
+  hl.exec_cmd("sigmaos-hyprland-software-rendering")
+  hl.exec_cmd(o.launch("sigmaos-hyprland-monitor-watch"))
   hl.exec_cmd(o.launch("udiskie --automount --no-notify --no-tray"))
 
   -- Start the herdr server inside the graphical session so its panes inherit
@@ -18,5 +18,5 @@ hl.on("hyprland.start", function()
   hl.exec_cmd(o.launch("setsid herdr server"))
 
   -- Run post-boot hooks after startup config has loaded.
-  hl.exec_cmd("sleep 2 && omarchy-hook post-boot")
+  hl.exec_cmd("sleep 2 && sigmaos-hook post-boot")
 end)

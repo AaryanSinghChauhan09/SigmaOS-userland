@@ -10,7 +10,7 @@ Kortelės siūlo tai, ką atsineša: _Copy code_ patvirtinimo kodams (kurie neį
 
 `Super + ,` atmeta naujausią pranešimą arba atidaro tai, į ką jis rodo, kai tai siūlo, `Super + Alt + ,` atmeta tik paskutinį, `Super + Shift + ,` atmeta juos visus, o `Super + Shift + Alt + ,` atidaro istoriją. Norėdami juos naudoti be pelės, paspauskite `Super + Ctrl + ,`. Pasirenkamas naujausias pranešimas, o jo mygtukai sunumeruojami: paspauskite skaičių, kad kurį nors panaudotumėte, `Enter`, kad spustelėtumėte pranešimą, `↑` ir `↓`, kad judėtumėte tarp pranešimų, `Delete`, kad kurį nors atmestumėte, ir `Esc`, kad grąžintumėte klaviatūrą. Po kelių neveiklumo sekundžių ji taip pat atsipalaiduoja pati.
 
-Pranešimų nutildymas juos sulaiko, išskyrus pačios Omarchy patvirtinimus, skubius įspėjimus ir patvirtinimo kodus, kurių paprašėte prieš akimirką. Paskutinius kelis vėl parodykite ekrane, sulaikytus ar ne, paspaudę `Super + Shift + Alt + ,`. Istorija saugoma vieną dieną.
+Pranešimų nutildymas juos sulaiko, išskyrus pačios SigmaOS patvirtinimus, skubius įspėjimus ir patvirtinimo kodus, kurių paprašėte prieš akimirką. Paskutinius kelis vėl parodykite ekrane, sulaikytus ar ne, paspaudę `Super + Shift + Alt + ,`. Istorija saugoma vieną dieną.
 
 ## Spartieji pranešimai klavišais
 
@@ -26,7 +26,7 @@ Pranešimų nutildymas juos sulaiko, išskyrus pačios Omarchy patvirtinimus, sk
 
  ![notice-weather](images/notice-weather.webp)
 
-Vieta nustatoma pagal jūsų IP adresą, o to paprastai pakanka, bet ne visada. Galite ją patikslinti komanda `omarchy weather location --set Malibu` arba nurodyti tiksliai, pridėdami koordinates: `omarchy weather location --set Malibu 34.0259,-118.7798`. Paleiskite `omarchy weather location` atskirai, kad pamatytumėte, kur, jos manymu, esate, ir `--clear`, kad grįžtumėte prie automatinio nustatymo.
+Vieta nustatoma pagal jūsų IP adresą, o to paprastai pakanka, bet ne visada. Galite ją patikslinti komanda `sigmaos weather location --set Malibu` arba nurodyti tiksliai, pridėdami koordinates: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Paleiskite `sigmaos weather location` atskirai, kad pamatytumėte, kur, jos manymu, esate, ir `--clear`, kad grįžtumėte prie automatinio nustatymo.
 
 ### Baterija
 

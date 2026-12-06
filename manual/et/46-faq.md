@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Riba näitab automaatselt sinu praegust klaviatuuripaigutust, kui sul on seadist
 Tee ribal kellal paremklõps, et liikuda läbi levinud vormingute, sealhulgas 12-tunniste. Vormingu saad määrata ka otse:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 See kuvab pühapäev 10:55 AM.
 
 ### Kuidas muuta ajavööndit?
 
-Käivita Omarchy menüüs _Setup > Region > Timezone_ ja vali loendist. Kui ajavöönd on õige, aga kell ise on paigast ära, taaskäivitab _Update > Time_ sinu eest aja sünkroonimise.
+Käivita SigmaOS menüüs _Setup > Region > Timezone_ ja vali loendist. Kui ajavöönd on õige, aga kell ise on paigast ära, taaskäivitab _Update > Time_ sinu eest aja sünkroonimise.
 
 ### Kuidas muuta oma DNS-i, jagada Wi-Fi-t või kontrollida ühenduse kiirust?
 
@@ -36,7 +36,7 @@ Need kõik asuvad [võrgunduses](35-networking.md).
 
 ### Kuidas kontrollida, kui kiire on minu ketas?
 
-_Trigger > Speed Test > Disk Speed Test_ mõõdab sinu ketta reaalajas lugemis- ja kirjutamiskiirust või terminalist `omarchy disk speedtest`.
+_Trigger > Speed Test > Disk Speed Test_ mõõdab sinu ketta reaalajas lugemis- ja kirjutamiskiirust või terminalist `sigmaos disk speedtest`.
 
 ### Kuidas lisada printerit?
 
@@ -56,15 +56,15 @@ Salvestatud ekraanipildid lähevad vaikimisi kausta `~/Pictures/Screenshots`. Te
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Samamoodi saad teha ekraanisalvestustega, kasutades muutujat `OMARCHY_SCREENRECORD_DIR`.
+Samamoodi saad teha ekraanisalvestustega, kasutades muutujat `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap loob oma ekraanipiltide kataloogi automaatselt. Ekraanisalvestuste kataloog loo ise, seejärel taaskäivita Omarchy, et kumbki keskkonnamuudatus jõustuks.
+Omasnap loob oma ekraanipiltide kataloogi automaatselt. Ekraanisalvestuste kataloog loo ise, seejärel taaskäivita SigmaOS, et kumbki keskkonnamuudatus jõustuks.
 
 ### Kuidas panna Apple Studio Display kõlarid + veebikaamera tööle?
 
 Arvaks, et kõik peaks töötama lihtsalt USB C ühendamisega, aga kahjuks nii ei ole. Lahendus, mille olen leidnud, et see töötaks usaldusväärselt, on kasutada [WJESOG DisplayPort + USB-A => USB-C kaablit](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Siis töötavad kõlarid ja veebikaamera nagu võluväel.
 
-Pea meeles, et Omarchy's on Apple'i ekraanidele (nii Studio kui ka XDR) sisseehitatud heleduse juhtimine tavaliste klaviatuuri heledusnuppudega.
+Pea meeles, et SigmaOS's on Apple'i ekraanidele (nii Studio kui ka XDR) sisseehitatud heleduse juhtimine tavaliste klaviatuuri heledusnuppudega.
 
 ### Kuidas vabaneda kogu lisatarkvarast?
 
@@ -72,7 +72,7 @@ Kui sa ei taha programme nagu Obsidian või LibreOffice või muud eelinstallitud
 
 Käivita _Remove > Package_, et näha kõiki installitud pakette. Seejärel saad tab-klahviga valida iga paketi, mille soovid eemaldada, ja alustada kõige valitu eemaldamist return-klahviga.
 
-Ja Omarchy menüüst saad kasutada valikut _Remove > Web App_, et eemaldada kõik eelinstallitud veebirakendused, mida sa ei taha.
+Ja SigmaOS menüüst saad kasutada valikut _Remove > Web App_, et eemaldada kõik eelinstallitud veebirakendused, mida sa ei taha.
 
 Või käivita _Remove > Preinstalls_, et pühkida kõik eelinstallitud lisad — veebirakendused, TUI-d ja valikulised rakendused — ühe korraga minema. Kiirklahvid, mis neid käivitasid, kaovad koos nendega, nii et sulle jääb puhas leht seoseid, mille saad täita enda omadega failis `~/.config/hypr/bindings.lua`.
 

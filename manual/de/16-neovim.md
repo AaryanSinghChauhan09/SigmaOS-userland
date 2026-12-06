@@ -6,7 +6,7 @@ Wenn du völlig neu bei der Bearbeitung im vim-Stil bist, empfehle ich dir, dir 
 
 Nun ist Neovim im Grunde unendlich konfigurierbar. Wenn du wirklich ausrasten willst, kannst du deine eigene Neovim-Konfiguration von Grund auf erstellen. Es gibt einen großartigen Kurs von [Typecraft zum Einrichten von Neovim von Grund auf](https://www.youtube.com/watch?v=zHTeCSVAFNY). Und [ThePrimeagen hat ebenfalls einen](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Aber Omarchy wird mit einem kompletten Neovim-Setup ausgeliefert — dem Paket `omarchy-nvim` — das liebevoll abgestimmt wurde, um direkt nach der Installation das Beste zu zeigen, was möglich ist. Ohne dass du eine einzige Zeile Konfiguration schreiben musst! Es basiert auf [LazyVim](https://www.lazyvim.org/), einer Distribution von Neovim-Plugins und -Konfigurationen. Es ist fantastisch.
+Aber SigmaOS wird mit einem kompletten Neovim-Setup ausgeliefert — dem Paket `sigmaos-nvim` — das liebevoll abgestimmt wurde, um direkt nach der Installation das Beste zu zeigen, was möglich ist. Ohne dass du eine einzige Zeile Konfiguration schreiben musst! Es basiert auf [LazyVim](https://www.lazyvim.org/), einer Distribution von Neovim-Plugins und -Konfigurationen. Es ist fantastisch.
 
 ## LazyVim-Grundlagen
 

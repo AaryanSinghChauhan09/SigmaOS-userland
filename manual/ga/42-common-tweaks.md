@@ -1,8 +1,8 @@
 # Coigeartuithe coitianta
 
-Is bailiúchán é seo de shaincheapadh coitianta ar shuiteáil Omarchy. Bí ar an eolas go mb’fhéidir go mbeidh sé riachtanach ó am go chéile do nuashonruithe córais cumraíochtaí áirithe a chur ar ais ina mbunriocht. Má tharlaíonn sé sin, ní chaillfear do chuid athruithe, ach cuirfear iad i gcomhad `.bak.<timestamp>` in aice leis an mbunchomhad.
+Is bailiúchán é seo de shaincheapadh coitianta ar shuiteáil SigmaOS. Bí ar an eolas go mb’fhéidir go mbeidh sé riachtanach ó am go chéile do nuashonruithe córais cumraíochtaí áirithe a chur ar ais ina mbunriocht. Má tharlaíonn sé sin, ní chaillfear do chuid athruithe, ach cuirfear iad i gcomhad `.bak.<timestamp>` in aice leis an mbunchomhad.
 
-Má dhéanann tú praiseach de rud éigin, is féidir leat cumraíochtaí aonair a chur ar ais ina mbunsuiteáil trí _Update > Config_ sa roghchlár Omarchy. Má dhéanann tú praiseach _i ndáiríre_ de gach rud, is féidir leat na cumraíochtaí go léir a athshocrú trí `omarchy reinstall configs`, nó gach pacáiste agus cumraíocht réamhshocraithe a athshuiteáil le `omarchy reinstall`.
+Má dhéanann tú praiseach de rud éigin, is féidir leat cumraíochtaí aonair a chur ar ais ina mbunsuiteáil trí _Update > Config_ sa roghchlár SigmaOS. Má dhéanann tú praiseach _i ndáiríre_ de gach rud, is féidir leat na cumraíochtaí go léir a athshocrú trí `sigmaos reinstall configs`, nó gach pacáiste agus cumraíocht réamhshocraithe a athshuiteáil le `sigmaos reinstall`.
 
 ### Taispeáin gach deilbhín tráidire an t-am ar fad
 
@@ -10,7 +10,7 @@ De réir réamhshocraithe, bíonn deilbhíní tráidire, cosúil le Dropbox, 1pa
 
 ### Coirnéil chruinne fuinneoige
 
-Is é dearadh réamhshocraithe Omarchy coirnéil chearnacha, ach más maith leat é sin a mhaolú beagán, roghnaigh _Appearance > Windows > Window Corners > Rounded Corners_ sa roghchlár Omarchy, nó rith `omarchy hyprland corners rounded`. Téann _Theme Corners_ ar ais go dtí cibé rud a úsáideann an téama. Chun do gha féin a roghnú, fan ar _Theme Corners_ (`omarchy hyprland corners theme`), mar lódálann Rounded agus Sharp tar éis do chumraíochta agus sáraíonn siad í, agus bain na marcanna tráchta ón gcruinniú i `~/.config/hypr/looknfeel.lua`:
+Is é dearadh réamhshocraithe SigmaOS coirnéil chearnacha, ach más maith leat é sin a mhaolú beagán, roghnaigh _Appearance > Windows > Window Corners > Rounded Corners_ sa roghchlár SigmaOS, nó rith `sigmaos hyprland corners rounded`. Téann _Theme Corners_ ar ais go dtí cibé rud a úsáideann an téama. Chun do gha féin a roghnú, fan ar _Theme Corners_ (`sigmaos hyprland corners theme`), mar lódálann Rounded agus Sharp tar éis do chumraíochta agus sáraíonn siad í, agus bain na marcanna tráchta ón gcruinniú i `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

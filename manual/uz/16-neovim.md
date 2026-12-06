@@ -6,7 +6,7 @@ Agar siz vim uslubidagi tahrirlashga mutlaqo yangi bo‘lsangiz, YouTube’dagi 
 
 Endi Neovim asosan cheksiz darajada sozlanishi mumkin. Agar haqiqatan ham haddan oshmoqchi bo‘lsangiz, o‘zingizning Neovim konfiguratsiyangizni noldan yaratishingiz mumkin. [Typecraft’dan Neovim’ni noldan sozlash bo‘yicha](https://www.youtube.com/watch?v=zHTeCSVAFNY) ajoyib kurs bor. Va [ThePrimeagen’da ham bittasi bor](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Lekin Omarchy to‘liq Neovim sozlamasi — `omarchy-nvim` paketi — bilan birga keladi, u qutidan chiqqan holda mumkin bo‘lgan eng yaxshi narsalarni namoyish etish uchun mehr bilan sozlangan. Siz bir qator ham konfiguratsiya yozishingizga to‘g‘ri kelmasdan! U Neovim plaginlari va konfiguratsiyalari distributivi bo‘lgan [LazyVim](https://www.lazyvim.org/) asosida qurilgan. U ajoyib.
+Lekin SigmaOS to‘liq Neovim sozlamasi — `sigmaos-nvim` paketi — bilan birga keladi, u qutidan chiqqan holda mumkin bo‘lgan eng yaxshi narsalarni namoyish etish uchun mehr bilan sozlangan. Siz bir qator ham konfiguratsiya yozishingizga to‘g‘ri kelmasdan! U Neovim plaginlari va konfiguratsiyalari distributivi bo‘lgan [LazyVim](https://www.lazyvim.org/) asosida qurilgan. U ajoyib.
 
 ## LazyVim asoslari
 

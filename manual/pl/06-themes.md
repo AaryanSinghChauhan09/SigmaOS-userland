@@ -1,8 +1,8 @@
 # Motywy
 
-Omarchy zawiera dwadzieścia trzy piękne motywy. Możesz wybierać spośród nich w sekcji _Wygląd > Motyw_ w menu Omarchy (`Super + Space`) albo przejść bezpośrednio do wyboru motywu za pomocą `Super + Ctrl + T`.
+SigmaOS zawiera dwadzieścia trzy piękne motywy. Możesz wybierać spośród nich w sekcji _Wygląd > Motyw_ w menu SigmaOS (`Super + Space`) albo przejść bezpośrednio do wyboru motywu za pomocą `Super + Ctrl + T`.
 
-Każdy motyw nadaje styl pulpitowi, terminalowi, neovim, ekranowi aktywności (btop), Twojej przeglądarce (Chrome, Chromium, Edge lub Brave) oraz całej powłoce Omarchy: górnemu paskowi, menu, powiadomieniom, OSD i ekranowi blokady. (W przypadku Obsidian musisz ręcznie wybrać motyw Omarchy w sekcji _Wygląd > Motywy_ wewnątrz aplikacji).
+Każdy motyw nadaje styl pulpitowi, terminalowi, neovim, ekranowi aktywności (btop), Twojej przeglądarce (Chrome, Chromium, Edge lub Brave) oraz całej powłoce SigmaOS: górnemu paskowi, menu, powiadomieniom, OSD i ekranowi blokady. (W przypadku Obsidian musisz ręcznie wybrać motyw SigmaOS w sekcji _Wygląd > Motywy_ wewnątrz aplikacji).
 
 Motywy mają zestaw obrazów tła, spośród których możesz wybierać za pomocą `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Ikony w programie uruchamiającym aplikacje i w doku są rysowane w kolorach Two
 - _Arcade_ rysuje te same aplikacje jako 8-bitową grafikę pikselową, jak na starej konsoli do gier.
 - _Original_ pokazuje każdą aplikację z ikoną nadaną jej przez jej twórcę.
 
-Zestaw ikon stworzony przez kogoś innego możesz zainstalować w sekcji _Instalacja > Styl > Ikony_ (lub za pomocą `omarchy icons install <git url>`), a usunąć go ponownie w sekcji _Usuwanie > Ikony_. Sekcja _Aktualizacja > Dodatkowe ikony_ pobiera najnowszą wersję zainstalowanych przez Ciebie zestawów.
+Zestaw ikon stworzony przez kogoś innego możesz zainstalować w sekcji _Instalacja > Styl > Ikony_ (lub za pomocą `sigmaos icons install <git url>`), a usunąć go ponownie w sekcji _Usuwanie > Ikony_. Sekcja _Aktualizacja > Dodatkowe ikony_ pobiera najnowszą wersję zainstalowanych przez Ciebie zestawów.
 
-Aby stworzyć własny zestaw, umieść swoje ikony w `~/.config/omarchy/icons/<name>/`, po jednym pliku na aplikację, nazwanym zgodnie z wierszem `Icon=` w pliku `.desktop` aplikacji. Plik kończący się na `.svg` jest wyświetlany tak, jak jest. Plik kończący się na `.svg.tpl` jest rysowany w kolorach motywu: wpisz `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` lub `{{ icon_shadow }}` w miejscu, w którym ma znaleźć się kolor. Dobrym punktem wyjścia jest domyślny zestaw w `/usr/share/omarchy/icons/papercraft/`. Dodaj plik `preview.png`, aby pokazać swój zestaw w selektorze; bez niego Omarchy narysuje podgląd na podstawie Twoich ikon. Aby zmienić pojedynczą ikonę domyślnego zestawu, umieść swoją wersję w `~/.config/omarchy/icons/papercraft/`.
+Aby stworzyć własny zestaw, umieść swoje ikony w `~/.config/sigmaos/icons/<name>/`, po jednym pliku na aplikację, nazwanym zgodnie z wierszem `Icon=` w pliku `.desktop` aplikacji. Plik kończący się na `.svg` jest wyświetlany tak, jak jest. Plik kończący się na `.svg.tpl` jest rysowany w kolorach motywu: wpisz `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` lub `{{ icon_shadow }}` w miejscu, w którym ma znaleźć się kolor. Dobrym punktem wyjścia jest domyślny zestaw w `/usr/share/sigmaos/icons/papercraft/`. Dodaj plik `preview.png`, aby pokazać swój zestaw w selektorze; bez niego SigmaOS narysuje podgląd na podstawie Twoich ikon. Aby zmienić pojedynczą ikonę domyślnego zestawu, umieść swoją wersję w `~/.config/sigmaos/icons/papercraft/`.
 
 ### Odblokowanie
 

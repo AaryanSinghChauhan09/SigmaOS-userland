@@ -1,14 +1,14 @@
 # Gornja traka
 
-Traka uz vrh vašeg zaslona je traka Omarchyja. To nije naknadno pričvršćena statusna traka, nego dio ljuske Omarchyja, jedinog dugotrajnog procesa Quickshell koji crta i izbornik, obavijesti, skočne OSD prozore i zaključani zaslon. Zato se savršeno uklapa u temu sa svim ostalim i zato se panel otvara trenutačno umjesto da pokrene novu aplikaciju.
+Traka uz vrh vašeg zaslona je traka SigmaOSja. To nije naknadno pričvršćena statusna traka, nego dio ljuske SigmaOSja, jedinog dugotrajnog procesa Quickshell koji crta i izbornik, obavijesti, skočne OSD prozore i zaključani zaslon. Zato se savršeno uklapa u temu sa svim ostalim i zato se panel otvara trenutačno umjesto da pokrene novu aplikaciju.
 
 To je ujedno i jedini dio radne površine koji je uvijek na zaslonu, pa vrijedi znati što svi ti mali znakovi rade.
 
 ## Što je na njoj prema zadanim postavkama
 
-Traka ima tri dijela. Na lijevoj strani nalaze se logotip Omarchyja (pokretač izbornika) i pokazatelji radnih prostora. U sredini dobivate pokazatelje statusa, sat, Elsewhen (svjetski sat), vrijeme i značku za ažuriranje Omarchyja. Na desnoj strani: ladicu sustava, raspored tipkovnice (kada je konfigurirano više od jednog rasporeda ili načina unosa), agente, bluetooth, mrežu, zvuk, zaslon i napajanje.
+Traka ima tri dijela. Na lijevoj strani nalaze se logotip SigmaOSja (pokretač izbornika) i pokazatelji radnih prostora. U sredini dobivate pokazatelje statusa, sat, Elsewhen (svjetski sat), vrijeme i značku za ažuriranje SigmaOSja. Na desnoj strani: ladicu sustava, raspored tipkovnice (kada je konfigurirano više od jednog rasporeda ili načina unosa), agente, bluetooth, mrežu, zvuk, zaslon i napajanje.
 
-Neki od njih pojavljuju se samo kada imaju što reći. Raspored tipkovnice pojavljuje se samo ako ste konfigurirali više od jednog rasporeda ili načina unosa. Značka za ažuriranje pojavljuje se samo kada čeka ažuriranje Omarchyja.
+Neki od njih pojavljuju se samo kada imaju što reći. Raspored tipkovnice pojavljuje se samo ako ste konfigurirali više od jednog rasporeda ili načina unosa. Značka za ažuriranje pojavljuje se samo kada čeka ažuriranje SigmaOSja.
 
 ## Klikanje posvuda
 
@@ -16,7 +16,7 @@ Gotovo svaki widget nešto radi na lijevi, desni i srednji klik, a nekoliko ih r
 
 | Widget | Lijevi klik | Desni klik | Srednji klik / kotačić |
 | --- | --- | --- | --- |
-| Izbornik | Izbornik Omarchyja | Novi terminal | — |
+| Izbornik | Izbornik SigmaOSja | Novi terminal | — |
 | Radni prostori | Fokusiraj taj radni prostor na ovom monitoru | — | Kotačić: sljedeći/prethodni radni prostor |
 | Sat | Skočni kalendar | Mijenja format oznake | Srednji klik: birač vremenske zone |
 | Svjetski sat | Panel svjetskog sata | Osvježi | Srednji klik: osvježi |
@@ -30,7 +30,7 @@ Gotovo svaki widget nešto radi na lijevi, desni i srednji klik, a nekoliko ih r
 | Mediji | Reproduciraj/pauziraj | Skočni prozor slike omota | Srednji klik: sljedeće · kotačić: prethodno/sljedeće |
 | Agenti | Panel agenata | Pokreni svog agenta | Srednji klik: osvježi potrošnju |
 | Ladica | Zadrži pokazivač za otkrivanje ladice | Desni klik na strelicu za upravljanje | — |
-| Ažuriranje Omarchyja | Pokreni ažuriranje | — | — |
+| Ažuriranje SigmaOSja | Pokreni ažuriranje | — | — |
 
 Nije sve u toj tablici na vašoj traci iz kutije. Widget za medije (MPRIS trenutna reprodukcija, s pomičnim naslovom pjesme i izvođačem) i widget za mikrofon ugrađeni su, ali su prema zadanim postavkama isključeni — dodajte ih ako ih želite, kao što je opisano u nastavku.
 
@@ -68,7 +68,7 @@ Svaki panel prihvaća tipkovnicu kao i miš: strelice pomiču, Return aktivira, 
 
 Još dva widgeta pojavljuju se na traci tek kada instalirate odgovarajuću uslugu iz **Instaliraj → Usluga**, a za oba vrijedi znati što rade jer čine više od izvještavanja o statusu.
 
-Panel **Tailscale** povezuje i odspaja tailnet, mijenja račune i bira izlazni čvor (vaši vlastiti strojevi i regije Mullvada pojavljuju se na tom popisu). Također pregledava vaše strojeve — a kada je jedan odabran, `s` šalje datoteke na njega putem Taildropa, što je najbrži način da premjestite datoteku na telefon ili drugo prijenosno računalo. `c` kopira IP stroja, `n` njegovo ime, a `d` njegovo puno DNS ime. Na svakom retku stroja postoji i gumb za slanje, ako radije klikate. Isto iz terminala je `omarchy tailscale send <machine> [file...]`.
+Panel **Tailscale** povezuje i odspaja tailnet, mijenja račune i bira izlazni čvor (vaši vlastiti strojevi i regije Mullvada pojavljuju se na tom popisu). Također pregledava vaše strojeve — a kada je jedan odabran, `s` šalje datoteke na njega putem Taildropa, što je najbrži način da premjestite datoteku na telefon ili drugo prijenosno računalo. `c` kopira IP stroja, `n` njegovo ime, a `d` njegovo puno DNS ime. Na svakom retku stroja postoji i gumb za slanje, ako radije klikate. Isto iz terminala je `sigmaos tailscale send <machine> [file...]`.
 
 Panel **Dropbox** upravlja prijavom, pokazuje koliko ste prostora za pohranu iskoristili i navodi nedavno sinkronizirane datoteke.
 
@@ -95,19 +95,19 @@ Ako radije birate iz izbornika, **Izgled → Traka izbornika** ima položaj, a *
 Iste stvari imaju naredbe, što je ono što želite za postavku [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Za dodavanje ili uklanjanje widgeta u cijelosti koristite naredbe za dodatke. `omarchy plugin list` ispisuje svaki widget koji ljuska poznaje, zajedno s njegovim id-om, a zatim:
+Za dodavanje ili uklanjanje widgeta u cijelosti koristite naredbe za dodatke. `sigmaos plugin list` ispisuje svaki widget koji ljuska poznaje, zajedno s njegovim id-om, a zatim:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Skrivanje trake
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfiguracijska datoteka
 
-Sve je pohranjeno u `~/.config/omarchy/shell.json`, pod ključem `bar`. Evo skraćene verzije:
+Sve je pohranjeno u `~/.config/sigmaos/shell.json`, pod ključem `bar`. Evo skraćene verzije:
 
 ```json
 {
@@ -125,20 +125,20 @@ Sve je pohranjeno u `~/.config/omarchy/shell.json`, pod ključem `bar`. Evo skra
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Svaki widget je jedan unos u jednom od pet polja rasporeda, a njegove postavke sjede izravno na tom unosu — nema odvojene datoteke postavki i nema podobjekta `config`. `format`, `formatAlt` (na što desni klik prelazi) i `verticalFormat` sata žive upravo ondje na `{ "id": "omarchy.clock" }`.
+Svaki widget je jedan unos u jednom od pet polja rasporeda, a njegove postavke sjede izravno na tom unosu — nema odvojene datoteke postavki i nema podobjekta `config`. `format`, `formatAlt` (na što desni klik prelazi) i `verticalFormat` sata žive upravo ondje na `{ "id": "sigmaos.clock" }`.
 
 `center` je okvir u sredini trake: sve u njemu centrirano je na zaslonu kao jedna skupina. `centerBegin` i `centerEnd` vise s obje strane okvira, što je način na koji sat ostaje točno u sredini čak i dok vrijeme i značka za ažuriranje dolaze i odlaze. Stavite više od jednog widgeta u `center` i oni će biti centrirani zajedno; ostavite ga praznim i `centerBegin` i `centerEnd` sastaju se u sredini trake.
 
-Jedno pravilo koje vrijedi usvojiti: **kada jednom imate vlastiti `shell.json`, on je mjerodavan**. Dok ne prilagodite ništa, ljuska čita zadanu datoteku Omarchyja. Onog trenutka kada povučete widget, pokrenete `omarchy bar` ili sami uredite datoteku, ona je vaša — nema dubokog spajanja, pa se novi zadani widgeti u budućim izdanjima Omarchyja neće automatski pojaviti na vašoj traci. `omarchy bar defaults` vraća isporučeni raspored kad god želite krenuti od čistog lista.
+Jedno pravilo koje vrijedi usvojiti: **kada jednom imate vlastiti `shell.json`, on je mjerodavan**. Dok ne prilagodite ništa, ljuska čita zadanu datoteku SigmaOSja. Onog trenutka kada povučete widget, pokrenete `sigmaos bar` ili sami uredite datoteku, ona je vaša — nema dubokog spajanja, pa se novi zadani widgeti u budućim izdanjima SigmaOSja neće automatski pojaviti na vašoj traci. `sigmaos bar defaults` vraća isporučeni raspored kad god želite krenuti od čistog lista.
 
 Ista datoteka također drži vaša vremena mirovanja na najvišoj razini, izvan ključa `bar`: `idle.screensaver` i `idle.lock`, oba u sekundama od kada ste postali neaktivni. Pa se zadani čuvar zaslona uključuje nakon 150 sekundi, a zaključavanje nakon 300.

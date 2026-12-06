@@ -10,7 +10,7 @@ Kartlar, taşıdıkları şeyi sunar: doğrulama kodları için _Kodu kopyala_ (
 
 `Super + ,` en yeni bildirimi kapatır veya sunduğunda işaret ettiği şeyi açar, `Super + Alt + ,` yalnızca sonuncuyu kapatır, `Super + Shift + ,` hepsini kapatır ve `Super + Shift + Alt + ,` geçmişi açar. Bunları fare olmadan kullanmak için `Super + Ctrl + ,` tuşlarına basın. En yeni bildirim seçilir ve düğmeleri numaralandırılır: birini kullanmak için bir sayıya basın, bildirime tıklamak için `Enter` tuşuna basın, bildirimler arasında gezinmek için `↑` ve `↓` tuşlarını kullanın, birini kapatmak için `Delete` tuşuna basın ve klavyeyi geri vermek için `Esc` tuşuna basın. Birkaç saniye boşta kaldıktan sonra kendi kendine de bırakır.
 
-Bildirimleri sessize almak onları geride tutar; ancak Omarchy'nin kendi onayları, acil durum uyarıları ve az önce istediğiniz doğrulama kodları bunun dışındadır. Tutulmuş olsun ya da olmasın, son birkaçını `Super + Shift + Alt + ,` ile tekrar ekrana getirin. Geçmiş bir gün boyunca saklanır.
+Bildirimleri sessize almak onları geride tutar; ancak SigmaOS'nin kendi onayları, acil durum uyarıları ve az önce istediğiniz doğrulama kodları bunun dışındadır. Tutulmuş olsun ya da olmasın, son birkaçını `Super + Shift + Alt + ,` ile tekrar ekrana getirin. Geçmiş bir gün boyunca saklanır.
 
 ## Kısayol bildirimleri
 
@@ -26,7 +26,7 @@ Bildirimleri sessize almak onları geride tutar; ancak Omarchy'nin kendi onaylar
 
  ![notice-weather](images/notice-weather.webp)
 
-Konum, IP adresinizden tespit edilir; bu genellikle yeterince yakındır, ancak her zaman değil. `omarchy weather location --set Malibu` ile sabitleyebilir veya koordinatları ekleyerek tam olarak belirtebilirsiniz: `omarchy weather location --set Malibu 34.0259,-118.7798`. Nerede olduğunuzu düşündüğünü görmek için `omarchy weather location` komutunu tek başına çalıştırın ve otomatik tespite geri dönmek için `--clear` kullanın.
+Konum, IP adresinizden tespit edilir; bu genellikle yeterince yakındır, ancak her zaman değil. `sigmaos weather location --set Malibu` ile sabitleyebilir veya koordinatları ekleyerek tam olarak belirtebilirsiniz: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Nerede olduğunuzu düşündüğünü görmek için `sigmaos weather location` komutunu tek başına çalıştırın ve otomatik tespite geri dönmek için `--clear` kullanın.
 
 ### Pil
 

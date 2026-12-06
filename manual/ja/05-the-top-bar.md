@@ -1,14 +1,14 @@
 # トップバー
 
-画面の上端に沿った帯がOmarchyバーだ。これは後付けのステータスバーではなく、Omarchyシェルの一部であり、メニュー、通知、OSDポップアップ、ロック画面も描画する、単一の長時間動作するQuickshellプロセスだ。だからこそ他のすべてと完璧にテーマが揃い、パネルも新しいアプリを起動するのではなく瞬時に開く。
+画面の上端に沿った帯がSigmaOSバーだ。これは後付けのステータスバーではなく、SigmaOSシェルの一部であり、メニュー、通知、OSDポップアップ、ロック画面も描画する、単一の長時間動作するQuickshellプロセスだ。だからこそ他のすべてと完璧にテーマが揃い、パネルも新しいアプリを起動するのではなく瞬時に開く。
 
 また、デスクトップで常に画面に表示されている唯一の要素でもあるので、あの小さなグリフがそれぞれ何をするのか知っておく価値がある。
 
 ## デフォルトで表示されているもの
 
-バーには3つのセクションがある。左側にはOmarchyロゴ（メニューランチャー）とワークスペースインジケーターがある。中央にはステータスインジケーター、時計、Elsewhen（ワールドクロック）、天気、Omarchyアップデートバッジがある。右側にはシステムトレイ、キーボードレイアウト（複数のレイアウトまたは入力方式が設定されている場合）、Agents、Bluetooth、ネットワーク、オーディオ、ディスプレイ、電源がある。
+バーには3つのセクションがある。左側にはSigmaOSロゴ（メニューランチャー）とワークスペースインジケーターがある。中央にはステータスインジケーター、時計、Elsewhen（ワールドクロック）、天気、SigmaOSアップデートバッジがある。右側にはシステムトレイ、キーボードレイアウト（複数のレイアウトまたは入力方式が設定されている場合）、Agents、Bluetooth、ネットワーク、オーディオ、ディスプレイ、電源がある。
 
-そのうちのいくつかは、伝えることがあるときにだけ表示される。キーボードレイアウトは、複数のレイアウトまたは入力方式を設定した場合にのみ表示される。アップデートバッジは、Omarchyのアップデートが待機しているときにのみ表示される。
+そのうちのいくつかは、伝えることがあるときにだけ表示される。キーボードレイアウトは、複数のレイアウトまたは入力方式を設定した場合にのみ表示される。アップデートバッジは、SigmaOSのアップデートが待機しているときにのみ表示される。
 
 ## クリック操作
 
@@ -16,7 +16,7 @@
 
 | ウィジェット | 左 | 右 | 中 / スクロール |
 | --- | --- | --- | --- |
-| メニュー | Omarchyメニュー | 新しいターミナル | — |
+| メニュー | SigmaOSメニュー | 新しいターミナル | — |
 | ワークスペース | このモニターでそのワークスペースにフォーカス | — | スクロール: 次/前のワークスペース |
 | 時計 | カレンダーポップアップ | ラベル形式を切り替え | 中: タイムゾーンピッカー |
 | ワールドクロック | ワールドクロックパネル | 更新 | 中: 更新 |
@@ -30,7 +30,7 @@
 | メディア | 再生/一時停止 | カバーアートのポップアップ | 中: 次 · スクロール: 前/次 |
 | Agents | Agentsパネル | エージェントを起動 | 中: 使用量を更新 |
 | トレイ | ホバーでドロワーを表示 | シェブロンを右クリックして管理 | — |
-| Omarchyアップデート | アップデートを実行 | — | — |
+| SigmaOSアップデート | アップデートを実行 | — | — |
 
 上の表にあるものすべてが、最初からバーにあるわけではない。メディアウィジェット（スクロールするトラックとアーティスト付きのMPRIS再生中）とマイクウィジェットはどちらも組み込みだがデフォルトではオフだ ― 欲しければ、以下で説明するように追加すればいい。
 
@@ -68,7 +68,7 @@
 
 さらに2つのウィジェットは、**インストール → サービス**から対応するサービスをインストールして初めてバーに表示される。どちらもステータスを報告する以上のことをするので、知っておく価値がある。
 
-**Tailscale**パネルはtailnetの接続と切断、アカウントの切り替え、出口ノードの選択を行う（自分のマシンとMullvadリージョンの両方がそのリストに表示される）。またマシンを閲覧でき、1つ選択した状態で`s`を押すとTaildropでそれにファイルを送信する。これが携帯電話や別のノートパソコンにファイルを移動する最速の方法だ。`c`はマシンのIPを、`n`はその名前を、`d`はその完全なDNS名をコピーする。各マシンの行には送信ボタンもあるので、クリックしたいならそれでいい。ターミナルから同じことをするには`omarchy tailscale send <machine> [file...]`だ。
+**Tailscale**パネルはtailnetの接続と切断、アカウントの切り替え、出口ノードの選択を行う（自分のマシンとMullvadリージョンの両方がそのリストに表示される）。またマシンを閲覧でき、1つ選択した状態で`s`を押すとTaildropでそれにファイルを送信する。これが携帯電話や別のノートパソコンにファイルを移動する最速の方法だ。`c`はマシンのIPを、`n`はその名前を、`d`はその完全なDNS名をコピーする。各マシンの行には送信ボタンもあるので、クリックしたいならそれでいい。ターミナルから同じことをするには`sigmaos tailscale send <machine> [file...]`だ。
 
 **Dropbox**パネルはログインを処理し、使用したストレージ容量を表示し、最近同期されたファイルを一覧表示する。
 
@@ -95,19 +95,19 @@
 同じことはコマンドでもできる。これが[dotfiles](31-dotfiles.md)セットアップで欲しいものだ:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-ウィジェットを丸ごと追加または削除するには、プラグインコマンドを使う。`omarchy plugin list`は、シェルが知っているすべてのウィジェットをそのidとともに表示し、次に:
+ウィジェットを丸ごと追加または削除するには、プラグインコマンドを使う。`sigmaos plugin list`は、シェルが知っているすべてのウィジェットをそのidとともに表示し、次に:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## バーを隠す
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## 設定ファイル
 
-すべては`~/.config/omarchy/shell.json`の`bar`キーの下に保存される。トリミングしたバージョンは次のとおりだ:
+すべては`~/.config/sigmaos/shell.json`の`bar`キーの下に保存される。トリミングしたバージョンは次のとおりだ:
 
 ```json
 {
@@ -125,20 +125,20 @@ omarchy plugin disable omarchy.weather
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-すべてのウィジェットは5つのレイアウト配列のうち1つにある1つのエントリで、その設定はそのエントリ上にインラインで置かれる ― 別個の設定ファイルはなく、`config`サブオブジェクトもない。時計の`format`、`formatAlt`（右クリックで切り替わるもの）、`verticalFormat`はすべて`{ "id": "omarchy.clock" }`のすぐそこにある。
+すべてのウィジェットは5つのレイアウト配列のうち1つにある1つのエントリで、その設定はそのエントリ上にインラインで置かれる ― 別個の設定ファイルはなく、`config`サブオブジェクトもない。時計の`format`、`formatAlt`（右クリックで切り替わるもの）、`verticalFormat`はすべて`{ "id": "sigmaos.clock" }`のすぐそこにある。
 
 `center`はバーの中央にあるボックスだ: その中にあるものはすべて1つのグループとして画面の中央に配置される。`centerBegin`と`centerEnd`はボックスの両側にぶら下がる。これにより、天気やアップデートバッジが出たり消えたりしても時計がど真ん中に居続ける。`center`に複数のウィジェットを置けばそれらは一緒に中央配置され、空にしておけば`centerBegin`と`centerEnd`がバーの中央で出会う。
 
-覚えておく価値のあるルールは1つ: **自分の`shell.json`を持った瞬間、それが正となる**。何もカスタマイズしていないうちは、シェルはOmarchyのデフォルトファイルを読み込む。ウィジェットをドラッグしたり、`omarchy bar`を実行したり、自分でファイルを編集した瞬間、それはあなたのものになる ― ディープマージはないので、今後のOmarchyリリースで新しいデフォルトウィジェットが現れても、自動でバーには現れない。`omarchy bar defaults`は、きれいな状態からやり直したいときはいつでも出荷時のレイアウトに戻す。
+覚えておく価値のあるルールは1つ: **自分の`shell.json`を持った瞬間、それが正となる**。何もカスタマイズしていないうちは、シェルはSigmaOSのデフォルトファイルを読み込む。ウィジェットをドラッグしたり、`sigmaos bar`を実行したり、自分でファイルを編集した瞬間、それはあなたのものになる ― ディープマージはないので、今後のSigmaOSリリースで新しいデフォルトウィジェットが現れても、自動でバーには現れない。`sigmaos bar defaults`は、きれいな状態からやり直したいときはいつでも出荷時のレイアウトに戻す。
 
 同じファイルは、`bar`キーの外のトップレベルにアイドルタイミングも保持する: `idle.screensaver`と`idle.lock`。どちらもアイドルになってからの秒数だ。だからデフォルトのスクリーンセーバーは150秒で起動し、ロックは300秒で起動する。

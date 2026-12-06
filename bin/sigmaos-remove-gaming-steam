@@ -1,12 +1,12 @@
 #!/bin/bash
 
-# omarchy:summary=Remove Steam and all of its game libraries, configs, and caches.
-# omarchy:requires-sudo=true
+# sigmaos:summary=Remove Steam and all of its game libraries, configs, and caches.
+# sigmaos:requires-sudo=true
 
 set -e
 
-omarchy-lifecycle-dispatch pre-remove steam
-omarchy-pkg-drop steam
+sigmaos-lifecycle-dispatch pre-remove steam
+sigmaos-pkg-drop steam
 
 rm -rf \
   "$HOME/.steam" \

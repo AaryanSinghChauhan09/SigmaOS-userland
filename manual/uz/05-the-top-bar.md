@@ -1,14 +1,14 @@
 # Yuqori panel
 
-Ekraningizning yuqori qismidagi chiziq — Omarchy panelidir. Bu shunchaki yopishtirilgan holat paneli emas, balki Omarchy qobig‘ining bir qismi — menyuni, bildirishnomalarni, OSD qalqib chiquvchi oynalarini va qulflash ekranini ham chizadigan yagona, uzoq ishlaydigan Quickshell jarayoni. Shuning uchun u qolgan hamma narsa bilan mukammal uyg‘unlashadi va panel yangi ilovani ishga tushirmasdan, darhol ochiladi.
+Ekraningizning yuqori qismidagi chiziq — SigmaOS panelidir. Bu shunchaki yopishtirilgan holat paneli emas, balki SigmaOS qobig‘ining bir qismi — menyuni, bildirishnomalarni, OSD qalqib chiquvchi oynalarini va qulflash ekranini ham chizadigan yagona, uzoq ishlaydigan Quickshell jarayoni. Shuning uchun u qolgan hamma narsa bilan mukammal uyg‘unlashadi va panel yangi ilovani ishga tushirmasdan, darhol ochiladi.
 
 Bu, shuningdek, doimo ekranda bo‘ladigan yagona ish stoli qismi, shuning uchun o‘sha kichkina belgilarning barchasi nima qilishini bilib qo‘yish arziydi.
 
 ## Standart holatda unda nimalar bor
 
-Panel uchta bo‘limdan iborat. Chap tomonda Omarchy logotipi (menyu ishga tushirgichi) va ish joyi ko‘rsatkichlari joylashgan. Markazda holat ko‘rsatkichlari, soat, Elsewhen (dunyo soati), ob-havo va Omarchy yangilanish belgisi bor. O‘ng tomonda: tizim treyi, klaviatura tartibi (birdan ortiq tartib yoki kiritish usuli sozlangan bo‘lsa), agentlar, bluetooth, tarmoq, audio, displey va quvvat.
+Panel uchta bo‘limdan iborat. Chap tomonda SigmaOS logotipi (menyu ishga tushirgichi) va ish joyi ko‘rsatkichlari joylashgan. Markazda holat ko‘rsatkichlari, soat, Elsewhen (dunyo soati), ob-havo va SigmaOS yangilanish belgisi bor. O‘ng tomonda: tizim treyi, klaviatura tartibi (birdan ortiq tartib yoki kiritish usuli sozlangan bo‘lsa), agentlar, bluetooth, tarmoq, audio, displey va quvvat.
 
-Ulardan bir nechtasi faqat aytadigan gapi bo‘lganda paydo bo‘ladi. Klaviatura tartibi faqat birdan ortiq tartib yoki kiritish usulini sozlagan bo‘lsangiz paydo bo‘ladi. Yangilanish belgisi faqat Omarchy yangilanishi kutib turganda paydo bo‘ladi.
+Ulardan bir nechtasi faqat aytadigan gapi bo‘lganda paydo bo‘ladi. Klaviatura tartibi faqat birdan ortiq tartib yoki kiritish usulini sozlagan bo‘lsangiz paydo bo‘ladi. Yangilanish belgisi faqat SigmaOS yangilanishi kutib turganda paydo bo‘ladi.
 
 ## Atrofni bosish
 
@@ -16,7 +16,7 @@ Deyarli har bir vidjet chap, o‘ng va o‘rta bosishda nimadir qiladi, bir nech
 
 | Vidjet | Chap | O‘ng | O‘rta / aylantirish |
 | --- | --- | --- | --- |
-| Menyu | Omarchy menyusi | Yangi terminal | — |
+| Menyu | SigmaOS menyusi | Yangi terminal | — |
 | Ish joylari | Ushbu monitorda o‘sha ish joyiga o‘tish | — | Aylantirish: keyingi/oldingi ish joyi |
 | Soat | Taqvim qalqib chiquvchi oynasi | Yorliq formatini almashtirish | O‘rta: vaqt mintaqasini tanlash |
 | Dunyo soati | Dunyo soati paneli | Yangilash | O‘rta: yangilash |
@@ -30,7 +30,7 @@ Deyarli har bir vidjet chap, o‘ng va o‘rta bosishda nimadir qiladi, bir nech
 | Media | Ijro/pauza | Muqova rasmi qalqib chiquvchi oynasi | O‘rta: keyingi · aylantirish: oldingi/keyingi |
 | Agentlar | Agentlar paneli | Agentingizni ishga tushirish | O‘rta: foydalanishni yangilash |
 | Trey | Tortmani ochish uchun ustiga olib boring | Boshqarish uchun shevron ustida o‘ng tugma | — |
-| Omarchy yangilanishi | Yangilanishni ishga tushirish | — | — |
+| SigmaOS yangilanishi | Yangilanishni ishga tushirish | — | — |
 
 Jadvaldagi hamma narsa ham panelingizda dastlabki holatda bo‘lavermaydi. Media vidjeti (MPRIS hozir ijro etilayotgani, aylantiriladigan trek va ijrochi bilan) va mikrofon vidjeti — ikkalasi ham o‘rnatilgan, lekin standart holatda o‘chirilgan — xohlasangiz, quyida tasvirlanganidek ularni qo‘shing.
 
@@ -68,7 +68,7 @@ Har bir panel sichqonchani ham, klaviaturani ham qabul qiladi: strelkalar haraka
 
 Yana ikkita vidjet panelda faqat mos xizmatni **O‘rnatish → Xizmat** dan o‘rnatganingizdan keyingina paydo bo‘ladi va ikkalasini ham bilib qo‘yish arziydi, chunki ular shunchaki holatni xabar qilishdan ko‘proq ish qiladi.
 
-**Tailscale** paneli tailnet ga ulanadi va uziladi, hisoblar o‘rtasida almashadi va chiqish tugunini tanlaydi (o‘zingizning mashinalaringiz ham, Mullvad mintaqalari ham o‘sha ro‘yxatda chiqadi). U mashinalaringizni ham ko‘rib chiqadi — va biri tanlangan bo‘lsa, `s` unga Taildrop orqali fayllar yuboradi, bu faylni telefoningizga yoki boshqa noutbukka ko‘chirishning eng tezkor usuli. `c` mashinaning IP manzilini, `n` uning nomini va `d` uning to‘liq DNS nomini nusxalaydi. Har bir mashina qatorida yuborish tugmasi ham bor, agar bosishni afzal ko‘rsangiz. Terminaldan xuddi shu narsa `omarchy tailscale send <machine> [file...]` dir.
+**Tailscale** paneli tailnet ga ulanadi va uziladi, hisoblar o‘rtasida almashadi va chiqish tugunini tanlaydi (o‘zingizning mashinalaringiz ham, Mullvad mintaqalari ham o‘sha ro‘yxatda chiqadi). U mashinalaringizni ham ko‘rib chiqadi — va biri tanlangan bo‘lsa, `s` unga Taildrop orqali fayllar yuboradi, bu faylni telefoningizga yoki boshqa noutbukka ko‘chirishning eng tezkor usuli. `c` mashinaning IP manzilini, `n` uning nomini va `d` uning to‘liq DNS nomini nusxalaydi. Har bir mashina qatorida yuborish tugmasi ham bor, agar bosishni afzal ko‘rsangiz. Terminaldan xuddi shu narsa `sigmaos tailscale send <machine> [file...]` dir.
 
 **Dropbox** paneli kirishni boshqaradi, qancha xotiradan foydalanganingizni ko‘rsatadi va yaqinda sinxronlangan fayllarni ro‘yxatlaydi.
 
@@ -95,19 +95,19 @@ Agar menyudan tanlashni afzal ko‘rsangiz, **Ko‘rinish → Menyu paneli** da 
 Xuddi shu narsalarning buyruqlari ham bor, bu [dotfiles](31-dotfiles.md) sozlamasi uchun aynan kerakli narsa:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Vidjetni butunlay qo‘shish yoki olib tashlash uchun plagin buyruqlaridan foydalaning. `omarchy plugin list` qobiq biladigan har bir vidjetni uning id si bilan chiqaradi, so‘ngra:
+Vidjetni butunlay qo‘shish yoki olib tashlash uchun plagin buyruqlaridan foydalaning. `sigmaos plugin list` qobiq biladigan har bir vidjetni uning id si bilan chiqaradi, so‘ngra:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Panelni yashirish
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfiguratsiya fayli
 
-Hammasi `~/.config/omarchy/shell.json` da, `bar` kaliti ostida saqlanadi. Mana qisqartirilgan versiya:
+Hammasi `~/.config/sigmaos/shell.json` da, `bar` kaliti ostida saqlanadi. Mana qisqartirilgan versiya:
 
 ```json
 {
@@ -125,20 +125,20 @@ Hammasi `~/.config/omarchy/shell.json` da, `bar` kaliti ostida saqlanadi. Mana q
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Har bir vidjet beshta tartib massivlaridan biridagi bitta yozuv va uning sozlamalari aynan o‘sha yozuvda ichki joylashgan — alohida sozlamalar fayli ham, `config` kichik obyekti ham yo‘q. Soatning `format` i, `formatAlt` i (o‘ng tugma nimaga aylantirishi) va `verticalFormat` i — hammasi aynan `{ "id": "omarchy.clock" }` da joylashgan.
+Har bir vidjet beshta tartib massivlaridan biridagi bitta yozuv va uning sozlamalari aynan o‘sha yozuvda ichki joylashgan — alohida sozlamalar fayli ham, `config` kichik obyekti ham yo‘q. Soatning `format` i, `formatAlt` i (o‘ng tugma nimaga aylantirishi) va `verticalFormat` i — hammasi aynan `{ "id": "sigmaos.clock" }` da joylashgan.
 
 `center` — panel o‘rtasidagi quti: undagi hamma narsa ekranda bitta guruh sifatida markazlashtiriladi. `centerBegin` va `centerEnd` qutining ikki tomoniga osilib turadi, soat ob-havo va yangilanish belgisi kelib-ketib turganda ham aynan markazda qolishi shunday ta’minlanadi. `center` ga birdan ortiq vidjet qo‘ying va ular birga markazlashtiriladi; uni bo‘sh qoldiring va `centerBegin` bilan `centerEnd` panel o‘rtasida uchrashadi.
 
-Ichiga singdirib olishga arziydigan bitta qoida: **o‘zingizning `shell.json` ingiz bo‘lgach, u kanonikdir**. Hech narsani moslashtirmaguningizcha qobiq Omarchy ning standart faylini o‘qiydi. Vidjetni sudragan, `omarchy bar` ni ishga tushirgan yoki faylni o‘zingiz tahrirlagan zahotingiz, u sizniki bo‘ladi — chuqur birlashtirish yo‘q, shuning uchun kelajakdagi Omarchy nashrlaridagi yangi standart vidjetlar panelingizda avtomatik paydo bo‘lmaydi. `omarchy bar defaults` qachon xohlasangiz toza sahifa uchun yetkazilgan tartibni qaytaradi.
+Ichiga singdirib olishga arziydigan bitta qoida: **o‘zingizning `shell.json` ingiz bo‘lgach, u kanonikdir**. Hech narsani moslashtirmaguningizcha qobiq SigmaOS ning standart faylini o‘qiydi. Vidjetni sudragan, `sigmaos bar` ni ishga tushirgan yoki faylni o‘zingiz tahrirlagan zahotingiz, u sizniki bo‘ladi — chuqur birlashtirish yo‘q, shuning uchun kelajakdagi SigmaOS nashrlaridagi yangi standart vidjetlar panelingizda avtomatik paydo bo‘lmaydi. `sigmaos bar defaults` qachon xohlasangiz toza sahifa uchun yetkazilgan tartibni qaytaradi.
 
 Xuddi shu fayl `bar` kalitidan tashqarida, yuqori darajada bo‘sh turish vaqtlaringizni ham saqlaydi: `idle.screensaver` va `idle.lock`, ikkalasi ham bo‘sh turganingizdan beri soniyalarda. Shunday qilib standart ekran saqlagichi 150 soniyada ishga tushadi va qulflash 300 soniyada.

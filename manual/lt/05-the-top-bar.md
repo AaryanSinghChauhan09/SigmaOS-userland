@@ -1,14 +1,14 @@
 # Viršutinė juosta
 
-Juosta palei ekrano viršų yra Omarchy juosta. Tai ne priklijuota būsenos juosta, o Omarchy apvalkalo dalis – vieno ilgai veikiančio Quickshell proceso, kuris taip pat piešia meniu, pranešimus, OSD iššokančius langus ir užrakinimo ekraną. Štai kodėl ji tematiškai idealiai dera prie visko kito ir kodėl skydelis atsidaro akimirksniu, užuot paleidęs naują programą.
+Juosta palei ekrano viršų yra SigmaOS juosta. Tai ne priklijuota būsenos juosta, o SigmaOS apvalkalo dalis – vieno ilgai veikiančio Quickshell proceso, kuris taip pat piešia meniu, pranešimus, OSD iššokančius langus ir užrakinimo ekraną. Štai kodėl ji tematiškai idealiai dera prie visko kito ir kodėl skydelis atsidaro akimirksniu, užuot paleidęs naują programą.
 
 Ji taip pat yra vienintelė darbalaukio dalis, kuri visada yra ekrane, todėl verta žinoti, ką daro visi tie maži ženklai.
 
 ## Kas joje yra pagal numatytuosius nustatymus
 
-Juosta turi tris skyrius. Kairėje yra Omarchy logotipas (meniu paleidimo priemonė) ir darbo sričių indikatoriai. Centre gaunate būsenos indikatorius, laikrodį, Elsewhen (pasaulio laikrodį), orą ir Omarchy naujinimo ženklelį. Dešinėje: sistemos dėklas, klaviatūros išdėstymas (kai sukonfigūruotas daugiau nei vienas išdėstymas arba įvesties būdas), agentai, Bluetooth, tinklas, garsas, ekranas ir maitinimas.
+Juosta turi tris skyrius. Kairėje yra SigmaOS logotipas (meniu paleidimo priemonė) ir darbo sričių indikatoriai. Centre gaunate būsenos indikatorius, laikrodį, Elsewhen (pasaulio laikrodį), orą ir SigmaOS naujinimo ženklelį. Dešinėje: sistemos dėklas, klaviatūros išdėstymas (kai sukonfigūruotas daugiau nei vienas išdėstymas arba įvesties būdas), agentai, Bluetooth, tinklas, garsas, ekranas ir maitinimas.
 
-Keletas iš jų pasirodo tik tada, kai turi ką pasakyti. Klaviatūros išdėstymas atsiranda tik tada, jei sukonfigūravote daugiau nei vieną išdėstymą arba įvesties būdą. Naujinimo ženklelis atsiranda tik tada, kai laukia Omarchy naujinimas.
+Keletas iš jų pasirodo tik tada, kai turi ką pasakyti. Klaviatūros išdėstymas atsiranda tik tada, jei sukonfigūravote daugiau nei vieną išdėstymą arba įvesties būdą. Naujinimo ženklelis atsiranda tik tada, kai laukia SigmaOS naujinimas.
 
 ## Spustelėjimas
 
@@ -16,7 +16,7 @@ Beveik kiekvienas valdiklis ką nors daro spustelėjus kairįjį, dešinįjį ir
 
 | Valdiklis | Kairysis | Dešinysis | Vidurinis / slinktis |
 | --- | --- | --- | --- |
-| Meniu | Omarchy meniu | Naujas terminalas | — |
+| Meniu | SigmaOS meniu | Naujas terminalas | — |
 | Darbo sritys | Pereiti į tą darbo sritį šiame monitoriuje | — | Slinktis: kita / ankstesnė darbo sritis |
 | Laikrodis | Kalendoriaus iššokantis langas | Perjungti žymos formatą | Vidurinis: laiko juostų parinkiklis |
 | Pasaulio laikrodis | Pasaulio laikrodžio skydelis | Atnaujinti | Vidurinis: atnaujinti |
@@ -30,7 +30,7 @@ Beveik kiekvienas valdiklis ką nors daro spustelėjus kairįjį, dešinįjį ir
 | Medija | Leisti / pristabdyti | Viršelio iššokantis langas | Vidurinis: kita · slinktis: ankstesnė / kita |
 | Agentai | Agentų skydelis | Paleisti savo agentą | Vidurinis: atnaujinti naudojimą |
 | Dėklas | Užveskite, kad atskleistumėte stalčių | Dešinysis ant rodyklės – tvarkyti | — |
-| Omarchy naujinimas | Vykdyti naujinimą | — | — |
+| SigmaOS naujinimas | Vykdyti naujinimą | — | — |
 
 Ne viskas iš tos lentelės yra jūsų juostoje iš karto po įdiegimo. Medijos valdiklis (MPRIS dabar grojama, su slenkančiu takeliu ir atlikėju) ir mikrofono valdiklis abu yra įmontuoti, bet pagal numatytuosius nustatymus išjungti – pridėkite juos, jei norite, kaip aprašyta toliau.
 
@@ -68,7 +68,7 @@ Kiekvienas skydelis priima ir klaviatūrą, ir pelę: rodyklės judina, Return s
 
 Dar du valdikliai juostoje atsiranda tik įdiegus atitinkamą paslaugą iš **Diegimas → Paslauga**, ir abu verta žinoti, nes jie daro daugiau nei tik praneša būseną.
 
-**Tailscale** skydelis prijungia ir atjungia tailnet, perjungia paskyras ir parenka išėjimo mazgą (tame sąraše rodomi ir jūsų pačių įrenginiai, ir Mullvad regionai). Jis taip pat naršo jūsų įrenginius – o vieną pasirinkus, `s` siunčia jam failus per Taildrop, o tai greičiausias būdas perkelti failą į jūsų telefoną ar kitą nešiojamąjį kompiuterį. `c` kopijuoja įrenginio IP, `n` – jo pavadinimą, o `d` – visą jo DNS pavadinimą. Kiekvienoje įrenginio eilutėje taip pat yra siuntimo mygtukas, jei mieliau spustelėsite. Tas pats iš terminalo yra `omarchy tailscale send <machine> [file...]`.
+**Tailscale** skydelis prijungia ir atjungia tailnet, perjungia paskyras ir parenka išėjimo mazgą (tame sąraše rodomi ir jūsų pačių įrenginiai, ir Mullvad regionai). Jis taip pat naršo jūsų įrenginius – o vieną pasirinkus, `s` siunčia jam failus per Taildrop, o tai greičiausias būdas perkelti failą į jūsų telefoną ar kitą nešiojamąjį kompiuterį. `c` kopijuoja įrenginio IP, `n` – jo pavadinimą, o `d` – visą jo DNS pavadinimą. Kiekvienoje įrenginio eilutėje taip pat yra siuntimo mygtukas, jei mieliau spustelėsite. Tas pats iš terminalo yra `sigmaos tailscale send <machine> [file...]`.
 
 **Dropbox** skydelis tvarko prisijungimą, rodo, kiek saugyklos išnaudojote, ir išvardija neseniai sinchronizuotus failus.
 
@@ -95,19 +95,19 @@ Jei mieliau renkatės iš meniu, **Išvaizda → Meniu juosta** turi padėtį, o
 Tie patys dalykai turi komandas, o tai ir yra tai, ko norite [dotfiles](31-dotfiles.md) sąrankai:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Norėdami valdiklį pridėti ar pašalinti visiškai, naudokite papildinių komandas. `omarchy plugin list` išspausdina kiekvieną apvalkalui žinomą valdiklį su jo id, o tada:
+Norėdami valdiklį pridėti ar pašalinti visiškai, naudokite papildinių komandas. `sigmaos plugin list` išspausdina kiekvieną apvalkalui žinomą valdiklį su jo id, o tada:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Juostos slėpimas
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfigūracijos failas
 
-Visa tai saugoma `~/.config/omarchy/shell.json`, po `bar` raktu. Štai apkarpyta versija:
+Visa tai saugoma `~/.config/sigmaos/shell.json`, po `bar` raktu. Štai apkarpyta versija:
 
 ```json
 {
@@ -125,20 +125,20 @@ Visa tai saugoma `~/.config/omarchy/shell.json`, po `bar` raktu. Štai apkarpyta
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Kiekvienas valdiklis yra vienas įrašas viename iš penkių išdėstymo masyvų, o jo nustatymai yra tame pačiame įraše – nėra atskiro nustatymų failo ir nėra `config` poobjekčio. Laikrodžio `format`, `formatAlt` (tai, į ką perjungia dešinysis spustelėjimas) ir `verticalFormat` visi gyvena tiesiai ten, ant `{ "id": "omarchy.clock" }`.
+Kiekvienas valdiklis yra vienas įrašas viename iš penkių išdėstymo masyvų, o jo nustatymai yra tame pačiame įraše – nėra atskiro nustatymų failo ir nėra `config` poobjekčio. Laikrodžio `format`, `formatAlt` (tai, į ką perjungia dešinysis spustelėjimas) ir `verticalFormat` visi gyvena tiesiai ten, ant `{ "id": "sigmaos.clock" }`.
 
 `center` yra dėžė juostos viduryje: viskas joje yra centre ekrane kaip viena grupė. `centerBegin` ir `centerEnd` kabo abiejose dėžės pusėse, todėl laikrodis lieka pačiame centre net kai oras ir naujinimo ženklelis ateina ir išeina. Įdėkite daugiau nei vieną valdiklį į `center` ir jie bus centre kartu; palikite tuščią ir `centerBegin` bei `centerEnd` susitiks juostos viduryje.
 
-Viena taisyklė, kurią verta įsisavinti: **kai turite savo `shell.json`, jis yra kanoninis**. Kol nieko nepritaikote, apvalkalas skaito numatytąjį Omarchy failą. Tą akimirką, kai nutempiate valdiklį, įvykdote `omarchy bar` arba patys redaguojate failą, jis jūsų – nėra gilaus suliejimo, todėl nauji numatytieji valdikliai būsimuose Omarchy leidimuose jūsų juostoje savaime neatsiras. `omarchy bar defaults` grąžina pristatomą išdėstymą, kai tik norite švaraus lapo.
+Viena taisyklė, kurią verta įsisavinti: **kai turite savo `shell.json`, jis yra kanoninis**. Kol nieko nepritaikote, apvalkalas skaito numatytąjį SigmaOS failą. Tą akimirką, kai nutempiate valdiklį, įvykdote `sigmaos bar` arba patys redaguojate failą, jis jūsų – nėra gilaus suliejimo, todėl nauji numatytieji valdikliai būsimuose SigmaOS leidimuose jūsų juostoje savaime neatsiras. `sigmaos bar defaults` grąžina pristatomą išdėstymą, kai tik norite švaraus lapo.
 
 Tame pačiame faile taip pat yra jūsų neveikimo laikai aukščiausiame lygmenyje, už `bar` rakto: `idle.screensaver` ir `idle.lock`, abu sekundėmis nuo tada, kai tapote neaktyvūs. Taigi numatytoji ekrano užsklanda įsijungia po 150 sekundžių, o užraktas – po 300.

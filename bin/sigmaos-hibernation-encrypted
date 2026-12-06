@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# omarchy:summary=Check that every disk swap a hibernation image can go to is encrypted
+# sigmaos:summary=Check that every disk swap a hibernation image can go to is encrypted
 
 swaps=$(swapon --show=NAME --noheadings --raw | grep -v '^/dev/zram')
 [[ -n $swaps ]] || exit 1

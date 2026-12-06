@@ -1,8 +1,8 @@
 # Navigasjon
 
-Alt i Omarchy skjer via tastaturet — _ALT!_ Når systemet starter første gang, kan du bokstavelig talt ikke gjøre noe med bare musen. Men du kan trykke `Super + Space` for å vise Omarchy-menyen, og herfra kan du gjøre omtrent alt.
+Alt i SigmaOS skjer via tastaturet — _ALT!_ Når systemet starter første gang, kan du bokstavelig talt ikke gjøre noe med bare musen. Men du kan trykke `Super + Space` for å vise SigmaOS-menyen, og herfra kan du gjøre omtrent alt.
 
-Men Omarchy-menyen er ikke engang ment å være hovedmåten å betjene systemet på mesteparten av tiden. Vi kan gjøre det raskere enn det! Alle de viktigste applikasjonene er bundet direkte til egne hurtigtaster. Du starter terminalen med `Super + Return` og en nettleser med `Super + Shift + Return`. Prøv å gjøre det ene etter det andre, så ser du magien med Hyprlands tiling i aksjon:
+Men SigmaOS-menyen er ikke engang ment å være hovedmåten å betjene systemet på mesteparten av tiden. Vi kan gjøre det raskere enn det! Alle de viktigste applikasjonene er bundet direkte til egne hurtigtaster. Du starter terminalen med `Super + Return` og en nettleser med `Super + Shift + Return`. Prøv å gjøre det ene etter det andre, så ser du magien med Hyprlands tiling i aksjon:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Du kan også gå til fullskjerm med `Super + F` eller til og med bare full bredd
 
 ### Dwindle vs rulleoppsett
 
-Omarchys standardoppsett heter dwindle. Det holder alle vinduene du åpner på ett enkelt arbeidsområde synlige til enhver tid, selv om det må krympe dem.
+SigmaOSs standardoppsett heter dwindle. Det holder alle vinduene du åpner på ett enkelt arbeidsområde synlige til enhver tid, selv om det må krympe dem.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Et flytende arbeidsområde fungerer som et tradisjonelt skrivebord: vinduer overlapper, og du flytter og endrer størrelse på dem selv. Hvert vindu får en tittellinje i temaets farger, med knapper for å minimere, maksimere og lukke. `Super + M` minimerer også det fokuserte vinduet. Et minimert vindu venter i dokken; klikk på appen dets for å hente det tilbake. Klikk på et vindu for å bringe det frem. Endre størrelse på det fra en hvilken som helst kant eller et hvilket som helst hjørne. Dobbeltklikk på en tittellinje for å maksimere vinduet mens toppbaren fortsatt er synlig, og igjen for å få den gamle størrelsen tilbake. Chrome og andre Chromium-baserte nettlesere, Disks og Document Viewer hopper over tittellinjen og bruker sin egen overskrift i stedet; `Super + Alt + F` maksimerer dem, og `Super + M` minimerer dem.
 
-Et flytende arbeidsområde viser også en dokk, med de festede appene dine, alt som kjører, og et rutenett med hver app bak apper-knappen, som `Super + Alt + Space` og _Apper_ i Omarchy-menyen også åpner. Høyreklikk på en app på rutenettet, eller trykk `Delete`, for å avinstallere den. Klikk på en app for å åpne den, eller for å bringe vinduet dens frem; klikk igjen for å bla gjennom vinduene dens. Files henter bare tilbake et vindu fra arbeidsområdet du er på og åpner ellers et nytt, og Terminal og Agent starter alltid et nytt, selv om et minimert vindu kommer tilbake først. Midtklikk åpner et nytt vindu. Dra et ikon langs dokken for å flytte det; å dra en app som kjører inn blant de andre beholder den der. Høyreklikk for å beholde en app i dokken, ta den ut, eller avslutte den. Dokken viker unna et fullskjermvindu. Høyreklikk på apper-knappen for å flytte dokken til en annen kant eller få den til å skjule seg til pekeren når kanten dens. Posisjonen er også under _Utseende > Dock > Dock-posisjon_, og `omarchy dock position left` og `omarchy dock autohide on` setter begge fra en terminal. Apper du beholder i dokken, er falmet mens de ikke kjører.
+Et flytende arbeidsområde viser også en dokk, med de festede appene dine, alt som kjører, og et rutenett med hver app bak apper-knappen, som `Super + Alt + Space` og _Apper_ i SigmaOS-menyen også åpner. Høyreklikk på en app på rutenettet, eller trykk `Delete`, for å avinstallere den. Klikk på en app for å åpne den, eller for å bringe vinduet dens frem; klikk igjen for å bla gjennom vinduene dens. Files henter bare tilbake et vindu fra arbeidsområdet du er på og åpner ellers et nytt, og Terminal og Agent starter alltid et nytt, selv om et minimert vindu kommer tilbake først. Midtklikk åpner et nytt vindu. Dra et ikon langs dokken for å flytte det; å dra en app som kjører inn blant de andre beholder den der. Høyreklikk for å beholde en app i dokken, ta den ut, eller avslutte den. Dokken viker unna et fullskjermvindu. Høyreklikk på apper-knappen for å flytte dokken til en annen kant eller få den til å skjule seg til pekeren når kanten dens. Posisjonen er også under _Utseende > Dock > Dock-posisjon_, og `sigmaos dock position left` og `sigmaos dock autohide on` setter begge fra en terminal. Apper du beholder i dokken, er falmet mens de ikke kjører.
 
-Nye arbeidsområder, og alle du ikke har gitt et eget oppsett med `Super + L`, bruker standardoppsettet. Å endre standarden tilbakestiller hvert arbeidsområde uten vinduer til den, mens ett med vinduer på beholder oppsettet det har. Et vindu minimert til dokken teller fortsatt som et vindu på arbeidsområdet det forlot. Velg det under _Utseende > Arbeidsområdeoppsett_: Flislegging, Rulling, eller Flytende. `omarchy hyprland workspace layout default scrolling` setter det fra en terminal.
+Nye arbeidsområder, og alle du ikke har gitt et eget oppsett med `Super + L`, bruker standardoppsettet. Å endre standarden tilbakestiller hvert arbeidsområde uten vinduer til den, mens ett med vinduer på beholder oppsettet det har. Et vindu minimert til dokken teller fortsatt som et vindu på arbeidsområdet det forlot. Velg det under _Utseende > Arbeidsområdeoppsett_: Flislegging, Rulling, eller Flytende. `sigmaos hyprland workspace layout default scrolling` setter det fra en terminal.
 
 ### Gruppering av vinduer
 

@@ -1,8 +1,8 @@
 # 主题
 
-Omarchy 附带二十三款精美主题。你可以通过 Omarchy 菜单（`Super + Space`）中的 _外观 > 主题_ 在它们之间进行选择，或者使用 `Super + Ctrl + T` 直接跳转到主题选择器。
+SigmaOS 附带二十三款精美主题。你可以通过 SigmaOS 菜单（`Super + Space`）中的 _外观 > 主题_ 在它们之间进行选择，或者使用 `Super + Ctrl + T` 直接跳转到主题选择器。
 
-每个主题都会为桌面、终端、neovim、活动屏幕（btop）、你的浏览器（Chrome、Chromium、Edge 或 Brave）以及整个 Omarchy shell 设置样式：顶部栏、菜单、通知、OSD 和锁屏。（对于 Obsidian，你必须在应用内通过 _外观 > 主题_ 手动选择 Omarchy 主题）。
+每个主题都会为桌面、终端、neovim、活动屏幕（btop）、你的浏览器（Chrome、Chromium、Edge 或 Brave）以及整个 SigmaOS shell 设置样式：顶部栏、菜单、通知、OSD 和锁屏。（对于 Obsidian，你必须在应用内通过 _外观 > 主题_ 手动选择 SigmaOS 主题）。
 
 主题有一组背景图片，你可以使用 `Super + Ctrl + W` 在它们之间进行选择。
 
@@ -85,9 +85,9 @@ _Starship_
 - _Arcade_ 将相同的应用绘制为 8 位像素艺术，就像老式游戏机那样。
 - _Original_ 以应用制造商提供的图标显示每个应用。
 
-你可以通过 _安装 > 样式 > 图标_（或 `omarchy icons install <git url>`）安装其他人制作的图标集，并通过 _移除 > 图标_ 再次将其移除。_更新 > 额外图标_ 会获取你已安装图标集的最新版本。
+你可以通过 _安装 > 样式 > 图标_（或 `sigmaos icons install <git url>`）安装其他人制作的图标集，并通过 _移除 > 图标_ 再次将其移除。_更新 > 额外图标_ 会获取你已安装图标集的最新版本。
 
-要制作你自己的图标集，请将图标放在 `~/.config/omarchy/icons/<name>/` 中，每个应用一个文件，并以应用 `.desktop` 文件的 `Icon=` 行来命名。以 `.svg` 结尾的文件将按原样显示。以 `.svg.tpl` 结尾的文件会以主题的颜色绘制：在需要填写颜色的位置，写上 `{{ icon_main }}`、`{{ icon_mark }}`、`{{ icon_paper }}`、`{{ icon_body }}`、`{{ icon_edge }}`、`{{ icon_ink }}` 或 `{{ icon_shadow }}`。`/usr/share/omarchy/icons/papercraft/` 中的默认图标集是一个很好的起点。添加一个 `preview.png`，以便在选择器中显示你的图标集；如果没有，Omarchy 会根据你的图标绘制一个预览。要更改默认图标集中的单个图标，请将你的版本放在 `~/.config/omarchy/icons/papercraft/` 中。
+要制作你自己的图标集，请将图标放在 `~/.config/sigmaos/icons/<name>/` 中，每个应用一个文件，并以应用 `.desktop` 文件的 `Icon=` 行来命名。以 `.svg` 结尾的文件将按原样显示。以 `.svg.tpl` 结尾的文件会以主题的颜色绘制：在需要填写颜色的位置，写上 `{{ icon_main }}`、`{{ icon_mark }}`、`{{ icon_paper }}`、`{{ icon_body }}`、`{{ icon_edge }}`、`{{ icon_ink }}` 或 `{{ icon_shadow }}`。`/usr/share/sigmaos/icons/papercraft/` 中的默认图标集是一个很好的起点。添加一个 `preview.png`，以便在选择器中显示你的图标集；如果没有，SigmaOS 会根据你的图标绘制一个预览。要更改默认图标集中的单个图标，请将你的版本放在 `~/.config/sigmaos/icons/papercraft/` 中。
 
 ### 解锁界面
 

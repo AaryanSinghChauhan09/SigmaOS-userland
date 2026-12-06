@@ -1,5 +1,5 @@
 {
-  "name": "Omarchy",
+  "name": "SigmaOS",
   "base": "{{ theme_type }}",
   "overrides": {
     "claude": "{{ accent }}",

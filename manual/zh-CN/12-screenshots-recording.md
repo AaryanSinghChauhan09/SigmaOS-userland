@@ -22,7 +22,7 @@
 
 保存的截图默认落在 `~/Pictures/Screenshots`，名称如 `screenshot-2026-08-13_14-22-05-firefox.png`。设置 `OMASNAP_SCREENSHOT_DIR` 可以使用其他目录——有关会话环境变量应放在哪里，请参阅[常见问题](46-faq.md)。Omasnap 会在保存第一张截图时创建该目录。在 `~/.config/omasnap/omasnap.conf` 中设置 `[output] autosave = false` 可以禁用自动保存；此后捕获内容只会被复制，并在一个预览中显示 7 秒，你可以用它的固定按钮或 `Ctrl + P` 让它一直留在屏幕上。
 
-在终端中，`omarchy screenshot` 会打开同一个覆盖层，你还可以选择它的起始模式：`omarchy capture screenshot region`、`windows`、`fullscreen` 或 `scroll`。第二个参数为 `copy` 或 `save` 时，会把截图直接发送到那个目的地。要在输出前编辑，请使用 `omarchy screenshot --editor=overlay` 打开全屏编辑器，或使用 `omarchy screenshot --editor=window` 打开一个单独的窗口。
+在终端中，`sigmaos screenshot` 会打开同一个覆盖层，你还可以选择它的起始模式：`sigmaos capture screenshot region`、`windows`、`fullscreen` 或 `scroll`。第二个参数为 `copy` 或 `save` 时，会把截图直接发送到那个目的地。要在输出前编辑，请使用 `sigmaos screenshot --editor=overlay` 打开全屏编辑器，或使用 `sigmaos screenshot --editor=window` 打开一个单独的窗口。
 
 ### 用键盘操控选择器
 
@@ -41,9 +41,9 @@
 
 ## 屏幕录制
 
-`Alt + Print Screen` 会打开 _Trigger > Capture > Screenrecord_，它会询问你希望音轨里有什么：无音频、桌面音频、桌面加麦克风，或桌面加麦克风加摄像头。最后一项只有在你确实插了摄像头时才会出现。选好一项后，Omarchy 的录制选择器会让你拖出一个区域，或点击一个窗口或显示器。
+`Alt + Print Screen` 会打开 _Trigger > Capture > Screenrecord_，它会询问你希望音轨里有什么：无音频、桌面音频、桌面加麦克风，或桌面加麦克风加摄像头。最后一项只有在你确实插了摄像头时才会出现。选好一项后，SigmaOS 的录制选择器会让你拖出一个区域，或点击一个窗口或显示器。
 
-录制在 gpu-screen-recorder 上运行，它以 60fps 在 GPU 上编码，必要时回退到 CPU；在它不支持的 GPU 上，例如 Apple Silicon 的，Omarchy 改用 wf-recorder 录制。结果是一个位于 `~/Videos` 的 MP4，名为 `screenrecording-2026-08-13_14-22-05.mp4`。设置 `OMARCHY_SCREENRECORD_DIR` 可以更改这一点——但请注意，与截图目录不同，这个目录必须已经存在，否则录制会拒绝启动。
+录制在 gpu-screen-recorder 上运行，它以 60fps 在 GPU 上编码，必要时回退到 CPU；在它不支持的 GPU 上，例如 Apple Silicon 的，SigmaOS 改用 wf-recorder 录制。结果是一个位于 `~/Videos` 的 MP4，名为 `screenrecording-2026-08-13_14-22-05.mp4`。设置 `SIGMAOS_SCREENRECORD_DIR` 可以更改这一点——但请注意，与截图目录不同，这个目录必须已经存在，否则录制会拒绝启动。
 
 录制时，栏中会出现一个小指示器。点击它即可停止。你也可以再次按 `Alt + Print Screen` 停止，或使用 _Trigger > Capture > Screenrecord_ 下的 _Stop Screenrecording_ 条目停止，它只在确实有内容正在录制时才会出现。
 
@@ -60,7 +60,7 @@
 
 共有三种尺寸——小、中、大——快捷键可以在它们之间步进。中是默认尺寸。它们与录制内容成比例，所以无论你录制的是 1080p 显示器还是 6K 显示器，摄像头在画面中占的份额都相同。而且如果你录制的是一个区域而不是整个显示屏，覆盖层会锚定到那个区域的角落而不是显示器的角落，所以它会一直留在画面内。
 
-你也可以用 `omarchy-capture-webcam-resize small` 直接调用它，或用 `reset` 回到中尺寸。
+你也可以用 `sigmaos-capture-webcam-resize small` 直接调用它，或用 `reset` 回到中尺寸。
 
 ## 文字、QR 码和颜色
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ 对 QR 码做同样的事。选择包含该码的�
 
 图片会转为 jpg 或 png，可选高、中、低，它们会把宽度上限分别设为 3160、2160 和 1080 像素。视频会转为 mp4 或动态 gif，可选 4k、1080p 或 720p。转换后的文件会写在原文件旁边，名称中带有分辨率——`demo-1080p.mp4`——并且路径会以文件 URI 的形式复制到剪贴板，所以你可以把它直接粘贴到接受文件拖放的应用中。
 
-如果你已经知道自己想要什么，它也可以在终端中工作：`omarchy transcode ~/Videos/demo.mov mp4 1080p`。还有一个 `omarchy transcode ascii`，它会把图片转成 ASCII 艺术——那个主要用于[品牌](41-branding.md)。
+如果你已经知道自己想要什么，它也可以在终端中工作：`sigmaos transcode ~/Videos/demo.mov mp4 1080p`。还有一个 `sigmaos transcode ascii`，它会把图片转成 ASCII 艺术——那个主要用于[品牌](41-branding.md)。
 
 ## 把它发送到某处
 

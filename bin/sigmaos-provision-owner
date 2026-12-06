@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# omarchy:summary=First-boot provisioning: create the user on a machine installed in deferred provisioning
-# omarchy:requires-sudo=true
-# omarchy:hidden=true
+# sigmaos:summary=First-boot provisioning: create the user on a machine installed in deferred provisioning
+# sigmaos:requires-sudo=true
+# sigmaos:hidden=true
 
-# Runs on tty1 via omarchy-provision-owner.service when /var/lib/omarchy/provisioning/pending
-# exists — the state a deferred-provisioning ISO install or omarchy-system-factory-reset leaves
+# Runs on tty1 via sigmaos-provision-owner.service when /var/lib/sigmaos/provisioning/pending
+# exists — the state a deferred-provisioning ISO install or sigmaos-system-factory-reset leaves
 # behind. Asks what the installer asks, in its order and on its screens (the
 # language, the keyboard, then the account), then for the OEM's agreement where
 # the install laid one down (install/provisioning/oem.sh), creates the user
@@ -13,16 +13,16 @@
 # the throwaway install passphrase to the user's password, and hands off to SDDM.
 # A platform whose boot package owns its boot chain prepares it, drops the
 # install key's unlock from it and records the kept key slot through
-# omarchy-lifecycle-dispatch.
+# sigmaos-lifecycle-dispatch.
 
 set -euo pipefail
 
-PROVISIONING_DIR=/var/lib/omarchy/provisioning
-OMARCHY_PATH="${OMARCHY_PATH:-/usr/share/omarchy}"
-LOG_FILE=/var/log/omarchy-provision-owner.log
+PROVISIONING_DIR=/var/lib/sigmaos/provisioning
+SIGMAOS_PATH="${SIGMAOS_PATH:-/usr/share/sigmaos}"
+LOG_FILE=/var/log/sigmaos-provision-owner.log
 
 if (( EUID != 0 )); then
-  echo "Error: omarchy-provision-owner must run as root" >&2
+  echo "Error: sigmaos-provision-owner must run as root" >&2
   exit 1
 fi
 
@@ -31,46 +31,46 @@ fi
 # Never set up a user on a half-wiped system: while a factory wipe is still
 # pending (i.e. it failed this boot), stand down and let it retry next boot.
 if [[ -f $PROVISIONING_DIR/wipe-pending ]]; then
-  echo "omarchy-provision-owner: factory wipe still pending; not running user setup" >&2
+  echo "sigmaos-provision-owner: factory wipe still pending; not running user setup" >&2
   exit 1
 fi
 
-export PATH="$OMARCHY_PATH/bin:$PATH"
+export PATH="$SIGMAOS_PATH/bin:$PATH"
 
 REKEY_STATE=$PROVISIONING_DIR/luks-rekey.state
-source "$OMARCHY_PATH/install/provisioning/luks-rekey.sh"
+source "$SIGMAOS_PATH/install/provisioning/luks-rekey.sh"
 
 # The shared setup form — the same questions, prompts, and validation the ISO
 # configurator's user step asks. The ISO vendors this very file out of the
 # runtime package it bundles, so an install and the first boot that finishes it
 # can never offer different layouts or accept different usernames.
-source "$OMARCHY_PATH/install/provisioning/setup-form.sh"
+source "$SIGMAOS_PATH/install/provisioning/setup-form.sh"
 
 # The installer's console font, from the same file the ISO vendors.
-source "$OMARCHY_PATH/install/provisioning/console-font.sh"
+source "$SIGMAOS_PATH/install/provisioning/console-font.sh"
 
 # Setup is drawn in kmscon, as the installer is. kmscon takes its keyboard
 # layout and font once, at its start: when the keyboard step changes either,
 # the attempt saves its answers to KMSCON_RESUME and exits KMSCON_RELAUNCH, and
 # main starts kmscon again to carry on from the account step.
-source "$OMARCHY_PATH/install/provisioning/kmscon.sh"
-KMSCON_STATE=/run/omarchy-provision-owner
+source "$SIGMAOS_PATH/install/provisioning/kmscon.sh"
+KMSCON_STATE=/run/sigmaos-provision-owner
 KMSCON_RESUME=$KMSCON_STATE/resume
 KMSCON_RELAUNCH=75
 # kmscon's fonts draw what the console's cannot.
-[[ ${OMARCHY_KMSCON:-} != 1 ]] || OMARCHY_FORM_CONSOLE_LANGUAGES+=" ja ko zh-CN zh-TW"
+[[ ${SIGMAOS_KMSCON:-} != 1 ]] || SIGMAOS_FORM_CONSOLE_LANGUAGES+=" ja ko zh-CN zh-TW"
 
 # What the OEM that prepared this machine left for its owner, if one did.
-source "$OMARCHY_PATH/install/provisioning/oem.sh"
-omarchy_oem_load
+source "$SIGMAOS_PATH/install/provisioning/oem.sh"
+sigmaos_oem_load
 
 # Unlike a fresh install target, this machine already has accounts; a pinned
 # resume (below) bypasses the prompt entirely.
-omarchy_username_taken() { getent passwd "$1" >/dev/null; }
+sigmaos_username_taken() { getent passwd "$1" >/dev/null; }
 
-# Every screen is laid out in a column the width of the Omarchy logo, which
+# Every screen is laid out in a column the width of the SigmaOS logo, which
 # heads the steps of the form.
-LOGO_PATH="$OMARCHY_PATH/logo.txt"
+LOGO_PATH="$SIGMAOS_PATH/logo.txt"
 LOGO_WIDTH=$(awk '{ if (length > max) max = length } END { print max+0 }' "$LOGO_PATH" 2>/dev/null || echo 0)
 LOGO_HEIGHT=$(wc -l <"$LOGO_PATH" 2>/dev/null || echo 0)
 (( LOGO_WIDTH > 0 )) || LOGO_WIDTH=81
@@ -79,25 +79,25 @@ LOGO_COLOR=2
 
 # The screens setup opens and ends on, the greeter and the agreement, carry
 # the brand: an OEM's logo where it left one, in its colour where it named one
-# (the palette's bright red, which setup draws nothing else in), else Omarchy's.
+# (the palette's bright red, which setup draws nothing else in), else SigmaOS's.
 brand_logo() {
   BRAND_LOGO_PATH=$1
   BRAND_LOGO_WIDTH=$(awk '{ if (length > max) max = length } END { print max+0 }' "$1" 2>/dev/null || echo 0)
   BRAND_LOGO_HEIGHT=$(wc -l <"$1" 2>/dev/null || echo 0)
   (( BRAND_LOGO_HEIGHT > 0 )) || BRAND_LOGO_HEIGHT=1
 }
-brand_logo "${OMARCHY_OEM_LOGO:-$LOGO_PATH}"
+brand_logo "${SIGMAOS_OEM_LOGO:-$LOGO_PATH}"
 BRAND_LOGO_COLOR=2
 BRAND_SHIMMER=(2 10 6 10)
-if [[ -n $OMARCHY_OEM_COLOR ]]; then
+if [[ -n $SIGMAOS_OEM_COLOR ]]; then
   BRAND_LOGO_COLOR=9
   BRAND_SHIMMER=(9 9 15 9)
 fi
 
 # The language setup is in: what an attempt picked, for the retry that follows a
 # failed one, and the preset the installed system reads its language from.
-LANGUAGE_FILE=/run/omarchy-provision-owner.language
-LANGUAGE_MARKER=/etc/omarchy/language
+LANGUAGE_FILE=/run/sigmaos-provision-owner.language
+LANGUAGE_MARKER=/etc/sigmaos/language
 
 # The installer's font at the installer's size (console-font.sh), so first boot
 # reads as the screen the install left. A system without Terminus keeps the
@@ -106,14 +106,14 @@ fit_console_font() {
   local tty
   tty=$(tty 2>/dev/null) || tty=""
   [[ $tty == /dev/tty[0-9]* ]] || return 0
-  omarchy_console_font "$tty" || OMARCHY_FORM_CONSOLE_LANGUAGES=en
+  sigmaos_console_font "$tty" || SIGMAOS_FORM_CONSOLE_LANGUAGES=en
 }
 
 # An OEM's logo may be drawn in braille dots, which the console font has none
 # of: for as long as a branded screen is up the font draws the ones this logo
 # uses, in place of characters that neither the logo nor that screen's text
 # does. fit_console_font puts the form's font back. A console that cannot be
-# given them shows Omarchy's logo instead.
+# given them shows SigmaOS's logo instead.
 brand_console_font() {
   local tty
   # U+2800 to U+28FF, by their bytes: a range of the characters needs a locale that collates them.
@@ -121,8 +121,8 @@ brand_console_font() {
   tty=$(tty 2>/dev/null) || tty=""
   [[ $tty == /dev/tty[0-9]* ]] || return 0
 
-  omarchy_console_font "$tty" "$BRAND_LOGO_PATH" "${OMARCHY_OEM_DIR:-/etc/omarchy/oem}/oem.json" ${OMARCHY_OEM_EULA:+"$OMARCHY_OEM_EULA"} \
-    "$OMARCHY_PATH/default/i18n/en/cli.json" "$OMARCHY_PATH/default/i18n/${OMARCHY_FORM_LANGUAGE:-en}/cli.json" || brand_logo "$LOGO_PATH"
+  sigmaos_console_font "$tty" "$BRAND_LOGO_PATH" "${SIGMAOS_OEM_DIR:-/etc/sigmaos/oem}/oem.json" ${SIGMAOS_OEM_EULA:+"$SIGMAOS_OEM_EULA"} \
+    "$SIGMAOS_PATH/default/i18n/en/cli.json" "$SIGMAOS_PATH/default/i18n/${SIGMAOS_FORM_LANGUAGE:-en}/cli.json" || brand_logo "$LOGO_PATH"
 }
 
 # Same Tokyo Night VT palette the ISO configurator sets, so the first-boot
@@ -135,7 +135,7 @@ set_tokyo_night_colors() {
   echo -en "\e]P9f7768e"; echo -en "\e]PA9ece6a"; echo -en "\e]PBe0af68"
   echo -en "\e]PC7aa2f7"; echo -en "\e]PDbb9af7"; echo -en "\e]PE7dcfff"
   echo -en "\e]PFc0caf5"
-  [[ -z $OMARCHY_OEM_COLOR ]] || echo -en "\e]P9${OMARCHY_OEM_COLOR#\#}"
+  [[ -z $SIGMAOS_OEM_COLOR ]] || echo -en "\e]P9${SIGMAOS_OEM_COLOR#\#}"
   echo -en "\033[0m"
   clear
 }
@@ -146,8 +146,8 @@ initial_language() {
   local code=""
   [[ -r $LANGUAGE_FILE ]] && { read -r code <"$LANGUAGE_FILE" || true; }
   [[ -n $code || ! -r $LANGUAGE_MARKER ]] || read -r code <"$LANGUAGE_MARKER" || true
-  jq -e --arg code "$code" 'has($code)' "$OMARCHY_PATH/default/i18n/locales.json" >/dev/null 2>&1 || code=en
-  omarchy_form_use_language "$code"
+  jq -e --arg code "$code" 'has($code)' "$SIGMAOS_PATH/default/i18n/locales.json" >/dev/null 2>&1 || code=en
+  sigmaos_form_use_language "$code"
 }
 
 measure_terminal() {
@@ -204,7 +204,7 @@ log_step() {
 # started on: the same traced icon, percentage and rotating tips. Position =
 # max(floor, work) in per-mille, monotonic; the floor is asymptotic per phase
 # band and the work signal counts finalize-user's run_logged scripts in the log.
-source "$OMARCHY_PATH/install/provisioning/progress-icon.sh"
+source "$SIGMAOS_PATH/install/provisioning/progress-icon.sh"
 
 CSI=$'\033['
 RESET="${CSI}0m"
@@ -214,34 +214,34 @@ SHOW_CURSOR="${CSI}?25h"
 CLEAR="${CSI}2J${CSI}H"
 BRAND_LOGO_SGR="${CSI}$((BRAND_LOGO_COLOR < 8 ? 30 + BRAND_LOGO_COLOR : 82 + BRAND_LOGO_COLOR))m"
 
-STATE_FILE=/run/omarchy-provision-owner.state
-FINALIZE_WARNING_FLAG=/run/omarchy-provision-owner.finalize-warning
+STATE_FILE=/run/sigmaos-provision-owner.state
+FINALIZE_WARNING_FLAG=/run/sigmaos-provision-owner.finalize-warning
 
 # Read once the language is known; each key is spelled out so the catalog
 # check can see it is used.
 load_tips() {
   tips=(
-    "$(omarchy_form_text ownerSetup.tip.menu)"
-    "$(omarchy_form_text ownerSetup.tip.keybindings)"
-    "$(omarchy_form_text ownerSetup.tip.superKey)"
-    "$(omarchy_form_text ownerSetup.tip.signPdfs)"
-    "$(omarchy_form_text ownerSetup.tip.localSend)"
-    "$(omarchy_form_text ownerSetup.tip.webApps)"
-    "$(omarchy_form_text ownerSetup.tip.terminal)"
-    "$(omarchy_form_text ownerSetup.tip.media)"
-    "$(omarchy_form_text ownerSetup.tip.ocr)"
-    "$(omarchy_form_text ownerSetup.tip.screenshots)"
-    "$(omarchy_form_text ownerSetup.tip.reminders)"
-    "$(omarchy_form_text ownerSetup.tip.themes)"
-    "$(omarchy_form_text ownerSetup.tip.transparentBar)"
-    "$(omarchy_form_text ownerSetup.tip.windows)"
-    "$(omarchy_form_text ownerSetup.tip.clipboard)"
-    "$(omarchy_form_text ownerSetup.tip.workspaces)"
-    "$(omarchy_form_text ownerSetup.tip.colorPicker)"
-    "$(omarchy_form_text ownerSetup.tip.update)"
+    "$(sigmaos_form_text ownerSetup.tip.menu)"
+    "$(sigmaos_form_text ownerSetup.tip.keybindings)"
+    "$(sigmaos_form_text ownerSetup.tip.superKey)"
+    "$(sigmaos_form_text ownerSetup.tip.signPdfs)"
+    "$(sigmaos_form_text ownerSetup.tip.localSend)"
+    "$(sigmaos_form_text ownerSetup.tip.webApps)"
+    "$(sigmaos_form_text ownerSetup.tip.terminal)"
+    "$(sigmaos_form_text ownerSetup.tip.media)"
+    "$(sigmaos_form_text ownerSetup.tip.ocr)"
+    "$(sigmaos_form_text ownerSetup.tip.screenshots)"
+    "$(sigmaos_form_text ownerSetup.tip.reminders)"
+    "$(sigmaos_form_text ownerSetup.tip.themes)"
+    "$(sigmaos_form_text ownerSetup.tip.transparentBar)"
+    "$(sigmaos_form_text ownerSetup.tip.windows)"
+    "$(sigmaos_form_text ownerSetup.tip.clipboard)"
+    "$(sigmaos_form_text ownerSetup.tip.workspaces)"
+    "$(sigmaos_form_text ownerSetup.tip.colorPicker)"
+    "$(sigmaos_form_text ownerSetup.tip.update)"
   )
-  SETUP_TIP_LINE=$(omarchy_form_text ownerSetup.tipLine)
-  SETUP_STATUS=$(omarchy_form_text ownerSetup.progress)
+  SETUP_TIP_LINE=$(sigmaos_form_text ownerSetup.tipLine)
+  SETUP_STATUS=$(sigmaos_form_text ownerSetup.progress)
 }
 
 term_cols() {
@@ -317,7 +317,7 @@ SETUP_PHASE_T0=0
 SETUP_T0=0
 NOW=0
 FINALIZE_BASE=-1
-FINALIZE_TOTAL=$(grep -c '^run_logged' "$OMARCHY_PATH/install/user/all.sh" 2>/dev/null || echo 0)
+FINALIZE_TOTAL=$(grep -c '^run_logged' "$SIGMAOS_PATH/install/user/all.sh" 2>/dev/null || echo 0)
 
 # Whether this boot will re-key LUKS (encrypted installs stage a throwaway key).
 # The re-key rebuilds the UKI and is the slowest single step, so it needs a wide
@@ -412,7 +412,7 @@ render_setup_finish() {
 
 # The first thing a new owner sees, shown once before the keyboard step:
 # the logo (vertically centered like the boot logo) running a looping ColorShift,
-# the Omarchy tagline, and a hint. Return skips ahead into setup at any time.
+# the SigmaOS tagline, and a hint. Return skips ahead into setup at any time.
 greeter_screen() {
   local anim="" drawn_sig cur_sig resized=0
 
@@ -431,7 +431,7 @@ greeter_screen() {
     rows=$(stty size 2>/dev/null </dev/tty | awk '{print $1}')
     [[ $rows =~ ^[0-9]+$ ]] || rows=${LINES:-24}
 
-    tagline=${OMARCHY_OEM_TAGLINE:-"Beautiful, Fun & Agentic Linux by DHH"}
+    tagline=${SIGMAOS_OEM_TAGLINE:-"Beautiful, Fun & Agentic Linux by DHH"}
     hint="Press Return to Start Setup"
 
     printf '%s%s' "$HIDE_CURSOR" "$CLEAR"
@@ -491,12 +491,12 @@ greeter_screen() {
     # kmscon draws 256-colour codes as xterm's own colours, not the palette's,
     # and draws 24-bit ones as given: there the stops are the palette's colours.
     local stops=("${BRAND_SHIMMER[@]}" "$BRAND_LOGO_COLOR") indexed=(--xterm-colors) i
-    if [[ ${OMARCHY_KMSCON:-} == 1 ]]; then
+    if [[ ${SIGMAOS_KMSCON:-} == 1 ]]; then
       indexed=()
       for i in "${!stops[@]}"; do
         case ${stops[i]} in
           6) stops[i]=7dcfff ;;
-          9) stops[i]=${OMARCHY_OEM_COLOR#\#} ;;
+          9) stops[i]=${SIGMAOS_OEM_COLOR#\#} ;;
           15) stops[i]=c0caf5 ;;
           *) stops[i]=9ece6a ;;
         esac
@@ -580,7 +580,7 @@ greeter_screen() {
   fit_console_font
 }
 
-# The first screen, as in the installer: every Omarchy language, and the rest of
+# The first screen, as in the installer: every SigmaOS language, and the rest of
 # setup in the one picked where the console can draw it. Esc has nothing to go
 # back to, so it asks again. Ctrl+C is the way out of a screen the owner cannot
 # get past: see confirm_reboot.
@@ -590,11 +590,11 @@ language_form() {
   while true; do
     clear_logo
     echo
-    say "$(omarchy_form_text setupForm.machineIntro)"
+    say "$(sigmaos_form_text setupForm.machineIntro)"
     echo
-    omarchy_prompt_language && status=0 || status=$?
+    sigmaos_prompt_language && status=0 || status=$?
     ((status == 0)) && break
-    ((status == OMARCHY_FORM_SIGNAL)) && confirm_reboot && exec systemctl reboot
+    ((status == SIGMAOS_FORM_SIGNAL)) && confirm_reboot && exec systemctl reboot
   done
 
   printf '%s\n' "$language" >"$LANGUAGE_FILE"
@@ -614,27 +614,27 @@ keyboard_form() {
   while true; do
     # Under the heading of the steps that follow, so the screen does not
     # shift when the keyboard gives way to them.
-    step "$(omarchy_form_text setupForm.accountIntro)"
-    if ! omarchy_form_language_drawn "$language"; then
+    step "$(sigmaos_form_text setupForm.accountIntro)"
+    if ! sigmaos_form_language_drawn "$language"; then
       # English on purpose: the console cannot draw this language to say it in.
-      say --foreground 8 "Setup stays in English. Omarchy will be in $(omarchy_form_language_label "$language") once set up."
+      say --foreground 8 "Setup stays in English. SigmaOS will be in $(sigmaos_form_language_label "$language") once set up."
       echo
     fi
 
-    omarchy_prompt_keyboard && status=0 || status=$?
+    sigmaos_prompt_keyboard && status=0 || status=$?
     if ((status == 0)); then
       apply_keyboard "$keyboard" && break
       if ((++failures >= 3)); then
         log_step "no keyboard layout could be set after $failures attempts"
-        notice "$(omarchy_form_text ownerSetup.keyboardFailed)" 4
+        notice "$(sigmaos_form_text ownerSetup.keyboardFailed)" 4
         return 1
       fi
-      notice "$(omarchy_form_text ownerSetup.keyboardRetry "${keyboard_label:-$keyboard}")" 4
+      notice "$(sigmaos_form_text ownerSetup.keyboardRetry "${keyboard_label:-$keyboard}")" 4
       continue
     fi
 
     # Esc means "back", to the language picker.
-    if ((status == OMARCHY_FORM_BACK)); then
+    if ((status == SIGMAOS_FORM_BACK)); then
       language_form
       continue
     fi
@@ -646,12 +646,12 @@ keyboard_form() {
     confirm_reboot && exec systemctl reboot
   done
 
-  omarchy_persist_input_selection
+  sigmaos_persist_input_selection
 
   # The password ahead is typed under the layout just picked, and the language
   # reads in its own Han forms: both need kmscon started again.
-  if [[ ${OMARCHY_KMSCON:-} == 1 ]] &&
-    [[ $(omarchy_keymap_xkb "$keyboard") != "$OMARCHY_KMSCON_XKB" || $(omarchy_kmscon_face "$language") != "$OMARCHY_KMSCON_FACE" ]]; then
+  if [[ ${SIGMAOS_KMSCON:-} == 1 ]] &&
+    [[ $(sigmaos_keymap_xkb "$keyboard") != "$SIGMAOS_KMSCON_XKB" || $(sigmaos_kmscon_face "$language") != "$SIGMAOS_KMSCON_FACE" ]]; then
     (
       umask 077
       declare -p language keyboard keyboard_label keyboard_input_method keyboard_xkb_layout 2>/dev/null >"$KMSCON_RESUME"
@@ -663,10 +663,10 @@ keyboard_form() {
 confirm_reboot() {
   clear_logo
   echo
-  say "$(omarchy_form_text ownerSetup.rebootNote)"
+  say "$(sigmaos_form_text ownerSetup.rebootNote)"
   echo
-  gum confirm --affirmative "$(omarchy_form_text ownerSetup.rebootYes)" --negative "$(omarchy_form_text ownerSetup.rebootNo)" \
-    "$(omarchy_form_text ownerSetup.rebootPrompt)"
+  gum confirm --affirmative "$(sigmaos_form_text ownerSetup.rebootYes)" --negative "$(sigmaos_form_text ownerSetup.rebootNo)" \
+    "$(sigmaos_form_text ownerSetup.rebootPrompt)"
 }
 
 # Declining the agreement offers to shut down, and going back to it is the
@@ -674,10 +674,10 @@ confirm_reboot() {
 confirm_shutdown() {
   clear_logo
   echo
-  say --width "$((PADDING_LEFT + LOGO_WIDTH))" "$(omarchy_form_text ownerSetup.eulaDeclined)"
+  say --width "$((PADDING_LEFT + LOGO_WIDTH))" "$(sigmaos_form_text ownerSetup.eulaDeclined)"
   echo
-  gum confirm --default=false --affirmative "$(omarchy_form_text ownerSetup.eulaShutDownYes)" \
-    --negative "$(omarchy_form_text ownerSetup.eulaShutDownNo)" "$(omarchy_form_text ownerSetup.eulaShutDownPrompt)"
+  gum confirm --default=false --affirmative "$(sigmaos_form_text ownerSetup.eulaShutDownYes)" \
+    --negative "$(sigmaos_form_text ownerSetup.eulaShutDownNo)" "$(sigmaos_form_text ownerSetup.eulaShutDownPrompt)"
 }
 
 # The OEM's agreement, where it left one: setup's last question, asked before
@@ -687,7 +687,7 @@ EULA_ACCEPTED_AT=""
 
 eula_form() {
   local status
-  [[ -n $OMARCHY_OEM_EULA ]] || return 0
+  [[ -n $SIGMAOS_OEM_EULA ]] || return 0
 
   # Setup ends as it opened, under the brand.
   printf '\033[H\033[2J'
@@ -698,13 +698,13 @@ eula_form() {
   # that lands while the screen after it is drawn must not end setup.
   trap : INT
   while true; do
-    omarchy_oem_eula && status=0 || status=$?
+    sigmaos_oem_eula && status=0 || status=$?
     if ((status == 0)); then
       EULA_ACCEPTED_AT=$(date -u +%Y-%m-%dT%H:%M:%SZ)
       break
-    elif ((status == OMARCHY_FORM_BACK)); then
+    elif ((status == SIGMAOS_FORM_BACK)); then
       break
-    elif ((status == OMARCHY_FORM_SIGNAL)); then
+    elif ((status == SIGMAOS_FORM_SIGNAL)); then
       confirm_reboot && exec systemctl reboot
     else
       confirm_shutdown && exec systemctl poweroff
@@ -720,17 +720,17 @@ eula_form() {
 # refer to. The hash is of the text as the ISO laid it down.
 record_eula() {
   [[ -n $EULA_ACCEPTED_AT ]] || return 0
-  mkdir -p /var/lib/omarchy/oem
-  jq -n --arg oem "$OMARCHY_OEM_NAME" --arg user "$username" --arg at "$EULA_ACCEPTED_AT" \
-    --arg sha256 "$(sha256sum <"$OMARCHY_OEM_EULA" | cut -d' ' -f1)" \
-    '{oem: $oem, sha256: $sha256, accepted_by: $user, accepted_at: $at}' >/var/lib/omarchy/oem/eula-accepted.json
+  mkdir -p /var/lib/sigmaos/oem
+  jq -n --arg oem "$SIGMAOS_OEM_NAME" --arg user "$username" --arg at "$EULA_ACCEPTED_AT" \
+    --arg sha256 "$(sha256sum <"$SIGMAOS_OEM_EULA" | cut -d' ' -f1)" \
+    '{oem: $oem, sha256: $sha256, accepted_by: $user, accepted_at: $at}' >/var/lib/sigmaos/oem/eula-accepted.json
 }
 
 # /etc/vconsole.conf's XKB settings for the form's keymaps that kbd-model-map
-# lacks (omarchy_keymap_xkb_extra), so the desktop types what the console does.
+# lacks (sigmaos_keymap_xkb_extra), so the desktop types what the console does.
 keyboard_xkb_settings() {
   local layout variant options
-  read -r layout variant options < <(omarchy_keymap_xkb_extra "$1") || return 1
+  read -r layout variant options < <(sigmaos_keymap_xkb_extra "$1") || return 1
 
   printf 'XKBLAYOUT=%s\nXKBMODEL=pc105\n' "$layout"
   [[ $variant == "-" ]] || printf 'XKBVARIANT=%s\n' "$variant"
@@ -784,34 +784,34 @@ apply_keyboard() {
 }
 
 # The account step, in the installer's order. The deferred install seeded
-# neutral placeholders for the hostname and timezone (omarchy/UTC); the owner
+# neutral placeholders for the hostname and timezone (sigmaos/UTC); the owner
 # overwrites them here.
 user_form() {
-  step "$(omarchy_form_text setupForm.accountIntro)"
+  step "$(sigmaos_form_text setupForm.accountIntro)"
 
-  omarchy_prompt_timezone || return $?
+  sigmaos_prompt_timezone || return $?
 
   # A prior attempt that already created the account pins the username, so a
   # retry cannot strand that account by choosing a different name.
   if [[ -f $PROVISIONING_DIR/setup-user ]]; then
     username=$(<"$PROVISIONING_DIR/setup-user")
-    say "$(omarchy_form_text ownerSetup.continuing "$username")"
+    say "$(sigmaos_form_text ownerSetup.continuing "$username")"
     echo
   else
-    omarchy_prompt_username || return $?
+    sigmaos_prompt_username || return $?
   fi
 
-  omarchy_prompt_password || return $?
-  omarchy_generate_hostname
+  sigmaos_prompt_password || return $?
+  sigmaos_generate_hostname
 }
 
 confirm_form() {
-  step "$(omarchy_form_text setupForm.accountIntro)"
-  omarchy_form_review "$PADDING_LEFT_SPACES"
+  step "$(sigmaos_form_text setupForm.accountIntro)"
+  sigmaos_form_review "$PADDING_LEFT_SPACES"
 }
 
-# Groups recorded by omarchy-apply-system's scripts at install time
-# (/var/lib/omarchy/provisioning/groups), filtered to groups that exist on this system.
+# Groups recorded by sigmaos-apply-system's scripts at install time
+# (/var/lib/sigmaos/provisioning/groups), filtered to groups that exist on this system.
 user_groups() {
   local groups="wheel" group
   if [[ -f $PROVISIONING_DIR/groups ]]; then
@@ -881,12 +881,12 @@ create_user() {
 
   # deferred-provisioning installs skip archinstall's create_users, which is what normally
   # uncomments %wheel in /etc/sudoers. Always write the drop-in: detecting an
-  # existing grant is error-prone (omarchy ships narrow %wheel NOPASSWD rules
+  # existing grant is error-prone (sigmaos ships narrow %wheel NOPASSWD rules
   # for specific commands), and a duplicate grant is harmless.
-  echo "%wheel ALL=(ALL:ALL) ALL" >/etc/sudoers.d/00-omarchy-wheel
-  chmod 440 /etc/sudoers.d/00-omarchy-wheel
+  echo "%wheel ALL=(ALL:ALL) ALL" >/etc/sudoers.d/00-sigmaos-wheel
+  chmod 440 /etc/sudoers.d/00-sigmaos-wheel
 
-  source "$OMARCHY_PATH/install/helpers/browser-policy.sh"
+  source "$SIGMAOS_PATH/install/helpers/browser-policy.sh"
   for dir in "${BROWSER_POLICY_MANAGED_DIRS[@]}"; do
     [[ -d $dir || -L $dir ]] || continue
     browser_policy_setup_dir "$dir"
@@ -906,13 +906,13 @@ install_authorized_keys() {
 
 configure_login() {
   mkdir -p /var/lib/sddm
-  printf '[Last]\nSession=omarchy.desktop\nUser=%s\n' "$username" >/var/lib/sddm/state.conf
+  printf '[Last]\nSession=sigmaos.desktop\nUser=%s\n' "$username" >/var/lib/sddm/state.conf
   chown -R sddm:sddm /var/lib/sddm 2>/dev/null || true
 
   # Autologin straight into the desktop after first-boot setup — the owner just
   # authenticated in the form, so we don't make them retype at SDDM.
   mkdir -p /etc/sddm.conf.d
-  printf '[Autologin]\nUser=%s\nSession=omarchy.desktop\n' "$username" >/etc/sddm.conf.d/autologin.conf
+  printf '[Autologin]\nUser=%s\nSession=sigmaos.desktop\n' "$username" >/etc/sddm.conf.d/autologin.conf
 
   # Encrypted installs keep autologin permanently (the LUKS prompt is the auth
   # boundary). Unencrypted installs autologin only this first boot, then a
@@ -930,7 +930,7 @@ configure_login() {
 # login) and deletes its own unit and enablement symlink. Ordering Before= (not
 # After=) is what makes it deterministic — no sleep/race against SDDM's startup.
 install_autologin_once_cleanup() {
-  local unit=omarchy-provision-autologin-once.service
+  local unit=sigmaos-provision-autologin-once.service
   sed "s|@UNIT@|$unit|g" >"/etc/systemd/system/$unit" <<'UNIT'
 [Unit]
 Description=Drop the first-boot autologin before the next login
@@ -957,11 +957,11 @@ UNIT
 configure_language() {
   local home
   home=$(getent passwd "$username" | cut -d: -f6)
-  [[ -z $home ]] || rm -f "$home/.config/omarchy/language" "$home/.config/uwsm/env.d/50-omarchy-language"
+  [[ -z $home ]] || rm -f "$home/.config/sigmaos/language" "$home/.config/uwsm/env.d/50-sigmaos-language"
   rm -f "$LANGUAGE_MARKER"
   [[ ${language:-en} != "en" ]] || return 0
 
-  if "$OMARCHY_PATH/bin/omarchy-locale-generate" "$language" 2>&1; then
+  if "$SIGMAOS_PATH/bin/sigmaos-locale-generate" "$language" 2>&1; then
     mkdir -p "${LANGUAGE_MARKER%/*}"
     printf '%s\n' "$language" >"$LANGUAGE_MARKER"
   else
@@ -997,8 +997,8 @@ configure_timezone() {
 # region, Hong Kong, Macau and Taiwan are always World, and any other timezone
 # keeps the media's region.
 configure_region() {
-  local defaults=${OMARCHY_FORM_DEFAULTS:-/etc/omarchy/form-defaults} marker=${OMARCHY_REGION_FILE:-/etc/omarchy/region}
-  local pacman_conf=${OMARCHY_PACMAN_CONF:-/etc/pacman.conf} key value fallback="" region current=global profile channel
+  local defaults=${SIGMAOS_FORM_DEFAULTS:-/etc/sigmaos/form-defaults} marker=${SIGMAOS_REGION_FILE:-/etc/sigmaos/region}
+  local pacman_conf=${SIGMAOS_PACMAN_CONF:-/etc/pacman.conf} key value fallback="" region current=global profile channel
   [[ -r $defaults && -n ${timezone:-} ]] || return 0
   while IFS='=' read -r key value; do
     [[ $key == "REGION" ]] && fallback=$value
@@ -1008,7 +1008,7 @@ configure_region() {
     Asia/Hong_Kong | Hongkong | Asia/Macau | Asia/Macao | Asia/Taipei | ROC) region=global ;;
     *)
       region=$fallback
-      for profile in "$OMARCHY_PATH"/default/regions/*/; do
+      for profile in "$SIGMAOS_PATH"/default/regions/*/; do
         [[ -r $profile/timezones ]] && grep -qxF -- "$timezone" "$profile/timezones" && region=$(basename "$profile")
       done
       ;;
@@ -1021,11 +1021,11 @@ configure_region() {
     printf '%s\n' "$region" >"$marker"
   fi
   # The region's Node and npm mirrors, as an install would have set them.
-  PATH="$OMARCHY_PATH/bin:$PATH" bash "$OMARCHY_PATH/install/config/region.sh" 2>&1 || true
+  PATH="$SIGMAOS_PATH/bin:$PATH" bash "$SIGMAOS_PATH/install/config/region.sh" 2>&1 || true
   # Re-render pacman for the region with the channel this machine installed.
-  channel=$(sed -n 's|^Server = https://pkgs\.omarchy\.[a-z]*/\([a-z]*\)/.*|\1|p' "$pacman_conf" | head -1)
-  if [[ -n $channel && -x $OMARCHY_PATH/bin/omarchy-apply-pacman ]]; then
-    "$OMARCHY_PATH/bin/omarchy-apply-pacman" "$channel" "${OMARCHY_REGION_TARGET:-/}" 2>&1 || true
+  channel=$(sed -n 's|^Server = https://pkgs\.sigmaos\.[a-z]*/\([a-z]*\)/.*|\1|p' "$pacman_conf" | head -1)
+  if [[ -n $channel && -x $SIGMAOS_PATH/bin/sigmaos-apply-pacman ]]; then
+    "$SIGMAOS_PATH/bin/sigmaos-apply-pacman" "$channel" "${SIGMAOS_REGION_TARGET:-/}" 2>&1 || true
   fi
 }
 
@@ -1034,8 +1034,8 @@ configure_region() {
 # here. No reboot follows setup, so the radios get it now the way udev applies
 # it at every boot.
 configure_wireless_regdom() {
-  bash "$OMARCHY_PATH/install/hardware/set-wireless-regdom.sh" 2>&1 || return 0
-  if omarchy-cmd-present set-wireless-regdom; then
+  bash "$SIGMAOS_PATH/install/hardware/set-wireless-regdom.sh" 2>&1 || return 0
+  if sigmaos-cmd-present set-wireless-regdom; then
     set-wireless-regdom 2>&1 || true
   fi
 }
@@ -1050,20 +1050,20 @@ finalize_user() {
     USER="$username" \
     LOGNAME="$username" \
     SHELL="${shell:-/bin/bash}" \
-    OMARCHY_PATH="$OMARCHY_PATH" \
-    OMARCHY_INSTALL="$OMARCHY_PATH/install" \
-    OMARCHY_SETUP_CONTEXT=provision-owner \
-    OMARCHY_INSTALL_LOG_FILE="$LOG_FILE" \
-    OMARCHY_LOG_TO_STDOUT=1 \
-    "$OMARCHY_PATH/bin/omarchy-provision-user" --force --first-install
+    SIGMAOS_PATH="$SIGMAOS_PATH" \
+    SIGMAOS_INSTALL="$SIGMAOS_PATH/install" \
+    SIGMAOS_SETUP_CONTEXT=provision-owner \
+    SIGMAOS_INSTALL_LOG_FILE="$LOG_FILE" \
+    SIGMAOS_LOG_TO_STDOUT=1 \
+    "$SIGMAOS_PATH/bin/sigmaos-provision-user" --force --first-install
 }
 
 # During the provisioning window the staged key rides in the UKI's initramfs,
 # named on the kernel cmdline, so boot unlocks unattended.
 PROVISIONING_UNLOCK_FILES=(
-  /etc/omarchy/provisioning.key
-  /etc/limine-entry-tool.d/99-omarchy-provisioning-unlock.conf
-  /etc/mkinitcpio.conf.d/99-omarchy-provisioning-key.conf
+  /etc/sigmaos/provisioning.key
+  /etc/limine-entry-tool.d/99-sigmaos-provisioning-unlock.conf
+  /etc/mkinitcpio.conf.d/99-sigmaos-provisioning-key.conf
 )
 
 limine_auto_unlock_present() {
@@ -1088,10 +1088,10 @@ limine_auto_unlock_drop() {
   # retried for the boot entries.
   if [[ -f $PROVISIONING_DIR/luks-key ]]; then
     log_step "limine-update failed during re-key; restoring auto-unlock for retry"
-    install -Dm600 "$PROVISIONING_DIR/luks-key" /etc/omarchy/provisioning.key
-    echo 'KERNEL_CMDLINE[default]+=" cryptkey=rootfs:/etc/omarchy/provisioning.key"' \
-      >/etc/limine-entry-tool.d/99-omarchy-provisioning-unlock.conf
-    echo 'FILES+=(/etc/omarchy/provisioning.key)' >/etc/mkinitcpio.conf.d/99-omarchy-provisioning-key.conf
+    install -Dm600 "$PROVISIONING_DIR/luks-key" /etc/sigmaos/provisioning.key
+    echo 'KERNEL_CMDLINE[default]+=" cryptkey=rootfs:/etc/sigmaos/provisioning.key"' \
+      >/etc/limine-entry-tool.d/99-sigmaos-provisioning-unlock.conf
+    echo 'FILES+=(/etc/sigmaos/provisioning.key)' >/etc/mkinitcpio.conf.d/99-sigmaos-provisioning-key.conf
   else
     log_step "limine-update failed during re-key; the staged key is gone, so no auto-unlock is restored"
   fi
@@ -1109,8 +1109,8 @@ unlock_owner() {
   [[ -z ${UNLOCK_OWNER:-} ]] || return 0
 
   local commit verify
-  commit=$("$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" --resolve provision-commit) || return 1
-  verify=$("$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" --resolve provision-verify) || return 1
+  commit=$("$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" --resolve provision-commit) || return 1
+  verify=$("$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" --resolve provision-verify) || return 1
   if [[ -n $commit && -n $verify ]]; then
     UNLOCK_OWNER=platform
   elif [[ -z $commit && -z $verify ]]; then
@@ -1124,7 +1124,7 @@ unlock_owner() {
 luks_auto_unlock_present() {
   unlock_owner || return 0
   if [[ $UNLOCK_OWNER == "platform" ]]; then
-    ! "$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" provision-verify >>"$LOG_FILE" 2>&1
+    ! "$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" provision-verify >>"$LOG_FILE" 2>&1
   else
     limine_auto_unlock_present
   fi
@@ -1133,7 +1133,7 @@ luks_auto_unlock_present() {
 luks_auto_unlock_drop() {
   unlock_owner || return 1
   if [[ $UNLOCK_OWNER == "platform" ]]; then
-    "$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" provision-commit >>"$LOG_FILE" 2>&1
+    "$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" provision-commit >>"$LOG_FILE" 2>&1
   else
     limine_auto_unlock_drop
   fi
@@ -1142,7 +1142,7 @@ luks_auto_unlock_drop() {
 # The platform records the slot the re-key keeps, and no recovery slot; a no-op
 # where nothing does.
 luks_record_slots() {
-  "$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" luks-slots "owner=$1" "recovery=" >>"$LOG_FILE" 2>&1
+  "$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" luks-slots "owner=$1" "recovery=" >>"$LOG_FILE" 2>&1
 }
 
 # Move the LUKS volume from the throwaway install passphrase to the user's
@@ -1225,8 +1225,8 @@ reset_limine_config() {
   local esp template="" candidate machine_id entries=""
   esp=$(esp_path)
 
-  for candidate in "$OMARCHY_PATH/install/assets/limine/limine.conf" \
-                   "$OMARCHY_PATH/default/limine/limine.conf"; do
+  for candidate in "$SIGMAOS_PATH/install/assets/limine/limine.conf" \
+                   "$SIGMAOS_PATH/default/limine/limine.conf"; do
     if [[ -f $candidate ]]; then
       template=$candidate
       break
@@ -1239,9 +1239,9 @@ reset_limine_config() {
 
   machine_id=$(cat /etc/machine-id 2>/dev/null || true)
   if [[ -f $esp/limine.conf ]]; then
-    # Same rewrite as omarchy-system-factory-reset, keyed to this identity:
+    # Same rewrite as sigmaos-system-factory-reset, keyed to this identity:
     # this machine's entry keeps only its header, and any copy after the first
-    # is dropped. A fresh image's Omarchy entry has no machine-id yet; it is
+    # is dropped. A fresh image's SigmaOS entry has no machine-id yet; it is
     # keyed to this one in place, so limine-update rebuilds it where default_entry points.
     entries=$(awk -v id="$machine_id" '
       function flush() {
@@ -1254,9 +1254,9 @@ reset_limine_config() {
       /^\/[^\/]/ { flush(); in_entry = 1 }
       !in_entry { next }
       {
-        if ($0 == "/+Omarchy") image_entry = 1
+        if ($0 == "/+SigmaOS") image_entry = 1
         if (/^comment: machine-id=/) has_id = 1
-        if (/^[[:space:]]*path: boot\(\):\/EFI\/Linux\/omarchy_/) image_uki = 1
+        if (/^[[:space:]]*path: boot\(\):\/EFI\/Linux\/sigmaos_/) image_uki = 1
         if (id != "" && /^comment: machine-id=/ && $0 ~ ("machine-id=" id "([[:space:]]|$)")) is_ours = 1
         if (/^[[:space:]]*\/\//) nested = 1
         block = block $0 "\n"
@@ -1273,7 +1273,7 @@ reset_limine_config() {
 cleanup_oem_state() {
   rm -f "$PROVISIONING_DIR/pending" "$PROVISIONING_DIR/authorized_keys" "$PROVISIONING_DIR/setup-user" "$REKEY_STATE"
 
-  rm -f /etc/systemd/system/multi-user.target.wants/omarchy-provision-owner.service
+  rm -f /etc/systemd/system/multi-user.target.wants/sigmaos-provision-owner.service
   systemctl daemon-reload 2>/dev/null || true
 }
 
@@ -1289,7 +1289,7 @@ run_provisioning() {
   log_step "setting language to ${language:-en}"
   configure_language
 
-  log_step "setting hostname to ${hostname:-omarchy}"
+  log_step "setting hostname to ${hostname:-sigmaos}"
   configure_hostname
 
   log_step "setting timezone to ${timezone:-UTC}"
@@ -1334,8 +1334,8 @@ run_provisioning() {
 # anything.
 platform_ready() {
   local error
-  if error=$("$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" provision-prepare 2>&1 >>"$LOG_FILE") &&
-    error=$("$OMARCHY_PATH/bin/omarchy-lifecycle-dispatch" --resolve luks-slots 2>&1 >/dev/null); then
+  if error=$("$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" provision-prepare 2>&1 >>"$LOG_FILE") &&
+    error=$("$SIGMAOS_PATH/bin/sigmaos-lifecycle-dispatch" --resolve luks-slots 2>&1 >/dev/null); then
     return 0
   fi
   error=${error:-"The boot package could not prepare this machine for setup."}
@@ -1359,7 +1359,7 @@ run_setup() {
     # shellcheck disable=SC1090
     source "$KMSCON_RESUME"
     rm -f "$KMSCON_RESUME"
-    omarchy_form_use_language "$language"
+    sigmaos_form_use_language "$language"
   else
     initial_language
     language_form
@@ -1368,7 +1368,7 @@ run_setup() {
 
   while true; do
     user_form && status=0 || status=$?
-    if ((status == OMARCHY_FORM_SIGNAL)); then
+    if ((status == SIGMAOS_FORM_SIGNAL)); then
       # Ctrl+C offers the reboot; declined, the account step starts over.
       confirm_reboot && exec systemctl reboot
       continue
@@ -1385,7 +1385,7 @@ run_setup() {
       continue
     fi
     if ! rekey_accepts_password; then
-      notice "$(omarchy_form_text ownerSetup.samePassword)" 4
+      notice "$(sigmaos_form_text ownerSetup.samePassword)" 4
       continue
     fi
     # Esc on the agreement unwinds to the keyboard, as it does from the account.
@@ -1440,7 +1440,7 @@ run_setup() {
     rm -f "$FINALIZE_WARNING_FLAG"
     clear_logo
     echo
-    say --foreground 1 "$(omarchy_form_text ownerSetup.finalizeWarning "$LOG_FILE")"
+    say --foreground 1 "$(sigmaos_form_text ownerSetup.finalizeWarning "$LOG_FILE")"
     sleep 3
   fi
 
@@ -1449,7 +1449,7 @@ run_setup() {
   # in on encrypted installs. No timed celebration screen and no "start" button
   # here — that send-off belongs to a direct install, not first-boot setup. The
   # finished progress bar is the last frame; clearing it for a "Starting
-  # Omarchy..." card would only add a flash of screen before the handoff.
+  # SigmaOS..." card would only add a flash of screen before the handoff.
 }
 
 # A failed first-boot setup must not strand the machine at a user-less login
@@ -1468,7 +1468,7 @@ main() {
   # setup is not done: an attempt asks for that with KMSCON_RESUME, and SDDM
   # must not start on a machine that still has no owner. Leaving for the root
   # shell or a reboot ends it.
-  if [[ ${OMARCHY_KMSCON:-} != 1 ]]; then
+  if [[ ${SIGMAOS_KMSCON:-} != 1 ]]; then
     # A dark, empty console behind kmscon, for the moments it is not drawing.
     set_tokyo_night_colors
     mkdir -p "$KMSCON_STATE"
@@ -1477,7 +1477,7 @@ main() {
       initial_language
       # The keymap the console is in: the image's, or the one setup just set.
       keymap=$(. /etc/vconsole.conf 2>/dev/null; printf '%s' "${KEYMAP:-us}")
-      omarchy_kmscon "$KMSCON_STATE/kmscon.log" "$keymap" "$language" "$OMARCHY_OEM_COLOR" "$0"
+      sigmaos_kmscon "$KMSCON_STATE/kmscon.log" "$keymap" "$language" "$SIGMAOS_OEM_COLOR" "$0"
     done
     exit 0
   fi
@@ -1496,15 +1496,15 @@ main() {
     initial_language
     clear_logo
     echo
-    say --foreground 1 "$(omarchy_form_text ownerSetup.failed "$LOG_FILE")"
+    say --foreground 1 "$(sigmaos_form_text ownerSetup.failed "$LOG_FILE")"
     echo
-    if ! gum confirm --affirmative "$(omarchy_form_text ownerSetup.retryYes)" --negative "$(omarchy_form_text ownerSetup.retryNo)" \
-      "$(omarchy_form_text ownerSetup.retryPrompt)"; then
+    if ! gum confirm --affirmative "$(sigmaos_form_text ownerSetup.retryYes)" --negative "$(sigmaos_form_text ownerSetup.retryNo)" \
+      "$(sigmaos_form_text ownerSetup.retryPrompt)"; then
       # Give an actual usable console: this service owns tty1 (and Conflicts the
       # getty), and on a failed deferred setup there's no user account and root
       # is locked — so exiting would strand the machine with no way in. Exec a
       # root shell on tty1; SDDM starts once it exits.
-      say "Dropping to a root shell. Run 'omarchy-provision-owner' to retry setup."
+      say "Dropping to a root shell. Run 'sigmaos-provision-owner' to retry setup."
       touch "$KMSCON_STATE/shell"
       exec /bin/bash
     fi

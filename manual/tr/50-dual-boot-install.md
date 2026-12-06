@@ -1,6 +1,6 @@
 # Çift Önyükleme Kurulumu
 
-Omarchy'yi Windows'un veya diğer kurulumların yanında tek bir bölüme kurabilirsiniz.
+SigmaOS'yi Windows'un veya diğer kurulumların yanında tek bir bölüme kurabilirsiniz.
 
 Bu kurulum yöntemi de varsayılan olarak bölüm için LUKS şifrelemesiyle gelir, bu yüzden aslında tam disk kurulumundan hiçbir farkı yoktur ve yalnızca diskte boş alan olmasını gerektirir.
 
@@ -14,17 +14,17 @@ Uygun bölümü bulun, sağ tıklayın ve **Birimi Küçült** seçeneğini beli
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Birimi ne kadar küçültmek istediğinizi girin. Bunun, önyükleme bölümü de dahil olmak üzere gelecekteki Omarchy kurulumunuzun boyutu olacağını unutmayın.
+ Birimi ne kadar küçültmek istediğinizi girin. Bunun, önyükleme bölümü de dahil olmak üzere gelecekteki SigmaOS kurulumunuzun boyutu olacağını unutmayın.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Bitirdiğinizde, bu örnekte Omarchy'yi kuracağımız 50GB'lık bölümün olduğu buna benzer bir şey görmelisiniz.
+Bitirdiğinizde, bu örnekte SigmaOS'yi kuracağımız 50GB'lık bölümün olduğu buna benzer bir şey görmelisiniz.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Omarchy'yi Kurma
+## SigmaOS'yi Kurma
 
-Omarchy kurulum süreci aslında normal kurulumla aynıdır. Diskinizi seçtikten sonra size **Boş alana kurulum** seçeneği sunulacaktır. Tam diski silmeyi önlemek için o seçeneği belirleyin.
+SigmaOS kurulum süreci aslında normal kurulumla aynıdır. Diskinizi seçtikten sonra size **Boş alana kurulum** seçeneği sunulacaktır. Tam diski silmeyi önlemek için o seçeneği belirleyin.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Her şeyin doğru göründüğünü onaylayın ve kurulumun normal şekilde bitm
 
 ## Diğer Kurulumları Önyükleyiciye Ekleme
 
-Omarchy kurulumunuzu bitirdiğinizde, Limine önyükleyicisinin artık varsayılan olduğunu fark edeceksiniz. Bununla birlikte, Windows gibi diğer kurulumlarınız için Limine'ye seçenekler de ekleyebilirsiniz.
+SigmaOS kurulumunuzu bitirdiğinizde, Limine önyükleyicisinin artık varsayılan olduğunu fark edeceksiniz. Bununla birlikte, Windows gibi diğer kurulumlarınız için Limine'ye seçenekler de ekleyebilirsiniz.
 
-Diğer işletim sistemlerini eklemek için `limine-scan` komutunu çalıştırın ve istediğiniz girdileri Limine yapılandırmanıza eklemek için yönergeleri izleyin. Önyükleme menüsü varsayılan olarak gizli kalır ve bir saniye sonra Omarchy'yi başlatır. Windows'u veya başka bir girdiyi seçmek için, Limine başlar başlamaz herhangi bir tuşa basın; menü göründüğünde, bir girdiyi seçmek için ok tuşlarını kullanın ve Enter tuşuna basın. Siz bir tuşa basmadan Omarchy başlarsa, yeniden başlatın ve tekrar deneyin.
+Diğer işletim sistemlerini eklemek için `limine-scan` komutunu çalıştırın ve istediğiniz girdileri Limine yapılandırmanıza eklemek için yönergeleri izleyin. Önyükleme menüsü varsayılan olarak gizli kalır ve bir saniye sonra SigmaOS'yi başlatır. Windows'u veya başka bir girdiyi seçmek için, Limine başlar başlamaz herhangi bir tuşa basın; menü göründüğünde, bir girdiyi seçmek için ok tuşlarını kullanın ve Enter tuşuna basın. Siz bir tuşa basmadan SigmaOS başlarsa, yeniden başlatın ve tekrar deneyin.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ Bu kurulum yönteminin Bitlocker ile uyumlu olmadığını belirtmek önemlidir,
 
 ## Windows'u Yeniden Kurma
 
-Bu bilgisayar Windows ile birlikte geldiyse, ürün anahtarı aygıt yazılımında saklanır. Anahtarı yazdırmak için `omarchy windows key` komutunu çalıştırın, böylece Windows'u bu makineye yeniden kurarsanız tekrar etkinleştirebilirsiniz.
+Bu bilgisayar Windows ile birlikte geldiyse, ürün anahtarı aygıt yazılımında saklanır. Anahtarı yazdırmak için `sigmaos windows key` komutunu çalıştırın, böylece Windows'u bu makineye yeniden kurarsanız tekrar etkinleştirebilirsiniz.

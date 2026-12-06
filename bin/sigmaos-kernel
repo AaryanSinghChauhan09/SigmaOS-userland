@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Show, list, or set the kernel Limine boots by default
-# omarchy:args=[get|list|set <kernel>]
-# omarchy:examples=omarchy kernel | omarchy kernel list | omarchy kernel set linux-omarchy
-# omarchy:requires-sudo=true
+# sigmaos:summary=Show, list, or set the kernel Limine boots by default
+# sigmaos:args=[get|list|set <kernel>]
+# sigmaos:examples=sigmaos kernel | sigmaos kernel list | sigmaos kernel set linux-sigmaos
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 
@@ -11,15 +11,15 @@ set -euo pipefail
 # link may have put on sudo's secure_path. sudo and pkexec drop the caller's
 # environment, so the override only reaches root from root (the tests).
 if (( EUID == 0 )); then
-  export PATH=${OMARCHY_KERNEL_ROOT_PATH:-/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/sbin:/bin:/sbin}
+  export PATH=${SIGMAOS_KERNEL_ROOT_PATH:-/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/sbin:/bin:/sbin}
 fi
 
-LIMINE_CONF="${OMARCHY_KERNEL_LIMINE_CONF:-/etc/default/limine}"
-LIMINE_DROP_INS="${OMARCHY_KERNEL_LIMINE_DROP_INS:-/etc/limine-entry-tool.d}"
-MODULES_DIR="${OMARCHY_KERNEL_MODULES_DIR:-/usr/lib/modules}"
-LOCK_FILE="${OMARCHY_KERNEL_LOCK:-/run/lock/omarchy-kernel.lock}"
+LIMINE_CONF="${SIGMAOS_KERNEL_LIMINE_CONF:-/etc/default/limine}"
+LIMINE_DROP_INS="${SIGMAOS_KERNEL_LIMINE_DROP_INS:-/etc/limine-entry-tool.d}"
+MODULES_DIR="${SIGMAOS_KERNEL_MODULES_DIR:-/usr/lib/modules}"
+LOCK_FILE="${SIGMAOS_KERNEL_LOCK:-/run/lock/sigmaos-kernel.lock}"
 
-usage() { echo "Usage: omarchy-kernel [get|list|set <kernel>]"; }
+usage() { echo "Usage: sigmaos-kernel [get|list|set <kernel>]"; }
 
 # Every kernel package records its pkgbase in its module tree, and that is the
 # name Limine's boot entries and BOOT_ORDER patterns refer to.
@@ -81,7 +81,7 @@ write_boot_order() {
 }
 
 # The first installed kernel in the boot menu, read from the tree lines that
-# sit directly under an OS entry ("├─ linux-omarchy").
+# sit directly under an OS entry ("├─ linux-sigmaos").
 first_menu_kernel() {
   local entry kernel
   local -a kernels entries
@@ -148,20 +148,20 @@ set_kernel() {
 
   # The root half runs from the packaged copy when there is one, else from the
   # checkout. Root resolves nothing here: pkexec clears the environment.
-  local self=/usr/bin/omarchy-kernel
-  [[ -x $self ]] || self=$OMARCHY_PATH/bin/omarchy-kernel
+  local self=/usr/bin/sigmaos-kernel
+  [[ -x $self ]] || self=$SIGMAOS_PATH/bin/sigmaos-kernel
 
   if [[ -t 0 ]]; then
     sudo "$self" set "$kernel"
-    omarchy-state set reboot-required
+    sigmaos-state set reboot-required
     echo "$kernel will boot after the next restart."
   else
     # From the menu there is no terminal, so polkit asks once, on screen.
     if pkexec "$self" set "$kernel"; then
-      omarchy-state set reboot-required
-      omarchy-notification-send -g  -t 30000 "$(omarchy-i18n kernel.nowUsing "$kernel")" "$(omarchy-i18n kernel.rebootToUse)" --exec omarchy-system reboot
+      sigmaos-state set reboot-required
+      sigmaos-notification-send -g  -t 30000 "$(sigmaos-i18n kernel.nowUsing "$kernel")" "$(sigmaos-i18n kernel.rebootToUse)" --exec sigmaos-system reboot
     else
-      omarchy-notification-send -g  -u critical -t 30000 "$(omarchy-i18n kernel.switchFailed "$kernel")" "$(omarchy-i18n kernel.retryInTerminal)" --exec omarchy-launch-floating-terminal-with-presentation "omarchy-kernel set $kernel"
+      sigmaos-notification-send -g  -u critical -t 30000 "$(sigmaos-i18n kernel.switchFailed "$kernel")" "$(sigmaos-i18n kernel.retryInTerminal)" --exec sigmaos-launch-floating-terminal-with-presentation "sigmaos-kernel set $kernel"
       exit 1
     fi
   fi

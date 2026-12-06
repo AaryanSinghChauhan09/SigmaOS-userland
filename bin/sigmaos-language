@@ -1,19 +1,19 @@
 #!/bin/bash
 
-# omarchy:summary=Show or set the Omarchy language and the session's locale
-# omarchy:args=[<code>|list|locale [<code>]|seed <code>]
-# omarchy:examples=omarchy language | omarchy language da | omarchy language list
+# sigmaos:summary=Show or set the SigmaOS language and the session's locale
+# sigmaos:args=[<code>|list|locale [<code>]|seed <code>]
+# sigmaos:examples=sigmaos language | sigmaos language da | sigmaos language list
 
 set -euo pipefail
 
-locales_json=${OMARCHY_LOCALES_JSON:-$OMARCHY_PATH/default/i18n/locales.json}
-language_file=${OMARCHY_LANGUAGE_FILE:-${XDG_CONFIG_HOME:-$HOME/.config}/omarchy/language}
+locales_json=${SIGMAOS_LOCALES_JSON:-$SIGMAOS_PATH/default/i18n/locales.json}
+language_file=${SIGMAOS_LANGUAGE_FILE:-${XDG_CONFIG_HOME:-$HOME/.config}/sigmaos/language}
 
 # Root always writes the real file; the override is for unprivileged tests
 # (same convention as install/config/locale.sh).
 locale_gen=/etc/locale.gen
 if (( EUID != 0 )); then
-  locale_gen=${OMARCHY_LOCALE_GEN:-$locale_gen}
+  locale_gen=${SIGMAOS_LOCALE_GEN:-$locale_gen}
 fi
 
 known_language() {
@@ -54,17 +54,17 @@ list_languages() {
   ' "$locales_json"
 }
 
-source omarchy-locale-session
+source sigmaos-locale-session
 
 # The session's LANG lives with the user, beside the language choice:
 # uwsm sources this at login and exports it to every app it launches.
-session_env=${XDG_CONFIG_HOME:-$HOME/.config}/uwsm/env.d/50-omarchy-language
+session_env=${XDG_CONFIG_HOME:-$HOME/.config}/uwsm/env.d/50-sigmaos-language
 
 # Sets LANG for the next login, and for the apps opened from now on.
 apply_session_locale() {
   local locale=$1
   mkdir -p "$(dirname "$session_env")"
-  printf '# The session language, set by omarchy-language (Setup > Region > Language).\nexport LANG=%s\n' "$locale" >"$session_env"
+  printf '# The session language, set by sigmaos-language (Setup > Region > Language).\nexport LANG=%s\n' "$locale" >"$session_env"
   apply_session_env "LANG=$locale"
 }
 
@@ -79,15 +79,15 @@ seed_typing() {
   zh-TW) method=chewing ;;
   *) return 0 ;;
   esac
-  /usr/bin/python3 "$OMARCHY_PATH/default/input-methods/typing_setup.py" seed-language "$method" || true
+  /usr/bin/python3 "$SIGMAOS_PATH/default/input-methods/typing_setup.py" seed-language "$method" || true
 }
 
 set_language() {
   local code=$1
   if ! known_language "$code"; then
-    echo "Usage: omarchy-language [<code>|list|locale [<code>]]" >&2
+    echo "Usage: sigmaos-language [<code>|list|locale [<code>]]" >&2
     echo "Unknown language code: $code" >&2
-    echo "Run 'omarchy-language list' to see the available codes." >&2
+    echo "Run 'sigmaos-language list' to see the available codes." >&2
     exit 1
   fi
 
@@ -104,7 +104,7 @@ set_language() {
   seed_typing "$code"
   apply_session_locale "$locale"
 
-  omarchy-notification-send -g  "$(omarchy-i18n language.changed "$name")" "$(omarchy-i18n language.newApps)"
+  sigmaos-notification-send -g  "$(sigmaos-i18n language.changed "$name")" "$(sigmaos-i18n language.newApps)"
 }
 
 case "${1:-}" in
@@ -125,7 +125,7 @@ seed)
   fi
   [[ -s $language_file ]] && exit 0
   mkdir -p "$(dirname "$session_env")" "$(dirname "$language_file")"
-  printf '# The session language, set by omarchy-language (Setup > Region > Language).\nexport LANG=%s\n' "$(locale_for "$code")" >"$session_env"
+  printf '# The session language, set by sigmaos-language (Setup > Region > Language).\nexport LANG=%s\n' "$(locale_for "$code")" >"$session_env"
   echo "$code" >"$language_file"
   ;;
 locale)

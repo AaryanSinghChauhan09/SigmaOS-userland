@@ -1,8 +1,8 @@
 # Penyesuaian umum
 
-Ini adalah kumpulan penyesuaian yang umum untuk setup Omarchy. Perlu diketahui bahwa terkadang pembaruan sistem mungkin perlu mengembalikan config tertentu ke kondisi aslinya. Jika ini terjadi, perubahanmu tidak akan hilang, tetapi disimpan dalam file `.bak.<timestamp>` di samping file aslinya.
+Ini adalah kumpulan penyesuaian yang umum untuk setup SigmaOS. Perlu diketahui bahwa terkadang pembaruan sistem mungkin perlu mengembalikan config tertentu ke kondisi aslinya. Jika ini terjadi, perubahanmu tidak akan hilang, tetapi disimpan dalam file `.bak.<timestamp>` di samping file aslinya.
 
-Jika kamu mengacaukan sesuatu, kamu bisa mengembalikan config individual ke setup aslinya melalui _Update > Config_ di menu Omarchy. Jika kamu _benar-benar_ mengacaukan semuanya, kamu bisa mereset semua config melalui `omarchy reinstall configs`, atau menginstal ulang setiap package dan config default dengan `omarchy reinstall`.
+Jika kamu mengacaukan sesuatu, kamu bisa mengembalikan config individual ke setup aslinya melalui _Update > Config_ di menu SigmaOS. Jika kamu _benar-benar_ mengacaukan semuanya, kamu bisa mereset semua config melalui `sigmaos reinstall configs`, atau menginstal ulang setiap package dan config default dengan `sigmaos reinstall`.
 
 ### Tampilkan semua ikon tray setiap saat
 
@@ -10,7 +10,7 @@ Secara default, ikon tray, seperti Dropbox, 1password, atau Steam, disembunyikan
 
 ### Sudut jendela membulat
 
-Desain default Omarchy adalah sudut persegi, tetapi jika kamu ingin membuatnya sedikit lebih lembut, pilih _Appearance > Windows > Window Corners > Rounded Corners_ di menu Omarchy, atau jalankan `omarchy hyprland corners rounded`. _Theme Corners_ kembali ke apa pun yang digunakan tema. Untuk memilih radiusmu sendiri, tetap di _Theme Corners_ (`omarchy hyprland corners theme`), karena Rounded dan Sharp dimuat setelah config-mu dan menimpanya, dan hilangkan komentar pada rounding di `~/.config/hypr/looknfeel.lua`:
+Desain default SigmaOS adalah sudut persegi, tetapi jika kamu ingin membuatnya sedikit lebih lembut, pilih _Appearance > Windows > Window Corners > Rounded Corners_ di menu SigmaOS, atau jalankan `sigmaos hyprland corners rounded`. _Theme Corners_ kembali ke apa pun yang digunakan tema. Untuk memilih radiusmu sendiri, tetap di _Theme Corners_ (`sigmaos hyprland corners theme`), karena Rounded dan Sharp dimuat setelah config-mu dan menimpanya, dan hilangkan komentar pada rounding di `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

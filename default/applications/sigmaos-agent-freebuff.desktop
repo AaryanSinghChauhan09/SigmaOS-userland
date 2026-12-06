@@ -2,10 +2,10 @@
 Version=1.0
 Name=Freebuff
 Comment=Start Freebuff in a terminal
-Exec=omarchy-agent --agent freebuff --app-id=org.omarchy.freebuff
-Icon=omarchy-agent-freebuff
-StartupWMClass=org.omarchy.freebuff
+Exec=sigmaos-agent --agent freebuff --app-id=org.sigmaos.freebuff
+Icon=sigmaos-agent-freebuff
+StartupWMClass=org.sigmaos.freebuff
 Terminal=false
 Type=Application
 Categories=Development;
-X-Omarchy-Dock-Click=new
+X-SigmaOS-Dock-Click=new

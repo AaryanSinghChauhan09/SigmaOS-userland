@@ -1,8 +1,8 @@
 # Algengar aðlaganir
 
-Þetta er safn algengra aðlagana að Omarchy uppsetningunni. Hafðu í huga að stundum getur verið nauðsynlegt vegna kerfisuppfærslna að endurstilla tilteknar stillingar í upprunalegt horf. Ef það gerist munu breytingarnar þínar ekki tapast, heldur verða settar í `.bak.<timestamp>` skrá við hliðina á upprunalegu skránni.
+Þetta er safn algengra aðlagana að SigmaOS uppsetningunni. Hafðu í huga að stundum getur verið nauðsynlegt vegna kerfisuppfærslna að endurstilla tilteknar stillingar í upprunalegt horf. Ef það gerist munu breytingarnar þínar ekki tapast, heldur verða settar í `.bak.<timestamp>` skrá við hliðina á upprunalegu skránni.
 
-Ef þú klúðrar einhverju getur þú endurstillt einstakar stillingar í upprunalega uppsetningu í gegnum _Uppfæra > Stillingar_ í Omarchy valmyndinni. Ef þú _virkilega_ klúðrar öllu getur þú endurstillt allar stillingar með `omarchy reinstall configs`, eða sett upp aftur alla sjálfgefna pakka og stillingar með `omarchy reinstall`.
+Ef þú klúðrar einhverju getur þú endurstillt einstakar stillingar í upprunalega uppsetningu í gegnum _Uppfæra > Stillingar_ í SigmaOS valmyndinni. Ef þú _virkilega_ klúðrar öllu getur þú endurstillt allar stillingar með `sigmaos reinstall configs`, eða sett upp aftur alla sjálfgefna pakka og stillingar með `sigmaos reinstall`.
 
 ### Sýna öll bakkatákn alltaf
 
@@ -10,7 +10,7 @@ Sjálfgefið eru bakkatákn, eins og Dropbox, 1password eða Steam, falin á bak
 
 ### Ávöl gluggahorn
 
-Sjálfgefna hönnun Omarchy er með ferköntuð horn, en ef þú vilt mýkja það aðeins skaltu velja _Útlit > Gluggar > Gluggahorn > Ávöl horn_ í Omarchy valmyndinni, eða keyra `omarchy hyprland corners rounded`. _Þemahorn_ fer aftur í það sem þemað notar. Til að velja þinn eigin radíus skaltu halda þig við _Þemahorn_ (`omarchy hyprland corners theme`), þar sem Ávöl og Skörp hlaðast eftir stillingunni þinni og hnekkja henni, og taka athugasemdina af ávölun í `~/.config/hypr/looknfeel.lua`:
+Sjálfgefna hönnun SigmaOS er með ferköntuð horn, en ef þú vilt mýkja það aðeins skaltu velja _Útlit > Gluggar > Gluggahorn > Ávöl horn_ í SigmaOS valmyndinni, eða keyra `sigmaos hyprland corners rounded`. _Þemahorn_ fer aftur í það sem þemað notar. Til að velja þinn eigin radíus skaltu halda þig við _Þemahorn_ (`sigmaos hyprland corners theme`), þar sem Ávöl og Skörp hlaðast eftir stillingunni þinni og hnekkja henni, og taka athugasemdina af ávölun í `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

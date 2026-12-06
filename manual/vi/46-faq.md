@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Thanh bar sẽ tự động hiển thị bố cục bàn phím hiện tại củ
 Nhấp chuột phải vào đồng hồ trên thanh bar để lần lượt chuyển qua các định dạng phổ biến, bao gồm cả các định dạng 12 giờ. Bạn cũng có thể đặt định dạng trực tiếp:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Thao tác này sẽ hiển thị Chủ Nhật 10:55 AM.
 
 ### Làm thế nào để đổi múi giờ của tôi?
 
-Chạy _Setup > Region > Timezone_ trong menu Omarchy và chọn từ danh sách. Nếu múi giờ đã đúng nhưng chính đồng hồ bị lệch, _Update > Time_ sẽ khởi động lại việc đồng bộ hóa thời gian cho bạn.
+Chạy _Setup > Region > Timezone_ trong menu SigmaOS và chọn từ danh sách. Nếu múi giờ đã đúng nhưng chính đồng hồ bị lệch, _Update > Time_ sẽ khởi động lại việc đồng bộ hóa thời gian cho bạn.
 
 ### Làm thế nào để thay đổi DNS, chia sẻ Wi-Fi, hoặc kiểm tra tốc độ kết nối của tôi?
 
@@ -36,7 +36,7 @@ Tất cả những thứ đó đều nằm trong [kết nối mạng](35-network
 
 ### Làm thế nào để kiểm tra tốc độ ổ đĩa của tôi?
 
-_Trigger > Speed Test > Disk Speed Test_ đo tốc độ đọc và ghi trực tiếp trên ổ đĩa của bạn, hoặc `omarchy disk speedtest` từ terminal.
+_Trigger > Speed Test > Disk Speed Test_ đo tốc độ đọc và ghi trực tiếp trên ổ đĩa của bạn, hoặc `sigmaos disk speedtest` từ terminal.
 
 ### Làm thế nào để thêm một máy in?
 
@@ -56,15 +56,15 @@ Tính năng tự động phát hiện, nơi các máy in trên mạng xuất hi�
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Bạn có thể làm tương tự cho các bản ghi màn hình bằng cách dùng `OMARCHY_SCREENRECORD_DIR`.
+Bạn có thể làm tương tự cho các bản ghi màn hình bằng cách dùng `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap tự động tạo thư mục ảnh chụp màn hình của nó. Hãy tự tạo thư mục ghi màn hình, sau đó khởi động lại Omarchy để một trong hai thay đổi môi trường có hiệu lực.
+Omasnap tự động tạo thư mục ảnh chụp màn hình của nó. Hãy tự tạo thư mục ghi màn hình, sau đó khởi động lại SigmaOS để một trong hai thay đổi môi trường có hiệu lực.
 
 ### Làm thế nào để loa + webcam hoạt động trên Apple Studio Display của tôi?
 
 Bạn sẽ nghĩ rằng tất cả chỉ cần cắm USB C vào là hoạt động, nhưng tiếc là không phải vậy. Giải pháp tôi đã tìm ra để khiến nó hoạt động một cách đáng tin cậy là dùng [cáp WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Sau đó loa và webcam hoạt động ngon lành.
 
-Hãy nhớ rằng bạn có tính năng điều khiển độ sáng tích hợp sẵn trong Omarchy cho các màn hình Apple (cả Studio và XDR) bằng các nút độ sáng bàn phím thông thường.
+Hãy nhớ rằng bạn có tính năng điều khiển độ sáng tích hợp sẵn trong SigmaOS cho các màn hình Apple (cả Studio và XDR) bằng các nút độ sáng bàn phím thông thường.
 
 ### Làm thế nào để loại bỏ tất cả phần mềm thừa?
 
@@ -72,7 +72,7 @@ Nếu bạn không muốn các chương trình như Obsidian hay LibreOffice hay
 
 Chạy _Remove > Package_ để xem mọi gói đã được cài đặt. Sau đó bạn có thể chọn bất kỳ gói nào bạn muốn loại bỏ bằng tab, và bắt đầu loại bỏ mọi thứ bạn đã chọn bằng return.
 
-Và bạn có thể dùng _Remove > Web App_ từ menu Omarchy để loại bỏ bất kỳ ứng dụng web được cài sẵn nào bạn không muốn.
+Và bạn có thể dùng _Remove > Web App_ từ menu SigmaOS để loại bỏ bất kỳ ứng dụng web được cài sẵn nào bạn không muốn.
 
 Hoặc chạy _Remove > Preinstalls_ để quét sạch tất cả các phần bổ sung được cài sẵn — các ứng dụng web, các TUI, và các ứng dụng tùy chọn — trong một lần. Các phím tắt đã khởi chạy chúng sẽ biến mất cùng với chúng, vì vậy bạn sẽ còn lại một bảng phím tắt sạch sẽ để điền các phím tắt của riêng bạn vào trong `~/.config/hypr/bindings.lua`.
 

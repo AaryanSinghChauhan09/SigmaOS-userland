@@ -1,10 +1,10 @@
 # Mac támogatás
 
-## Omarchy Apple Siliconra
+## SigmaOS Apple Siliconra
 
-Az Omarchy for Apple Silicon az Omacom hivatalos megoldása, amely először az Omarchy 4.5-tel jelent meg. A macOS mellé települ, és a Mac indításakor választhatsz a kettő között.
+Az SigmaOS for Apple Silicon az Omacom hivatalos megoldása, amely először az SigmaOS 4.5-tel jelent meg. A macOS mellé települ, és a Mac indításakor választhatsz a kettő között.
 
-Értesítést kaptál az Omarchy Macről? Ugrás ide: [Omarchy Macről érkezőknek](#coming-from-omarchy-mac).
+Értesítést kaptál az SigmaOS Macről? Ugrás ide: [SigmaOS Macről érkezőknek](#coming-from-sigmaos-mac).
 
 Ezeken a Maceken fut:
 
@@ -20,39 +20,39 @@ Ezeken a Maceken fut:
 
 Az M4-es és újabb Macek még nem támogatottak. Az M4 támogatása az edge csatornán tesztelés alatt áll, és következik. A telepítő ellenőrzi a Macedet, mielőtt bármit megváltoztatna.
 
-Bármely Apple Silicon Macen, beleértve az M4-es és újabb modelleket is, futtathatod az Omarchyt virtuális gépben a [Try Omarchy](https://github.com/omacom/try-omarchy) segítségével.
+Bármely Apple Silicon Macen, beleértve az M4-es és újabb modelleket is, futtathatod az SigmaOSt virtuális gépben a [Try SigmaOS](https://github.com/omacom/try-sigmaos) segítségével.
 
 ### Amire szükséged van
 
 - macOS 15 Sequoia vagy újabb, és egy rendszergazdai fiók
-- Szabad lemezterület az Omarchy számára. A telepítő javasol egy méretet, és hagyja, hogy módosítsd.
+- Szabad lemezterület az SigmaOS számára. A telepítő javasol egy méretet, és hagyja, hogy módosítsd.
 - Biztonsági mentés a Macedről, áramellátás és internetkapcsolat. A telepítés több gigabájtot tölt le.
 
 ### Telepítés
 
-macOS-ből telepítesz. Telepítsd az Omarchy Installert a [Homebrew](https://brew.sh) segítségével:
+macOS-ből telepítesz. Telepítsd az SigmaOS Installert a [Homebrew](https://brew.sh) segítségével:
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Vagy töltsd le a legújabb Omarchy Installert a [kiadások oldaláról](https://github.com/omacom/omarchy-mac-installer/releases), és nyisd meg.
+Vagy töltsd le a legújabb SigmaOS Installert a [kiadások oldaláról](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases), és nyisd meg.
 
-A telepítő ellenőrzi a Macedet, megmutatja a tervet, és helyet csinál az Omarchynak a macOS partíció zsugorításával. A macOS a lemezen marad, és nincs szükség USB-meghajtóra. Amikor az első szakasz kész, végigvezet a beállítás macOS Recoveryben történő befejezésén: kapcsold ki, tartsd lenyomva a bekapcsológombot, amíg meg nem jelenik a „Loading startup options”, válaszd az Omarchyt, és kövesd a lépéseket.
+A telepítő ellenőrzi a Macedet, megmutatja a tervet, és helyet csinál az SigmaOSnak a macOS partíció zsugorításával. A macOS a lemezen marad, és nincs szükség USB-meghajtóra. Amikor az első szakasz kész, végigvezet a beállítás macOS Recoveryben történő befejezésén: kapcsold ki, tartsd lenyomva a bekapcsológombot, amíg meg nem jelenik a „Loading startup options”, válaszd az SigmaOSt, és kövesd a lépéseket.
 
-Első indításkor az Omarchy egy jelszót kér, amely titkosítja a lemezét. Nincs helyreállítási kulcs: ha elfelejted a jelszót, az Omarchy-fájljaid nem állíthatók helyre.
+Első indításkor az SigmaOS egy jelszót kér, amely titkosítja a lemezét. Nincs helyreállítási kulcs: ha elfelejted a jelszót, az SigmaOS-fájljaid nem állíthatók helyre.
 
-Ha később váltani akarsz az Omarchy és a macOS között, kapcsold ki, majd tartsd lenyomva a bekapcsológombot, amíg meg nem jelennek az indítási lehetőségek, és válassz egyet.
+Ha később váltani akarsz az SigmaOS és a macOS között, kapcsold ki, majd tartsd lenyomva a bekapcsológombot, amíg meg nem jelennek az indítási lehetőségek, és válassz egyet.
 
-### Omarchy Macről érkezőknek
+### SigmaOS Macről érkezőknek
 
-Az Omarchy Mac most már az Omarchy for Apple Silicon része, és minden Mac támogatott, amelyen futott. A jelenlegi telepítésed tovább fut, és a rendszercsomagjai továbbra is frissülnek, de több Omarchy-frissítést nem kap. Nincs határidő és nincs helyben történő frissítés: biztonsági mentést készítesz, eltávolítod a régi telepítést, frissen telepítesz, és visszaállítasz. A 2–5. lépés macOS-ben történik, ezért újraindítás előtt nyisd meg ezt az oldalt a telefonodon.
+Az SigmaOS Mac most már az SigmaOS for Apple Silicon része, és minden Mac támogatott, amelyen futott. A jelenlegi telepítésed tovább fut, és a rendszercsomagjai továbbra is frissülnek, de több SigmaOS-frissítést nem kap. Nincs határidő és nincs helyben történő frissítés: biztonsági mentést készítesz, eltávolítod a régi telepítést, frissen telepítesz, és visszaállítasz. A 2–5. lépés macOS-ben történik, ezért újraindítás előtt nyisd meg ezt az oldalt a telefonodon.
 
-1. **Készíts biztonsági mentést az Omarchy-ból, a Macen kívülre.** A régi telepítés eltávolítása törli azt, a macOS pedig nem tudja olvasni az Omarchy lemezét. Másold a saját mappádat egy külső meghajtóra vagy egy másik számítógépre, beleértve az SSH- és GPG-kulcsokat, a böngészőprofilokat és a nem pusholt munkát. Mentsd el a csomaglistádat ezzel: `pacman -Qqe > ~/packages.txt`. Készíts biztonsági mentést a macOS-ről is, mivel az eltávolítás és a telepítés is átméretezi a lemezét.
+1. **Készíts biztonsági mentést az SigmaOS-ból, a Macen kívülre.** A régi telepítés eltávolítása törli azt, a macOS pedig nem tudja olvasni az SigmaOS lemezét. Másold a saját mappádat egy külső meghajtóra vagy egy másik számítógépre, beleértve az SSH- és GPG-kulcsokat, a böngészőprofilokat és a nem pusholt munkát. Mentsd el a csomaglistádat ezzel: `pacman -Qqe > ~/packages.txt`. Készíts biztonsági mentést a macOS-ről is, mivel az eltávolítás és a telepítés is átméretezi a lemezét.
 2. **Indítsd a Macedet macOS-ben.** Kapcsold ki, tartsd lenyomva a bekapcsológombot, amíg meg nem jelennek az indítási lehetőségek, és válaszd a macOS-t.
-3. **Telepítsd az Omarchy Installert** a [Telepítés](#installing) részben leírtak szerint.
-4. **Távolítsd el a régi telepítést.** Nyisd meg az Omarchy Installert, és válaszd az Installation > Remove Omarchy lehetőséget. Megmutatja, mit fog törölni, és visszaadja a területet a macOS-nek. Ha nem ismeri fel a telepítésedet, leáll anélkül, hogy megváltoztatná a lemezt. Kérj segítséget a [Discord](https://discord.gg/tXFUdasqhY) felületén, ahelyett hogy kézzel törölnéd a partíciókat, ami törölheti a macOS-t.
-5. **Telepítsd az Omarchy for Apple Silicont** a telepítővel.
+3. **Telepítsd az SigmaOS Installert** a [Telepítés](#installing) részben leírtak szerint.
+4. **Távolítsd el a régi telepítést.** Nyisd meg az SigmaOS Installert, és válaszd az Installation > Remove SigmaOS lehetőséget. Megmutatja, mit fog törölni, és visszaadja a területet a macOS-nek. Ha nem ismeri fel a telepítésedet, leáll anélkül, hogy megváltoztatná a lemezt. Kérj segítséget a [Discord](https://discord.gg/tXFUdasqhY) felületén, ahelyett hogy kézzel törölnéd a partíciókat, ami törölheti a macOS-t.
+5. **Telepítsd az SigmaOS for Apple Silicont** a telepítővel.
 6. **Állítsd vissza a fájljaidat.** A beállításaidat darabonként hozd vissza, ahelyett hogy az összes `~/.config` tartalmat az új alapértelmezések fölé másolnád, mivel a régi beállítások felülírhatják azokat.
 
 ### Jó tudni
@@ -60,17 +60,17 @@ Az Omarchy Mac most már az Omarchy for Apple Silicon része, és minden Mac tá
 - M1-es és M2-es MacBookokon a fedél felnyitásával vagy a bekapcsológomb megnyomásával ébreszd fel a gépet alvó állapotból.
 - Kérdésed vagy problémád van: kérdezz a [Discord](https://discord.gg/tXFUdasqhY) felületünkön.
 
-[A telepítő README-je](https://github.com/omacom/omarchy-mac-installer#readme) kitér a kiadási csatornákra, a telepítő frissítésére és az Omarchy eltávolítására.
+[A telepítő README-je](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) kitér a kiadási csatornákra, a telepítő frissítésére és az SigmaOS eltávolítására.
 
 ## Intel Macek
 
-Egy egyszerű tesztben 36%-os teljesítménynövekedést tudtunk elérni egy 2019-es MacBook Prón pusztán az Omarchy telepítésével.
+Egy egyszerű tesztben 36%-os teljesítménynövekedést tudtunk elérni egy 2019-es MacBook Prón pusztán az SigmaOS telepítésével.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Az Omarchy telepítése Macre
+### Az SigmaOS telepítése Macre
 
-Az Omarchy jelenleg csak akkor támogatott, ha az az **egyetlen** telepített OS. A telepítés során a meghajtó törlődik, és a macOS többé nem lesz indítható.
+Az SigmaOS jelenleg csak akkor támogatott, ha az az **egyetlen** telepített OS. A telepítés során a meghajtó törlődik, és a macOS többé nem lesz indítható.
 
 Később még visszaállíthatod az Internet Recovery segítségével, ha szeretnéd.
 
@@ -99,13 +99,13 @@ A telepítő felismeri a Mac hardverét, és automatikusan alkalmazza a szüksé
 
 ### Ismert korlátozások
 
-A közösség tagjai folyamatosan dolgoznak ezeknek a kihívásoknak a megoldásán, ezért ha ezek problémát jelentenek számodra, csatlakozz a #omarchy-on-other csatornához a [Discord](https://discord.gg/tXFUdasqhY) felületünkön, és nézd meg, vannak-e naprakész módszerek a megoldásukra.
+A közösség tagjai folyamatosan dolgoznak ezeknek a kihívásoknak a megoldásán, ezért ha ezek problémát jelentenek számodra, csatlakozz a #sigmaos-on-other csatornához a [Discord](https://discord.gg/tXFUdasqhY) felületünkön, és nézd meg, vannak-e naprakész módszerek a megoldásukra.
 
 #### FaceTime HD kamera
 
 A kamera illesztőprogramja lefagyasztja a gépet, ha be van töltve, amikor a Mac hibernálódik, ezért a rendszer először eltávolítja. Nem távolítható el, amíg egy alkalmazás nyitva tartja a kamerát, ezért a hibernálás egy, az alkalmazást megnevező értesítéssel megszakad: zárd be, és hibernálj újra. Ez vonatkozik a kritikus töltöttség esetén történő automatikus hibernálásra is, valamint a suspend-then-hibernate módra, amelyet a rendszer még a felfüggesztés előtt elutasít. A szokásos felfüggesztést maga az illesztőprogram utasítja el, amíg a kamera nyitva van, értesítés nélkül.
 
-A kamera firmware-e az Apple-től töltődik le, ezért a kamera csak akkor működik, ha a Mac már volt online. A letöltés indításkor elkezdődik, és 15 percenként újrapróbálkozik, amíg a hálózat a probléma; ha az Apple fájlja megváltozott, leáll, és Omarchy-frissítésre vár. Ha a kamera nem jelenik meg, a `journalctl -u facetimehd-firmware-fetcher` megmondja, miért, a `sudo systemctl restart facetimehd-firmware-fetcher` újrapróbálja, egy újraindítás pedig betölti az illesztőprogramot, ha a letöltés befejeződött, de a kamera még mindig nincs ott.
+A kamera firmware-e az Apple-től töltődik le, ezért a kamera csak akkor működik, ha a Mac már volt online. A letöltés indításkor elkezdődik, és 15 percenként újrapróbálkozik, amíg a hálózat a probléma; ha az Apple fájlja megváltozott, leáll, és SigmaOS-frissítésre vár. Ha a kamera nem jelenik meg, a `journalctl -u facetimehd-firmware-fetcher` megmondja, miért, a `sudo systemctl restart facetimehd-firmware-fetcher` újrapróbálja, egy újraindítás pedig betölti az illesztőprogramot, ha a letöltés befejeződött, de a kamera még mindig nincs ott.
 
 #### T1 chippel rendelkező eszközök
 
@@ -150,4 +150,4 @@ A 2017-es 27 hüvelykes iMacben nincs T2 chip, ezért a telepítő a többi Inte
 - A fényerő-szabályozásnak nincs hatása
 - Az alvó állapot lefagyasztja a gépet; csak a ki- és bekapcsolás állítja helyre
 
-Ehhez a modellhez egy közösségi patcher javítja a kijelzőt, a hangot és a fényerőt: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Ehhez a modellhez egy közösségi patcher javítja a kijelzőt, a hangot és a fényerőt: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

@@ -2,10 +2,10 @@
 Version=1.0
 Name=Crush
 Comment=Start Crush in a terminal
-Exec=omarchy-agent --agent crush --app-id=org.omarchy.crush
-Icon=omarchy-agent-crush
-StartupWMClass=org.omarchy.crush
+Exec=sigmaos-agent --agent crush --app-id=org.sigmaos.crush
+Icon=sigmaos-agent-crush
+StartupWMClass=org.sigmaos.crush
 Terminal=false
 Type=Application
 Categories=Development;
-X-Omarchy-Dock-Click=new
+X-SigmaOS-Dock-Click=new

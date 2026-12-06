@@ -8,7 +8,7 @@ Minden gyorsbillentyű egy síkon helyezkedik el, amelyet a módosítóbillenty�
 
 | Sík | Mi található ott | Példák |
 | --- | --- | --- |
-| `Super + key` | A rendszer: ablakok, munkaterületek, elrendezések és alapvető menük | `Super + Space` Omarchy menü, `Super + W` ablak bezárása, `Super + F` teljes képernyő |
+| `Super + key` | A rendszer: ablakok, munkaterületek, elrendezések és alapvető menük | `Super + Space` SigmaOS menü, `Super + W` ablak bezárása, `Super + F` teljes képernyő |
 | `Super + Shift + key` | Alkalmazások | `Super + Shift + B` böngésző, `Super + Shift + E` e-mail, `Super + Shift + N` szerkesztő |
 | `Super + Ctrl + key` | Panelek és rendszermenük | `Super + Ctrl + A` hang, `Super + Ctrl + N` hálózat, `Super + Ctrl + C` rögzítési menü |
 | `Super + Ctrl + Alt + key` | Gyors műveletek és értesítések | `Super + Ctrl + Alt + T` idő megjelenítése, `Super + Ctrl + Alt + B` akkumulátor, `Super + Ctrl + Alt + C` képernyőkép |
@@ -34,7 +34,7 @@ Ha egy alapértelmezés nem felel meg neked (mondjuk szeretnéd a `Super + Shift
 
 | Gyorsbillentyű                  | Funkció              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy menü (alkalmazások és minden más)    |
+| `Super + Space`           | SigmaOS menü (alkalmazások és minden más)    |
 | `Super + Alt + Space` | Alkalmazásrács |
 | `Super + Escape` | Rendszermenü (felfüggesztés, újraindítás stb.)  |
 | `Super + Ctrl + L` | Számítógép zárolása |
@@ -123,7 +123,7 @@ Az átméretezési gyorsbillentyűk a `code:20` és `code:21` fizikai billentyű
 | `Super + Ctrl + .` | Média átkódolása |
 | `Super + Shift + Ctrl + A` | Alapértelmezett agented elindítása |
 | `Power` key | Rendszermenü |
-| `Super + Shift + Copilot` key | Omarchy menü |
+| `Super + Shift + Copilot` key | SigmaOS menü |
 
 ## Beállítások
 
@@ -189,7 +189,7 @@ A hozzárendeléseket a `~/.config/hypr/bindings.lua` fájlban módosíthatod/ad
 | `Super + V`           | Beillesztés    |
 | `Super + Ctrl + V`           | Vágólapkezelő    |
 
-Linuxon általában a `Ctrl + Shift + C/V` kombinációra van szükség a másoláshoz és beillesztéshez a terminálban, és a `Ctrl + C/V` kombinációra mindenhol máshol. Ezek az Omarchy egységes vágólap-gyorsbillentyűi mindenhol működnek.
+Linuxon általában a `Ctrl + Shift + C/V` kombinációra van szükség a másoláshoz és beillesztéshez a terminálban, és a `Ctrl + C/V` kombinációra mindenhol máshol. Ezek az SigmaOS egységes vágólap-gyorsbillentyűi mindenhol működnek.
 
 ## Rögzítés
 
@@ -211,7 +211,7 @@ Linuxon általában a `Ctrl + Shift + C/V` kombinációra van szükség a másol
 
 Képernyőfelvételeknél a gyorsbillentyű először megkérdezi, milyen hangot szeretnél, majd elindítja a felvételt. Nyomd meg újra a leállításhoz. A részleteket lásd a [képernyőképek és felvétel](12-screenshots-recording.md) részben.
 
-Az összes rögzítési lehetőség elérhető az Omarchy menü (`Super + Space`) _Trigger > Capture_ pontja alatt is.
+Az összes rögzítési lehetőség elérhető az SigmaOS menü (`Super + Space`) _Trigger > Capture_ pontja alatt is.
 
 ## Értesítések
 
@@ -233,9 +233,9 @@ Az összes rögzítési lehetőség elérhető az Omarchy menü (`Super + Space`
 | `Super + Backspace` | Átlátszóság váltása egy ablakon |
 | `Super + Ctrl + Backspace` | Egyablakos négyzetes képarány váltása |
 
-További háttérképek a `~/.config/omarchy/backgrounds/<theme name>` mappában találhatók. Az Omarchy menü _Install > Style > Background_ pontján keresztül is elérhetők.
+További háttérképek a `~/.config/sigmaos/backgrounds/<theme name>` mappában találhatók. Az SigmaOS menü _Install > Style > Background_ pontján keresztül is elérhetők.
 
-Az összes stíluslehetőség elérhető az Omarchy menü (`Super + Space`) _Appearance_ pontja alatt is.
+Az összes stíluslehetőség elérhető az SigmaOS menü (`Super + Space`) _Appearance_ pontja alatt is.
 
 ## Váltások
 
@@ -336,7 +336,7 @@ Ezeket a függvényeket egy Tmux-munkameneten belül kell futtatni.
 
 ## Ghostty Terminal
 
-A Ghostty terminal az Omarchy menü _Install > Terminal_ pontján keresztül telepíthető.
+A Ghostty terminal az SigmaOS menü _Install > Terminal_ pontján keresztül telepíthető.
 
 | Gyorsbillentyű                  | Funkció              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ A `Super + Ctrl + E` billentyűkombinációval megjeleníthetsz egy teljes emoji
 | `Shift + CapsLock Space N` | A neved (a beállításkor megadott módon)  |
 | `Shift + CapsLock Space E` | Az e-mail-címed (a beállításkor megadott módon)  |
 
-Továbbiakat is hozzáadhatsz a `~/.XCompose` fájl szerkesztésével, majd futtasd az `omarchy restart xcompose` parancsot a terminálban, hogy a módosítások érvénybe lépjenek.
+Továbbiakat is hozzáadhatsz a `~/.XCompose` fájl szerkesztésével, majd futtasd az `sigmaos restart xcompose` parancsot a terminálban, hogy a módosítások érvénybe lépjenek.

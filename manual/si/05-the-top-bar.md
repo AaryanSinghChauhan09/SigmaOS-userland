@@ -1,14 +1,14 @@
 # ඉහළ තීරුව
 
-ඔබේ තිරයේ ඉහළින් ඇති තීරුව Omarchy bar එකයි. එය වෙනම ගසා සවි කළ status bar එකක් නොව, Omarchy shell එකේම කොටසකි — මෙනුව, දැනුම්දීම්, OSD popups සහ lock screen එකද අඳින, දිගු කලක් ක්‍රියාත්මක වන එකම Quickshell process එකයි. ඒ නිසාම එය අනෙක් සියල්ල සමඟම පරිපූර්ණ ලෙස තේමාවට ගැලපෙන අතර, panel එකක් නව app එකක් spawn කිරීම වෙනුවට ක්ෂණිකව විවෘත වේ.
+ඔබේ තිරයේ ඉහළින් ඇති තීරුව SigmaOS bar එකයි. එය වෙනම ගසා සවි කළ status bar එකක් නොව, SigmaOS shell එකේම කොටසකි — මෙනුව, දැනුම්දීම්, OSD popups සහ lock screen එකද අඳින, දිගු කලක් ක්‍රියාත්මක වන එකම Quickshell process එකයි. ඒ නිසාම එය අනෙක් සියල්ල සමඟම පරිපූර්ණ ලෙස තේමාවට ගැලපෙන අතර, panel එකක් නව app එකක් spawn කිරීම වෙනුවට ක්ෂණිකව විවෘත වේ.
 
 එය desktop එකේ සැමවිටම තිරයේ පවතින එකම කොටසද වන බැවින්, එම කුඩා glyphs සියල්ල කරන්නේ කුමක්ද යන්න දැනගැනීම වටී.
 
 ## පෙරනිමියෙන් එහි ඇත්තේ මොනවාද
 
-තීරුවට කොටස් තුනක් ඇත. වම් පැත්තේ Omarchy logo එක (මෙනු launcher එක) සහ workspace indicators ඇත. මධ්‍යයේ ඔබට status indicators, ඔරලෝසුව, Elsewhen (ලෝක ඔරලෝසුවක්), කාලගුණය සහ Omarchy update badge එක ලැබේ. දකුණු පැත්තේ: system tray එක, keyboard layout එක (layout එකකට වඩා හෝ input method එකක් configure කර ඇති විට), agents, bluetooth, network, audio, display සහ power.
+තීරුවට කොටස් තුනක් ඇත. වම් පැත්තේ SigmaOS logo එක (මෙනු launcher එක) සහ workspace indicators ඇත. මධ්‍යයේ ඔබට status indicators, ඔරලෝසුව, Elsewhen (ලෝක ඔරලෝසුවක්), කාලගුණය සහ SigmaOS update badge එක ලැබේ. දකුණු පැත්තේ: system tray එක, keyboard layout එක (layout එකකට වඩා හෝ input method එකක් configure කර ඇති විට), agents, bluetooth, network, audio, display සහ power.
 
-ඒවායින් කිහිපයක්ම දිස්වන්නේ ඒවාට කීමට යමක් ඇති විට පමණි. Keyboard layout එක දිස්වන්නේ ඔබ layout එකකට වඩා හෝ input method එකක් configure කර ඇත්නම් පමණි. Update badge එක දිස්වන්නේ Omarchy update එකක් බලාපොරොත්තුවෙන් ඇති විට පමණි.
+ඒවායින් කිහිපයක්ම දිස්වන්නේ ඒවාට කීමට යමක් ඇති විට පමණි. Keyboard layout එක දිස්වන්නේ ඔබ layout එකකට වඩා හෝ input method එකක් configure කර ඇත්නම් පමණි. Update badge එක දිස්වන්නේ SigmaOS update එකක් බලාපොරොත්තුවෙන් ඇති විට පමණි.
 
 ## ක්ලික් කරමින් සැරිසැරීම
 
@@ -16,7 +16,7 @@
 
 | විජට් එක | වම | දකුණ | මැද / scroll |
 | --- | --- | --- | --- |
-| මෙනුව | Omarchy මෙනුව | නව terminal එකක් | — |
+| මෙනුව | SigmaOS මෙනුව | නව terminal එකක් | — |
 | Workspaces | මෙම monitor එකේ එම workspace එක focus කරන්න | — | Scroll: ඊළඟ/පෙර workspace එක |
 | ඔරලෝසුව | Calendar popup එක | label format එක චක්‍රීයව මාරු කරන්න | මැද: timezone picker එක |
 | ලෝක ඔරලෝසුව | World clock panel එක | Refresh කරන්න | මැද: refresh කරන්න |
@@ -30,7 +30,7 @@
 | Media | Play/pause | Cover-art popup එක | මැද: ඊළඟ · scroll: පෙර/ඊළඟ |
 | Agents | Agents panel එක | ඔබේ agent එක launch කරන්න | මැද: usage refresh කරන්න |
 | Tray | drawer එක හෙළි කිරීමට hover කරන්න | කළමනාකරණය කිරීමට chevron එක මත දකුණු-ක්ලික් කරන්න | — |
-| Omarchy update | update එක ධාවනය කරන්න | — | — |
+| SigmaOS update | update එක ධාවනය කරන්න | — | — |
 
 එම වගුවේ ඇති සියල්ලම මුල සිටම ඔබේ තීරුවේ නැත. Media විජට් එක (scroll වන track එකක් සහ artist කෙනෙක් සහිත MPRIS now-playing) සහ microphone විජට් එක යන දෙකම built-in වුවත්, පෙරනිමියෙන් අක්‍රියව ඇත — ඔබට ඒවා අවශ්‍ය නම්, පහත විස්තර කර ඇති පරිදි ඒවා එක් කරන්න.
 
@@ -68,7 +68,7 @@ Panels යනු කියවීමට පමණක් ඇති දේ නො�
 
 තවත් විජට් දෙකක් තීරුවේ දිස්වන්නේ ඔබ **Install → Service** වෙතින් ගැලපෙන සේවාව ස්ථාපනය කළ පසු පමණක් වන අතර, ඒවා දෙකම status වාර්තා කිරීමට වඩා වැඩි දෙයක් කරන බැවින් දැනගැනීම වටී.
 
-**Tailscale** panel එක tailnet එක සම්බන්ධ කර විසන්ධි කරයි, ගිණුම් අතර මාරු වේ, සහ exit node එකක් තෝරයි (ඔබේම machines සහ Mullvad regions යන දෙවර්ගයම එම ලැයිස්තුවේ දිස් වේ). එය ඔබේ machines ද බ්‍රවුස් කරයි — සහ එකක් තෝරාගත් පසු, `s` එයට Taildrop හරහා ගොනු යවයි, එය ඔබේ දුරකථනයට හෝ වෙනත් laptop එකකට ගොනුවක් ගෙන යාමට ඇති වේගවත්ම මාර්ගයයි. `c` machine එකේ IP එක පිටපත් කරයි, `n` එහි නම, සහ `d` එහි සම්පූර්ණ DNS නම. ඔබට ක්ලික් කිරීමට කැමති නම්, සෑම machine පේළියකම send බොත්තමක්ද ඇත. Terminal එකෙන් එම දෙයම වන්නේ `omarchy tailscale send <machine> [file...]` යන්නයි.
+**Tailscale** panel එක tailnet එක සම්බන්ධ කර විසන්ධි කරයි, ගිණුම් අතර මාරු වේ, සහ exit node එකක් තෝරයි (ඔබේම machines සහ Mullvad regions යන දෙවර්ගයම එම ලැයිස්තුවේ දිස් වේ). එය ඔබේ machines ද බ්‍රවුස් කරයි — සහ එකක් තෝරාගත් පසු, `s` එයට Taildrop හරහා ගොනු යවයි, එය ඔබේ දුරකථනයට හෝ වෙනත් laptop එකකට ගොනුවක් ගෙන යාමට ඇති වේගවත්ම මාර්ගයයි. `c` machine එකේ IP එක පිටපත් කරයි, `n` එහි නම, සහ `d` එහි සම්පූර්ණ DNS නම. ඔබට ක්ලික් කිරීමට කැමති නම්, සෑම machine පේළියකම send බොත්තමක්ද ඇත. Terminal එකෙන් එම දෙයම වන්නේ `sigmaos tailscale send <machine> [file...]` යන්නයි.
 
 **Dropbox** panel එක login හසුරුවයි, ඔබ කොපමණ storage ප්‍රමාණයක් භාවිතා කර ඇත්දැයි පෙන්වයි, සහ මෑතකදී synced කළ ගොනු ලැයිස්තුගත කරයි.
 
@@ -95,19 +95,19 @@ Panels යනු කියවීමට පමණක් ඇති දේ නො�
 එම දේවල්ටම commands ද ඇති අතර, එය [dotfiles](31-dotfiles.md) සැකසුමක් සඳහා ඔබට අවශ්‍ය දෙයයි:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-විජට් එකක් සම්පූර්ණයෙන්ම එක් කිරීමට හෝ ඉවත් කිරීමට, plugin commands භාවිතා කරන්න. `omarchy plugin list` shell එක දන්නා සෑම විජට් එකක්ම එහි id එක සමඟ මුද්‍රණය කරන අතර, ඉන්පසුව:
+විජට් එකක් සම්පූර්ණයෙන්ම එක් කිරීමට හෝ ඉවත් කිරීමට, plugin commands භාවිතා කරන්න. `sigmaos plugin list` shell එක දන්නා සෑම විජට් එකක්ම එහි id එක සමඟ මුද්‍රණය කරන අතර, ඉන්පසුව:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## තීරුව සැඟවීම
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Config ගොනුව
 
-එම සියල්ල `~/.config/omarchy/shell.json` හි, `bar` යතුර යටතේ ගබඩා කර ඇත. මෙන්න කප්පාදු කළ අනුවාදයක්:
+එම සියල්ල `~/.config/sigmaos/shell.json` හි, `bar` යතුර යටතේ ගබඩා කර ඇත. මෙන්න කප්පාදු කළ අනුවාදයක්:
 
 ```json
 {
@@ -125,20 +125,20 @@ omarchy plugin disable omarchy.weather
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-සෑම විජට් එකක්ම layout arrays පහෙන් එකක එක entry එකක් වන අතර, එහි settings එම entry එකේම inlineව පිහිටයි — වෙනම settings ගොනුවක් නැත, `config` sub-object එකක්ද නැත. ඔරලෝසුවේ `format`, `formatAlt` (දකුණු-ක්ලික‍් කිරීම චක්‍රීයව මාරු කිරීමට යන්නේ කුමක්ද) සහ `verticalFormat` යන සියල්ල `{ "id": "omarchy.clock" }` මත එතැනම ජීවත් වේ.
+සෑම විජට් එකක්ම layout arrays පහෙන් එකක එක entry එකක් වන අතර, එහි settings එම entry එකේම inlineව පිහිටයි — වෙනම settings ගොනුවක් නැත, `config` sub-object එකක්ද නැත. ඔරලෝසුවේ `format`, `formatAlt` (දකුණු-ක්ලික‍් කිරීම චක්‍රීයව මාරු කිරීමට යන්නේ කුමක්ද) සහ `verticalFormat` යන සියල්ල `{ "id": "sigmaos.clock" }` මත එතැනම ජීවත් වේ.
 
 `center` යනු තීරුවේ මැද ඇති box එකයි: එහි ඇති සියල්ල තිරය මත එක කණ්ඩායමක් ලෙස මධ්‍යගත කර ඇත. `centerBegin` සහ `centerEnd` box එකේ දෙපස එල්ලෙන අතර, කාලගුණය සහ update badge එක එහා මෙහා වන විට පවා ඔරලෝසුව මැදම රැඳෙන්නේ එලෙසිනි. `center` තුළ විජට් එකකට වඩා තබන්න, එවිට ඒවා එකට මධ්‍යගත වේ; එය හිස්ව තබන්න, එවිට `centerBegin` සහ `centerEnd` තීරුවේ මැදදී හමුවේ.
 
-ඇතුළට ගත යුතු එක් නීතියක්: **ඔබට ඔබේම `shell.json` එකක් ඇති වූ පසු, එය ප්‍රමाणිකයි**. ඔබ කිසිවක් customize කරන තුරු, shell එක Omarchy හි පෙරනිමි ගොනුව කියවයි. ඔබ විජට් එකක් ඇදගෙන ගිය, `omarchy bar` ධාවනය කළ, හෝ ගොනුව ඔබම සංස්කරණය කළ මොහොතේ සිට, එය ඔබ සතුයි — deep merge එකක් නැත, එබැවින් අනාගත Omarchy releases වල නව පෙරනිමි විජට් ඔබේ තීරුවේ ස්වයංක්‍රීයව නොපෙනේ. ඔබට පිරිසිදු ආරම්භයක් අවශ්‍ය ඕනෑම විටෙක `omarchy bar defaults` නැව්ගත කළ layout එක ආපසු තබයි.
+ඇතුළට ගත යුතු එක් නීතියක්: **ඔබට ඔබේම `shell.json` එකක් ඇති වූ පසු, එය ප්‍රමाणිකයි**. ඔබ කිසිවක් customize කරන තුරු, shell එක SigmaOS හි පෙරනිමි ගොනුව කියවයි. ඔබ විජට් එකක් ඇදගෙන ගිය, `sigmaos bar` ධාවනය කළ, හෝ ගොනුව ඔබම සංස්කරණය කළ මොහොතේ සිට, එය ඔබ සතුයි — deep merge එකක් නැත, එබැවින් අනාගත SigmaOS releases වල නව පෙරනිමි විජට් ඔබේ තීරුවේ ස්වයංක්‍රීයව නොපෙනේ. ඔබට පිරිසිදු ආරම්භයක් අවශ්‍ය ඕනෑම විටෙක `sigmaos bar defaults` නැව්ගත කළ layout එක ආපසු තබයි.
 
 එම ගොනුවම `bar` යතුරෙන් පිටත, ඉහළ මට්ටමේ ඔබේ idle timings ද දරයි: `idle.screensaver` සහ `idle.lock`, දෙකම ඔබ idle වූ පසු තත්පර වලිනි. එබැවින් පෙරනිමි screensaver එක තත්පර 150 දී ආරම්භ වන අතර lock එක 300 දී ක්‍රියාත්මක වේ.

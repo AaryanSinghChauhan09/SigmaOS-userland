@@ -17,6 +17,11 @@ cleanup_grant_fixture() {
 trap cleanup_grant_fixture EXIT
 export TEST_GRANT_ROOT=$test_tmp
 mkdir -p "$test_tmp/bin" "$test_tmp/etc/sudoers.d" "$test_tmp/etc/tmpfiles.d" "$test_tmp/run/lock" "$test_tmp/var/lib" "$test_tmp/hooks"
+# The production scripts refuse group/other-writable privileged directories;
+# pin canonical modes regardless of the runner's umask.
+chmod 0755 "$test_tmp" "$test_tmp/bin" "$test_tmp/etc" "$test_tmp/etc/sudoers.d" \
+  "$test_tmp/etc/tmpfiles.d" "$test_tmp/run" "$test_tmp/run/lock" "$test_tmp/var" \
+  "$test_tmp/var/lib" "$test_tmp/hooks"
 cat >"$test_tmp/bin/mock" <<'STUB'
 #!/bin/bash
 set -euo pipefail
@@ -122,7 +127,9 @@ library="$test_tmp/functions.sh"
   awk '/^set -euo pipefail$/ { functions=1 } /^case "\$\{1:-\}" in$/ { exit } functions { print }' "$test_tmp/sigmaos-sudo-passwordless"
 } >"$library"
 cp "$ROOT/default/libalpm/hooks/05-sigmaos-passwordless-revoke.hook" "$test_tmp/hooks/"
+chmod 0644 "$test_tmp/hooks/05-sigmaos-passwordless-revoke.hook"
 sed "s|/etc/|$test_tmp/etc/|g" "$ROOT/etc/tmpfiles.d/sigmaos-nopasswd-sudo.conf" >"$test_tmp/etc/tmpfiles.d/sigmaos-nopasswd-sudo.conf"
+chmod 0644 "$test_tmp/etc/tmpfiles.d/sigmaos-nopasswd-sudo.conf"
 : >"$test_tmp/commands"
 
 # New subshell per case prevents one test's overrides and readonly constants

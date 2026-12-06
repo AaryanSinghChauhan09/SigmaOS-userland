@@ -1,14 +1,14 @@
 # An Barra Barr
 
-Is é barra Omarchy an stiall feadh bharr do scáileáin. Ní barra stádais boltaithe air é ach cuid de bhlaosc Omarchy, an t-aon phróiseas Quickshell fadtéarmach a tharraingíonn an roghchlár, na fógraí, na míreanna aníos OSD, agus an scáileán glais freisin. Sin an fáth go dtagann a théama go foirfe le gach rud eile agus an fáth go n-osclaíonn painéal láithreach in ionad aip nua a sceitheadh.
+Is é barra SigmaOS an stiall feadh bharr do scáileáin. Ní barra stádais boltaithe air é ach cuid de bhlaosc SigmaOS, an t-aon phróiseas Quickshell fadtéarmach a tharraingíonn an roghchlár, na fógraí, na míreanna aníos OSD, agus an scáileán glais freisin. Sin an fáth go dtagann a théama go foirfe le gach rud eile agus an fáth go n-osclaíonn painéal láithreach in ionad aip nua a sceitheadh.
 
 Is é an t-aon chuid den deasc atá ar an scáileán i gcónaí é freisin, mar sin is fiú a fhios a bheith agat cad a dhéanann na glifi beaga sin go léir.
 
 ## Cad atá air de réir réamhshocraithe
 
-Tá trí chuid sa bharra. Ar an taobh clé tá lógó Omarchy (lainseálaí an roghchláir) agus táscairí na spásanna oibre. Sa lár faigheann tú táscairí stádais, an clog, Elsewhen (clog domhanda), an aimsir, agus suaitheantas nuashonraithe Omarchy. Ar an taobh deas: tráidire an chórais, leagan amach an mhéarchláir (nuair a bhíonn níos mó ná leagan amach amháin nó modh ionchuir amháin cumraithe), gníomhairí, Bluetooth, líonra, fuaim, taispeáint, agus cumhacht.
+Tá trí chuid sa bharra. Ar an taobh clé tá lógó SigmaOS (lainseálaí an roghchláir) agus táscairí na spásanna oibre. Sa lár faigheann tú táscairí stádais, an clog, Elsewhen (clog domhanda), an aimsir, agus suaitheantas nuashonraithe SigmaOS. Ar an taobh deas: tráidire an chórais, leagan amach an mhéarchláir (nuair a bhíonn níos mó ná leagan amach amháin nó modh ionchuir amháin cumraithe), gníomhairí, Bluetooth, líonra, fuaim, taispeáint, agus cumhacht.
 
-Ní thaispeántar cuid acu sin ach amháin nuair a bhíonn rud éigin le rá acu. Ní thaispeántar leagan amach an mhéarchláir ach amháin má tá níos mó ná leagan amach amháin nó modh ionchuir amháin cumraithe agat. Ní thaispeántar an suaitheantas nuashonraithe ach amháin nuair a bhíonn nuashonrú Omarchy ag fanacht.
+Ní thaispeántar cuid acu sin ach amháin nuair a bhíonn rud éigin le rá acu. Ní thaispeántar leagan amach an mhéarchláir ach amháin má tá níos mó ná leagan amach amháin nó modh ionchuir amháin cumraithe agat. Ní thaispeántar an suaitheantas nuashonraithe ach amháin nuair a bhíonn nuashonrú SigmaOS ag fanacht.
 
 ## Ag cliceáil thart
 
@@ -16,7 +16,7 @@ Déanann beagnach gach giuirléid rud éigin ar chliceáil clé, deas, agus lár
 
 | Giuirléid | Clé | Deas | Lár / scrollaigh |
 | --- | --- | --- | --- |
-| Roghchlár | Roghchlár Omarchy | Teirminéal nua | — |
+| Roghchlár | Roghchlár SigmaOS | Teirminéal nua | — |
 | Spásanna oibre | Dírigh ar an spás oibre sin ar an monatóir seo | — | Scrollaigh: an chéad spás oibre eile/roimhe |
 | Clog | Mír aníos an fhéilire | Rothaigh formáid an lipéid | Lár: roghnóir an chrios ama |
 | Clog domhanda | Painéal an chloig domhanda | Athnuaigh | Lár: athnuaigh |
@@ -30,7 +30,7 @@ Déanann beagnach gach giuirléid rud éigin ar chliceáil clé, deas, agus lár
 | Meáin | Seinn/sos | Mír aníos an chlúdaigh | Lár: an chéad cheann eile · scrollaigh: roimhe/eile |
 | Gníomhairí | Painéal na ngníomhairí | Lainseáil do ghníomhaire | Lár: athnuaigh an úsáid |
 | Tráidire | Luigh os a chionn chun an tarraiceán a nochtadh | Cliceáil deas ar an seabhron chun é a bhainistiú | — |
-| Nuashonrú Omarchy | Rith an nuashonrú | — | — |
+| Nuashonrú SigmaOS | Rith an nuashonrú | — | — |
 
 Níl gach rud sa tábla sin ar do bharra as an mbosca. Tá an ghiuirléid meán (MPRIS atá á sheinm anois, le traic agus ealaíontóir ag scrollú) agus an ghiuirléid micreafóin araon ionsuite ach múchta de réir réamhshocraithe — cuir leo iad más mian leat iad, mar a thuairiscítear thíos.
 
@@ -68,7 +68,7 @@ Comhaireann `Super + Ctrl + 1-9` painéil ó chlé go deas sa chuid ar dheis, ag
 
 Tá dhá ghiuirléid eile le feiceáil ar an mbarra ach amháin nuair a shuiteálann tú an tseirbhís mheaitseála ó **Suiteáil → Seirbhís**, agus is fiú aithne a bheith agat ar an dá cheann mar go ndéanann siad níos mó ná stádas a thuairisciú.
 
-Nascaíonn agus dícheanglaíonn painéal **Tailscale** an tailnet, aistríonn sé idir cuntais, agus roghnaíonn sé nód fágála (taispeántar do mheaisíní féin agus réigiúin Mullvad sa liosta sin araon). Brabhsálann sé do mheaisíní freisin — agus le ceann roghnaithe, seolann `s` comhaid chuige thar Taildrop, arb é an bealach is tapúla é chun comhad a bhogadh chuig d'fhón nó chuig ríomhaire glúine eile. Cóipeálann `c` IP an mheaisín, `n` a ainm, agus `d` a ainm DNS iomlán. Tá cnaipe seolta ar gach ró meaisín freisin, más fearr leat cliceáil. Is é an rud céanna ón teirminéal ná `omarchy tailscale send <machine> [file...]`.
+Nascaíonn agus dícheanglaíonn painéal **Tailscale** an tailnet, aistríonn sé idir cuntais, agus roghnaíonn sé nód fágála (taispeántar do mheaisíní féin agus réigiúin Mullvad sa liosta sin araon). Brabhsálann sé do mheaisíní freisin — agus le ceann roghnaithe, seolann `s` comhaid chuige thar Taildrop, arb é an bealach is tapúla é chun comhad a bhogadh chuig d'fhón nó chuig ríomhaire glúine eile. Cóipeálann `c` IP an mheaisín, `n` a ainm, agus `d` a ainm DNS iomlán. Tá cnaipe seolta ar gach ró meaisín freisin, más fearr leat cliceáil. Is é an rud céanna ón teirminéal ná `sigmaos tailscale send <machine> [file...]`.
 
 Láimhseálann painéal **Dropbox** logáil isteach, taispeánann sé cé mhéad stórála atá úsáidte agat, agus liostaíonn sé comhaid a sioncrónaíodh le déanaí.
 
@@ -95,19 +95,19 @@ Más fearr leat roghnú ó roghchlár, tá an suíomh ag **Cuma → Barra Roghch
 Tá orduithe ag na rudaí céanna, agus is é sin a theastaíonn uait do shuiteáil [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Chun giuirléid a chur leis nó a bhaint go hiomlán, bain úsáid as orduithe na mbreiseán. Priontálann `omarchy plugin list` gach giuirléid atá ar eolas ag an mblaosc lena id, agus ansin:
+Chun giuirléid a chur leis nó a bhaint go hiomlán, bain úsáid as orduithe na mbreiseán. Priontálann `sigmaos plugin list` gach giuirléid atá ar eolas ag an mblaosc lena id, agus ansin:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## An barra a cheilt
@@ -116,7 +116,7 @@ Scoránaíonn `Super + Shift + Space` an barra as agus ar ais air gan an bhlaosc
 
 ## An comhad cumraíochta
 
-Stóráiltear é ar fad in `~/.config/omarchy/shell.json`, faoin eochair `bar`. Seo leagan bearrtha:
+Stóráiltear é ar fad in `~/.config/sigmaos/shell.json`, faoin eochair `bar`. Seo leagan bearrtha:
 
 ```json
 {
@@ -125,20 +125,20 @@ Stóráiltear é ar fad in `~/.config/omarchy/shell.json`, faoin eochair `bar`. 
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Is iontráil amháin i gceann de na cúig eagar leagan amach gach giuirléid, agus suíonn a socruithe inlíne ar an iontráil sin — níl comhad socruithe ar leith ann agus níl fo-oibiacht `config` ann. Maireann `format`, `formatAlt` (an rud chuig a rothaíonn cliceáil deas), agus `verticalFormat` an chloig díreach ann ar `{ "id": "omarchy.clock" }`.
+Is iontráil amháin i gceann de na cúig eagar leagan amach gach giuirléid, agus suíonn a socruithe inlíne ar an iontráil sin — níl comhad socruithe ar leith ann agus níl fo-oibiacht `config` ann. Maireann `format`, `formatAlt` (an rud chuig a rothaíonn cliceáil deas), agus `verticalFormat` an chloig díreach ann ar `{ "id": "sigmaos.clock" }`.
 
 Is é `center` an bosca i lár an bharra: tá gach rud ann láraithe ar an scáileán mar ghrúpa amháin. Crochann `centerBegin` agus `centerEnd` ar gach taobh den bhosca, agus sin mar a fhanann an clog marbh sa lár fiú de réir mar a thagann agus a imíonn an aimsir agus an suaitheantas nuashonraithe. Cuir níos mó ná giuirléid amháin in `center` agus tá siad láraithe le chéile; fág folamh é agus buaileann `centerBegin` agus `centerEnd` le chéile i lár an bharra.
 
-Riail amháin ar fiú í a iontógáil: **nuair a bhíonn do `shell.json` féin agat, is canónta é**. Go dtí go saincheapann tú rud ar bith, léann an bhlaosc comhad réamhshocraithe Omarchy. An nóiméad a tharraingíonn tú giuirléid, a ritheann tú `omarchy bar`, nó a chuireann tú an comhad in eagar tú féin, is leatsa é — níl cumasc domhain ann, mar sin ní thaispeánfar giuirléidí réamhshocraithe nua in eisiúintí Omarchy amach anseo ar do bharra go huathoibríoch. Cuireann `omarchy bar defaults` an leagan amach seolta ar ais aon uair a theastaíonn leathanach glan uait.
+Riail amháin ar fiú í a iontógáil: **nuair a bhíonn do `shell.json` féin agat, is canónta é**. Go dtí go saincheapann tú rud ar bith, léann an bhlaosc comhad réamhshocraithe SigmaOS. An nóiméad a tharraingíonn tú giuirléid, a ritheann tú `sigmaos bar`, nó a chuireann tú an comhad in eagar tú féin, is leatsa é — níl cumasc domhain ann, mar sin ní thaispeánfar giuirléidí réamhshocraithe nua in eisiúintí SigmaOS amach anseo ar do bharra go huathoibríoch. Cuireann `sigmaos bar defaults` an leagan amach seolta ar ais aon uair a theastaíonn leathanach glan uait.
 
 Coinníonn an comhad céanna d'uainíochtaí díomhaoin ag an leibhéal barr, taobh amuigh den eochair `bar`: `idle.screensaver` agus `idle.lock`, araon i soicindí ó chuaigh tú díomhaoin. Mar sin tosaíonn an spárálaí scáileáin réamhshocraithe ag 150 soicind agus an glas ag 300.

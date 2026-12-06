@@ -2,23 +2,23 @@
 
 ### Zepsułem system aktualizacją!
 
-Najpierw spróbuj [przywrócić system](47-system-snapshots.md) do wersji sprzed ostatniej aktualizacji. Jeśli to nie zadziała, użyj `omarchy-debug`, aby podzielić się swoim problemem na #omarchy-help na Discordzie. A jeśli wszystko inne zawiedzie, możesz ponownie zainstalować domyślne konfiguracje i pakiety za pomocą `omarchy-reinstall`.
+Najpierw spróbuj [przywrócić system](47-system-snapshots.md) do wersji sprzed ostatniej aktualizacji. Jeśli to nie zadziała, użyj `sigmaos-debug`, aby podzielić się swoim problemem na #sigmaos-help na Discordzie. A jeśli wszystko inne zawiedzie, możesz ponownie zainstalować domyślne konfiguracje i pakiety za pomocą `sigmaos-reinstall`.
 
 ### Dlaczego niektóre aplikacje są tak duże na moim ekranie?
 
-Omarchy zakłada ekran o wysokiej rozdzielczości ze skalowaniem 2x, więc ustawia `GDK_SCALE` na 2, dopóki nie wybierzesz skali w panelu monitora. Jeśli masz ekran 1x, a aplikacje GTK lub X11 wychodzą za duże, wybierz dla niego 1x w panelu monitora albo dodaj `hl.env("GDK_SCALE", "1")` do `~/.config/hypr/monitors.lua` (a potem uruchom ponownie każdą aplikację, która jest za duża). Zobacz [podręcznik o monitorach](33-monitors.md).
+SigmaOS zakłada ekran o wysokiej rozdzielczości ze skalowaniem 2x, więc ustawia `GDK_SCALE` na 2, dopóki nie wybierzesz skali w panelu monitora. Jeśli masz ekran 1x, a aplikacje GTK lub X11 wychodzą za duże, wybierz dla niego 1x w panelu monitora albo dodaj `hl.env("GDK_SCALE", "1")` do `~/.config/hypr/monitors.lua` (a potem uruchom ponownie każdą aplikację, która jest za duża). Zobacz [podręcznik o monitorach](33-monitors.md).
 
 W Spotify możesz użyć `Ctrl + Minus`, aby zmniejszyć interfejs (oraz `Ctrl + Plus`, aby go powiększyć).
 
 ### Dlaczego wszystkie moje skróty z klawiszem Super przestały działać?
 
-Na niektórych laptopach ASUS ROG i TUF `Fn + Super` to łatwy do przeoczenia skrót, który przełącza blokadę klawisza Windows w oprogramowaniu układowym (przeznaczoną do gier, żeby nie wyjść z gry przez przypadek). Nic na ekranie nie informuje Cię, że to się stało. Gdy blokada jest włączona, Super nie wysyła absolutnie nic — więc każdy skrót Omarchy, który używa Super, po prostu przestaje działać i wygląda to tak, jakby zepsuł się Hyprland.
+Na niektórych laptopach ASUS ROG i TUF `Fn + Super` to łatwy do przeoczenia skrót, który przełącza blokadę klawisza Windows w oprogramowaniu układowym (przeznaczoną do gier, żeby nie wyjść z gry przez przypadek). Nic na ekranie nie informuje Cię, że to się stało. Gdy blokada jest włączona, Super nie wysyła absolutnie nic — więc każdy skrót SigmaOS, który używa Super, po prostu przestaje działać i wygląda to tak, jakby zepsuł się Hyprland.
 
 Naciśnij `Fn + Super` raz, zanim zaczniesz grzebać w `~/.config/hypr/`, a jeśli to nie przywróci Super, naciśnij to ponownie, żeby nie zostawić włączonej blokady. To nie jest blokada Fn, która zmienia jedynie działanie rzędu klawiszy funkcyjnych.
 
 ### Moje Wi-Fi, Bluetooth, dźwięk lub trackpad właśnie przestały działać
 
-Zanim uruchomisz komputer ponownie, spróbuj zrestartować sam wadliwy podsystem. _Update > Hardware_ w menu Omarchy zawiera Wi-Fi, Bluetooth, Audio i Trackpad, a ponowne załadowanie jednego z nich rozwiązuje większość sytuacji typu „działało pięć minut temu” — zestaw słuchawkowy Bluetooth, który nie chce się ponownie połączyć, trackpad, który przestał działać po uśpieniu, dźwięk, który zniknął, gdy odłączyłeś monitor.
+Zanim uruchomisz komputer ponownie, spróbuj zrestartować sam wadliwy podsystem. _Update > Hardware_ w menu SigmaOS zawiera Wi-Fi, Bluetooth, Audio i Trackpad, a ponowne załadowanie jednego z nich rozwiązuje większość sytuacji typu „działało pięć minut temu” — zestaw słuchawkowy Bluetooth, który nie chce się ponownie połączyć, trackpad, który przestał działać po uśpieniu, dźwięk, który zniknął, gdy odłączyłeś monitor.
 
 ### Dlaczego moje głośniki zewnętrzne nie grają?
 
@@ -26,7 +26,7 @@ Prawdopodobnie dlatego, że nie są ustawione jako główne wyjście. Kliknij ik
 
 ### Głośniki mojego laptopa brzmią dziwnie
 
-Na niektórych laptopach Omarchy automatycznie stosuje strojenie głośników, które koryguje charakterystykę częstotliwościową wbudowanych głośników. `omarchy audio tuning status` powie Ci, czy jakieś strojenie jest aktywne na Twojej maszynie, a `omarchy audio tuning off` wyłączy je, jeśli wolisz słyszeć głośniki w surowej postaci.
+Na niektórych laptopach SigmaOS automatycznie stosuje strojenie głośników, które koryguje charakterystykę częstotliwościową wbudowanych głośników. `sigmaos audio tuning status` powie Ci, czy jakieś strojenie jest aktywne na Twojej maszynie, a `sigmaos audio tuning off` wyłączy je, jeśli wolisz słyszeć głośniki w surowej postaci.
 
 ### Dlaczego nie mogę zalogować się ani użyć sudo moim hasłem?
 

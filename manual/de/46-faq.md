@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Die Leiste zeigt automatisch dein aktuelles Tastaturlayout an, sobald du mehrere
 Klicke mit der rechten Maustaste auf die Uhr in der Leiste, um durch die gängigen Formate zu wechseln, einschließlich der 12-Stunden-Formate. Du kannst das Format auch direkt festlegen:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Dadurch wird Sonntag 10:55 AM angezeigt.
 
 ### Wie ändere ich meine Zeitzone?
 
-Führe im Omarchy-Menü _Setup > Region > Timezone_ aus und wähle aus der Liste aus. Wenn die Zeitzone stimmt, aber die Uhr selbst abgewichen ist, startet _Update > Time_ die Zeitsynchronisierung für dich neu.
+Führe im SigmaOS-Menü _Setup > Region > Timezone_ aus und wähle aus der Liste aus. Wenn die Zeitzone stimmt, aber die Uhr selbst abgewichen ist, startet _Update > Time_ die Zeitsynchronisierung für dich neu.
 
 ### Wie ändere ich meinen DNS, teile mein Wi-Fi oder prüfe meine Verbindungsgeschwindigkeit?
 
@@ -36,7 +36,7 @@ Das findest du alles unter [Netzwerk](35-networking.md).
 
 ### Wie prüfe ich, wie schnell meine Festplatte ist?
 
-_Trigger > Speed Test > Disk Speed Test_ misst die Live-Lese- und Schreibgeschwindigkeit deiner Festplatte, oder `omarchy disk speedtest` vom Terminal aus.
+_Trigger > Speed Test > Disk Speed Test_ misst die Live-Lese- und Schreibgeschwindigkeit deiner Festplatte, oder `sigmaos disk speedtest` vom Terminal aus.
 
 ### Wie füge ich einen Drucker hinzu?
 
@@ -56,15 +56,15 @@ Gespeicherte Screenshots landen standardmäßig in `~/Pictures/Screenshots`. Um 
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Dasselbe kannst du für Bildschirmaufnahmen mit `OMARCHY_SCREENRECORD_DIR` tun.
+Dasselbe kannst du für Bildschirmaufnahmen mit `SIGMAOS_SCREENRECORD_DIR` tun.
 
-Omasnap erstellt sein Screenshot-Verzeichnis automatisch. Erstelle das Verzeichnis für Bildschirmaufnahmen selbst und starte dann Omarchy neu, damit eine der beiden Umgebungsänderungen wirksam wird.
+Omasnap erstellt sein Screenshot-Verzeichnis automatisch. Erstelle das Verzeichnis für Bildschirmaufnahmen selbst und starte dann SigmaOS neu, damit eine der beiden Umgebungsänderungen wirksam wird.
 
 ### Wie bekomme ich die Lautsprecher + Webcam an meinem Apple Studio Display zum Laufen?
 
 Man sollte meinen, dass alles einfach durch Einstecken von USB C funktionieren sollte, aber leider ist das nicht der Fall. Die Lösung, die ich gefunden habe, damit es zuverlässig funktioniert, ist [das WJESOG DisplayPort + USB-A => USB-C Kabel](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Dann funktionieren Lautsprecher und Webcam wunderbar.
 
-Denke daran, dass du in Omarchy eine integrierte Helligkeitssteuerung für die Apple Displays (sowohl Studio als auch XDR) hast, und zwar über die regulären Tastaturtasten für die Helligkeit.
+Denke daran, dass du in SigmaOS eine integrierte Helligkeitssteuerung für die Apple Displays (sowohl Studio als auch XDR) hast, und zwar über die regulären Tastaturtasten für die Helligkeit.
 
 ### Wie werde ich all die zusätzliche Software los?
 
@@ -72,7 +72,7 @@ Wenn du Programme wie Obsidian oder LibreOffice oder den anderen vorinstallierte
 
 Führe _Remove > Package_ aus, um jedes Paket zu sehen, das installiert ist. Dann kannst du mit Tab jedes Paket auswählen, das du entfernen möchtest, und mit Return beginnen, alles Ausgewählte zu entfernen.
 
-Und du kannst _Remove > Web App_ im Omarchy-Menü verwenden, um jede der vorinstallierten Web-Apps zu entfernen, die du nicht willst.
+Und du kannst _Remove > Web App_ im SigmaOS-Menü verwenden, um jede der vorinstallierten Web-Apps zu entfernen, die du nicht willst.
 
 Oder führe _Remove > Preinstalls_ aus, um alle vorinstallierten Extras — Web-Apps, TUIs und optionale Anwendungen — in einem Durchgang zu entfernen. Die Hotkeys, die sie gestartet haben, verschwinden mit ihnen, sodass du eine saubere Ausgangsbasis an Tastenkombinationen behältst, die du in `~/.config/hypr/bindings.lua` mit deinen eigenen füllen kannst.
 

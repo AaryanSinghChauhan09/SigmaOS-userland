@@ -1,14 +1,14 @@
 # Górny pasek
 
-Pasek biegnący wzdłuż góry ekranu to pasek Omarchy. Nie jest to dokręcony pasek stanu, lecz część powłoki Omarchy — tego samego, długo działającego procesu Quickshell, który rysuje też menu, powiadomienia, wyskakujące okna OSD i ekran blokady. Dlatego doskonale współgra tematycznie ze wszystkim innym i dlatego panel otwiera się natychmiast, zamiast uruchamiać nową aplikację.
+Pasek biegnący wzdłuż góry ekranu to pasek SigmaOS. Nie jest to dokręcony pasek stanu, lecz część powłoki SigmaOS — tego samego, długo działającego procesu Quickshell, który rysuje też menu, powiadomienia, wyskakujące okna OSD i ekran blokady. Dlatego doskonale współgra tematycznie ze wszystkim innym i dlatego panel otwiera się natychmiast, zamiast uruchamiać nową aplikację.
 
 To także jedyny element pulpitu, który zawsze jest na ekranie, więc warto wiedzieć, co robią wszystkie te małe glify.
 
 ## Co jest na nim domyślnie
 
-Pasek ma trzy sekcje. Po lewej stronie znajduje się logo Omarchy (program uruchamiający menu) oraz wskaźniki obszarów roboczych. Na środku znajdują się wskaźniki stanu, zegar, Elsewhen (zegar światowy), pogoda oraz odznaka aktualizacji Omarchy. Po prawej stronie: zasobnik systemowy, układ klawiatury (gdy skonfigurowano więcej niż jeden układ lub metodę wprowadzania), agenty, bluetooth, sieć, dźwięk, ekran i zasilanie.
+Pasek ma trzy sekcje. Po lewej stronie znajduje się logo SigmaOS (program uruchamiający menu) oraz wskaźniki obszarów roboczych. Na środku znajdują się wskaźniki stanu, zegar, Elsewhen (zegar światowy), pogoda oraz odznaka aktualizacji SigmaOS. Po prawej stronie: zasobnik systemowy, układ klawiatury (gdy skonfigurowano więcej niż jeden układ lub metodę wprowadzania), agenty, bluetooth, sieć, dźwięk, ekran i zasilanie.
 
-Kilka z nich pojawia się tylko wtedy, gdy mają coś do powiedzenia. Układ klawiatury pojawia się tylko wtedy, gdy skonfigurowano więcej niż jeden układ lub metodę wprowadzania. Odznaka aktualizacji pojawia się tylko wtedy, gdy czeka aktualizacja Omarchy.
+Kilka z nich pojawia się tylko wtedy, gdy mają coś do powiedzenia. Układ klawiatury pojawia się tylko wtedy, gdy skonfigurowano więcej niż jeden układ lub metodę wprowadzania. Odznaka aktualizacji pojawia się tylko wtedy, gdy czeka aktualizacja SigmaOS.
 
 ## Klikanie tu i tam
 
@@ -16,7 +16,7 @@ Niemal każdy widżet robi coś po kliknięciu lewym, prawym i środkowym przyci
 
 | Widżet | Lewy | Prawy | Środkowy / przewijanie |
 | --- | --- | --- | --- |
-| Menu | Menu Omarchy | Nowy terminal | — |
+| Menu | Menu SigmaOS | Nowy terminal | — |
 | Obszary robocze | Skup ten obszar roboczy na tym monitorze | — | Przewijanie: następny/poprzedni obszar roboczy |
 | Zegar | Wyskakujące okno kalendarza | Przełącz format etykiety | Środkowy: wybór strefy czasowej |
 | Zegar światowy | Panel zegara światowego | Odśwież | Środkowy: odśwież |
@@ -30,7 +30,7 @@ Niemal każdy widżet robi coś po kliknięciu lewym, prawym i środkowym przyci
 | Media | Odtwórz/wstrzymaj | Wyskakujące okno okładki | Środkowy: następny · przewijanie: poprzedni/następny |
 | Agenty | Panel agentów | Uruchom swojego agenta | Środkowy: odśwież zużycie |
 | Zasobnik | Najedź, aby odsłonić szufladę | Prawy na strzałce w górę, aby zarządzać | — |
-| Aktualizacja Omarchy | Uruchom aktualizację | — | — |
+| Aktualizacja SigmaOS | Uruchom aktualizację | — | — |
 
 Nie wszystko w tej tabeli jest na twoim pasku od razu po wyjęciu z pudełka. Widżet mediów (odtwarzane teraz przez MPRIS, z przewijanym utworem i wykonawcą) oraz widżet mikrofonu są wbudowane, ale domyślnie wyłączone — dodaj je, jeśli ich chcesz, tak jak opisano poniżej.
 
@@ -68,7 +68,7 @@ Każdy panel obsługuje klawiaturę, a także mysz: strzałki poruszają, Return
 
 Dwa kolejne widżety pojawiają się na pasku dopiero po zainstalowaniu pasującej usługi z **Install → Service** i oba warto znać, ponieważ robią więcej niż tylko raportują stan.
 
-Panel **Tailscale** łączy i rozłącza tailnet, przełącza między kontami i wybiera węzeł wyjściowy (na tej liście pojawiają się zarówno twoje własne maszyny, jak i regiony Mullvad). Przegląda też twoje maszyny — a gdy jedna jest wybrana, `s` wysyła do niej pliki przez Taildrop, co jest najszybszym sposobem przeniesienia pliku na telefon lub inny laptop. `c` kopiuje adres IP maszyny, `n` jej nazwę, a `d` jej pełną nazwę DNS. Na każdym wierszu maszyny jest też przycisk wysyłania, jeśli wolisz klikać. To samo z terminala to `omarchy tailscale send <machine> [file...]`.
+Panel **Tailscale** łączy i rozłącza tailnet, przełącza między kontami i wybiera węzeł wyjściowy (na tej liście pojawiają się zarówno twoje własne maszyny, jak i regiony Mullvad). Przegląda też twoje maszyny — a gdy jedna jest wybrana, `s` wysyła do niej pliki przez Taildrop, co jest najszybszym sposobem przeniesienia pliku na telefon lub inny laptop. `c` kopiuje adres IP maszyny, `n` jej nazwę, a `d` jej pełną nazwę DNS. Na każdym wierszu maszyny jest też przycisk wysyłania, jeśli wolisz klikać. To samo z terminala to `sigmaos tailscale send <machine> [file...]`.
 
 Panel **Dropbox** obsługuje logowanie, pokazuje, ile miejsca użyłeś, i wyświetla listę ostatnio zsynchronizowanych plików.
 
@@ -95,19 +95,19 @@ Jeśli wolisz wybierać z menu, **Appearance → Menu Bar** ma pozycję, a **Bar
 Te same rzeczy mają polecenia, a to właśnie jest to, czego chcesz do konfiguracji [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Aby całkowicie dodać lub usunąć widżet, użyj poleceń wtyczek. `omarchy plugin list` wypisuje każdy widżet znany powłoce wraz z jego identyfikatorem, a potem:
+Aby całkowicie dodać lub usunąć widżet, użyj poleceń wtyczek. `sigmaos plugin list` wypisuje każdy widżet znany powłoce wraz z jego identyfikatorem, a potem:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Ukrywanie paska
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Plik konfiguracyjny
 
-Wszystko to jest przechowywane w `~/.config/omarchy/shell.json`, pod kluczem `bar`. Oto przycięta wersja:
+Wszystko to jest przechowywane w `~/.config/sigmaos/shell.json`, pod kluczem `bar`. Oto przycięta wersja:
 
 ```json
 {
@@ -125,20 +125,20 @@ Wszystko to jest przechowywane w `~/.config/omarchy/shell.json`, pod kluczem `ba
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Każdy widżet jest jednym wpisem w jednej z pięciu tablic układu, a jego ustawienia znajdują się bezpośrednio w tym wpisie — nie ma osobnego pliku ustawień ani podobiektu `config`. `format`, `formatAlt` (to, na co przełącza prawy przycisk) oraz `verticalFormat` zegara znajdują się właśnie tam, w `{ "id": "omarchy.clock" }`.
+Każdy widżet jest jednym wpisem w jednej z pięciu tablic układu, a jego ustawienia znajdują się bezpośrednio w tym wpisie — nie ma osobnego pliku ustawień ani podobiektu `config`. `format`, `formatAlt` (to, na co przełącza prawy przycisk) oraz `verticalFormat` zegara znajdują się właśnie tam, w `{ "id": "sigmaos.clock" }`.
 
 `center` to pudełko na środku paska: wszystko w nim jest wyśrodkowane na ekranie jako jedna grupa. `centerBegin` i `centerEnd` zwisają z obu stron pudełka, dzięki czemu zegar pozostaje dokładnie na środku, nawet gdy pogoda i odznaka aktualizacji pojawiają się i znikają. Umieść w `center` więcej niż jeden widżet, a będą wyśrodkowane razem; zostaw je puste, a `centerBegin` i `centerEnd` spotkają się na środku paska.
 
-Jedna reguła warta przyswojenia: **gdy masz już własny `shell.json`, jest on kanoniczny**. Dopóki niczego nie dostosujesz, powłoka odczytuje domyślny plik Omarchy. W chwili, gdy przeciągniesz widżet, uruchomisz `omarchy bar` lub sam wyedytujesz plik, jest on twój — nie ma głębokiego scalania, więc nowe domyślne widżety w przyszłych wydaniach Omarchy nie pojawią się automatycznie na twoim pasku. `omarchy bar defaults` przywraca dostarczony układ, kiedykolwiek chcesz mieć czystą kartę.
+Jedna reguła warta przyswojenia: **gdy masz już własny `shell.json`, jest on kanoniczny**. Dopóki niczego nie dostosujesz, powłoka odczytuje domyślny plik SigmaOS. W chwili, gdy przeciągniesz widżet, uruchomisz `sigmaos bar` lub sam wyedytujesz plik, jest on twój — nie ma głębokiego scalania, więc nowe domyślne widżety w przyszłych wydaniach SigmaOS nie pojawią się automatycznie na twoim pasku. `sigmaos bar defaults` przywraca dostarczony układ, kiedykolwiek chcesz mieć czystą kartę.
 
 Ten sam plik przechowuje także twoje czasy bezczynności na najwyższym poziomie, poza kluczem `bar`: `idle.screensaver` i `idle.lock`, oba w sekundach od chwili przejścia w stan bezczynności. Domyślny wygaszacz ekranu włącza się więc po 150 sekundach, a blokada po 300.

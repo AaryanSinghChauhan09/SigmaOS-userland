@@ -1,8 +1,8 @@
 # Navigeerimine
 
-Kõik Omarchy's toimub klaviatuuri kaudu — _KÕIK!_ Kui süsteem esimest korda käivitub, ei saa sa ainuüksi hiirega sõna otseses mõttes midagi teha. Kuid saad vajutada `Super + Space`, et kuvada Omarchy Menu, ja siit saad teha peaaegu kõike.
+Kõik SigmaOS's toimub klaviatuuri kaudu — _KÕIK!_ Kui süsteem esimest korda käivitub, ei saa sa ainuüksi hiirega sõna otseses mõttes midagi teha. Kuid saad vajutada `Super + Space`, et kuvada SigmaOS Menu, ja siit saad teha peaaegu kõike.
 
-Kuid Omarchy menüü ei ole isegi mõeldud enamiku ajast süsteemi peamiseks juhtimisviisiks. Me saame sellest kiiremini! Kõik kõige olulisemad rakendused on seotud otse üksikute kiirklahvidega. Terminali käivitad klahvidega `Super + Return` ja brauseri klahvidega `Super + Shift + Return`. Proovi teha üht kohe teise järel ja näed Hyprlandi paanpaigutuse võlu tegevuses:
+Kuid SigmaOS menüü ei ole isegi mõeldud enamiku ajast süsteemi peamiseks juhtimisviisiks. Me saame sellest kiiremini! Kõik kõige olulisemad rakendused on seotud otse üksikute kiirklahvidega. Terminali käivitad klahvidega `Super + Return` ja brauseri klahvidega `Super + Shift + Return`. Proovi teha üht kohe teise järel ja näed Hyprlandi paanpaigutuse võlu tegevuses:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Saad minna ka täisekraanile klahvidega `Super + F` või isegi ainult täislaius
 
 ### Dwindle vs keriv paigutus
 
-Omarchy vaikepaigutust nimetatakse dwindle'iks. See hoiab kõiki aknaid, mille avad ühel tööruumil, kogu aeg nähtaval, isegi kui see peab neid selleks väiksemaks kahandama.
+SigmaOS vaikepaigutust nimetatakse dwindle'iks. See hoiab kõiki aknaid, mille avad ühel tööruumil, kogu aeg nähtaval, isegi kui see peab neid selleks väiksemaks kahandama.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Ujuv tööruum töötab nagu traditsiooniline töölaud: aknad kattuvad ning sa liigutad ja muudad nende suurust ise. Iga aken saab sinu teema värvides tiitliriba nuppudega minimeerimiseks, maksimeerimiseks ja sulgemiseks. `Super + M` minimeerib ka fookuses oleva akna. Minimeeritud aken ootab dokis; klõpsa selle rakendust, et see tagasi tuua. Klõpsa akent, et tuua see ettepoole. Muuda selle suurust mis tahes servast või nurgast. Topeltklõpsa tiitliribal, et maksimeerida aken, säilitades samal ajal ülemise riba nähtavana, ja uuesti, et saada selle vana suurus tagasi. Chrome ja teised Chromiumil põhinevad brauserid, Disks ja Document Viewer jätavad tiitliriba vahele ja kasutavad selle asemel oma päist; `Super + Alt + F` maksimeerib need ja `Super + M` minimeerib need.
 
-Ujuv tööruum näitab ka dokki sinu kinnitatud rakendustega, kõigega, mis parajasti töötab, ja iga rakenduse ruudustikuga rakenduste nupu taga, mille avavad ka `Super + Alt + Space` ja _Apps_ Omarchy menüüs. Paremklõpsa ruudustikul rakendust või vajuta `Delete`, et see desinstallida. Klõpsa rakendust, et see avada või tuua selle aken ettepoole; klõpsa uuesti, et liikuda läbi selle akende. Files toob tagasi ainult akna tööruumilt, millel sa oled, ja avab muidu uue ning Terminal ja Agent käivitavad alati uue, kuigi minimeeritud aken tuleb kõigepealt tagasi. Keskmine klõps avab uue akna. Lohista ikooni dokil selle liigutamiseks; töötava rakenduse lohistamine teiste sekka jätab selle sinna. Paremklõpsa, et hoida rakendust dokis, võtta see sealt välja või see sulgeda. Dokk annab teed täisekraani aknale. Paremklõpsa rakenduste nuppu, et liigutada dokk teisele servale või panna see peituma, kuni kursor jõuab selle servani. Asukoht on ka valiku _Appearance > Dock > Dock Position_ all ning `omarchy dock position left` ja `omarchy dock autohide on` seavad mõlemad terminalist. Rakendused, mida hoiad dokis, on tuhmid, kui nad ei tööta.
+Ujuv tööruum näitab ka dokki sinu kinnitatud rakendustega, kõigega, mis parajasti töötab, ja iga rakenduse ruudustikuga rakenduste nupu taga, mille avavad ka `Super + Alt + Space` ja _Apps_ SigmaOS menüüs. Paremklõpsa ruudustikul rakendust või vajuta `Delete`, et see desinstallida. Klõpsa rakendust, et see avada või tuua selle aken ettepoole; klõpsa uuesti, et liikuda läbi selle akende. Files toob tagasi ainult akna tööruumilt, millel sa oled, ja avab muidu uue ning Terminal ja Agent käivitavad alati uue, kuigi minimeeritud aken tuleb kõigepealt tagasi. Keskmine klõps avab uue akna. Lohista ikooni dokil selle liigutamiseks; töötava rakenduse lohistamine teiste sekka jätab selle sinna. Paremklõpsa, et hoida rakendust dokis, võtta see sealt välja või see sulgeda. Dokk annab teed täisekraani aknale. Paremklõpsa rakenduste nuppu, et liigutada dokk teisele servale või panna see peituma, kuni kursor jõuab selle servani. Asukoht on ka valiku _Appearance > Dock > Dock Position_ all ning `sigmaos dock position left` ja `sigmaos dock autohide on` seavad mõlemad terminalist. Rakendused, mida hoiad dokis, on tuhmid, kui nad ei tööta.
 
-Uued tööruumid ja kõik, millele sa ei ole `Super + L` abil oma paigutust andnud, kasutavad vaikepaigutust. Vaikepaigutuse muutmine lähtestab iga ilma akendeta tööruumi sellele, samas kui akendega tööruum säilitab paigutuse, mis sellel on. Dokki minimeeritud aken loetakse endiselt aknaks tööruumil, millelt see lahkus. Vali see valiku _Appearance > Workspace Layout_ alt: Tiling, Scrolling või Floating. `omarchy hyprland workspace layout default scrolling` seab selle terminalist.
+Uued tööruumid ja kõik, millele sa ei ole `Super + L` abil oma paigutust andnud, kasutavad vaikepaigutust. Vaikepaigutuse muutmine lähtestab iga ilma akendeta tööruumi sellele, samas kui akendega tööruum säilitab paigutuse, mis sellel on. Dokki minimeeritud aken loetakse endiselt aknaks tööruumil, millelt see lahkus. Vali see valiku _Appearance > Workspace Layout_ alt: Tiling, Scrolling või Floating. `sigmaos hyprland workspace layout default scrolling` seab selle terminalist.
 
 ### Akende rühmitamine
 

@@ -8,7 +8,7 @@
 
 | المستوى | ما يوجد فيه | أمثلة |
 | --- | --- | --- |
-| `Super + key` | النظام: النوافذ ومساحات العمل والتخطيطات والقوائم الأساسية | `Super + Space` قائمة Omarchy، `Super + W` إغلاق النافذة، `Super + F` ملء الشاشة |
+| `Super + key` | النظام: النوافذ ومساحات العمل والتخطيطات والقوائم الأساسية | `Super + Space` قائمة SigmaOS، `Super + W` إغلاق النافذة، `Super + F` ملء الشاشة |
 | `Super + Shift + key` | التطبيقات | `Super + Shift + B` المتصفح، `Super + Shift + E` البريد الإلكتروني، `Super + Shift + N` المحرر |
 | `Super + Ctrl + key` | اللوحات وقوائم النظام | `Super + Ctrl + A` الصوت، `Super + Ctrl + N` الشبكة، `Super + Ctrl + C` قائمة الالتقاط |
 | `Super + Ctrl + Alt + key` | الإجراءات السريعة والتنبيهات | `Super + Ctrl + Alt + T` إظهار الوقت، `Super + Ctrl + Alt + B` البطارية، `Super + Ctrl + Alt + C` لقطة شاشة |
@@ -34,7 +34,7 @@
 
 | مفتاح الاختصار | الوظيفة |
 | ----------------------- | --------------------- |
-| `Super + Space` | قائمة Omarchy (التطبيقات وكل شيء آخر) |
+| `Super + Space` | قائمة SigmaOS (التطبيقات وكل شيء آخر) |
 | `Super + Alt + Space` | شبكة التطبيقات |
 | `Super + Escape` | قائمة النظام (التعليق، إعادة التشغيل، إلخ) |
 | `Super + Ctrl + L` | قفل الكمبيوتر |
@@ -123,7 +123,7 @@
 | `Super + Ctrl + .` | تحويل ترميز الوسائط |
 | `Super + Shift + Ctrl + A` | بدء وكيلك الافتراضي |
 | `Power` key | قائمة النظام |
-| `Super + Shift + Copilot` key | قائمة Omarchy |
+| `Super + Shift + Copilot` key | قائمة SigmaOS |
 
 ## التعديلات
 
@@ -189,7 +189,7 @@
 | `Super + V` | لصق |
 | `Super + Ctrl + V` | مدير الحافظة |
 
-عادةً على Linux، تحتاج إلى `Ctrl + Shift + C/V` للنسخ واللصق في الطرفية وإلى `Ctrl + C/V` للقيام بذلك في كل مكان آخر. تعمل مفاتيح اختصار الحافظة الموحّدة هذه في Omarchy في كل مكان.
+عادةً على Linux، تحتاج إلى `Ctrl + Shift + C/V` للنسخ واللصق في الطرفية وإلى `Ctrl + C/V` للقيام بذلك في كل مكان آخر. تعمل مفاتيح اختصار الحافظة الموحّدة هذه في SigmaOS في كل مكان.
 
 ## الالتقاط
 
@@ -211,7 +211,7 @@
 
 مع تسجيلات الشاشة، يسألك مفتاح الاختصار أولًا عن الصوت الذي تريده، ثم يبدأ التسجيل. اضغطه مرة أخرى للإيقاف. راجع [لقطات الشاشة والتسجيل](12-screenshots-recording.md) للاطّلاع على التفاصيل.
 
-جميع خيارات الالتقاط متاحة أيضًا ضمن _Trigger > Capture_ في قائمة Omarchy (`Super + Space`).
+جميع خيارات الالتقاط متاحة أيضًا ضمن _Trigger > Capture_ في قائمة SigmaOS (`Super + Space`).
 
 ## الإشعارات
 
@@ -233,9 +233,9 @@
 | `Super + Backspace` | تبديل الشفافية على نافذة |
 | `Super + Ctrl + Backspace` | تبديل نسبة العرض إلى الارتفاع المربعة لنافذة واحدة |
 
-تعيش صور الخلفية الإضافية في `~/.config/omarchy/backgrounds/<theme name>`. متاحة أيضًا عبر _Install > Style > Background_ في قائمة Omarchy.
+تعيش صور الخلفية الإضافية في `~/.config/sigmaos/backgrounds/<theme name>`. متاحة أيضًا عبر _Install > Style > Background_ في قائمة SigmaOS.
 
-جميع خيارات النمط متاحة أيضًا ضمن _Appearance_ في قائمة Omarchy (`Super + Space`).
+جميع خيارات النمط متاحة أيضًا ضمن _Appearance_ في قائمة SigmaOS (`Super + Space`).
 
 ## مفاتيح التبديل
 
@@ -336,7 +336,7 @@
 
 ## طرفية Ghostty
 
-تُثبَّت طرفية Ghostty باستخدام _Install > Terminal_ عبر قائمة Omarchy.
+تُثبَّت طرفية Ghostty باستخدام _Install > Terminal_ عبر قائمة SigmaOS.
 
 | مفتاح الاختصار | الوظيفة |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@
 | `Shift + CapsLock Space N` | اسمك (كما أُدخل أثناء الإعداد) |
 | `Shift + CapsLock Space E` | بريدك الإلكتروني (كما أُدخل أثناء الإعداد) |
 
-يمكنك إضافة المزيد بنفسك عن طريق تحرير `~/.XCompose`، ثم تشغيل `omarchy restart xcompose` في الطرفية لالتقاط التغييرات.
+يمكنك إضافة المزيد بنفسك عن طريق تحرير `~/.XCompose`، ثم تشغيل `sigmaos restart xcompose` في الطرفية لالتقاط التغييرات.

@@ -22,7 +22,7 @@ Izoh muharriri strelkalar, chiziqlar, shakllar, ajratib ko'rsatishlar, raqamlang
 
 Saqlangan skrinshotlar sukut bo'yicha `~/Pictures/Screenshots` ga tushadi, nomi masalan `screenshot-2026-08-13_14-22-05-firefox.png` bo'ladi. Boshqa katalogdan foydalanish uchun `OMASNAP_SCREENSHOT_DIR` ni o'rnating — sessiya muhit o'zgaruvchilarini qayerga qo'yish haqida [FAQ](46-faq.md) ga qarang. Omasnap birinchi tasvirni saqlaganda katalogni yaratadi. Avtomatik saqlashni o'chirish uchun `~/.config/omasnap/omasnap.conf` da `[output] autosave = false` ni o'rnating; tasvirlar u holda faqat nusxalanadi va 7 soniya davomida oldindan ko'rishda ko'rsatiladi, uni mahkamlash tugmasi yoki `Ctrl + P` bilan ekranda qoldirishingiz mumkin.
 
-Terminaldan `omarchy screenshot` xuddi shu ustki qatlamni ochadi va siz uning boshlang'ich rejimini tanlashingiz mumkin: `omarchy capture screenshot region`, `windows`, `fullscreen` yoki `scroll`. `copy` yoki `save` ikkinchi argumenti tasvirni to'g'ridan-to'g'ri o'sha manzilga yuboradi. Chiqarishdan oldin tahrirlash uchun to'liq ekranli muharrir uchun `omarchy screenshot --editor=overlay` dan yoki alohida oyna uchun `omarchy screenshot --editor=window` dan foydalaning.
+Terminaldan `sigmaos screenshot` xuddi shu ustki qatlamni ochadi va siz uning boshlang'ich rejimini tanlashingiz mumkin: `sigmaos capture screenshot region`, `windows`, `fullscreen` yoki `scroll`. `copy` yoki `save` ikkinchi argumenti tasvirni to'g'ridan-to'g'ri o'sha manzilga yuboradi. Chiqarishdan oldin tahrirlash uchun to'liq ekranli muharrir uchun `sigmaos screenshot --editor=overlay` dan yoki alohida oyna uchun `sigmaos screenshot --editor=window` dan foydalaning.
 
 ### Tanlagichni klaviaturadan boshqarish
 
@@ -41,9 +41,9 @@ Bu bog'lamlar faqat Omasnap ochiq bo'lgandagina mavjud, shuning uchun ular o'zin
 
 ## Ekran yozuvi
 
-`Alt + Print Screen` _Trigger > Capture > Screenrecord_ ni ochadi, u saundtrekda nima bo'lishini xohlashingizni so'raydi: audiosiz, ish stoli audiosi, ish stoli plyus mikrofon yoki ish stoli plyus mikrofon plyus veb-kamera. Oxirgisi faqat kamerangiz haqiqatan ulangan bo'lsa paydo bo'ladi. Birini tanlang — Omarchy ning yozib olish tanlagichi hududni sudrab belgilash yoki oyna yoxud monitorni bosish imkonini beradi.
+`Alt + Print Screen` _Trigger > Capture > Screenrecord_ ni ochadi, u saundtrekda nima bo'lishini xohlashingizni so'raydi: audiosiz, ish stoli audiosi, ish stoli plyus mikrofon yoki ish stoli plyus mikrofon plyus veb-kamera. Oxirgisi faqat kamerangiz haqiqatan ulangan bo'lsa paydo bo'ladi. Birini tanlang — SigmaOS ning yozib olish tanlagichi hududni sudrab belgilash yoki oyna yoxud monitorni bosish imkonini beradi.
 
-Yozib olish gpu-screen-recorder da ishlaydi, u GPU da 60fps tezlikda kodlaydi va zarur bo'lsa CPU ga qaytadi; u qo'llab-quvvatlamaydigan GPU larda, masalan Apple Silicon dagilarda, Omarchy o'rniga wf-recorder bilan yozib oladi. Natija `~/Videos` dagi MP4 bo'ladi, nomi `screenrecording-2026-08-13_14-22-05.mp4`. Buni o'zgartirish uchun `OMARCHY_SCREENRECORD_DIR` ni o'rnating — lekin e'tibor bering, skrinshot katalogidan farqli o'laroq, bu katalog allaqachon mavjud bo'lishi kerak, aks holda yozib olish boshlanishdan bosh tortadi.
+Yozib olish gpu-screen-recorder da ishlaydi, u GPU da 60fps tezlikda kodlaydi va zarur bo'lsa CPU ga qaytadi; u qo'llab-quvvatlamaydigan GPU larda, masalan Apple Silicon dagilarda, SigmaOS o'rniga wf-recorder bilan yozib oladi. Natija `~/Videos` dagi MP4 bo'ladi, nomi `screenrecording-2026-08-13_14-22-05.mp4`. Buni o'zgartirish uchun `SIGMAOS_SCREENRECORD_DIR` ni o'rnating — lekin e'tibor bering, skrinshot katalogidan farqli o'laroq, bu katalog allaqachon mavjud bo'lishi kerak, aks holda yozib olish boshlanishdan bosh tortadi.
 
 Yozib olayotganingizda barda kichkina indikator paydo bo'ladi. To'xtatish uchun uni bosing. Shuningdek `Alt + Print Screen` ni yana bosib yoki _Trigger > Capture > Screenrecord_ ostidagi _Stop Screenrecording_ bandi bilan to'xtatishingiz mumkin, u faqat biror narsa haqiqatan yozib olinayotganda paydo bo'ladi.
 
@@ -60,7 +60,7 @@ Veb-kamera bilan yozib olganingizda, kamera siz yozib olayotgan narsaning pastki
 
 Uchta o'lcham bor — kichik, o'rtacha va katta — va tezkor tugmalar ular orasida qadamlaydi. O'rtachasi sukut bo'yicha. Ular yozuvga mutanosib, shuning uchun kamera 1080p monitorni yoki 6K monitorni yozib olishingizdan qat'i nazar, kadrning bir xil ulushini egallaydi. Va agar siz butun displey o'rniga hududni yozib olgan bo'lsangiz, ustki qatlam monitor burchagiga emas, o'sha hudud burchagiga mahkamlanadi, shunda u tasvir ichida qoladi.
 
-Uni to'g'ridan-to'g'ri `omarchy-capture-webcam-resize small` bilan ham chaqirishingiz mumkin, yoki o'rtachaga qaytish uchun `reset` dan foydalaning.
+Uni to'g'ridan-to'g'ri `sigmaos-capture-webcam-resize small` bilan ham chaqirishingiz mumkin, yoki o'rtachaga qaytish uchun `reset` dan foydalaning.
 
 ## Matn, QR kodlar va ranglar
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ QR kodlar uchun xuddi shu nayrangni qiladi. Kod bo
 
 Rasmlar yuqori, o'rtacha yoki past darajada jpg yoki png ga o'tadi, ular kenglikni 3160, 2160 va 1080 pikselda cheklaydi. Videolar 4k, 1080p yoki 720p da mp4 yoki jonlantirilgan gif ga o'tadi. O'zgartirilgan fayl asl fayl yoniga o'lchami nomi bilan yoziladi — `demo-1080p.mp4` — va yo'l fayl URI si sifatida almashuv buferiga nusxalanadi, shunda siz uni fayl tashlashni qabul qiladigan ilovaga to'g'ridan-to'g'ri joylashtirishingiz mumkin.
 
-Agar nima xohlashingizni allaqachon bilsangiz, u terminaldan ham ishlaydi: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Shuningdek `omarchy transcode ascii` ham bor, u rasmni ASCII art ga aylantiradi — u asosan [brending](41-branding.md) uchun.
+Agar nima xohlashingizni allaqachon bilsangiz, u terminaldan ham ishlaydi: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Shuningdek `sigmaos transcode ascii` ham bor, u rasmni ASCII art ga aylantiradi — u asosan [brending](41-branding.md) uchun.
 
 ## Uni biror joyga yuborish
 

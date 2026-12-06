@@ -1,8 +1,8 @@
 # Levinud kohandused
 
-See on kogu Omarchy seadistuse levinud kohandustest. Tea, et süsteemiuuendustel võib mõnikord olla vaja teatud konfiguratsioone algsele kujule taastada. Kui see juhtub, ei lähe sinu muudatused kaotsi, vaid pannakse originaali kõrvale `.bak.<timestamp>` faili.
+See on kogu SigmaOS seadistuse levinud kohandustest. Tea, et süsteemiuuendustel võib mõnikord olla vaja teatud konfiguratsioone algsele kujule taastada. Kui see juhtub, ei lähe sinu muudatused kaotsi, vaid pannakse originaali kõrvale `.bak.<timestamp>` faili.
 
-Kui midagi vussi keerad, saad üksikud konfiguratsioonid algsele seadistusele taastada Omarchy menüüs _Uuendamine > Konfiguratsioon_ kaudu. Kui keerad _tõesti_ kõik vussi, saad kõik konfiguratsioonid lähtestada käsuga `omarchy reinstall configs` või installida iga vaikepaketi ja konfiguratsiooni uuesti käsuga `omarchy reinstall`.
+Kui midagi vussi keerad, saad üksikud konfiguratsioonid algsele seadistusele taastada SigmaOS menüüs _Uuendamine > Konfiguratsioon_ kaudu. Kui keerad _tõesti_ kõik vussi, saad kõik konfiguratsioonid lähtestada käsuga `sigmaos reinstall configs` või installida iga vaikepaketi ja konfiguratsiooni uuesti käsuga `sigmaos reinstall`.
 
 ### Näita kõiki salveikoone kogu aeg
 
@@ -10,7 +10,7 @@ Vaikimisi on salveikoonid, näiteks Dropbox, 1password või Steam, peidetud salv
 
 ### Ümarad aknanurgad
 
-Omarchy vaikekujundus on kandiliste nurkadega, aga kui soovid seda veidi pehmendada, vali Omarchy menüüs _Välimus > Aknad > Aknanurgad > Ümarad nurgad_ või käivita `omarchy hyprland corners rounded`. _Teema nurgad_ läheb tagasi selle juurde, mida teema kasutab. Oma raadiuse valimiseks püsi valikul _Teema nurgad_ (`omarchy hyprland corners theme`), kuna Ümarad ja Teravad laetakse pärast sinu konfiguratsiooni ja kirjutavad selle üle, ning eemalda ümaruse juurest kommentaarimärgid failis `~/.config/hypr/looknfeel.lua`:
+SigmaOS vaikekujundus on kandiliste nurkadega, aga kui soovid seda veidi pehmendada, vali SigmaOS menüüs _Välimus > Aknad > Aknanurgad > Ümarad nurgad_ või käivita `sigmaos hyprland corners rounded`. _Teema nurgad_ läheb tagasi selle juurde, mida teema kasutab. Oma raadiuse valimiseks püsi valikul _Teema nurgad_ (`sigmaos hyprland corners theme`), kuna Ümarad ja Teravad laetakse pärast sinu konfiguratsiooni ja kirjutavad selle üle, ning eemalda ümaruse juurest kommentaarimärgid failis `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

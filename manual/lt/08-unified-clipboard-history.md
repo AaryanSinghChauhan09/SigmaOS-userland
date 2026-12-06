@@ -2,7 +2,7 @@
 
 Paprastai Linux sistemoje terminale kopijuoti ir įklijuoti reikia `Ctrl + Shift + C/V`, o visur kitur — `Ctrl + C/V`. Prie to sunku priprasti visiems, kurie negimė ir neužaugo su Linux! Taip pat sunku persijungti nuo super prie ctrl, jei ateinate iš Mac.
 
-Omarchy abi problemas sprendžia vieningais iškarpinės sparčiaisiais klavišais, kurie veikia (beveik) visur. Štai jie:
+SigmaOS abi problemas sprendžia vieningais iškarpinės sparčiaisiais klavišais, kurie veikia (beveik) visur. Štai jie:
 
 | Spartusis klavišas | Veiksmas |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Naudokite `Super + A`, tada `Super + C`, kad nukopijuotumėte viską aktyviame t
 
 ### Iškarpinės istorija
 
-Iškarpinės istoriją teikia Omarchy apvalkalas, ir ji veikia tiek tekstui, tiek vaizdams. Ją iškviečiate paspaudę `Super + Ctrl + V` ir klavišu return pasirenkate įrašą, kuris tada įklijuojamas tiesiai į programą, kurioje buvote. Naudokite `Shift + Return`, kad tik nukopijuotumėte jį į iškarpinę, `Alt + Return`, kad jį atidarytumėte, `Delete`, kad pašalintumėte jį iš istorijos, ir `Shift + Delete`, kad išvalytumėte visą istoriją.
+Iškarpinės istoriją teikia SigmaOS apvalkalas, ir ji veikia tiek tekstui, tiek vaizdams. Ją iškviečiate paspaudę `Super + Ctrl + V` ir klavišu return pasirenkate įrašą, kuris tada įklijuojamas tiesiai į programą, kurioje buvote. Naudokite `Shift + Return`, kad tik nukopijuotumėte jį į iškarpinę, `Alt + Return`, kad jį atidarytumėte, `Delete`, kad pašalintumėte jį iš istorijos, ir `Shift + Delete`, kad išvalytumėte visą istoriją.
 
  ![clipboard-history](images/clipboard-history.webp)
 

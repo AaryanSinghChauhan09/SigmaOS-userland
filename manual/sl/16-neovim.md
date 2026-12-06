@@ -6,7 +6,7 @@
 
 Neovim je v bistvu neskončno nastavljiv. Če želite res ponoreti, lahko lastno konfiguracijo za Neovim ustvarite od nič. Obstaja odličen tečaj avtorja [Typecraft o postavitvi Neovima od nič](https://www.youtube.com/watch?v=zHTeCSVAFNY). In [enega ima tudi ThePrimeagen](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Toda Omarchy je dobavljen s popolno nastavitvijo za Neovim — paketom `omarchy-nvim` — ki je bila z ljubeznijo uglašena, da takoj po namestitvi pokaže najboljše, kar je mogoče. Ne da bi vam bilo treba napisati eno samo vrstico konfiguracije! Zgrajena je na [LazyVim](https://www.lazyvim.org/), distribuciji vtičnikov in konfiguracij za Neovim. Odlična je.
+Toda SigmaOS je dobavljen s popolno nastavitvijo za Neovim — paketom `sigmaos-nvim` — ki je bila z ljubeznijo uglašena, da takoj po namestitvi pokaže najboljše, kar je mogoče. Ne da bi vam bilo treba napisati eno samo vrstico konfiguracije! Zgrajena je na [LazyVim](https://www.lazyvim.org/), distribuciji vtičnikov in konfiguracij za Neovim. Odlična je.
 
 ## Osnove LazyVim
 

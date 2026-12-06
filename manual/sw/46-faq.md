@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Upau utaonyesha kiotomatiki mpangilio wako wa sasa wa kibodi mara tu unapokuwa n
 Bofya kulia saa iliyo kwenye upau ili kuzunguka katika umbizo za kawaida, ikiwa ni pamoja na zile za saa 12. Unaweza pia kuweka umbizo moja kwa moja:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Hii itaonyesha Jumapili 10:55 AM.
 
 ### Je, ninabadilishaje eneo langu la saa?
 
-Endesha _Usanidi > Eneo > Eneo la Saa_ katika menyu ya Omarchy na uchague kutoka kwenye orodha. Ikiwa eneo la saa ni sahihi lakini saa yenyewe imepoteza usahihi, _Sasisha > Saa_ huwasha upya ulandanishi wa saa kwa ajili yako.
+Endesha _Usanidi > Eneo > Eneo la Saa_ katika menyu ya SigmaOS na uchague kutoka kwenye orodha. Ikiwa eneo la saa ni sahihi lakini saa yenyewe imepoteza usahihi, _Sasisha > Saa_ huwasha upya ulandanishi wa saa kwa ajili yako.
 
 ### Je, ninabadilishaje DNS yangu, kushiriki Wi-Fi yangu, au kukagua kasi ya muunganiko wangu?
 
@@ -36,7 +36,7 @@ Yote hayo yako katika [mtandao](35-networking.md).
 
 ### Je, ninapimaje kasi ya diski yangu?
 
-_Anzisha > Jaribio la Kasi > Jaribio la Kasi ya Diski_ hupima kasi ya moja kwa moja ya kusoma na kuandika kwenye diski yako, au `omarchy disk speedtest` kutoka kwenye terminali.
+_Anzisha > Jaribio la Kasi > Jaribio la Kasi ya Diski_ hupima kasi ya moja kwa moja ya kusoma na kuandika kwenye diski yako, au `sigmaos disk speedtest` kutoka kwenye terminali.
 
 ### Je, ninaongezaje printa?
 
@@ -56,15 +56,15 @@ Picha za skrini zilizohifadhiwa huenda kwenye `~/Pictures/Screenshots` kama chag
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Unaweza kufanya vivyo hivyo kwa rekodi za skrini kwa kutumia `OMARCHY_SCREENRECORD_DIR`.
+Unaweza kufanya vivyo hivyo kwa rekodi za skrini kwa kutumia `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap huunda saraka yake ya picha za skrini kiotomatiki. Unda saraka ya rekodi za skrini mwenyewe, kisha uwashe upya Omarchy ili mabadiliko yoyote ya mazingira yaanze kutumika.
+Omasnap huunda saraka yake ya picha za skrini kiotomatiki. Unda saraka ya rekodi za skrini mwenyewe, kisha uwashe upya SigmaOS ili mabadiliko yoyote ya mazingira yaanze kutumika.
 
 ### Je, ninawashaje spika + kamera ya wavuti kwenye Apple Studio Display yangu?
 
 Ungedhani kuwa kila kitu kinapaswa kufanya kazi kwa kuchomeka tu USB C, lakini kwa bahati mbaya sivyo ilivyo. Suluhisho nililopata ili lifanye kazi kwa uhakika ni kutumia [kebo ya WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Kisha spika na kamera ya wavuti hufanya kazi vizuri sana bila matatizo.
 
-Kumbuka kuwa una udhibiti wa mwangaza uliojengwa ndani katika Omarchy kwa Apple Displays (Studio na XDR zote mbili) kwa kutumia vitufe vya kawaida vya mwangaza vya kibodi.
+Kumbuka kuwa una udhibiti wa mwangaza uliojengwa ndani katika SigmaOS kwa Apple Displays (Studio na XDR zote mbili) kwa kutumia vitufe vya kawaida vya mwangaza vya kibodi.
 
 ### Je, ninaondokana vipi na programu zote za ziada?
 
@@ -72,7 +72,7 @@ Ikiwa hutaki programu kama Obsidian au LibreOffice au kitu chochote kingine kili
 
 Endesha _Ondoa > Kifurushi_ ili kuona kila kifurushi kilichosakinishwa. Kisha unaweza kuchagua kifurushi chochote unachotaka kuondoa kwa tab, na kuanza kuondoa kila ulichochagua kwa return.
 
-Na unaweza kutumia _Ondoa > Programu ya Wavuti_ kutoka kwenye menyu ya Omarchy ili kuondoa programu zozote za wavuti zilizosakinishwa awali ambazo huzitaki.
+Na unaweza kutumia _Ondoa > Programu ya Wavuti_ kutoka kwenye menyu ya SigmaOS ili kuondoa programu zozote za wavuti zilizosakinishwa awali ambazo huzitaki.
 
 Au endesha _Ondoa > Vilivyosakinishwa Awali_ ili kufagia programu zote za ziada zilizosakinishwa awali — programu za wavuti, TUI, na programu za hiari — kwa mara moja. Vitufe vya mkato vilivyozizindua huondoka nazo, hivyo unabaki na orodha safi ya vifungo vya kujaza na vyako mwenyewe katika `~/.config/hypr/bindings.lua`.
 

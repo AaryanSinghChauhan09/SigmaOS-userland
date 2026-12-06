@@ -8,7 +8,7 @@ Katrs karstais taustiņš atrodas uz vienas plaknes, ko nosaka tā modifikatori,
 
 | Plakne | Kas tur atrodas | Piemēri |
 | --- | --- | --- |
-| `Super + key` | Sistēma: logi, darbvietas, izkārtojumi un galvenās izvēlnes | `Super + Space` Omarchy izvēlne, `Super + W` aizvērt logu, `Super + F` pilnekrāns |
+| `Super + key` | Sistēma: logi, darbvietas, izkārtojumi un galvenās izvēlnes | `Super + Space` SigmaOS izvēlne, `Super + W` aizvērt logu, `Super + F` pilnekrāns |
 | `Super + Shift + key` | Lietotnes | `Super + Shift + B` pārlūks, `Super + Shift + E` e-pasts, `Super + Shift + N` redaktors |
 | `Super + Ctrl + key` | Paneļi un sistēmas izvēlnes | `Super + Ctrl + A` audio, `Super + Ctrl + N` tīkls, `Super + Ctrl + C` uzņemšanas izvēlne |
 | `Super + Ctrl + Alt + key` | Ātrās darbības un paziņojumi | `Super + Ctrl + Alt + T` rādīt laiku, `Super + Ctrl + Alt + B` akumulators, `Super + Ctrl + Alt + C` ekrānuzņēmums |
@@ -34,7 +34,7 @@ Ja noklusējums tev neder (teiksim, vēlies `Super + Shift + S` ekrānuzņēmumi
 
 | Karstais taustiņš | Funkcija |
 | ----------------------- | --------------------- |
-| `Super + Space` | Omarchy izvēlne (lietotnes un viss pārējais) |
+| `Super + Space` | SigmaOS izvēlne (lietotnes un viss pārējais) |
 | `Super + Alt + Space` | Lietotņu režģis |
 | `Super + Escape` | Sistēmas izvēlne (miega režīms, restartēšana u.c.) |
 | `Super + Ctrl + L` | Bloķēt datoru |
@@ -123,7 +123,7 @@ Izmēra maiņas īsinājumtaustiņi lieto fiziskos taustiņus `code:20` un `code
 | `Super + Ctrl + .` | Pārkodēt multividi |
 | `Super + Shift + Ctrl + A` | Startēt noklusējuma aģentu |
 | `Power` key | Sistēmas izvēlne |
-| `Super + Shift + Copilot` key | Omarchy izvēlne |
+| `Super + Shift + Copilot` key | SigmaOS izvēlne |
 
 ## Pielāgojumi
 
@@ -189,7 +189,7 @@ Maini/pievieno saistības failā `~/.config/hypr/bindings.lua`.
 | `Super + V` | Ielīmēt |
 | `Super + Ctrl + V` | Starpliktuves pārvaldnieks |
 
-Parasti Linux sistēmā terminālī kopēšanai un ielīmēšanai vajag `Ctrl + Shift + C/V`, bet visur citur — `Ctrl + C/V`. Šie Omarchy vienotās starpliktuves karstie taustiņi darbojas visur.
+Parasti Linux sistēmā terminālī kopēšanai un ielīmēšanai vajag `Ctrl + Shift + C/V`, bet visur citur — `Ctrl + C/V`. Šie SigmaOS vienotās starpliktuves karstie taustiņi darbojas visur.
 
 ## Uzņemšana
 
@@ -211,7 +211,7 @@ Parasti Linux sistēmā terminālī kopēšanai un ielīmēšanai vajag `Ctrl + 
 
 Ekrāna ierakstos karstais taustiņš vispirms jautā, kādu audio vēlies, tad sāk ierakstu. Nospied to vēlreiz, lai apturētu. Sīkāk skati [ekrānuzņēmumi un ierakstīšana](12-screenshots-recording.md).
 
-Visas uzņemšanas iespējas ir pieejamas arī zem _Trigger > Capture_ Omarchy izvēlnē (`Super + Space`).
+Visas uzņemšanas iespējas ir pieejamas arī zem _Trigger > Capture_ SigmaOS izvēlnē (`Super + Space`).
 
 ## Paziņojumi
 
@@ -233,9 +233,9 @@ Visas uzņemšanas iespējas ir pieejamas arī zem _Trigger > Capture_ Omarchy i
 | `Super + Backspace` | Pārslēgt loga caurspīdīgumu |
 | `Super + Ctrl + Backspace` | Pārslēgt viena loga kvadrātisko proporciju |
 
-Papildu fona attēli atrodas `~/.config/omarchy/backgrounds/<theme name>`. Pieejami arī caur _Install > Style > Background_ Omarchy izvēlnē.
+Papildu fona attēli atrodas `~/.config/sigmaos/backgrounds/<theme name>`. Pieejami arī caur _Install > Style > Background_ SigmaOS izvēlnē.
 
-Visas stila iespējas ir pieejamas arī zem _Appearance_ Omarchy izvēlnē (`Super + Space`).
+Visas stila iespējas ir pieejamas arī zem _Appearance_ SigmaOS izvēlnē (`Super + Space`).
 
 ## Pārslēgumi
 
@@ -336,7 +336,7 @@ Prefiksa taustiņš ir `Ctrl + Space` (`Ctrl + B` arī darbojas). Šīs saistīb
 
 ## Ghostty Terminal
 
-Ghostty termināli instalē, lietojot _Install > Terminal_ caur Omarchy izvēlni.
+Ghostty termināli instalē, lietojot _Install > Terminal_ caur SigmaOS izvēlni.
 
 | Karstais taustiņš | Funkcija |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Var lietot `Super + Ctrl + E`, lai parādītu pilnu emocijzīmju izvēli, kas at
 | `Shift + CapsLock Space N` | Tavs vārds (kā ievadīts iestatīšanas laikā) |
 | `Shift + CapsLock Space E` | Tavs e-pasts (kā ievadīts iestatīšanas laikā) |
 
-Var pievienot vēl savus, rediģējot `~/.XCompose`, tad terminālī palaižot `omarchy restart xcompose`, lai izmaiņas tiktu uztvertas.
+Var pievienot vēl savus, rediģējot `~/.XCompose`, tad terminālī palaižot `sigmaos restart xcompose`, lai izmaiņas tiktu uztvertas.

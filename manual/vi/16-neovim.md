@@ -6,7 +6,7 @@ Nếu bạn hoàn toàn mới với kiểu soạn thảo vim, tôi khuyên bạn
 
 Neovim về cơ bản có thể tùy biến vô hạn. Nếu bạn thực sự muốn chơi tới bến, bạn có thể tự tạo cấu hình Neovim của riêng mình từ đầu. Có một khóa học tuyệt vời từ [Typecraft về cách thiết lập Neovim từ đầu](https://www.youtube.com/watch?v=zHTeCSVAFNY). Và [ThePrimeagen cũng có một khóa như vậy](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Nhưng Omarchy được cài sẵn một bộ Neovim hoàn chỉnh — gói `omarchy-nvim` — đã được tinh chỉnh đầy tâm huyết để phô diễn những gì tốt nhất có thể làm được ngay khi cài xong. Mà bạn không cần phải viết một dòng cấu hình nào! Nó được xây dựng trên [LazyVim](https://www.lazyvim.org/), một bản phân phối gồm các plugin và cấu hình cho Neovim. Nó tuyệt lắm.
+Nhưng SigmaOS được cài sẵn một bộ Neovim hoàn chỉnh — gói `sigmaos-nvim` — đã được tinh chỉnh đầy tâm huyết để phô diễn những gì tốt nhất có thể làm được ngay khi cài xong. Mà bạn không cần phải viết một dòng cấu hình nào! Nó được xây dựng trên [LazyVim](https://www.lazyvim.org/), một bản phân phối gồm các plugin và cấu hình cho Neovim. Nó tuyệt lắm.
 
 ## Kiến thức cơ bản về LazyVim
 

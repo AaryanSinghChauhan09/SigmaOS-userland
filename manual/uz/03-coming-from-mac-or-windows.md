@@ -1,12 +1,12 @@
 # Mac yoki Windows dan kelayotganlar uchun
 
-Agar yillar davomida macOS yoki Windows ishlatgan bo'lsangiz, barmoqlaringiz miyangiz allaqachon unutib yuborgan yuzlab narsalarni biladi. Bu bob — tarjima qatlami: o'sha odatlar Omarchy da qayerga ko'chadi. Imkoniyatlarning o'zi boshqa joylarda chuqur yoritilgan — bu shunchaki xarita.
+Agar yillar davomida macOS yoki Windows ishlatgan bo'lsangiz, barmoqlaringiz miyangiz allaqachon unutib yuborgan yuzlab narsalarni biladi. Bu bob — tarjima qatlami: o'sha odatlar SigmaOS da qayerga ko'chadi. Imkoniyatlarning o'zi boshqa joylarda chuqur yoritilgan — bu shunchaki xarita.
 
 ### Super — hamma narsaning markazi
 
-Cmd yoki Windows tugmasi atrofida shakllangan barcha mushak xotirangiz bitta tugmaga o'tadi: Super. Bu — PC klaviaturasidagi Windows tugmasi, va u Omarchy dagi deyarli barcha tezkor tugmalarning tayanchi.
+Cmd yoki Windows tugmasi atrofida shakllangan barcha mushak xotirangiz bitta tugmaga o'tadi: Super. Bu — PC klaviaturasidagi Windows tugmasi, va u SigmaOS dagi deyarli barcha tezkor tugmalarning tayanchi.
 
-Spotlight yoki Raycast yoki Start menyusiga qo'l boradigan refleksingiz `Super + Space` ga aylanadi. Bu Omarchy menyusini ochadi — u dasturlarni ishga tushiradi, sozlamalarni o'zgartiradi, dasturiy ta'minot o'rnatadi, ekranni suratga oladi — deyarli hammasini qiladi. Filtrlash uchun yozishni boshlang. `Super + Alt + Space` barcha dasturlarni Launchpad qilganidek bitta katakchada ko'rsatadi. [navigatsiya](04-navigation.md) ga qarang.
+Spotlight yoki Raycast yoki Start menyusiga qo'l boradigan refleksingiz `Super + Space` ga aylanadi. Bu SigmaOS menyusini ochadi — u dasturlarni ishga tushiradi, sozlamalarni o'zgartiradi, dasturiy ta'minot o'rnatadi, ekranni suratga oladi — deyarli hammasini qiladi. Filtrlash uchun yozishni boshlang. `Super + Alt + Space` barcha dasturlarni Launchpad qilganidek bitta katakchada ko'rsatadi. [navigatsiya](04-navigation.md) ga qarang.
 
 ### Ish stolida belgilar yo'q, dock esa faqat suzuvchi rejimda chiqadi
 
@@ -22,20 +22,20 @@ Ish maydonlari tanish tuyuladi: ular macOS Spaces yoki Windows virtual ish stoll
 
 ### Nusxalash va joylashtirish shunchaki ishlaydi
 
-Mac da sizda hamma joyda Cmd + C bor edi. Windows da sizda hamma joyda Ctrl + C bor edi — terminaldan tashqari, u yerda u dasturingizni o'ldiradi. Omarchy sizga `Super + C`, `Super + X` va `Super + V` ni beradi, va ular hamma joyda, jumladan terminalda ham ishlaydi. Shell uchun alohida refleks o'rganish kerak emas.
+Mac da sizda hamma joyda Cmd + C bor edi. Windows da sizda hamma joyda Ctrl + C bor edi — terminaldan tashqari, u yerda u dasturingizni o'ldiradi. SigmaOS sizga `Super + C`, `Super + X` va `Super + V` ni beradi, va ular hamma joyda, jumladan terminalda ham ishlaydi. Shell uchun alohida refleks o'rganish kerak emas.
 
 Windows chilar: Win + V almashinuv buferi tarixingiz `Super + Ctrl + V` da yashaydi, va u matn bilan birga rasmlarni ham saqlaydi. [yagona almashinuv buferi va tarixi](08-unified-clipboard-history.md) ga qarang.
 
 ### Tarjima jadvali
 
-| Qo'lingiz boradigan narsa | Omarchy da |
+| Qo'lingiz boradigan narsa | SigmaOS da |
 | ------------- | ---------- |
-| Spotlight / Raycast / Start menyusi | `Super + Space` — Omarchy menyusi |
+| Spotlight / Raycast / Start menyusi | `Super + Space` — SigmaOS menyusi |
 | AirDrop | LocalSend, `Super + Ctrl + S` orqali — [GUIs](22-guis.md) ga qarang |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` yoki `Print Screen` — [skrinshotlar va yozib olish](12-screenshots-recording.md) ga qarang |
 | Notification Center | Bildirishnomalar tarixi `Super + Shift + Alt + ,` da |
 | Time Machine (tizim uchun) | Har bir yangilanishda avtomatik [tizim snapshotlari](47-system-snapshots.md) |
-| App Store / o'rnatuvchini yuklab olish | Menyudagi _Install_, yoki `omarchy pkg add` — [boshqa paketlar](29-other-packages.md) ga qarang |
+| App Store / o'rnatuvchini yuklab olish | Menyudagi _Install_, yoki `sigmaos pkg add` — [boshqa paketlar](29-other-packages.md) ga qarang |
 | System Settings / Control Panel | Menyudagi _Setup_, u oddiy konfiguratsiya fayllarini tahrirlaydi — [dotfiles](31-dotfiles.md) ga qarang |
 | Finder / File Explorer | Files, `Super + Shift + F` da — [GUIs](22-guis.md) ga qarang |
 | Safari / Edge | Google Chrome `Super + Shift + Return` da; boshqasini _Setup > Defaults > Browser_ ostidan tanlang — [brauzerlar](23-browsers.md) ga qarang |
@@ -46,7 +46,7 @@ Windows chilar: Win + V almashinuv buferi tarixingiz `Super + Ctrl + V` da yasha
 
 Ko'plab sozlamalar siz bosib o'tadigan panellarda emas, siz tahrirlaydigan matn fayllarida yashaydi. Bu har bir o'zgartirishni ko'rish, keyingi mashinangizga ko'chirish va versiyalar nazoratiga qo'yish mumkinligini anglatmaguncha ibtidoiy tuyuladi. _Setup_ menyusi sizni to'g'ridan-to'g'ri kerakli faylga tashlaydi va tugatganingizda qayta ishga tushirish kerak bo'lgan narsani qayta ishga tushiradi.
 
-Yangilanishlar bitta buyruq orqali keladi — _Update > Omarchy_ — u Omarchy ning o'zini va tizimdagi har bir paketni yangilaydi, avval snapshot oladi. Tasodifiy paytlarda bezovta qiladigan har bir dastur uchun alohida yangilovchilar yo'q. [yangilanishlar](30-updates.md) ga qarang.
+Yangilanishlar bitta buyruq orqali keladi — _Update > SigmaOS_ — u SigmaOS ning o'zini va tizimdagi har bir paketni yangilaydi, avval snapshot oladi. Tasodifiy paytlarda bezovta qiladigan har bir dastur uchun alohida yangilovchilar yo'q. [yangilanishlar](30-updates.md) ga qarang.
 
 Dasturiy ta'minot yuklab olingan o'rnatuvchilardan emas, paket menejeridan keladi.
 
@@ -54,7 +54,7 @@ Va derazani yopganingizda, dastur haqiqatan ham chiqib ketadi. Dastur derazasiz 
 
 ### Mac uskunasida
 
-Omarchy Intel Mac larda yaxshi ishlaydi, va Apple Silicon uchun Omarchy bilan M1, M2 va M3 Mac larda ham. [Mac qo'llab-quvvatlashi](44-mac-support.md) ga qarang. Va klaviatura sizga mehribon: Omarchy hech narsani qayta belgilamaydi, va Linux Command tugmasini Super deb hisoblaydi, shuning uchun Super aynan Cmd har doim turgan joyda turadi. Bosh barmog'ingiz ko'chishni sezmaydi ham.
+SigmaOS Intel Mac larda yaxshi ishlaydi, va Apple Silicon uchun SigmaOS bilan M1, M2 va M3 Mac larda ham. [Mac qo'llab-quvvatlashi](44-mac-support.md) ga qarang. Va klaviatura sizga mehribon: SigmaOS hech narsani qayta belgilamaydi, va Linux Command tugmasini Super deb hisoblaydi, shuning uchun Super aynan Cmd har doim turgan joyda turadi. Bosh barmog'ingiz ko'chishni sezmaydi ham.
 
 ### Unga ikki hafta bering
 

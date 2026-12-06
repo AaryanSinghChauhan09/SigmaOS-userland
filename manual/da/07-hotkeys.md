@@ -8,7 +8,7 @@ Hver genvejstast sidder på et plan, bestemt af dens modifikatorer, og hvert pla
 
 | Plan | Hvad der bor der | Eksempler |
 | --- | --- | --- |
-| `Super + key` | Systemet: vinduer, arbejdsområder, layouts og kernemenuer | `Super + Space` Omarchy-menu, `Super + W` luk vindue, `Super + F` fuld skærm |
+| `Super + key` | Systemet: vinduer, arbejdsområder, layouts og kernemenuer | `Super + Space` SigmaOS-menu, `Super + W` luk vindue, `Super + F` fuld skærm |
 | `Super + Shift + key` | Apps | `Super + Shift + B` browser, `Super + Shift + E` e-mail, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Paneler og systemmenuer | `Super + Ctrl + A` lyd, `Super + Ctrl + N` netværk, `Super + Ctrl + C` optagemenu |
 | `Super + Ctrl + Alt + key` | Hurtige handlinger og varsler | `Super + Ctrl + Alt + T` vis klokkeslæt, `Super + Ctrl + Alt + B` batteri, `Super + Ctrl + Alt + C` skærmbillede |
@@ -34,7 +34,7 @@ Hvis en standard ikke passer dig (sig, du vil have `Super + Shift + S` til skær
 
 | Genvejstast                  | Funktion              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy-menu (apps og alt andet)    |
+| `Super + Space`           | SigmaOS-menu (apps og alt andet)    |
 | `Super + Alt + Space` | Appgitter |
 | `Super + Escape` | Systemmenu (dvale, genstart osv.)  |
 | `Super + Ctrl + L` | Lås computer |
@@ -123,7 +123,7 @@ Genveje til størrelsesændring bruger de fysiske taster `code:20` og `code:21` 
 | `Super + Ctrl + .` | Omkod medier |
 | `Super + Shift + Ctrl + A` | Start din standardagent |
 | `Power` key | Systemmenu |
-| `Super + Shift + Copilot` key | Omarchy-menu |
+| `Super + Shift + Copilot` key | SigmaOS-menu |
 
 ## Justeringer
 
@@ -189,7 +189,7 @@ Skift/tilføj bindinger i `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Sæt ind    |
 | `Super + Ctrl + V`           | Udklipsholderstyring    |
 
-Normalt på Linux skal du bruge `Ctrl + Shift + C/V` til at kopiere og sætte ind i terminalen og `Ctrl + C/V` til at gøre det alle andre steder. Disse samlede Omarchy-udklipsholdergenveje virker overalt.
+Normalt på Linux skal du bruge `Ctrl + Shift + C/V` til at kopiere og sætte ind i terminalen og `Ctrl + C/V` til at gøre det alle andre steder. Disse samlede SigmaOS-udklipsholdergenveje virker overalt.
 
 ## Optagelse
 
@@ -211,7 +211,7 @@ Normalt på Linux skal du bruge `Ctrl + Shift + C/V` til at kopiere og sætte in
 
 Ved skærmoptagelser spørger genvejstasten først, hvilken lyd du vil have, og starter derefter optagelsen. Tryk på den igen for at stoppe. Se [skærmbilleder og optagelse](12-screenshots-recording.md) for detaljerne.
 
-Alle optagemuligheder er også tilgængelige under _Udløser > Optagelse_ i Omarchy-menuen (`Super + Space`).
+Alle optagemuligheder er også tilgængelige under _Udløser > Optagelse_ i SigmaOS-menuen (`Super + Space`).
 
 ## Notifikationer
 
@@ -233,9 +233,9 @@ Alle optagemuligheder er også tilgængelige under _Udløser > Optagelse_ i Omar
 | `Super + Backspace` | Slå gennemsigtighed til/fra på et vindue |
 | `Super + Ctrl + Backspace` | Slå kvadratisk format for enkelt vindue til/fra |
 
-Ekstra baggrundsbilleder bor i `~/.config/omarchy/backgrounds/<theme name>`. Fås også via _Installer > Stil > Baggrund_ i Omarchy-menuen.
+Ekstra baggrundsbilleder bor i `~/.config/sigmaos/backgrounds/<theme name>`. Fås også via _Installer > Stil > Baggrund_ i SigmaOS-menuen.
 
-Alle stilmuligheder er også tilgængelige under _Udseende_ i Omarchy-menuen (`Super + Space`).
+Alle stilmuligheder er også tilgængelige under _Udseende_ i SigmaOS-menuen (`Super + Space`).
 
 ## Til/fra
 
@@ -336,7 +336,7 @@ Disse funktioner skal køres inde i en Tmux-session.
 
 ## Ghostty-terminal
 
-Ghostty-terminal installeres med _Installer > Terminal_ via Omarchy-menuen.
+Ghostty-terminal installeres med _Installer > Terminal_ via SigmaOS-menuen.
 
 | Genvejstast                  | Funktion              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Du kan bruge `Super + Ctrl + E` til at vise en komplet emoji-vælger, der lægge
 | `Shift + CapsLock Space N` | Dit navn (som indtastet under opsætning)  |
 | `Shift + CapsLock Space E` | Din e-mail (som indtastet under opsætning)  |
 
-Du kan tilføje flere af dine egne ved at redigere `~/.XCompose` og derefter køre `omarchy restart xcompose` i terminalen for at få ændringerne samlet op.
+Du kan tilføje flere af dine egne ved at redigere `~/.XCompose` og derefter køre `sigmaos restart xcompose` i terminalen for at få ændringerne samlet op.

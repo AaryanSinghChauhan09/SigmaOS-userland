@@ -2,7 +2,7 @@
 
 Obično na Linuxu morate koristiti `Ctrl + Shift + C/V` za kopiranje i lijepljenje u terminalu i `Ctrl + C/V` da biste to napravili svugdje drugdje. Na to se teško naviknuti svatko tko nije rođen i odrastao na Linuxu! Isto vrijedi i za prelazak sa super na ctrl, ako dolazite s Maca.
 
-Omarchy rješava oba problema jedinstvenim prečacima za međuspremnik koji rade (gotovo) svugdje. To su:
+SigmaOS rješava oba problema jedinstvenim prečacima za međuspremnik koji rade (gotovo) svugdje. To su:
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Upotrijebite `Super + A`, zatim `Super + C` da biste kopirali sve u fokusiranom 
 
 ### Povijest međuspremnika
 
-Povijest međuspremnika pruža Omarchy shell i radi i za tekst i za slike. Pokrećete je pomoću `Super + Ctrl + V` i tipkom return odabirete svoj unos, čime ga lijepite izravno u aplikaciju u kojoj ste bili. Upotrijebite `Shift + Return` da biste ga samo kopirali u međuspremnik, `Alt + Return` da biste ga otvorili, `Delete` da biste ga uklonili iz povijesti i `Shift + Delete` da biste izbrisali cijelu povijest.
+Povijest međuspremnika pruža SigmaOS shell i radi i za tekst i za slike. Pokrećete je pomoću `Super + Ctrl + V` i tipkom return odabirete svoj unos, čime ga lijepite izravno u aplikaciju u kojoj ste bili. Upotrijebite `Shift + Return` da biste ga samo kopirali u međuspremnik, `Alt + Return` da biste ga otvorili, `Delete` da biste ga uklonili iz povijesti i `Shift + Delete` da biste izbrisali cijelu povijest.
 
  ![clipboard-history](images/clipboard-history.webp)
 

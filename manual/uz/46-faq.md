@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Bir nechta tartib sozlanganidan keyin panel joriy klaviatura tartibingizni avtom
 Keng tarqalgan formatlar, jumladan 12 soatliklari orasida almashish uchun paneldagi soatni o'ng tugma bilan bosing. Formatni bevosita ham belgilashingiz mumkin:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Bu Yakshanba 10:55 AM ko'rinishida aks etadi.
 
 ### Vaqt mintaqamni qanday o'zgartiraman?
 
-Omarchy menyusida _Sozlash > Hudud > Vaqt mintaqasi_ ni ishga tushiring va ro'yxatdan tanlang. Vaqt mintaqasi to'g'ri bo'lsayu, lekin soatning o'zi adashgan bo'lsa, _Yangilash > Vaqt_ siz uchun vaqt sinxronizatsiyasini qayta ishga tushiradi.
+SigmaOS menyusida _Sozlash > Hudud > Vaqt mintaqasi_ ni ishga tushiring va ro'yxatdan tanlang. Vaqt mintaqasi to'g'ri bo'lsayu, lekin soatning o'zi adashgan bo'lsa, _Yangilash > Vaqt_ siz uchun vaqt sinxronizatsiyasini qayta ishga tushiradi.
 
 ### DNS imni qanday o'zgartiraman, Wi-Fi imni qanday ulashaman yoki ulanish tezligini qanday tekshiraman?
 
@@ -36,7 +36,7 @@ Bularning barchasi [tarmoq](35-networking.md) da joylashgan.
 
 ### Diskim qanchalik tez ekanini qanday tekshiraman?
 
-_Trigger > Speed Test > Disk Speed Test_ diskingizdagi jonli o'qish va yozish tezligini o'lchaydi, yoki terminaldan `omarchy disk speedtest` buyrug'ini ishlating.
+_Trigger > Speed Test > Disk Speed Test_ diskingizdagi jonli o'qish va yozish tezligini o'lchaydi, yoki terminaldan `sigmaos disk speedtest` buyrug'ini ishlating.
 
 ### Printer qanday qo'shaman?
 
@@ -56,15 +56,15 @@ Saqlangan skrinshotlar standart bo'yicha `~/Pictures/Screenshots` ga boradi. Bos
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Ekran yozuvlari uchun ham `OMARCHY_SCREENRECORD_DIR` yordamida xuddi shunday qilishingiz mumkin.
+Ekran yozuvlari uchun ham `SIGMAOS_SCREENRECORD_DIR` yordamida xuddi shunday qilishingiz mumkin.
 
-Omasnap skrinshot katalogini avtomatik ravishda yaratadi. Ekran yozuvi katalogini o'zingiz yarating, keyin atrof-muhitdagi har ikkala o'zgarish ham kuchga kirishi uchun Omarchy ni qayta ishga tushiring.
+Omasnap skrinshot katalogini avtomatik ravishda yaratadi. Ekran yozuvi katalogini o'zingiz yarating, keyin atrof-muhitdagi har ikkala o'zgarish ham kuchga kirishi uchun SigmaOS ni qayta ishga tushiring.
 
 ### Apple Studio Display imda karnaylar + veb-kamerani qanday ishlataman?
 
 USB C ulashning o'zi bilan hammasi ishlashi kerak deb o'ylaysiz, lekin afsuski unday emas. Uni ishonchli ishlatish uchun men topgan yechim — [WJESOG DisplayPort + USB-A => USB-C kabeli](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/) dan foydalanish. Shunda karnaylar va veb-kamera ajoyib ishlaydi.
 
-Esda tuting, Omarchy da Apple displeylari (Studio ham, XDR ham) uchun oddiy klaviatura yorqinlik tugmalari bilan ishlaydigan o'rnatilgan yorqinlik boshqaruvi bor.
+Esda tuting, SigmaOS da Apple displeylari (Studio ham, XDR ham) uchun oddiy klaviatura yorqinlik tugmalari bilan ishlaydigan o'rnatilgan yorqinlik boshqaruvi bor.
 
 ### Barcha ortiqcha dasturiy ta'minotdan qanday qutulaman?
 
@@ -72,7 +72,7 @@ Obsidian yoki LibreOffice kabi dasturlarni yoki boshqa oldindan o'rnatilgan nars
 
 O'rnatilgan har bir paketni ko'rish uchun _Olib tashlash > Paket_ ni ishga tushiring. Keyin tab bilan olib tashlamoqchi bo'lgan har qanday paketni tanlashingiz va return bilan tanlanganlarning hammasini olib tashlashni boshlashingiz mumkin.
 
-Xohlamagan oldindan o'rnatilgan veb-ilovalarning istalganini olib tashlash uchun esa Omarchy menyusidan _Olib tashlash > Veb-ilova_ dan foydalanishingiz mumkin.
+Xohlamagan oldindan o'rnatilgan veb-ilovalarning istalganini olib tashlash uchun esa SigmaOS menyusidan _Olib tashlash > Veb-ilova_ dan foydalanishingiz mumkin.
 
 Yoki oldindan o'rnatilgan barcha qo'shimchalar — veb-ilovalar, TUIs va ixtiyoriy ilovalar — ni bir yo'la supurib tashlash uchun _Olib tashlash > Oldindan o'rnatilganlar_ ni ishga tushiring. Ularni ishga tushirgan tezkor tugmalar ham ular bilan birga yo'qoladi, shuning uchun `~/.config/hypr/bindings.lua` da o'zingiznikilar bilan to'ldirish uchun toza bog'lanishlar ro'yxati qoladi.
 

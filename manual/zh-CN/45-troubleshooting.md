@@ -2,23 +2,23 @@
 
 ### 我把系统更新坏了！
 
-先尝试[将你的系统回滚](47-system-snapshots.md)到最近一次更新之前的版本。如果不行，请使用 `omarchy-debug` 在 Discord 的 #omarchy-help 频道里分享你的问题并寻求帮助。如果这些都不行，你可以使用 `omarchy-reinstall` 重新安装默认配置和软件包。
+先尝试[将你的系统回滚](47-system-snapshots.md)到最近一次更新之前的版本。如果不行，请使用 `sigmaos-debug` 在 Discord 的 #sigmaos-help 频道里分享你的问题并寻求帮助。如果这些都不行，你可以使用 `sigmaos-reinstall` 重新安装默认配置和软件包。
 
 ### 为什么有些应用在我的显示器上显得这么大？
 
-Omarchy 默认使用的是 2x 高分辨率显示器，所以在你在显示器面板中选择缩放比例之前，它会将 `GDK_SCALE` 设置为 2。如果你用的是 1x 显示器，而 GTK 或 X11 应用显示得过大，请在显示器面板中为它选择 1x，或者将 `hl.env("GDK_SCALE", "1")` 添加到 `~/.config/hypr/monitors.lua`（然后重启任何显示过大的应用）。请参阅[显示器手册](33-monitors.md)。
+SigmaOS 默认使用的是 2x 高分辨率显示器，所以在你在显示器面板中选择缩放比例之前，它会将 `GDK_SCALE` 设置为 2。如果你用的是 1x 显示器，而 GTK 或 X11 应用显示得过大，请在显示器面板中为它选择 1x，或者将 `hl.env("GDK_SCALE", "1")` 添加到 `~/.config/hypr/monitors.lua`（然后重启任何显示过大的应用）。请参阅[显示器手册](33-monitors.md)。
 
 对于 Spotify，你可以使用 `Ctrl + Minus` 缩小界面（使用 `Ctrl + Plus` 放大界面）。
 
 ### 为什么我所有的 Super 按键绑定都停止工作了？
 
-在某些 ASUS ROG 和 TUF 笔记本电脑上，`Fn + Super` 是一个很容易误触的组合键，它会切换固件层面的 Windows 键锁定功能（这是为游戏设计的，这样你就不会误触退出游戏）。屏幕上不会有任何提示告诉你发生了这件事。锁定开启时，Super 完全不会发出任何信号——所以每个使用 Super 的 Omarchy 绑定都会停止工作，看起来就像 Hyprland 坏了一样。
+在某些 ASUS ROG 和 TUF 笔记本电脑上，`Fn + Super` 是一个很容易误触的组合键，它会切换固件层面的 Windows 键锁定功能（这是为游戏设计的，这样你就不会误触退出游戏）。屏幕上不会有任何提示告诉你发生了这件事。锁定开启时，Super 完全不会发出任何信号——所以每个使用 Super 的 SigmaOS 绑定都会停止工作，看起来就像 Hyprland 坏了一样。
 
 在你深入研究 `~/.config/hypr/` 之前，先按一次 `Fn + Super`，如果 Super 还没有恢复，再按一次，这样你就不会让锁定一直开着。这不是 Fn-lock，Fn-lock 只会改变 F 键那一排的功能。
 
 ### 我的 Wi-Fi、Bluetooth、音频或触控板突然停止工作了
 
-在重启之前，先试着单独重启出问题的子系统。Omarchy 菜单中的 _Update > Hardware_ 里有 Wi-Fi、Bluetooth、Audio 和 Trackpad，重新加载其中一个就能解决大多数“五分钟前还好好的”情况——比如 Bluetooth 耳机无法重新连接、触控板在挂起后失效、拔掉显示器后声音消失。
+在重启之前，先试着单独重启出问题的子系统。SigmaOS 菜单中的 _Update > Hardware_ 里有 Wi-Fi、Bluetooth、Audio 和 Trackpad，重新加载其中一个就能解决大多数“五分钟前还好好的”情况——比如 Bluetooth 耳机无法重新连接、触控板在挂起后失效、拔掉显示器后声音消失。
 
 ### 为什么我的外接音箱没有声音？
 
@@ -26,7 +26,7 @@ Omarchy 默认使用的是 2x 高分辨率显示器，所以在你在显示器�
 
 ### 我的笔记本电脑扬声器听起来不对劲
 
-在某些笔记本电脑上，Omarchy 会自动应用扬声器调音，校正内置扬声器的频率响应。`omarchy audio tuning status` 会告诉你你的机器上是否有调音正在生效，`omarchy audio tuning off` 可以将其关闭，如果你更想听扬声器未经处理的声音的话。
+在某些笔记本电脑上，SigmaOS 会自动应用扬声器调音，校正内置扬声器的频率响应。`sigmaos audio tuning status` 会告诉你你的机器上是否有调音正在生效，`sigmaos audio tuning off` 可以将其关闭，如果你更想听扬声器未经处理的声音的话。
 
 ### 为什么我无法用密码登录或执行 sudo？
 

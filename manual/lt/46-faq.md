@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Juosta automatiškai parodys jūsų dabartinį klaviatūros išdėstymą, kai b�
 Dešiniuoju pelės mygtuku spustelėkite laikrodį juostoje, kad pereitumėte per įprastus formatus, įskaitant 12 valandų formatus. Formatą taip pat galite nustatyti tiesiogiai:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Tai rodys Sekmadienis 10:55 AM.
 
 ### Kaip pakeisti savo laiko juostą?
 
-Omarchy meniu paleiskite _Setup > Region > Timezone_ ir pasirinkite iš sąrašo. Jei laiko juosta teisinga, bet pats laikrodis nukrypo, _Update > Time_ už jus iš naujo paleis laiko sinchronizavimą.
+SigmaOS meniu paleiskite _Setup > Region > Timezone_ ir pasirinkite iš sąrašo. Jei laiko juosta teisinga, bet pats laikrodis nukrypo, _Update > Time_ už jus iš naujo paleis laiko sinchronizavimą.
 
 ### Kaip pakeisti savo DNS, bendrinti savo Wi-Fi arba patikrinti savo ryšio greitį?
 
@@ -36,7 +36,7 @@ Visa tai rasite [tinklo nustatymuose](35-networking.md).
 
 ### Kaip patikrinti, kaip greitas mano diskas?
 
-_Trigger > Speed Test > Disk Speed Test_ matuoja tiesioginį skaitymo ir rašymo greitį jūsų diske, arba terminale naudokite `omarchy disk speedtest`.
+_Trigger > Speed Test > Disk Speed Test_ matuoja tiesioginį skaitymo ir rašymo greitį jūsų diske, arba terminale naudokite `sigmaos disk speedtest`.
 
 ### Kaip pridėti spausdintuvą?
 
@@ -56,15 +56,15 @@ Išsaugotos ekrano kopijos pagal numatytuosius nustatymus keliauja į `~/Picture
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Tą patį galite padaryti ekrano įrašams naudodami `OMARCHY_SCREENRECORD_DIR`.
+Tą patį galite padaryti ekrano įrašams naudodami `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap automatiškai sukuria savo ekrano kopijų katalogą. Ekrano įrašų katalogą susikurkite patys, tada iš naujo paleiskite Omarchy, kad bet kuris aplinkos pakeitimas įsigaliotų.
+Omasnap automatiškai sukuria savo ekrano kopijų katalogą. Ekrano įrašų katalogą susikurkite patys, tada iš naujo paleiskite SigmaOS, kad bet kuris aplinkos pakeitimas įsigaliotų.
 
 ### Kaip priversti veikti garsiakalbius ir internetinę kamerą mano Apple Studio Display?
 
 Galėtumėte pagalvoti, kad viskas turėtų veikti tiesiog prijungus USB C, bet, deja, taip nėra. Sprendimas, kurį radau, kad tai veiktų patikimai, yra naudoti [WJESOG DisplayPort + USB-A => USB-C kabelį](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Tada garsiakalbiai ir internetinė kamera veikia puikiai.
 
-Atminkite, kad Omarchy turite integruotą Apple ekranų (tiek Studio, tiek XDR) ryškumo valdymą įprastais klaviatūros ryškumo mygtukais.
+Atminkite, kad SigmaOS turite integruotą Apple ekranų (tiek Studio, tiek XDR) ryškumo valdymą įprastais klaviatūros ryškumo mygtukais.
 
 ### Kaip atsikratyti visos papildomos programinės įrangos?
 
@@ -72,7 +72,7 @@ Jei nenorite tokių programų kaip Obsidian ar LibreOffice ar bet kurios kitos i
 
 Paleiskite _Remove > Package_, kad pamatytumėte kiekvieną įdiegtą paketą. Tada galite pasirinkti bet kurį paketą, kurį norite pašalinti, paspausdami tab, ir pradėti šalinti viską, ką pasirinkote, paspausdami return.
 
-Be to, galite naudoti _Remove > Web App_ iš Omarchy meniu, kad pašalintumėte bet kurias iš anksto įdiegtas žiniatinklio programas, kurių nenorite.
+Be to, galite naudoti _Remove > Web App_ iš SigmaOS meniu, kad pašalintumėte bet kurias iš anksto įdiegtas žiniatinklio programas, kurių nenorite.
 
 Arba paleiskite _Remove > Preinstalls_, kad vienu ypu iššluotumėte visus iš anksto įdiegtus priedus — žiniatinklio programas, TUI ir pasirenkamas programas. Jas paleidę spartieji klavišai dingsta kartu su jomis, todėl liekate su tuščia susiejimų lenta, kurią galite užpildyti savaisiais faile `~/.config/hypr/bindings.lua`.
 

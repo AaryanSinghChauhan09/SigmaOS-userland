@@ -2,23 +2,23 @@
 
 ### Güncellemeyle sistemimi bozdum!
 
-Önce [sisteminizi son güncellemenizden önceki sürüme geri almayı](47-system-snapshots.md) deneyin. Bu işe yaramazsa, sorununuzu Discord'daki #omarchy-help kanalında paylaşmak için `omarchy-debug` kullanın. Bunların hiçbiri işe yaramazsa, `omarchy-reinstall` kullanarak varsayılan yapılandırmaları ve paketleri yeniden kurabilirsiniz.
+Önce [sisteminizi son güncellemenizden önceki sürüme geri almayı](47-system-snapshots.md) deneyin. Bu işe yaramazsa, sorununuzu Discord'daki #sigmaos-help kanalında paylaşmak için `sigmaos-debug` kullanın. Bunların hiçbiri işe yaramazsa, `sigmaos-reinstall` kullanarak varsayılan yapılandırmaları ve paketleri yeniden kurabilirsiniz.
 
 ### Bazı uygulamalar ekranımda neden bu kadar büyük görünüyor?
 
-Omarchy, 2x yüksek çözünürlüklü bir ekranınız olduğunu varsayar; bu yüzden siz monitör panelinden bir ölçek seçene kadar `GDK_SCALE` değerini 2 olarak ayarlar. 1x bir ekrandaysanız ve GTK veya X11 uygulamaları aşırı büyük çıkıyorsa, monitör panelinden o ekran için 1x seçin ya da `~/.config/hypr/monitors.lua` dosyasına `hl.env("GDK_SCALE", "1")` ekleyin (ardından aşırı büyük olan uygulamaları yeniden başlatın). Bkz. [monitörler hakkındaki kılavuz](33-monitors.md).
+SigmaOS, 2x yüksek çözünürlüklü bir ekranınız olduğunu varsayar; bu yüzden siz monitör panelinden bir ölçek seçene kadar `GDK_SCALE` değerini 2 olarak ayarlar. 1x bir ekrandaysanız ve GTK veya X11 uygulamaları aşırı büyük çıkıyorsa, monitör panelinden o ekran için 1x seçin ya da `~/.config/hypr/monitors.lua` dosyasına `hl.env("GDK_SCALE", "1")` ekleyin (ardından aşırı büyük olan uygulamaları yeniden başlatın). Bkz. [monitörler hakkındaki kılavuz](33-monitors.md).
 
 Spotify için arayüzü küçültmek üzere `Ctrl + Minus` (büyütmek için `Ctrl + Plus`) kullanabilirsiniz.
 
 ### Tüm Super tuş bağlarım neden çalışmayı bıraktı?
 
-Bazı ASUS ROG ve TUF dizüstü bilgisayarlarda `Fn + Super`, aygıt yazılımındaki Windows tuşu kilidini açıp kapatan, gözden kaçması kolay bir kısayoldur (oyundayken yanlışlıkla oyundan çıkmamanız için tasarlanmıştır). Ekranda bunun olduğunu gösteren hiçbir şey çıkmaz. Kilit açıkken Super hiçbir şey göndermez — bu yüzden Super kullanan her Omarchy bağı birden çalışmaz ve Hyprland bozulmuş gibi görünür.
+Bazı ASUS ROG ve TUF dizüstü bilgisayarlarda `Fn + Super`, aygıt yazılımındaki Windows tuşu kilidini açıp kapatan, gözden kaçması kolay bir kısayoldur (oyundayken yanlışlıkla oyundan çıkmamanız için tasarlanmıştır). Ekranda bunun olduğunu gösteren hiçbir şey çıkmaz. Kilit açıkken Super hiçbir şey göndermez — bu yüzden Super kullanan her SigmaOS bağı birden çalışmaz ve Hyprland bozulmuş gibi görünür.
 
 `~/.config/hypr/` içinde kurcalamaya başlamadan önce bir kez `Fn + Super` tuşlarına basın; Super geri gelmezse, kilidi açık bırakmamak için bir kez daha basın. Bu, yalnızca F tuşu satırının davranışını değiştiren Fn-lock değildir.
 
 ### Wi-Fi, Bluetooth, sesim veya trackpad'im birden çalışmayı bıraktı
 
-Yeniden başlatmadan önce, sorun çıkaran alt sistemi tek başına yeniden başlatmayı deneyin. Omarchy menüsündeki _Update > Hardware_ altında Wi-Fi, Bluetooth, Audio ve Trackpad seçenekleri vardır ve bunlardan birini yeniden yüklemek, "beş dakika önce çalışıyordu" durumlarının büyük çoğunluğunu düzeltir — yeniden bağlanmayan bir Bluetooth kulaklık, askıya alma sonrası ölen bir trackpad, bir monitörün fişini çektiğinizde kaybolan ses.
+Yeniden başlatmadan önce, sorun çıkaran alt sistemi tek başına yeniden başlatmayı deneyin. SigmaOS menüsündeki _Update > Hardware_ altında Wi-Fi, Bluetooth, Audio ve Trackpad seçenekleri vardır ve bunlardan birini yeniden yüklemek, "beş dakika önce çalışıyordu" durumlarının büyük çoğunluğunu düzeltir — yeniden bağlanmayan bir Bluetooth kulaklık, askıya alma sonrası ölen bir trackpad, bir monitörün fişini çektiğinizde kaybolan ses.
 
 ### Harici hoparlörlerim neden ses vermiyor?
 
@@ -26,7 +26,7 @@ Muhtemelen birincil çıkış olarak ayarlı değillerdir. Çubuğun sağ taraf�
 
 ### Dizüstü bilgisayarımın hoparlörlerinden garip ses geliyor
 
-Bazı dizüstü bilgisayarlarda Omarchy, dahili hoparlörlerin frekans yanıtını düzelten bir hoparlör ayarı otomatik olarak uygular. `omarchy audio tuning status`, makinenizde bir ayarın etkin olup olmadığını söyler; hoparlörleri ham haliyle duymayı tercih ederseniz `omarchy audio tuning off` onu kapatır.
+Bazı dizüstü bilgisayarlarda SigmaOS, dahili hoparlörlerin frekans yanıtını düzelten bir hoparlör ayarı otomatik olarak uygular. `sigmaos audio tuning status`, makinenizde bir ayarın etkin olup olmadığını söyler; hoparlörleri ham haliyle duymayı tercih ederseniz `sigmaos audio tuning off` onu kapatır.
 
 ### Parolamla neden giriş yapamıyorum veya sudo kullanamıyorum?
 

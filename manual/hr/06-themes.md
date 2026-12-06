@@ -1,8 +1,8 @@
 # Teme
 
-Omarchy dolazi s dvadeset i tri prekrasne teme. Možete birati između njih putem _Izgled > Tema_ u izborniku Omarchy Menu (`Super + Space`) ili izravno skočiti na birač tema pomoću `Super + Ctrl + T`.
+SigmaOS dolazi s dvadeset i tri prekrasne teme. Možete birati između njih putem _Izgled > Tema_ u izborniku SigmaOS Menu (`Super + Space`) ili izravno skočiti na birač tema pomoću `Super + Ctrl + T`.
 
-Svaka tema stilizira radnu površinu, terminal, neovim, zaslon aktivnosti (btop), vaš preglednik (Chrome, Chromium, Edge ili Brave) i cijelu Omarchy ljusku: gornju traku, izbornik, obavijesti, OSD i zaključani zaslon. (Za Obsidian morate ručno odabrati Omarchy temu putem _Izgled > Teme_ unutar aplikacije).
+Svaka tema stilizira radnu površinu, terminal, neovim, zaslon aktivnosti (btop), vaš preglednik (Chrome, Chromium, Edge ili Brave) i cijelu SigmaOS ljusku: gornju traku, izbornik, obavijesti, OSD i zaključani zaslon. (Za Obsidian morate ručno odabrati SigmaOS temu putem _Izgled > Teme_ unutar aplikacije).
 
 Teme imaju skup pozadinskih slika između kojih možete birati pomoću `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Ikone u pokretaču aplikacija i na docku nacrtane su u bojama vaše teme, pa se 
 - _Arcade_ iste aplikacije crta kao 8-bitnu pixel art grafiku, kao što bi to činila stara igraća konzola.
 - _Original_ svaku aplikaciju prikazuje s ikonom koju joj je dao njezin tvorac.
 
-Skup ikona koji je izradio netko drugi možete instalirati pomoću _Instaliraj > Stil > Ikone_ (ili `omarchy icons install <git url>`), a ponovno ga ukloniti pod _Ukloni > Ikone_. _Ažuriraj > Dodatne ikone_ dohvaća najnoviju verziju skupova koje ste instalirali.
+Skup ikona koji je izradio netko drugi možete instalirati pomoću _Instaliraj > Stil > Ikone_ (ili `sigmaos icons install <git url>`), a ponovno ga ukloniti pod _Ukloni > Ikone_. _Ažuriraj > Dodatne ikone_ dohvaća najnoviju verziju skupova koje ste instalirali.
 
-Da biste izradili vlastiti, stavite svoje ikone u `~/.config/omarchy/icons/<name>/`, jednu datoteku po aplikaciji, nazvanu prema retku `Icon=` u `.desktop` datoteci aplikacije. Datoteka koja završava na `.svg` prikazuje se kakva jest. Datoteka koja završava na `.svg.tpl` crta se u bojama teme: napišite `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` ili `{{ icon_shadow }}` tamo gdje ide boja. Zadani skup u `/usr/share/omarchy/icons/papercraft/` dobro je mjesto za početak. Dodajte `preview.png` da biste svoj skup prikazali u biraču; bez njega Omarchy crta pregled iz vaših ikona. Da biste promijenili jednu ikonu zadanog skupa, stavite svoju verziju u `~/.config/omarchy/icons/papercraft/`.
+Da biste izradili vlastiti, stavite svoje ikone u `~/.config/sigmaos/icons/<name>/`, jednu datoteku po aplikaciji, nazvanu prema retku `Icon=` u `.desktop` datoteci aplikacije. Datoteka koja završava na `.svg` prikazuje se kakva jest. Datoteka koja završava na `.svg.tpl` crta se u bojama teme: napišite `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` ili `{{ icon_shadow }}` tamo gdje ide boja. Zadani skup u `/usr/share/sigmaos/icons/papercraft/` dobro je mjesto za početak. Dodajte `preview.png` da biste svoj skup prikazali u biraču; bez njega SigmaOS crta pregled iz vaših ikona. Da biste promijenili jednu ikonu zadanog skupa, stavite svoju verziju u `~/.config/sigmaos/icons/papercraft/`.
 
 ### Otključavanja
 

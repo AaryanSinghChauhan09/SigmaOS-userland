@@ -1,10 +1,10 @@
 # Mac-ondersteuning
 
-## Omarchy voor Apple Silicon
+## SigmaOS voor Apple Silicon
 
-Omarchy voor Apple Silicon is een officiële oplossing van Omacom, voor het eerst uitgebracht met Omarchy 4.5. Het installeert naast macOS, en bij het opstarten van je Mac kies je tussen de twee.
+SigmaOS voor Apple Silicon is een officiële oplossing van Omacom, voor het eerst uitgebracht met SigmaOS 4.5. Het installeert naast macOS, en bij het opstarten van je Mac kies je tussen de twee.
 
-Kreeg je een melding over Omarchy Mac? Ga naar [Kom je van Omarchy Mac](#coming-from-omarchy-mac).
+Kreeg je een melding over SigmaOS Mac? Ga naar [Kom je van SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Het draait op deze Macs:
 
@@ -20,39 +20,39 @@ Het draait op deze Macs:
 
 M4 en nieuwere Macs worden nog niet ondersteund. Ondersteuning voor M4 wordt getest op het edge-kanaal en volgt als volgende. Het installatieprogramma controleert je Mac voordat het iets verandert.
 
-Op elke Apple Silicon-Mac, ook M4 en nieuwer, kun je Omarchy draaien in een virtuele machine met [Try Omarchy](https://github.com/omacom/try-omarchy).
+Op elke Apple Silicon-Mac, ook M4 en nieuwer, kun je SigmaOS draaien in een virtuele machine met [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Wat je nodig hebt
 
 - macOS 15 Sequoia of later, en een beheerdersaccount
-- Vrije schijfruimte voor Omarchy. Het installatieprogramma stelt een grootte voor en laat je die aanpassen.
+- Vrije schijfruimte voor SigmaOS. Het installatieprogramma stelt een grootte voor en laat je die aanpassen.
 - Een back-up van je Mac, stroom en een internetverbinding. De installatie downloadt meerdere gigabytes.
 
 ### Installeren
 
-Je installeert vanuit macOS. Installeer de Omarchy Installer met [Homebrew](https://brew.sh):
+Je installeert vanuit macOS. Installeer de SigmaOS Installer met [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Of download de nieuwste Omarchy Installer van zijn [releasepagina](https://github.com/omacom/omarchy-mac-installer/releases) en open hem.
+Of download de nieuwste SigmaOS Installer van zijn [releasepagina](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) en open hem.
 
-Het installatieprogramma controleert je Mac, toont je het plan en maakt ruimte voor Omarchy door de macOS-partitie te verkleinen. macOS blijft op de schijf staan en er is geen USB-stick nodig. Als de eerste fase klaar is, leidt het je door het voltooien van de installatie in macOS-herstel: zet de Mac uit, houd de aan/uit-knop ingedrukt totdat "Loading startup options" verschijnt, kies Omarchy en volg de stappen.
+Het installatieprogramma controleert je Mac, toont je het plan en maakt ruimte voor SigmaOS door de macOS-partitie te verkleinen. macOS blijft op de schijf staan en er is geen USB-stick nodig. Als de eerste fase klaar is, leidt het je door het voltooien van de installatie in macOS-herstel: zet de Mac uit, houd de aan/uit-knop ingedrukt totdat "Loading startup options" verschijnt, kies SigmaOS en volg de stappen.
 
-Bij de eerste start vraagt Omarchy om een wachtwoord dat zijn schijf versleutelt. Er is geen herstelsleutel: als je het wachtwoord vergeet, kunnen je Omarchy-bestanden niet worden hersteld.
+Bij de eerste start vraagt SigmaOS om een wachtwoord dat zijn schijf versleutelt. Er is geen herstelsleutel: als je het wachtwoord vergeet, kunnen je SigmaOS-bestanden niet worden hersteld.
 
-Om later tussen Omarchy en macOS te wisselen, zet je de Mac uit, houd je vervolgens de aan/uit-knop ingedrukt totdat de opstartopties verschijnen en kies je er een.
+Om later tussen SigmaOS en macOS te wisselen, zet je de Mac uit, houd je vervolgens de aan/uit-knop ingedrukt totdat de opstartopties verschijnen en kies je er een.
 
-### Kom je van Omarchy Mac
+### Kom je van SigmaOS Mac
 
-Omarchy Mac maakt nu deel uit van Omarchy voor Apple Silicon, en elke Mac die het draaide wordt ondersteund. Je huidige installatie blijft draaien en de systeempakketten ervan worden nog steeds bijgewerkt, maar hij krijgt geen Omarchy-updates meer. Er is geen deadline en geen upgrade ter plaatse: je maakt een back-up, verwijdert de oude installatie, installeert vers en zet alles terug. Stap 2 tot en met 5 gebeuren in macOS, dus open deze pagina op je telefoon voordat je opnieuw opstart.
+SigmaOS Mac maakt nu deel uit van SigmaOS voor Apple Silicon, en elke Mac die het draaide wordt ondersteund. Je huidige installatie blijft draaien en de systeempakketten ervan worden nog steeds bijgewerkt, maar hij krijgt geen SigmaOS-updates meer. Er is geen deadline en geen upgrade ter plaatse: je maakt een back-up, verwijdert de oude installatie, installeert vers en zet alles terug. Stap 2 tot en met 5 gebeuren in macOS, dus open deze pagina op je telefoon voordat je opnieuw opstart.
 
-1. **Maak een back-up vanuit Omarchy, buiten de Mac.** Het verwijderen van de oude installatie wist hem, en macOS kan de Omarchy-schijf niet lezen. Kopieer je thuismap naar een externe schijf of een andere computer, inclusief SSH- en GPG-sleutels, browserprofielen en werk dat nog niet is gepusht. Sla je pakketlijst op met `pacman -Qqe > ~/packages.txt`. Maak ook een back-up van macOS, want zowel verwijderen als installeren past de grootte van zijn schijf aan.
+1. **Maak een back-up vanuit SigmaOS, buiten de Mac.** Het verwijderen van de oude installatie wist hem, en macOS kan de SigmaOS-schijf niet lezen. Kopieer je thuismap naar een externe schijf of een andere computer, inclusief SSH- en GPG-sleutels, browserprofielen en werk dat nog niet is gepusht. Sla je pakketlijst op met `pacman -Qqe > ~/packages.txt`. Maak ook een back-up van macOS, want zowel verwijderen als installeren past de grootte van zijn schijf aan.
 2. **Start je Mac in macOS.** Zet hem uit, houd de aan/uit-knop ingedrukt totdat de opstartopties verschijnen en kies macOS.
-3. **Installeer de Omarchy Installer** zoals getoond in [Installeren](#installing).
-4. **Verwijder de oude installatie.** Open de Omarchy Installer en kies Installation > Remove Omarchy. Hij toont wat hij zal verwijderen en geeft de ruimte terug aan macOS. Als hij je installatie niet herkent, stopt hij zonder de schijf te veranderen. Vraag om hulp in [Discord](https://discord.gg/tXFUdasqhY) in plaats van partities met de hand te verwijderen, waardoor je macOS kunt wissen.
-5. **Installeer Omarchy voor Apple Silicon** met het installatieprogramma.
+3. **Installeer de SigmaOS Installer** zoals getoond in [Installeren](#installing).
+4. **Verwijder de oude installatie.** Open de SigmaOS Installer en kies Installation > Remove SigmaOS. Hij toont wat hij zal verwijderen en geeft de ruimte terug aan macOS. Als hij je installatie niet herkent, stopt hij zonder de schijf te veranderen. Vraag om hulp in [Discord](https://discord.gg/tXFUdasqhY) in plaats van partities met de hand te verwijderen, waardoor je macOS kunt wissen.
+5. **Installeer SigmaOS voor Apple Silicon** met het installatieprogramma.
 6. **Zet je bestanden terug.** Breng je instellingen stukje bij beetje terug in plaats van heel `~/.config` over de nieuwe standaardwaarden heen te kopiëren, want oude instellingen kunnen die overschrijven.
 
 ### Goed om te weten
@@ -60,17 +60,17 @@ Omarchy Mac maakt nu deel uit van Omarchy voor Apple Silicon, en elke Mac die he
 - Op M1- en M2-MacBooks wek je hem uit sluimerstand door het deksel te openen of op de aan/uit-knop te drukken.
 - Vragen of problemen: stel ze in onze [Discord](https://discord.gg/tXFUdasqhY).
 
-De [README van het installatieprogramma](https://github.com/omacom/omarchy-mac-installer#readme) behandelt releasekanalen, het bijwerken van het installatieprogramma en het verwijderen van Omarchy.
+De [README van het installatieprogramma](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) behandelt releasekanalen, het bijwerken van het installatieprogramma en het verwijderen van SigmaOS.
 
 ## Intel-Macs
 
-In een eenvoudige test haalden we 36% prestatiewinst op een MacBook Pro uit 2019, alleen door Omarchy te installeren.
+In een eenvoudige test haalden we 36% prestatiewinst op een MacBook Pro uit 2019, alleen door SigmaOS te installeren.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Omarchy installeren op een Mac
+### SigmaOS installeren op een Mac
 
-Omarchy ondersteunt op dit moment alleen dat het het **enige** geïnstalleerde besturingssysteem is. Tijdens de installatie wordt de schijf gewist en is MacOS niet meer opstartbaar.
+SigmaOS ondersteunt op dit moment alleen dat het het **enige** geïnstalleerde besturingssysteem is. Tijdens de installatie wordt de schijf gewist en is MacOS niet meer opstartbaar.
 
 Je kunt het later nog altijd herstellen via Internet Recovery als je wilt.
 
@@ -99,13 +99,13 @@ Het installatieprogramma detecteert Mac-hardware en past de benodigde fixes auto
 
 ### Bekende beperkingen
 
-Leden van de community werken voortdurend aan oplossingen voor deze uitdagingen, dus als dit voor jou problematisch is, kom dan naar #omarchy-on-other in onze [Discord](https://discord.gg/tXFUdasqhY) en kijk of er actuele methoden zijn om ze op te lossen.
+Leden van de community werken voortdurend aan oplossingen voor deze uitdagingen, dus als dit voor jou problematisch is, kom dan naar #sigmaos-on-other in onze [Discord](https://discord.gg/tXFUdasqhY) en kijk of er actuele methoden zijn om ze op te lossen.
 
 #### FaceTime HD-camera
 
 De cameradriver laat de machine vastlopen als hij geladen is wanneer de Mac in winterslaap gaat, dus wordt hij eerst ontladen. Hij kan niet worden ontladen terwijl een app de camera open heeft staan, dus wordt de winterslaap geannuleerd met een melding waarin de app wordt genoemd: sluit hem en ga opnieuw in winterslaap. Dat geldt ook voor automatisch in winterslaap gaan bij een kritieke batterij, en voor suspend-then-hibernate, wat wordt geweigerd voordat hij in sluimerstand gaat. Gewone sluimerstand wordt door de driver zelf geweigerd terwijl de camera openstaat, zonder melding.
 
-De firmware van de camera wordt van Apple gedownload, dus de camera werkt pas zodra de Mac online is geweest. De download start bij het opstarten en wordt elke 15 minuten opnieuw geprobeerd zolang het netwerk het probleem is; als Apple's bestand is veranderd, stopt hij en wacht hij op een Omarchy-update. Als de camera niet verschijnt, vertelt `journalctl -u facetimehd-firmware-fetcher` waarom, probeert `sudo systemctl restart facetimehd-firmware-fetcher` het opnieuw, en laadt een herstart de driver als de download klaar was maar de camera er nog steeds niet is.
+De firmware van de camera wordt van Apple gedownload, dus de camera werkt pas zodra de Mac online is geweest. De download start bij het opstarten en wordt elke 15 minuten opnieuw geprobeerd zolang het netwerk het probleem is; als Apple's bestand is veranderd, stopt hij en wacht hij op een SigmaOS-update. Als de camera niet verschijnt, vertelt `journalctl -u facetimehd-firmware-fetcher` waarom, probeert `sudo systemctl restart facetimehd-firmware-fetcher` het opnieuw, en laadt een herstart de driver als de download klaar was maar de camera er nog steeds niet is.
 
 #### Apparaten met T1-chip
 
@@ -150,4 +150,4 @@ De 27-inch iMac uit 2017 heeft geen T2-chip, dus stelt het installatieprogramma 
 - De helderheidsregeling heeft geen effect
 - Sluimerstand laat de machine vastlopen; alleen uit- en weer aanzetten herstelt hem
 
-Een community-patcher voor dit model fixt het scherm, het geluid en de helderheid: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Een community-patcher voor dit model fixt het scherm, het geluid en de helderheid: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

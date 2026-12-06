@@ -2,7 +2,7 @@
 
 Kawaida kwenye Linux, unahitaji `Ctrl + Shift + C/V` kunakili na kubandika kwenye terminal na `Ctrl + C/V` kufanya hivyo kila mahali pengine. Ni vigumu kuzoea kwa mtu yeyote ambaye hakuzaliwa na kulelewa kwenye Linux! Vivyo hivyo kubadili kutoka super hadi ctrl, kama unatoka kwenye Mac.
 
-Omarchy inatatua matatizo yote mawili kwa vitufe vya haraka vya ubao wa kunakili vilivyounganishwa vinavyofanya kazi (karibu) kila mahali. Ndivyo hivi:
+SigmaOS inatatua matatizo yote mawili kwa vitufe vya haraka vya ubao wa kunakili vilivyounganishwa vinavyofanya kazi (karibu) kila mahali. Ndivyo hivi:
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Tumia `Super + A`, kisha `Super + C` kunakili kila kitu katika sehemu ya maandis
 
 ### Historia ya ubao wa kunakili
 
-Historia ya ubao wa kunakili hutolewa na Omarchy shell na hufanya kazi kwa maandishi na picha zote mbili. Huiwasha kwa `Super + Ctrl + V` na kuchagua ingizo lako kwa return, ambayo hubandika moja kwa moja kwenye programu uliyokuwa ndani yake. Tumia `Shift + Return` kuilnakili tu kwenye ubao wa kunakili, `Alt + Return` kuifungua, `Delete` kuiondoa kutoka kwenye historia, na `Shift + Delete` kufuta historia nzima.
+Historia ya ubao wa kunakili hutolewa na SigmaOS shell na hufanya kazi kwa maandishi na picha zote mbili. Huiwasha kwa `Super + Ctrl + V` na kuchagua ingizo lako kwa return, ambayo hubandika moja kwa moja kwenye programu uliyokuwa ndani yake. Tumia `Shift + Return` kuilnakili tu kwenye ubao wa kunakili, `Alt + Return` kuifungua, `Delete` kuiondoa kutoka kwenye historia, na `Shift + Delete` kufuta historia nzima.
 
  ![clipboard-history](images/clipboard-history.webp)
 

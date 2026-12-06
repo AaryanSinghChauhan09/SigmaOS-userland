@@ -2,10 +2,10 @@
 Version=1.0
 Name=DeepSeek Harness
 Comment=Start DeepSeek Harness in a terminal
-Exec=omarchy-agent --agent dsh --app-id=org.omarchy.dsh
-Icon=omarchy-agent-dsh
-StartupWMClass=org.omarchy.dsh
+Exec=sigmaos-agent --agent dsh --app-id=org.sigmaos.dsh
+Icon=sigmaos-agent-dsh
+StartupWMClass=org.sigmaos.dsh
 Terminal=false
 Type=Application
 Categories=Development;
-X-Omarchy-Dock-Click=new
+X-SigmaOS-Dock-Click=new

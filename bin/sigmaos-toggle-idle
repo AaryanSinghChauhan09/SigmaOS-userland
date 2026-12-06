@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# omarchy:summary=Toggle idle behavior so the system either idles normally or stays awake
-# omarchy:group=toggle
-# omarchy:args=[toggle|stay-awake|allow-idle|status]
-# omarchy:examples=omarchy toggle idle | omarchy toggle idle stay-awake | omarchy-toggle-idle --status
+# sigmaos:summary=Toggle idle behavior so the system either idles normally or stays awake
+# sigmaos:group=toggle
+# sigmaos:args=[toggle|stay-awake|allow-idle|status]
+# sigmaos:examples=sigmaos toggle idle | sigmaos toggle idle stay-awake | sigmaos-toggle-idle --status
 
-STATE_DIR="$HOME/.local/state/omarchy/indicators"
+STATE_DIR="$HOME/.local/state/sigmaos/indicators"
 STATE_FILE="$STATE_DIR/stay-awake"
 
 stay_awake_enabled() {
@@ -61,7 +61,7 @@ case "${1:-toggle}" in
     print_status
     ;;
   *)
-    echo "Usage: omarchy-toggle-idle [toggle|stay-awake|allow-idle|status]" >&2
+    echo "Usage: sigmaos-toggle-idle [toggle|stay-awake|allow-idle|status]" >&2
     exit 1
     ;;
 esac

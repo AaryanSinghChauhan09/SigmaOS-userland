@@ -22,7 +22,7 @@ L'editor di annotazioni può disegnare frecce, linee, forme, evidenziazioni, mar
 
 Gli screenshot salvati finiscono in `~/Pictures/Screenshots` per impostazione predefinita, con un nome come `screenshot-2026-08-13_14-22-05-firefox.png`. Imposta `OMASNAP_SCREENSHOT_DIR` per usare un'altra directory — vedi [le FAQ](46-faq.md) per dove mettere le variabili d'ambiente della sessione. Omasnap crea la directory quando salva il primo scatto. Imposta `[output] autosave = false` in `~/.config/omasnap/omasnap.conf` per disattivare il salvataggio automatico; le catture vengono allora solo copiate, e mostrate in un'anteprima per 7 secondi che puoi mantenere sullo schermo con il suo pulsante di blocco o `Ctrl + P`.
 
-Dal terminale, `omarchy screenshot` apre lo stesso overlay, e puoi scegliere la sua modalità iniziale: `omarchy capture screenshot region`, `windows`, `fullscreen`, o `scroll`. Un secondo argomento `copy` o `save` invia lo scatto direttamente a quella destinazione. Per modificare prima dell'output, usa `omarchy screenshot --editor=overlay` per un editor a schermo intero o `omarchy screenshot --editor=window` per una finestra separata.
+Dal terminale, `sigmaos screenshot` apre lo stesso overlay, e puoi scegliere la sua modalità iniziale: `sigmaos capture screenshot region`, `windows`, `fullscreen`, o `scroll`. Un secondo argomento `copy` o `save` invia lo scatto direttamente a quella destinazione. Per modificare prima dell'output, usa `sigmaos screenshot --editor=overlay` per un editor a schermo intero o `sigmaos screenshot --editor=window` per una finestra separata.
 
 ### Guidare il selettore dalla tastiera
 
@@ -41,9 +41,9 @@ Queste associazioni esistono solo mentre Omasnap è aperto, quindi non possono e
 
 ## Registrazione dello schermo
 
-`Alt + Print Screen` apre _Trigger > Capture > Screenrecord_, che chiede cosa vuoi nella colonna sonora: nessun audio, audio del desktop, desktop più microfono, o desktop più microfono più webcam. Quest'ultima appare solo se hai effettivamente una fotocamera collegata. Scegline una e il selettore di registrazione di Omarchy ti consente di trascinare una regione o fare clic su una finestra o un monitor.
+`Alt + Print Screen` apre _Trigger > Capture > Screenrecord_, che chiede cosa vuoi nella colonna sonora: nessun audio, audio del desktop, desktop più microfono, o desktop più microfono più webcam. Quest'ultima appare solo se hai effettivamente una fotocamera collegata. Scegline una e il selettore di registrazione di SigmaOS ti consente di trascinare una regione o fare clic su una finestra o un monitor.
 
-La registrazione gira su gpu-screen-recorder, che codifica sulla GPU a 60fps e ripiega sulla CPU se deve; sulle GPU che non supporta, come quelle di Apple Silicon, Omarchy registra invece con wf-recorder. Il risultato è un MP4 in `~/Videos`, chiamato `screenrecording-2026-08-13_14-22-05.mp4`. Imposta `OMARCHY_SCREENRECORD_DIR` per cambiarlo — ma nota che, a differenza della directory degli screenshot, questa deve esistere già, altrimenti la registrazione si rifiuta di partire.
+La registrazione gira su gpu-screen-recorder, che codifica sulla GPU a 60fps e ripiega sulla CPU se deve; sulle GPU che non supporta, come quelle di Apple Silicon, SigmaOS registra invece con wf-recorder. Il risultato è un MP4 in `~/Videos`, chiamato `screenrecording-2026-08-13_14-22-05.mp4`. Imposta `SIGMAOS_SCREENRECORD_DIR` per cambiarlo — ma nota che, a differenza della directory degli screenshot, questa deve esistere già, altrimenti la registrazione si rifiuta di partire.
 
 Mentre registri, un piccolo indicatore appare nella barra. Fai clic su di esso per fermarla. Puoi anche fermarla di nuovo con `Alt + Print Screen`, o con la voce _Stop Screenrecording_ sotto _Trigger > Capture > Screenrecord_, che appare solo mentre qualcosa sta effettivamente registrando.
 
@@ -60,7 +60,7 @@ Quando registri con una webcam, la fotocamera appare come una finestra ritratto 
 
 Ci sono tre dimensioni — piccola, media e grande — e i tasti di scelta rapida passano da una all'altra. La media è quella predefinita. Sono proporzionali alla registrazione, quindi la fotocamera occupa la stessa quota del fotogramma sia che tu registri un monitor 1080p sia uno 6K. E se hai registrato una regione anziché un intero display, l'overlay si ancora all'angolo di quella regione anziché a quello del monitor, così resta dentro lo scatto.
 
-Puoi anche chiamarlo direttamente con `omarchy-capture-webcam-resize small`, o `reset` per tornare alla media.
+Puoi anche chiamarlo direttamente con `sigmaos-capture-webcam-resize small`, o `reset` per tornare alla media.
 
 ## Testo, codici QR e colori
 
@@ -76,7 +76,7 @@ Una registrazione dello schermo 4K o un HEIC grezzo dal tuo telefono è spesso t
 
 Le immagini vanno in jpg o png ad alta, media o bassa, che limitano la larghezza a 3160, 2160 e 1080 pixel. I video vanno in mp4 o in una gif animata a 4k, 1080p o 720p. Il file convertito viene scritto accanto all'originale con la risoluzione nel nome — `demo-1080p.mp4` — e il percorso viene copiato negli appunti come URI di file, così puoi incollarlo direttamente in un'app che accetta file trascinati.
 
-Funziona anche dal terminale, se sai già cosa vuoi: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. C'è anche `omarchy transcode ascii`, che trasforma un'immagine in arte ASCII — quello è soprattutto per il [branding](41-branding.md).
+Funziona anche dal terminale, se sai già cosa vuoi: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. C'è anche `sigmaos transcode ascii`, che trasforma un'immagine in arte ASCII — quello è soprattutto per il [branding](41-branding.md).
 
 ## Inviarlo da qualche parte
 

@@ -1,8 +1,8 @@
 # Navigácia
 
-Všetko v Omarchy sa deje cez klávesnicu — _VŠETKO!_ Keď sa systém prvýkrát spustí, len myšou doslova nič nespravíte. Môžete však stlačiť `Super + Space`, čím otvoríte Omarchy Menu, a odtiaľ už zvládnete takmer všetko.
+Všetko v SigmaOS sa deje cez klávesnicu — _VŠETKO!_ Keď sa systém prvýkrát spustí, len myšou doslova nič nespravíte. Môžete však stlačiť `Super + Space`, čím otvoríte SigmaOS Menu, a odtiaľ už zvládnete takmer všetko.
 
-Omarchy menu však väčšinu času ani nemá byť hlavným spôsobom, ako sa systém ovláda. Dá sa to aj rýchlejšie! Všetky najdôležitejšie aplikácie sú naviazané priamo na jednotlivé klávesové skratky. Terminál spustíte pomocou `Super + Return` a prehliadač pomocou `Super + Shift + Return`. Skúste urobiť jedno po druhom a uvidíte kúzlo dlaždicového usporiadania Hyprlandu v akcii:
+SigmaOS menu však väčšinu času ani nemá byť hlavným spôsobom, ako sa systém ovláda. Dá sa to aj rýchlejšie! Všetky najdôležitejšie aplikácie sú naviazané priamo na jednotlivé klávesové skratky. Terminál spustíte pomocou `Super + Return` a prehliadač pomocou `Super + Shift + Return`. Skúste urobiť jedno po druhom a uvidíte kúzlo dlaždicového usporiadania Hyprlandu v akcii:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Na celú obrazovku môžete prejsť pomocou `Super + F`, prípadne len na celú 
 
 ### Rozloženie dwindle vs. rolujúce rozloženie
 
-Predvolené rozloženie Omarchy sa volá dwindle. Všetky okná, ktoré otvoríte na jednej pracovnej ploche, udržuje stále viditeľné, aj keď ich na to musí zmenšiť.
+Predvolené rozloženie SigmaOS sa volá dwindle. Všetky okná, ktoré otvoríte na jednej pracovnej ploche, udržuje stále viditeľné, aj keď ich na to musí zmenšiť.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Plávajúca pracovná plocha funguje ako tradičná pracovná plocha: okná sa prekrývajú a sami si ich presúvate a meníte ich veľkosť. Každé okno dostane titulkový pruh vo farbách vašej témy s tlačidlami na minimalizáciu, maximalizáciu a zatvorenie. `Super + M` minimalizuje aj zamerané okno. Minimalizované okno čaká v docku; kliknutím na jeho aplikáciu ho vrátite späť. Kliknutím na okno ho prenesiete dopredu. Jeho veľkosť zmeníte z ktoréhokoľvek okraja alebo rohu. Dvojitým kliknutím na titulkový pruh okno maximalizujete, pričom horný panel zostane viditeľný, a opätovným dvojitým kliknutím mu vrátite jeho starú veľkosť. Chrome a iné prehliadače založené na Chromiu, Disks a Document Viewer titulkový pruh preskakujú a namiesto toho používajú vlastnú hlavičku; `Super + Alt + F` ich maximalizuje a `Super + M` ich minimalizuje.
 
-Plávajúca pracovná plocha ukazuje aj dock s vašimi pripnutými aplikáciami, všetkým, čo práve beží, a mriežkou všetkých aplikácií za tlačidlom aplikácií, ktorú otvárajú aj `Super + Alt + Space` a _Apps_ v Omarchy menu. Kliknutím pravým tlačidlom na aplikáciu v mriežke, alebo stlačením `Delete`, ju odinštalujete. Kliknutím na aplikáciu ju otvoríte, alebo prenesiete jej okno dopredu; opätovným kliknutím cyklujete jej oknami. Files vráti späť len okno z pracovnej plochy, na ktorej ste, a inak otvorí nové, a Terminal a Agent vždy spustia ďalšie, hoci minimalizované okno sa vráti ako prvé. Kliknutím stredným tlačidlom otvoríte nové okno. Pretiahnutím ikony pozdĺž docku ju presuniete; pretiahnutie bežiacej aplikácie medzi ostatné ju tam ponechá. Kliknutím pravým tlačidlom aplikáciu v docku ponecháte, vyberiete ju z neho alebo ju ukončíte. Dock ustúpi oknu na celú obrazovku. Kliknutím pravým tlačidlom na tlačidlo aplikácií dock presuniete na iný okraj alebo ho necháte skrývať sa, kým ukazovateľ nedosiahne jeho okraj. Poloha sa nachádza aj v _Appearance > Dock > Dock Position_ a `omarchy dock position left` a `omarchy dock autohide on` oboje nastavia z terminálu. Aplikácie, ktoré si ponecháte v docku, sú vyblednuté, kým nebežia.
+Plávajúca pracovná plocha ukazuje aj dock s vašimi pripnutými aplikáciami, všetkým, čo práve beží, a mriežkou všetkých aplikácií za tlačidlom aplikácií, ktorú otvárajú aj `Super + Alt + Space` a _Apps_ v SigmaOS menu. Kliknutím pravým tlačidlom na aplikáciu v mriežke, alebo stlačením `Delete`, ju odinštalujete. Kliknutím na aplikáciu ju otvoríte, alebo prenesiete jej okno dopredu; opätovným kliknutím cyklujete jej oknami. Files vráti späť len okno z pracovnej plochy, na ktorej ste, a inak otvorí nové, a Terminal a Agent vždy spustia ďalšie, hoci minimalizované okno sa vráti ako prvé. Kliknutím stredným tlačidlom otvoríte nové okno. Pretiahnutím ikony pozdĺž docku ju presuniete; pretiahnutie bežiacej aplikácie medzi ostatné ju tam ponechá. Kliknutím pravým tlačidlom aplikáciu v docku ponecháte, vyberiete ju z neho alebo ju ukončíte. Dock ustúpi oknu na celú obrazovku. Kliknutím pravým tlačidlom na tlačidlo aplikácií dock presuniete na iný okraj alebo ho necháte skrývať sa, kým ukazovateľ nedosiahne jeho okraj. Poloha sa nachádza aj v _Appearance > Dock > Dock Position_ a `sigmaos dock position left` a `sigmaos dock autohide on` oboje nastavia z terminálu. Aplikácie, ktoré si ponecháte v docku, sú vyblednuté, kým nebežia.
 
-Nové pracovné plochy a všetky, ktorým ste pomocou `Super + L` nedali vlastné rozloženie, používajú predvolené rozloženie. Zmena predvoleného rozloženia naň resetuje každú pracovnú plochu bez okien, zatiaľ čo tá, ktorá na sebe okná má, si ponechá rozloženie, ktoré má. Okno minimalizované do docku sa stále počíta ako okno na pracovnej ploche, ktorú opustilo. Vybrať si ho môžete v _Appearance > Workspace Layout_: Tiling, Scrolling alebo Floating. `omarchy hyprland workspace layout default scrolling` ho nastaví z terminálu.
+Nové pracovné plochy a všetky, ktorým ste pomocou `Super + L` nedali vlastné rozloženie, používajú predvolené rozloženie. Zmena predvoleného rozloženia naň resetuje každú pracovnú plochu bez okien, zatiaľ čo tá, ktorá na sebe okná má, si ponechá rozloženie, ktoré má. Okno minimalizované do docku sa stále počíta ako okno na pracovnej ploche, ktorú opustilo. Vybrať si ho môžete v _Appearance > Workspace Layout_: Tiling, Scrolling alebo Floating. `sigmaos hyprland workspace layout default scrolling` ho nastaví z terminálu.
 
 ### Zoskupovanie okien
 

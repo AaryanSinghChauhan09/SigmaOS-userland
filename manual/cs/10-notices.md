@@ -10,7 +10,7 @@ Karty nabízejí to, co nesou: _Kopírovat kód_ u ověřovacích kódů (neukl�
 
 `Super + ,` zavře nejnovější oznámení, nebo otevře to, na co ukazuje, když to nabízí, `Super + Alt + ,` zavře pouze poslední z nich, `Super + Shift + ,` zavře všechna a `Super + Shift + Alt + ,` otevře historii. Chcete-li je používat bez myši, stiskněte `Super + Ctrl + ,`. Vybere se nejnovější oznámení a jeho tlačítka se očíslují: stisknutím čísla některé použijete, `Enter` kliknete na oznámení, `↑` a `↓` se přesouváte mezi oznámeními, `Delete` jedno zavřete a `Esc` vrátíte klávesnici zpět. Po pár sekundách nečinnosti se ovládání také samo uvolní.
 
-Ztišení oznámení je pozdrží, s výjimkou vlastních potvrzení Omarchy, nouzových upozornění a ověřovacích kódů, o které jste si před chvílí řekli. Posledních několik jich vrátíte na obrazovku, ať už byla pozdržená, nebo ne, pomocí `Super + Shift + Alt + ,`. Historie se uchovává jeden den.
+Ztišení oznámení je pozdrží, s výjimkou vlastních potvrzení SigmaOS, nouzových upozornění a ověřovacích kódů, o které jste si před chvílí řekli. Posledních několik jich vrátíte na obrazovku, ať už byla pozdržená, nebo ne, pomocí `Super + Shift + Alt + ,`. Historie se uchovává jeden den.
 
 ## Upozornění klávesových zkratek
 
@@ -26,7 +26,7 @@ Ztišení oznámení je pozdrží, s výjimkou vlastních potvrzení Omarchy, no
 
  ![notice-weather](images/notice-weather.webp)
 
-Poloha se zjišťuje z vaší IP adresy, což obvykle stačí, ale ne vždy. Můžete ji zpřesnit pomocí `omarchy weather location --set Malibu`, nebo být naprosto přesní přidáním souřadnic: `omarchy weather location --set Malibu 34.0259,-118.7798`. Spuštěním samotného `omarchy weather location` zjistíte, kde si myslí, že jste, a pomocí `--clear` se vrátíte k automatické detekci.
+Poloha se zjišťuje z vaší IP adresy, což obvykle stačí, ale ne vždy. Můžete ji zpřesnit pomocí `sigmaos weather location --set Malibu`, nebo být naprosto přesní přidáním souřadnic: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Spuštěním samotného `sigmaos weather location` zjistíte, kde si myslí, že jste, a pomocí `--clear` se vrátíte k automatické detekci.
 
 ### Baterie
 

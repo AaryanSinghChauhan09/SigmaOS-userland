@@ -1,10 +1,10 @@
 # Programu za Wavuti
 
-Unaweza kuongeza programu zako mwenyewe za wavuti kwa kutumia _Sakinisha > Programu ya Wavuti_ katika menyu ya Omarchy (`Super + Space`). Itakuuliza jina la programu, URL ya programu, na URL ya aikoni, ikiwa haiwezi kuipata kupitia favicon. Unaweza kupata aikoni nzuri za PNG kwa programu nyingi maarufu za wavuti kwenye [Dashboard Icons](https://dashboardicons.com).
+Unaweza kuongeza programu zako mwenyewe za wavuti kwa kutumia _Sakinisha > Programu ya Wavuti_ katika menyu ya SigmaOS (`Super + Space`). Itakuuliza jina la programu, URL ya programu, na URL ya aikoni, ikiwa haiwezi kuipata kupitia favicon. Unaweza kupata aikoni nzuri za PNG kwa programu nyingi maarufu za wavuti kwenye [Dashboard Icons](https://dashboardicons.com).
 
 Kisha zitafikiwa kupitia kizinduzi cha programu (`Super + Space`), na zitatumia dirisha zuri la programu ya wavuti lisilo na fremu.
 
-Ikiwa unataka kuondoa programu ya wavuti, nenda tu kwenye _Ondoa > Programu ya Wavuti_ katika menyu ya Omarchy.
+Ikiwa unataka kuondoa programu ya wavuti, nenda tu kwenye _Ondoa > Programu ya Wavuti_ katika menyu ya SigmaOS.
 
 Ni bora ukiingia katika akaunti zako zote kwa kutumia kivinjari cha kawaida kabla ya kutumia njia za mkato za programu za wavuti. Fremu nyembamba ya kifuniko haifanyi kazi vizuri na 1password, kwa hivyo ni rahisi zaidi kuingia moja kwa moja kwanza.
 
@@ -12,17 +12,17 @@ Vifunguo vyote vya mkato vya kibodi vya programu hizi za wavuti vinaweza kubadil
 
 Ukiwa katika programu ya wavuti, unaweza kunakili URL ya sasa kwenye ubao wa kunakili kwa kutumia `Shift + Alt + L`.
 
-Kwa chaguo-msingi, Omarchy tayari huja na mkusanyiko wa programu chaguo-msingi:
+Kwa chaguo-msingi, SigmaOS tayari huja na mkusanyiko wa programu chaguo-msingi:
 
 ## HEY
 
-[HEY](https://www.hey.com/) ni huduma ya barua pepe na kalenda inayotumika kama mbadala mzuri kwa watu waliochoka na Gmail, Outlook, au Apple Mail. Imetengenezwa na [37signals](https://37signals.com/) ambapo Omarchy ilianzia.
+[HEY](https://www.hey.com/) ni huduma ya barua pepe na kalenda inayotumika kama mbadala mzuri kwa watu waliochoka na Gmail, Outlook, au Apple Mail. Imetengenezwa na [37signals](https://37signals.com/) ambapo SigmaOS ilianzia.
 
 Unaweza kuanzisha HEY Email kwa kutumia `Super + Shift + E`, kwenda moja kwa moja kutunga barua pepe mpya kwa kutumia `Super + Shift + Alt + E`, na kuanzisha HEY Calendar kwa kutumia `Super + Shift + C`.
 
 ## Basecamp
 
-[Basecamp](https://basecamp.com/) ni huduma ya usimamizi wa miradi inayosaidia timu ndogo kusonga haraka zaidi na kufanya maendeleo zaidi. Badala ya kuunganisha pamoja mchanganyiko mchanganyiko wa Trello, Slack, Asana, Notion, au chochote kile, unaweza kuvipata vyote mahali pamoja na Basecamp. Imetengenezwa na [37signals](https://37signals.com/) ambapo Omarchy ilianzia.
+[Basecamp](https://basecamp.com/) ni huduma ya usimamizi wa miradi inayosaidia timu ndogo kusonga haraka zaidi na kufanya maendeleo zaidi. Badala ya kuunganisha pamoja mchanganyiko mchanganyiko wa Trello, Slack, Asana, Notion, au chochote kile, unaweza kuvipata vyote mahali pamoja na Basecamp. Imetengenezwa na [37signals](https://37signals.com/) ambapo SigmaOS ilianzia.
 
 Unaweza kuanzisha Basecamp kwa kutumia kizinduzi cha programu (`Super + Space`)
 
@@ -42,7 +42,7 @@ Unaweza kuanzisha Grok kwa kutumia `Super + Shift + Alt + A`.
 
 [WhatsApp](https://www.whatsapp.com/) ni mojawapo ya huduma maarufu zaidi za utumaji ujumbe duniani, na toleo la wavuti ni chaguo zuri kwa Linux.
 
-Unaweza kuanzisha WhatsApp kwa kutumia `Super + Shift + Alt + G`. Inafunguka ikiwa na kiendelezi cha WhatsApp Slim cha Omarchy, kinachoifanya ifuate mandhari yako na kukunja orodha ya mazungumzo dirisha linapokuwa nyembamba.
+Unaweza kuanzisha WhatsApp kwa kutumia `Super + Shift + Alt + G`. Inafunguka ikiwa na kiendelezi cha WhatsApp Slim cha SigmaOS, kinachoifanya ifuate mandhari yako na kukunja orodha ya mazungumzo dirisha linapokuwa nyembamba.
 
 ## Programu za Google
 
@@ -70,19 +70,19 @@ Unaanzisha Netflix kwa kutumia kizinduzi cha programu (`Super + Space`).
 
 ## Zoom
 
-[Zoom](https://zoom.us/) ndio mfumo maarufu zaidi wa mazungumzo ya video unaotumika nchini US. Miunganisho mizuri kote duniani. Na mikutano ya dakika 40 inaweza kufanywa bila akaunti ya kulipia. Omarchy hufunika mteja wa wavuti wa Zoom, na viungo vya mikutano ya Zoom vitafunguka moja kwa moja ndani yake.
+[Zoom](https://zoom.us/) ndio mfumo maarufu zaidi wa mazungumzo ya video unaotumika nchini US. Miunganisho mizuri kote duniani. Na mikutano ya dakika 40 inaweza kufanywa bila akaunti ya kulipia. SigmaOS hufunika mteja wa wavuti wa Zoom, na viungo vya mikutano ya Zoom vitafunguka moja kwa moja ndani yake.
 
 Unaanzisha Zoom kwa kutumia kizinduzi cha programu (`Super + Space`).
 
 ## Discord
 
-[Discord](https://discord.com/) ndipo jumuiya nyingi za michezo na za open source hukutana, ikiwemo [ya Omarchy yenyewe](https://discord.gg/tXFUdasqhY).
+[Discord](https://discord.com/) ndipo jumuiya nyingi za michezo na za open source hukutana, ikiwemo [ya SigmaOS yenyewe](https://discord.gg/tXFUdasqhY).
 
 Unaanzisha Discord kwa kutumia kizinduzi cha programu (`Super + Space`).
 
 ## Programu za Microsoft
 
-Chagua _Sakinisha > Huduma > Microsoft_ ili kuongeza Outlook, Word, Excel, PowerPoint, Teams, na OneDrive kama programu za wavuti. Kila programu ina kizinduzi chake na inafunguka moja kwa moja, kwa kutumia URL za kibiashara za Microsoft 365 na wasifu wako wa kivinjari uliopo. Zinafunguka katika madirisha sawa ya programu ya kivinjari kama programu zingine za wavuti za Omarchy; hazisakinishi mteja tofauti wa Teams for Linux.
+Chagua _Sakinisha > Huduma > Microsoft_ ili kuongeza Outlook, Word, Excel, PowerPoint, Teams, na OneDrive kama programu za wavuti. Kila programu ina kizinduzi chake na inafunguka moja kwa moja, kwa kutumia URL za kibiashara za Microsoft 365 na wasifu wako wa kivinjari uliopo. Zinafunguka katika madirisha sawa ya programu ya kivinjari kama programu zingine za wavuti za SigmaOS; hazisakinishi mteja tofauti wa Teams for Linux.
 
 Ondoa kifurushi kwa kutumia _Ondoa > Huduma > Microsoft_, au ondoa programu moja moja kwa kutumia _Ondoa > Programu ya Wavuti_. Unaweza pia kusakinisha tu programu unazotaka kupitia _Sakinisha > Programu ya Wavuti_.
 
@@ -91,7 +91,7 @@ Kwa wingu la serikali au la nchi huru, hariri URL kwenye mstari wa `Exec=` katik
 Ili kuweka uingiaji wa kazi tofauti, ongeza saraka ya data ya kivinjari kwenye mstari wa `Exec=` wa kila kizinduzi:
 
 ```ini
-Exec=omarchy-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
+Exec=sigmaos-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
 ```
 
-Badilisha saraka ya mfano na njia kamili unayoichagua na utumie njia hiyo hiyo kwa vizinduzi vyote sita ili kushiriki uingiaji wa kazi kati yavyo. Programu za wavuti hutumia kivinjari kinachoauniwa kilichochaguliwa cha Omarchy, zikirudi kwenye Chrome kivinjari chaguo-msingi kinapokuwa hakiauniwi.
+Badilisha saraka ya mfano na njia kamili unayoichagua na utumie njia hiyo hiyo kwa vizinduzi vyote sita ili kushiriki uingiaji wa kazi kati yavyo. Programu za wavuti hutumia kivinjari kinachoauniwa kilichochaguliwa cha SigmaOS, zikirudi kwenye Chrome kivinjari chaguo-msingi kinapokuwa hakiauniwi.

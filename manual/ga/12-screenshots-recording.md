@@ -22,7 +22,7 @@ Is féidir leis an eagarthóir nótaí saigheada, línte, cruthanna, aibhsiú, m
 
 Téann gabhálacha scáileáin sábháilte go `~/Pictures/Screenshots` de réir réamhshocraithe, le hainm amhail `screenshot-2026-08-13_14-22-05-firefox.png`. Socraigh `OMASNAP_SCREENSHOT_DIR` chun eolaire eile a úsáid — féach [na Ceisteanna Coitianta](46-faq.md) chun a fháil amach cá gcuirtear athróga timpeallachta seisiúin. Cruthaíonn Omasnap an t-eolaire nuair a shábhálann sé an chéad seat. Socraigh `[output] autosave = false` in `~/.config/omasnap/omasnap.conf` chun sábháil uathoibríoch a dhíchumasú; ní dhéantar ach cóipeáil ar ghabhálacha ansin, agus taispeántar i réamhamharc ar feadh 7 soicind iad is féidir leat a choinneáil ar an scáileán lena chnaipe pionnála nó le `Ctrl + P`.
 
-Ón teirminéal, osclaíonn `omarchy screenshot` an forleagan céanna, agus is féidir leat a mhodh tosaithe a roghnú: `omarchy capture screenshot region`, `windows`, `fullscreen`, nó `scroll`. Seolann an dara argóint `copy` nó `save` an seat díreach chuig an gceann scríbe sin. Chun é a chur in eagar roimh an aschur, úsáid `omarchy screenshot --editor=overlay` le haghaidh eagarthóir lánscáileáin nó `omarchy screenshot --editor=window` le haghaidh fuinneog ar leith.
+Ón teirminéal, osclaíonn `sigmaos screenshot` an forleagan céanna, agus is féidir leat a mhodh tosaithe a roghnú: `sigmaos capture screenshot region`, `windows`, `fullscreen`, nó `scroll`. Seolann an dara argóint `copy` nó `save` an seat díreach chuig an gceann scríbe sin. Chun é a chur in eagar roimh an aschur, úsáid `sigmaos screenshot --editor=overlay` le haghaidh eagarthóir lánscáileáin nó `sigmaos screenshot --editor=window` le haghaidh fuinneog ar leith.
 
 ### An roghnóir a thiomáint ón méarchlár
 
@@ -41,9 +41,9 @@ Níl na ceangaltáin seo ann ach fad atá Omasnap oscailte, mar sin ní féidir 
 
 ## Taifeadadh scáileáin
 
-Osclaíonn `Alt + Print Screen` _Trigger > Capture > Screenrecord_, a fhiafraíonn cad ba mhaith leat ar an bhfuaimrian: gan fuaim, fuaim deisce, deasc móide micreafón, nó deasc móide micreafón móide ceamara gréasáin. Ní thaispeántar an ceann deireanach sin ach amháin má tá ceamara plugáilte isteach agat i ndáiríre. Roghnaigh ceann agus ligeann roghnóir taifeadta Omarchy duit réigiún a tharraingt nó fuinneog nó monatóir a chliceáil.
+Osclaíonn `Alt + Print Screen` _Trigger > Capture > Screenrecord_, a fhiafraíonn cad ba mhaith leat ar an bhfuaimrian: gan fuaim, fuaim deisce, deasc móide micreafón, nó deasc móide micreafón móide ceamara gréasáin. Ní thaispeántar an ceann deireanach sin ach amháin má tá ceamara plugáilte isteach agat i ndáiríre. Roghnaigh ceann agus ligeann roghnóir taifeadta SigmaOS duit réigiún a tharraingt nó fuinneog nó monatóir a chliceáil.
 
-Ritheann an taifeadadh ar gpu-screen-recorder, a ionchódaíonn ar an GPU ag 60fps agus a thiteann ar ais chuig an CPU más gá; ar GPUanna nach dtacaíonn sé leo, amhail ceann Apple Silicon, taifeadann Omarchy le wf-recorder ina ionad. Is MP4 i `~/Videos` an toradh, ar a dtugtar `screenrecording-2026-08-13_14-22-05.mp4`. Socraigh `OMARCHY_SCREENRECORD_DIR` chun é sin a athrú — ach tabhair faoi deara, murab ionann agus eolaire na ngabhálacha scáileáin, go gcaithfidh an ceann seo a bheith ann cheana féin, nó diúltaíonn an taifeadadh tosú.
+Ritheann an taifeadadh ar gpu-screen-recorder, a ionchódaíonn ar an GPU ag 60fps agus a thiteann ar ais chuig an CPU más gá; ar GPUanna nach dtacaíonn sé leo, amhail ceann Apple Silicon, taifeadann SigmaOS le wf-recorder ina ionad. Is MP4 i `~/Videos` an toradh, ar a dtugtar `screenrecording-2026-08-13_14-22-05.mp4`. Socraigh `SIGMAOS_SCREENRECORD_DIR` chun é sin a athrú — ach tabhair faoi deara, murab ionann agus eolaire na ngabhálacha scáileáin, go gcaithfidh an ceann seo a bheith ann cheana féin, nó diúltaíonn an taifeadadh tosú.
 
 Fad atá tú ag taifeadadh, tagann táscaire beag i láthair sa bharra. Cliceáil é chun stopadh. Is féidir leat stopadh freisin le `Alt + Print Screen` arís, nó leis an iontráil _Stop Screenrecording_ faoi _Trigger > Capture > Screenrecord_, nach dtaispeántar ach fad atá rud éigin ag taifeadadh i ndáiríre.
 
@@ -60,7 +60,7 @@ Nuair a thaifeadann tú le ceamara gréasáin, tagann an ceamara i láthair mar 
 
 Tá trí mhéid ann — beag, meánach, agus mór — agus céimníonn na haicearraí eatarthu. Is é an meánach an réamhshocrú. Tá siad i gcomhréir leis an taifeadadh, mar sin glacann an ceamara an sciar céanna den fhráma cibé an bhfuil monatóir 1080p nó monatóir 6K á thaifeadadh agat. Agus má thaifead tú réigiún seachas taispeáint iomlán, ancaireann an forleagan go cúinne an réigiúin sin seachas cúinne an mhonatóra, mar sin fanann sé taobh istigh den seat.
 
-Is féidir leat glaoch go díreach air freisin le `omarchy-capture-webcam-resize small`, nó le `reset` chun dul ar ais go dtí an meánach.
+Is féidir leat glaoch go díreach air freisin le `sigmaos-capture-webcam-resize small`, nó le `reset` chun dul ar ais go dtí an meánach.
 
 ## Téacs, cóid QR, agus dathanna
 
@@ -76,7 +76,7 @@ Is minic a bhíonn taifeadadh scáileáin 4K nó HEIC amh ó do ghuthán rómhó
 
 Téann pictiúir go jpg nó png ag ard, meánach, nó íseal, a chuireann uasteorainn 3160, 2160, agus 1080 picteilín ar an leithead. Téann físeáin go mp4 nó gif beoite ag 4k, 1080p, nó 720p. Scríobhtar an comhad tiontaithe in aice leis an mbunchomhad agus an taifeach san ainm — `demo-1080p.mp4` — agus cóipeáiltear an chonair chuig an ngearrthaisce mar URI comhaid, mar sin is féidir leat é a ghreamú go díreach isteach in aip a ghlacann le comhaid a leagtar isteach.
 
-Oibríonn sé ón teirminéal freisin, má tá a fhios agat cheana féin cad atá uait: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Tá `omarchy transcode ascii` ann freisin, a chasann íomhá ina healaín ASCII — is le haghaidh [brandála](41-branding.md) an ceann sin den chuid is mó.
+Oibríonn sé ón teirminéal freisin, má tá a fhios agat cheana féin cad atá uait: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Tá `sigmaos transcode ascii` ann freisin, a chasann íomhá ina healaín ASCII — is le haghaidh [brandála](41-branding.md) an ceann sin den chuid is mó.
 
 ## É a sheoladh áit éigin
 

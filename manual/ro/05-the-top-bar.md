@@ -1,14 +1,14 @@
 # Bara superioară
 
-Fâșia de de-a lungul părții de sus a ecranului este bara Omarchy. Nu este o bară de stare atașată ulterior, ci parte din shell-ul Omarchy, singurul proces Quickshell de lungă durată care desenează și meniul, notificările, ferestrele pop-up OSD și ecranul de blocare. De aceea se potrivește perfect ca temă cu tot restul și de aceea un panou se deschide instantaneu, în loc să pornească o aplicație nouă.
+Fâșia de de-a lungul părții de sus a ecranului este bara SigmaOS. Nu este o bară de stare atașată ulterior, ci parte din shell-ul SigmaOS, singurul proces Quickshell de lungă durată care desenează și meniul, notificările, ferestrele pop-up OSD și ecranul de blocare. De aceea se potrivește perfect ca temă cu tot restul și de aceea un panou se deschide instantaneu, în loc să pornească o aplicație nouă.
 
 Este și singura piesă a desktopului care este mereu pe ecran, așa că merită să știi ce fac toate acele mici glife.
 
 ## Ce este pe ea în mod implicit
 
-Bara are trei secțiuni. În stânga se află sigla Omarchy (lansatorul de meniu) și indicatoarele spațiilor de lucru. În centru ai indicatoarele de stare, ceasul, Elsewhen (un ceas mondial), vremea și o insignă de actualizare Omarchy. În dreapta: tava de sistem, dispunerea tastaturii (când este configurată mai mult de o dispunere sau o metodă de introducere), agenții, bluetooth, rețeaua, sunetul, afișajul și alimentarea.
+Bara are trei secțiuni. În stânga se află sigla SigmaOS (lansatorul de meniu) și indicatoarele spațiilor de lucru. În centru ai indicatoarele de stare, ceasul, Elsewhen (un ceas mondial), vremea și o insignă de actualizare SigmaOS. În dreapta: tava de sistem, dispunerea tastaturii (când este configurată mai mult de o dispunere sau o metodă de introducere), agenții, bluetooth, rețeaua, sunetul, afișajul și alimentarea.
 
-Unele dintre acestea apar numai când au ceva de spus. Dispunerea tastaturii apare numai dacă ai configurat mai mult de o dispunere sau o metodă de introducere. Insigna de actualizare apare numai când te așteaptă o actualizare Omarchy.
+Unele dintre acestea apar numai când au ceva de spus. Dispunerea tastaturii apare numai dacă ai configurat mai mult de o dispunere sau o metodă de introducere. Insigna de actualizare apare numai când te așteaptă o actualizare SigmaOS.
 
 ## Ce fac clicurile
 
@@ -16,7 +16,7 @@ Aproape fiecare widget face ceva la clic stânga, dreapta și mijloc, iar mai mu
 
 | Widget | Stânga | Dreapta | Mijloc / derulare |
 | --- | --- | --- | --- |
-| Meniu | Meniul Omarchy | Terminal nou | — |
+| Meniu | Meniul SigmaOS | Terminal nou | — |
 | Spații de lucru | Focalizează spațiul de lucru respectiv pe acest monitor | — | Derulare: spațiul de lucru următor/anterior |
 | Ceas | Fereastră pop-up cu calendarul | Schimbă ciclic formatul etichetei | Mijloc: selector de fus orar |
 | Ceas mondial | Panoul ceasului mondial | Reîmprospătează | Mijloc: reîmprospătare |
@@ -30,7 +30,7 @@ Aproape fiecare widget face ceva la clic stânga, dreapta și mijloc, iar mai mu
 | Media | Redare/pauză | Fereastră pop-up cu coperta | Mijloc: următorul · derulare: anterior/următor |
 | Agenți | Panoul agenților | Lansează agentul tău | Mijloc: reîmprospătează utilizarea |
 | Tavă | Ține cursorul deasupra pentru a dezvălui sertarul | Clic dreapta pe chevron pentru administrare | — |
-| Actualizare Omarchy | Rulează actualizarea | — | — |
+| Actualizare SigmaOS | Rulează actualizarea | — | — |
 
 Nu tot ce este în tabelul acela se află pe bara ta din prima. Widgetul media (MPRIS now-playing, cu piesa și artistul derulând) și widgetul de microfon sunt ambele integrate, dar dezactivate în mod implicit — adaugă-le dacă le vrei, după cum este descris mai jos.
 
@@ -68,7 +68,7 @@ Fiecare panou acceptă tastatura la fel de bine ca mouse-ul: săgețile mută, R
 
 Încă două widgeturi apar pe bară numai după ce instalezi serviciul potrivit din **Install → Service** și ambele merită știute, pentru că fac mai mult decât să raporteze starea.
 
-Panoul **Tailscale** conectează și deconectează tailnet-ul, comută între conturi și alege un exit node (atât mașinile tale, cât și regiunile Mullvad apar în lista aceea). Îți răsfoiește și mașinile — iar cu una selectată, `s` trimite fișiere către ea prin Taildrop, ceea ce este cel mai rapid mod de a muta un fișier pe telefonul tău sau pe alt laptop. `c` copiază IP-ul mașinii, `n` numele ei, iar `d` numele ei DNS complet. Există și un buton de trimitere pe fiecare rând de mașină, dacă preferi să dai clic. Același lucru din terminal este `omarchy tailscale send <machine> [file...]`.
+Panoul **Tailscale** conectează și deconectează tailnet-ul, comută între conturi și alege un exit node (atât mașinile tale, cât și regiunile Mullvad apar în lista aceea). Îți răsfoiește și mașinile — iar cu una selectată, `s` trimite fișiere către ea prin Taildrop, ceea ce este cel mai rapid mod de a muta un fișier pe telefonul tău sau pe alt laptop. `c` copiază IP-ul mașinii, `n` numele ei, iar `d` numele ei DNS complet. Există și un buton de trimitere pe fiecare rând de mașină, dacă preferi să dai clic. Același lucru din terminal este `sigmaos tailscale send <machine> [file...]`.
 
 Panoul **Dropbox** se ocupă de autentificare, arată cât spațiu de stocare ai folosit și listează fișierele sincronizate recent.
 
@@ -95,19 +95,19 @@ Dacă preferi să alegi dintr-un meniu, **Appearance → Menu Bar** are poziția
 Aceleași lucruri au comenzi, ceea ce este ceea ce vrei pentru o configurare cu [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Ca să adaugi sau să elimini un widget cu totul, folosește comenzile de plugin. `omarchy plugin list` afișează fiecare widget pe care shell-ul îl cunoaște, împreună cu id-ul lui, iar apoi:
+Ca să adaugi sau să elimini un widget cu totul, folosește comenzile de plugin. `sigmaos plugin list` afișează fiecare widget pe care shell-ul îl cunoaște, împreună cu id-ul lui, iar apoi:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Ascunderea barei
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Fișierul de configurare
 
-Totul este stocat în `~/.config/omarchy/shell.json`, sub cheia `bar`. Iată o versiune prescurtată:
+Totul este stocat în `~/.config/sigmaos/shell.json`, sub cheia `bar`. Iată o versiune prescurtată:
 
 ```json
 {
@@ -125,20 +125,20 @@ Totul este stocat în `~/.config/omarchy/shell.json`, sub cheia `bar`. Iată o v
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Fiecare widget este o singură intrare într-una dintre cele cinci matrice de dispunere, iar setările lui stau inline pe intrarea aceea — nu există un fișier de setări separat și niciun sub-obiect `config`. `format`, `formatAlt` (la care trece clicul dreapta, ciclic) și `verticalFormat` ale ceasului trăiesc toate chiar acolo, pe `{ "id": "omarchy.clock" }`.
+Fiecare widget este o singură intrare într-una dintre cele cinci matrice de dispunere, iar setările lui stau inline pe intrarea aceea — nu există un fișier de setări separat și niciun sub-obiect `config`. `format`, `formatAlt` (la care trece clicul dreapta, ciclic) și `verticalFormat` ale ceasului trăiesc toate chiar acolo, pe `{ "id": "sigmaos.clock" }`.
 
 `center` este caseta din mijlocul barei: tot ce este în ea este centrat pe ecran ca un singur grup. `centerBegin` și `centerEnd` atârnă de o parte și de alta a casetei, motiv pentru care ceasul rămâne exact în centru chiar și atunci când vremea și insigna de actualizare vin și pleacă. Pune mai mult de un widget în `center` și vor fi centrați împreună; lasă-l gol și `centerBegin` și `centerEnd` se întâlnesc în mijlocul barei.
 
-O regulă care merită interiorizată: **odată ce ai propriul tău `shell.json`, acesta este canonic**. Până când nu personalizezi nimic, shell-ul citește fișierul implicit al Omarchy. În clipa în care tragi un widget, rulezi `omarchy bar` sau editezi singur fișierul, el îți aparține — nu există nicio îmbinare profundă, așa că widgeturile implicite noi din versiunile viitoare Omarchy nu vor apărea automat pe bara ta. `omarchy bar defaults` pune dispunerea livrată la loc ori de câte ori vrei să pornești de la zero.
+O regulă care merită interiorizată: **odată ce ai propriul tău `shell.json`, acesta este canonic**. Până când nu personalizezi nimic, shell-ul citește fișierul implicit al SigmaOS. În clipa în care tragi un widget, rulezi `sigmaos bar` sau editezi singur fișierul, el îți aparține — nu există nicio îmbinare profundă, așa că widgeturile implicite noi din versiunile viitoare SigmaOS nu vor apărea automat pe bara ta. `sigmaos bar defaults` pune dispunerea livrată la loc ori de câte ori vrei să pornești de la zero.
 
 Același fișier ține și timpii tăi de inactivitate la nivelul superior, în afara cheii `bar`: `idle.screensaver` și `idle.lock`, ambele în secunde de când ai devenit inactiv. Așa că screensaver-ul implicit pornește la 150 de secunde, iar blocarea la 300.

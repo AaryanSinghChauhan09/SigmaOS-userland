@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Install herdr's status and session-restore integration for agents mise just installed
-# omarchy:hidden=true
+# sigmaos:summary=Install herdr's status and session-restore integration for agents mise just installed
+# sigmaos:hidden=true
 
-# mise runs this as a postinstall hook (etc/mise/conf.d/omarchy.toml), naming the
-# tools it just installed in MISE_INSTALLED_TOOLS. Omarchy's agents are lazy and
+# mise runs this as a postinstall hook (etc/mise/conf.d/sigmaos.toml), naming the
+# tools it just installed in MISE_INSTALLED_TOOLS. SigmaOS's agents are lazy and
 # self-updating, so that is an agent's first use and every upgrade after it.
 # herdr only installs into a config directory the agent already made, and the
 # agent makes it on its first run, after this hook, so it is created here.

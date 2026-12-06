@@ -10,7 +10,7 @@ Kartice ponudijo, kar prinašajo: _Kopiraj kodo_ za potrditvene kode (ki se ne s
 
 `Super + ,` opusti najnovejše obvestilo ali odpre tisto, na kar kaže, kadar to ponuja, `Super + Alt + ,` opusti samo zadnje, `Super + Shift + ,` opusti vsa, `Super + Shift + Alt + ,` pa odpre zgodovino. Če jih želite uporabljati brez miške, pritisnite `Super + Ctrl + ,`. Izbrano je najnovejše obvestilo, njegovi gumbi pa so oštevilčeni: pritisnite številko, da uporabite enega, `Enter`, da kliknete obvestilo, `↑` in `↓`, da se premaknete med obvestili, `Delete`, da eno opustite, in `Esc`, da vrnete tipkovnico. Po nekaj sekundah nedejavnosti se tudi samo sprosti.
 
-Utišanje obvestil jih zadrži, razen Omarchyjevih lastnih potrditev, nujnih opozoril in potrditvenih kod, ki ste jih zahtevali pred trenutkom. Zadnjih nekaj, zadržanih ali ne, vrnete na zaslon z `Super + Shift + Alt + ,`. Zgodovina se hrani en dan.
+Utišanje obvestil jih zadrži, razen SigmaOSjevih lastnih potrditev, nujnih opozoril in potrditvenih kod, ki ste jih zahtevali pred trenutkom. Zadnjih nekaj, zadržanih ali ne, vrnete na zaslon z `Super + Shift + Alt + ,`. Zgodovina se hrani en dan.
 
 ## Obvestila na bližnjice
 
@@ -26,7 +26,7 @@ Utišanje obvestil jih zadrži, razen Omarchyjevih lastnih potrditev, nujnih opo
 
  ![notice-weather](images/notice-weather.webp)
 
-Lokacija se zazna iz vašega naslova IP, kar je običajno dovolj blizu, ni pa vedno. Določite jo lahko z `omarchy weather location --set Malibu` ali pa bodite natančni in dodajte koordinate: `omarchy weather location --set Malibu 34.0259,-118.7798`. Zaženite samo `omarchy weather location`, da vidite, kje meni, da ste, in `--clear`, da se vrnete na samodejno zaznavanje.
+Lokacija se zazna iz vašega naslova IP, kar je običajno dovolj blizu, ni pa vedno. Določite jo lahko z `sigmaos weather location --set Malibu` ali pa bodite natančni in dodajte koordinate: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Zaženite samo `sigmaos weather location`, da vidite, kje meni, da ste, in `--clear`, da se vrnete na samodejno zaznavanje.
 
 ### Baterija
 

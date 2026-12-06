@@ -8,7 +8,7 @@ Fiecare tastă rapidă se află pe un plan, definit de modificatorii ei, și fie
 
 | Plan | Ce se află acolo | Exemple |
 | --- | --- | --- |
-| `Super + key` | Sistemul: ferestre, spații de lucru, aranjamente și meniuri de bază | `Super + Space` meniul Omarchy, `Super + W` închide fereastra, `Super + F` ecran complet |
+| `Super + key` | Sistemul: ferestre, spații de lucru, aranjamente și meniuri de bază | `Super + Space` meniul SigmaOS, `Super + W` închide fereastra, `Super + F` ecran complet |
 | `Super + Shift + key` | Aplicații | `Super + Shift + B` browser, `Super + Shift + E` e-mail, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Panouri și meniuri de sistem | `Super + Ctrl + A` audio, `Super + Ctrl + N` rețea, `Super + Ctrl + C` meniu de captură |
 | `Super + Ctrl + Alt + key` | Acțiuni rapide și anunțuri | `Super + Ctrl + Alt + T` afișează ora, `Super + Ctrl + Alt + B` bateria, `Super + Ctrl + Alt + C` captură de ecran |
@@ -34,7 +34,7 @@ Dacă o setare implicită nu ți se potrivește (de exemplu vrei `Super + Shift 
 
 | Tastă rapidă | Funcție |
 | ----------------------- | --------------------- |
-| `Super + Space` | Meniul Omarchy (aplicații și tot restul) |
+| `Super + Space` | Meniul SigmaOS (aplicații și tot restul) |
 | `Super + Alt + Space` | Grilă de aplicații |
 | `Super + Escape` | Meniu de sistem (suspendare, repornire etc.) |
 | `Super + Ctrl + L` | Blochează computerul |
@@ -123,7 +123,7 @@ Comenzile rapide de redimensionare folosesc tastele fizice `code:20` și `code:2
 | `Super + Ctrl + .` | Transcodează media |
 | `Super + Shift + Ctrl + A` | Pornește agentul tău implicit |
 | `Power` key | Meniu de sistem |
-| `Super + Shift + Copilot` key | Meniul Omarchy |
+| `Super + Shift + Copilot` key | Meniul SigmaOS |
 
 ## Ajustări
 
@@ -189,7 +189,7 @@ Modifică/adaugă combinații în `~/.config/hypr/bindings.lua`.
 | `Super + V` | Lipește |
 | `Super + Ctrl + V` | Manager de clipboard |
 
-De obicei, pe Linux, ai nevoie de `Ctrl + Shift + C/V` ca să copiezi/lipești în terminal și de `Ctrl + C/V` ca să o faci peste tot în altă parte. Aceste taste rapide Omarchy unificate pentru clipboard funcționează peste tot.
+De obicei, pe Linux, ai nevoie de `Ctrl + Shift + C/V` ca să copiezi/lipești în terminal și de `Ctrl + C/V` ca să o faci peste tot în altă parte. Aceste taste rapide SigmaOS unificate pentru clipboard funcționează peste tot.
 
 ## Captură
 
@@ -211,7 +211,7 @@ De obicei, pe Linux, ai nevoie de `Ctrl + Shift + C/V` ca să copiezi/lipești �
 
 În cazul înregistrărilor de ecran, tasta rapidă întreabă mai întâi ce audio vrei, apoi începe înregistrarea. Apas-o din nou ca să oprești. Vezi [capturi de ecran și înregistrare](12-screenshots-recording.md) pentru detalii.
 
-Toate opțiunile de captură sunt accesibile și sub _Declanșator > Captură_ în meniul Omarchy (`Super + Space`).
+Toate opțiunile de captură sunt accesibile și sub _Declanșator > Captură_ în meniul SigmaOS (`Super + Space`).
 
 ## Notificări
 
@@ -233,9 +233,9 @@ Toate opțiunile de captură sunt accesibile și sub _Declanșator > Captură_ �
 | `Super + Backspace` | Comută transparența unei ferestre |
 | `Super + Ctrl + Backspace` | Comută aspectul pătrat pentru o singură fereastră |
 
-Imaginile de fundal suplimentare se află în `~/.config/omarchy/backgrounds/<theme name>`. Disponibil și prin _Instalare > Stil > Fundal_ în meniul Omarchy.
+Imaginile de fundal suplimentare se află în `~/.config/sigmaos/backgrounds/<theme name>`. Disponibil și prin _Instalare > Stil > Fundal_ în meniul SigmaOS.
 
-Toate opțiunile de stil sunt accesibile și sub _Aspect_ în meniul Omarchy (`Super + Space`).
+Toate opțiunile de stil sunt accesibile și sub _Aspect_ în meniul SigmaOS (`Super + Space`).
 
 ## Comutatoare
 
@@ -336,7 +336,7 @@ Aceste funcții trebuie rulate în interiorul unei sesiuni Tmux.
 
 ## Terminal Ghostty
 
-Terminalul Ghostty se instalează folosind _Instalare > Terminal_ prin meniul Omarchy.
+Terminalul Ghostty se instalează folosind _Instalare > Terminal_ prin meniul SigmaOS.
 
 | Tastă rapidă | Funcție |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Poți folosi `Super + Ctrl + E` ca să afișezi un selector complet de emoji car
 | `Shift + CapsLock Space N` | Numele tău (așa cum a fost introdus la configurare) |
 | `Shift + CapsLock Space E` | E-mailul tău (așa cum a fost introdus la configurare) |
 
-Poți adăuga mai multe ale tale editând `~/.XCompose`, apoi rulând `omarchy restart xcompose` în terminal ca modificările să fie preluate.
+Poți adăuga mai multe ale tale editând `~/.XCompose`, apoi rulând `sigmaos restart xcompose` în terminal ca modificările să fie preluate.

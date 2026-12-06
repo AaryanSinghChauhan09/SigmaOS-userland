@@ -2,7 +2,7 @@
 
 Zazwyczaj w systemie Linux potrzebujesz `Ctrl + Shift + C/V`, aby kopiować i wklejać w terminalu, oraz `Ctrl + C/V`, aby robić to wszędzie indziej. Trudno się do tego przyzwyczaić każdemu, kto nie urodził się i nie wychował na Linuksie! Podobnie jest z przejściem z super na ctrl, jeśli przechodzisz z Maca.
 
-Omarchy rozwiązuje oba te problemy za pomocą ujednoliconych skrótów klawiszowych schowka, które działają (prawie) wszędzie. Są to:
+SigmaOS rozwiązuje oba te problemy za pomocą ujednoliconych skrótów klawiszowych schowka, które działają (prawie) wszędzie. Są to:
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Użyj `Super + A`, a następnie `Super + C`, aby skopiować wszystko w aktywnym 
 
 ### Historia schowka
 
-Historię schowka zapewnia powłoka Omarchy i działa ona zarówno dla tekstu, jak i obrazów. Wywołujesz ją za pomocą `Super + Ctrl + V` i wybierasz wpis klawiszem return, co wkleja go bezpośrednio do aplikacji, w której byłeś. Użyj `Shift + Return`, aby tylko skopiować go do schowka, `Alt + Return`, aby go otworzyć, `Delete`, aby usunąć go z historii, oraz `Shift + Delete`, aby wyczyścić całą historię.
+Historię schowka zapewnia powłoka SigmaOS i działa ona zarówno dla tekstu, jak i obrazów. Wywołujesz ją za pomocą `Super + Ctrl + V` i wybierasz wpis klawiszem return, co wkleja go bezpośrednio do aplikacji, w której byłeś. Użyj `Shift + Return`, aby tylko skopiować go do schowka, `Alt + Return`, aby go otworzyć, `Delete`, aby usunąć go z historii, oraz `Shift + Delete`, aby wyczyścić całą historię.
 
  ![clipboard-history](images/clipboard-history.webp)
 

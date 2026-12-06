@@ -1,12 +1,12 @@
 # Si véns de Mac o Windows
 
-Si has passat anys a macOS o Windows, els teus dits saben un centenar de coses que el teu cervell ha oblidat que mai havia après. Aquest capítol és la capa de traducció: on van aquests instints a Omarchy. Les funcions en si es tracten en profunditat en altres llocs — això és només el mapa.
+Si has passat anys a macOS o Windows, els teus dits saben un centenar de coses que el teu cervell ha oblidat que mai havia après. Aquest capítol és la capa de traducció: on van aquests instints a SigmaOS. Les funcions en si es tracten en profunditat en altres llocs — això és només el mapa.
 
 ### Super és el centre de tot
 
-Tota la memòria muscular que has construït al voltant de Cmd o de la tecla Windows es transfereix a una sola tecla: Super. És la tecla Windows en un teclat de PC, i és l'ancoratge de gairebé totes les dreceres de teclat d'Omarchy.
+Tota la memòria muscular que has construït al voltant de Cmd o de la tecla Windows es transfereix a una sola tecla: Super. És la tecla Windows en un teclat de PC, i és l'ancoratge de gairebé totes les dreceres de teclat d'SigmaOS.
 
-El teu reflex de Spotlight o Raycast o del menú d'inici es converteix en `Super + Space`. Això obre el menú d'Omarchy, que obre aplicacions, canvia paràmetres, instal·la programari, captura la pantalla — pràcticament tot. Comença a escriure per filtrar. `Super + Alt + Space` mostra totes les aplicacions en una sola quadrícula, com fa Launchpad. Vegeu [navegació](04-navigation.md).
+El teu reflex de Spotlight o Raycast o del menú d'inici es converteix en `Super + Space`. Això obre el menú d'SigmaOS, que obre aplicacions, canvia paràmetres, instal·la programari, captura la pantalla — pràcticament tot. Comença a escriure per filtrar. `Super + Alt + Space` mostra totes les aplicacions en una sola quadrícula, com fa Launchpad. Vegeu [navegació](04-navigation.md).
 
 ### Sense icones a l'escriptori, i el dock només apareix quan flotes
 
@@ -22,20 +22,20 @@ Els espais de treball et resultaran familiars: són els Spaces de macOS o els es
 
 ### Copiar i enganxar funciona i prou
 
-Al Mac tenies Cmd + C a tot arreu. A Windows tenies Ctrl + C a tot arreu — excepte al terminal, on mata el programa. Omarchy et dona `Super + C`, `Super + X` i `Super + V`, i funcionen a tot arreu, terminal inclòs. Cap reflex separat per aprendre per al shell.
+Al Mac tenies Cmd + C a tot arreu. A Windows tenies Ctrl + C a tot arreu — excepte al terminal, on mata el programa. SigmaOS et dona `Super + C`, `Super + X` i `Super + V`, i funcionen a tot arreu, terminal inclòs. Cap reflex separat per aprendre per al shell.
 
 Gent de Windows: el vostre historial del porta-retalls de Win + V viu a `Super + Ctrl + V`, i guarda imatges a més de text. Vegeu [porta-retalls unificat i historial](08-unified-clipboard-history.md).
 
 ### La taula de traducció
 
-| El que intentes obrir | A Omarchy |
+| El que intentes obrir | A SigmaOS |
 | ------------- | ---------- |
-| Spotlight / Raycast / Start menu | `Super + Space` — el menú d'Omarchy |
+| Spotlight / Raycast / Start menu | `Super + Space` — el menú d'SigmaOS |
 | AirDrop | LocalSend, amb `Super + Ctrl + S` — vegeu [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` o `Print Screen` — vegeu [captures de pantalla i enregistrament](12-screenshots-recording.md) |
 | Notification Center | Historial de notificacions a `Super + Shift + Alt + ,` |
 | Time Machine (per al sistema) | [Instantànies del sistema](47-system-snapshots.md) automàtiques a cada actualització |
-| App Store / descarregar un instal·lador | _Install_ al menú, o `omarchy pkg add` — vegeu [altres paquets](29-other-packages.md) |
+| App Store / descarregar un instal·lador | _Install_ al menú, o `sigmaos pkg add` — vegeu [altres paquets](29-other-packages.md) |
 | System Settings / Control Panel | _Setup_ al menú, que edita fitxers de configuració normals — vegeu [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, a `Super + Shift + F` — vegeu [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome a `Super + Shift + Return`; tria'n un altre a _Setup > Defaults > Browser_ — vegeu [navegadors](23-browsers.md) |
@@ -46,7 +46,7 @@ Gent de Windows: el vostre historial del porta-retalls de Win + V viu a `Super +
 
 Molts paràmetres viuen en fitxers de text que edites, no en panells on vas fent clic. Sembla primitiu fins que t'adones que això vol dir que cada ajustament es pot veure, copiar a la teva propera màquina i posar sota control de versions. El menú _Setup_ et porta directe al fitxer correcte i reinicia tot el que calgui reiniciar quan has acabat.
 
-Les actualitzacions arriben amb una sola ordre — _Update > Omarchy_ — que actualitza el mateix Omarchy i tots els paquets del sistema, fent primer una instantània. Sense actualitzadors per a cada aplicació que et vagin molestant en qualsevol moment. Vegeu [actualitzacions](30-updates.md).
+Les actualitzacions arriben amb una sola ordre — _Update > SigmaOS_ — que actualitza el mateix SigmaOS i tots els paquets del sistema, fent primer una instantània. Sense actualitzadors per a cada aplicació que et vagin molestant en qualsevol moment. Vegeu [actualitzacions](30-updates.md).
 
 El programari ve d'un gestor de paquets, no d'instal·ladors descarregats.
 
@@ -54,7 +54,7 @@ I quan tanques una finestra, l'aplicació es tanca de veritat. No hi ha cap llim
 
 ### Amb maquinari Mac
 
-Omarchy funciona bé als Mac amb Intel, i als Mac amb M1, M2 i M3 amb Omarchy for Apple Silicon. Vegeu [compatibilitat amb Mac](44-mac-support.md). I el teclat et tracta bé: Omarchy no reassigna res, i Linux tracta la tecla Command com a Super, de manera que Super és just on sempre hi havia Cmd. El teu polze no notarà el canvi.
+SigmaOS funciona bé als Mac amb Intel, i als Mac amb M1, M2 i M3 amb SigmaOS for Apple Silicon. Vegeu [compatibilitat amb Mac](44-mac-support.md). I el teclat et tracta bé: SigmaOS no reassigna res, i Linux tracta la tecla Command com a Super, de manera que Super és just on sempre hi havia Cmd. El teu polze no notarà el canvi.
 
 ### Dona-li dues setmanes
 

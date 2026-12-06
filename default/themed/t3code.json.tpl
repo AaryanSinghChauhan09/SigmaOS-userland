@@ -1,5 +1,5 @@
 {
-  "name": "Omarchy",
+  "name": "SigmaOS",
   "appearance": "{{ mode }}",
   "canvas": "{{ background }}",
   "accent": "{{ accent }}",

@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ hl.config({
 바의 시계를 마우스 오른쪽 버튼으로 클릭하면 12시간제 형식을 포함해 자주 쓰는 형식들을 순환하며 바꿀 수 있습니다. 형식을 직접 설정할 수도 있습니다:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 이렇게 하면 일요일 10:55 AM으로 표시됩니다.
 
 ### 시간대는 어떻게 바꾸나요?
 
-Omarchy 메뉴에서 _Setup > Region > Timezone_을 실행하고 목록에서 선택하세요. 시간대는 맞는데 시계 자체가 틀어졌다면, _Update > Time_이 대신 시간 동기화를 다시 시작해 줍니다.
+SigmaOS 메뉴에서 _Setup > Region > Timezone_을 실행하고 목록에서 선택하세요. 시간대는 맞는데 시계 자체가 틀어졌다면, _Update > Time_이 대신 시간 동기화를 다시 시작해 줍니다.
 
 ### DNS를 변경하거나, Wi-Fi를 공유하거나, 연결 속도를 확인하려면 어떻게 하나요?
 
@@ -36,7 +36,7 @@ Omarchy 메뉴에서 _Setup > Region > Timezone_을 실행하고 목록에서 �
 
 ### 디스크 속도는 어떻게 확인하나요?
 
-_Trigger > Speed Test > Disk Speed Test_는 드라이브의 실시간 읽기 및 쓰기 속도를 측정합니다. 또는 터미널에서 `omarchy disk speedtest`를 실행하세요.
+_Trigger > Speed Test > Disk Speed Test_는 드라이브의 실시간 읽기 및 쓰기 속도를 측정합니다. 또는 터미널에서 `sigmaos disk speedtest`를 실행하세요.
 
 ### 프린터는 어떻게 추가하나요?
 
@@ -56,15 +56,15 @@ _Add_를 선택하고 잠시 기다리세요: USB로 연결한 프린터와 대�
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-`OMARCHY_SCREENRECORD_DIR`를 사용해 화면 녹화도 같은 방식으로 할 수 있습니다.
+`SIGMAOS_SCREENRECORD_DIR`를 사용해 화면 녹화도 같은 방식으로 할 수 있습니다.
 
-Omasnap은 스크린샷 디렉터리를 자동으로 만듭니다. 화면 녹화 디렉터리는 직접 만든 뒤, 두 환경 변경 중 어느 쪽이든 적용되도록 Omarchy를 다시 시작하세요.
+Omasnap은 스크린샷 디렉터리를 자동으로 만듭니다. 화면 녹화 디렉터리는 직접 만든 뒤, 두 환경 변경 중 어느 쪽이든 적용되도록 SigmaOS를 다시 시작하세요.
 
 ### Apple Studio Display에서 스피커와 웹캠이 작동하게 하려면 어떻게 하나요?
 
 USB C를 꽂기만 하면 다 될 것 같지만, 안타깝게도 그렇지 않습니다. 제가 찾은, 확실하게 작동하게 하는 해결책은 [WJESOG DisplayPort + USB-A => USB-C 케이블](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/)을 사용하는 것입니다. 그러면 스피커와 웹캠이 아주 잘 작동합니다.
 
-Omarchy에는 일반 키보드 밝기 버튼으로 Apple Display(Studio와 XDR 모두)의 밝기를 조절하는 내장 기능이 있다는 점을 기억하세요.
+SigmaOS에는 일반 키보드 밝기 버튼으로 Apple Display(Studio와 XDR 모두)의 밝기를 조절하는 내장 기능이 있다는 점을 기억하세요.
 
 ### 불필요한 추가 소프트웨어는 어떻게 모두 없애나요?
 
@@ -72,7 +72,7 @@ Obsidian이나 LibreOffice 같은 프로그램이나 그 밖의 사전 설치된
 
 _Remove > Package_를 실행하면 설치된 모든 패키지를 볼 수 있습니다. 그런 다음 tab으로 제거하고 싶은 패키지를 무엇이든 선택하고, return으로 선택한 모든 것의 제거를 시작할 수 있습니다.
 
-Omarchy 메뉴의 _Remove > Web App_을 사용해 원하지 않는 사전 설치 웹 앱을 제거할 수도 있습니다.
+SigmaOS 메뉴의 _Remove > Web App_을 사용해 원하지 않는 사전 설치 웹 앱을 제거할 수도 있습니다.
 
 아니면 _Remove > Preinstalls_를 실행해 사전 설치된 추가 항목 — 웹 앱, TUI, 선택적 애플리케이션 — 을 한 번에 싹 제거하세요. 그것들을 실행하던 단축키도 함께 사라지므로, `~/.config/hypr/bindings.lua`에 자신만의 단축키를 채워 넣을 수 있는 깨끗한 상태가 됩니다.
 

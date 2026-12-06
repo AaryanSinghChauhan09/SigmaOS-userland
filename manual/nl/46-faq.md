@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ De balk toont automatisch je huidige toetsenbordindeling zodra je meerdere indel
 Klik met rechts op de klok in de balk om door de gangbare indelingen te bladeren, waaronder de 12-uursindelingen. Je kunt de indeling ook direct instellen:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Dit geeft zondag 10:55 AM weer.
 
 ### Hoe verander ik mijn tijdzone?
 
-Voer _Instellen > Regio > Tijdzone_ uit in het Omarchy-menu en kies uit de lijst. Als de tijdzone klopt maar de klok zelf is verlopen, herstart _Bijwerken > Tijd_ de tijdsynchronisatie voor je.
+Voer _Instellen > Regio > Tijdzone_ uit in het SigmaOS-menu en kies uit de lijst. Als de tijdzone klopt maar de klok zelf is verlopen, herstart _Bijwerken > Tijd_ de tijdsynchronisatie voor je.
 
 ### Hoe verander ik mijn DNS, deel ik mijn Wi-Fi of controleer ik mijn verbindingssnelheid?
 
@@ -36,7 +36,7 @@ Die vind je allemaal in [netwerken](35-networking.md).
 
 ### Hoe controleer ik hoe snel mijn schijf is?
 
-_Trigger > Snelheidstest > Schijfsnelheidstest_ meet live de lees- en schrijfsnelheid van je schijf, of `omarchy disk speedtest` vanuit de terminal.
+_Trigger > Snelheidstest > Schijfsnelheidstest_ meet live de lees- en schrijfsnelheid van je schijf, of `sigmaos disk speedtest` vanuit de terminal.
 
 ### Hoe voeg ik een printer toe?
 
@@ -56,15 +56,15 @@ Opgeslagen screenshots gaan standaard naar `~/Pictures/Screenshots`. Om een ande
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Hetzelfde kun je doen voor schermopnamen met `OMARCHY_SCREENRECORD_DIR`.
+Hetzelfde kun je doen voor schermopnamen met `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap maakt zijn screenshotmap automatisch. Maak de map voor schermopnamen zelf en herstart daarna Omarchy om een van beide omgevingswijzigingen van kracht te laten worden.
+Omasnap maakt zijn screenshotmap automatisch. Maak de map voor schermopnamen zelf en herstart daarna SigmaOS om een van beide omgevingswijzigingen van kracht te laten worden.
 
 ### Hoe krijg ik de luidsprekers + webcam aan de praat op mijn Apple Studio Display?
 
 Je zou denken dat alles gewoon zou moeten werken door USB C aan te sluiten, maar helaas is dat niet het geval. De oplossing die ik heb gevonden om het betrouwbaar te laten werken, is [de WJESOG DisplayPort + USB-A => USB-C-kabel](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/) gebruiken. Dan werken luidsprekers en webcam als een zonnetje.
 
-Vergeet niet dat je in Omarchy ingebouwde helderheidsregeling hebt voor de Apple Displays (zowel Studio als XDR) met de gewone helderheidstoetsen op het toetsenbord.
+Vergeet niet dat je in SigmaOS ingebouwde helderheidsregeling hebt voor de Apple Displays (zowel Studio als XDR) met de gewone helderheidstoetsen op het toetsenbord.
 
 ### Hoe raak ik alle extra software kwijt?
 
@@ -72,7 +72,7 @@ Als je programma's zoals Obsidian of LibreOffice of een van de andere vooraf ge�
 
 Voer _Verwijderen > Pakket_ uit om elk geïnstalleerd pakket te zien. Daarna kun je met tab elk pakket selecteren dat je wilt verwijderen, en met return beginnen met het verwijderen van alles wat je hebt geselecteerd.
 
-En je kunt _Verwijderen > Webapp_ in het Omarchy-menu gebruiken om alle vooraf geïnstalleerde webapps te verwijderen die je niet wilt.
+En je kunt _Verwijderen > Webapp_ in het SigmaOS-menu gebruiken om alle vooraf geïnstalleerde webapps te verwijderen die je niet wilt.
 
 Of voer _Verwijderen > Voorinstallaties_ uit om alle vooraf geïnstalleerde extra's — webapps, TUI's en optionele applicaties — in één keer op te ruimen. De sneltoetsen waarmee ze werden gestart, verdwijnen met ze, dus je houdt een schone lei aan toewijzingen over om te vullen met je eigen toewijzingen in `~/.config/hypr/bindings.lua`.
 

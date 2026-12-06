@@ -6,7 +6,7 @@ Má tá tú go hiomlán nua don eagarthóireacht ar stíl vim, molaim duit féac
 
 Anois is féidir Neovim a chumrú gan teorainn beagnach. Más mian leat dul thar fóir i ndáiríre, is féidir leat do chumraíocht Neovim féin a chruthú ón tús. Tá cúrsa iontach ó [Typecraft ar Neovim a shocrú ón tús](https://www.youtube.com/watch?v=zHTeCSVAFNY). Agus tá ceann ag [ThePrimeagen freisin](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Ach tagann cumraíocht iomlán Neovim le Omarchy — an pacáiste `omarchy-nvim` — atá tiúnta go cúramach chun an chuid is fearr den mhéid is féidir a thaispeáint díreach as an mbosca. Gan duit oiread agus líne amháin chumraíochta a scríobh! Tá sé tógtha ar [LazyVim](https://www.lazyvim.org/), dáileadh de bhreiseáin agus chumraíochtaí Neovim. Tá sé iontach.
+Ach tagann cumraíocht iomlán Neovim le SigmaOS — an pacáiste `sigmaos-nvim` — atá tiúnta go cúramach chun an chuid is fearr den mhéid is féidir a thaispeáint díreach as an mbosca. Gan duit oiread agus líne amháin chumraíochta a scríobh! Tá sé tógtha ar [LazyVim](https://www.lazyvim.org/), dáileadh de bhreiseáin agus chumraíochtaí Neovim. Tá sé iontach.
 
 ## Buneolas LazyVim
 

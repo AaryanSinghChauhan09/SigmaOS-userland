@@ -1,8 +1,8 @@
 # Chủ đề
 
-Omarchy đi kèm với hai mươi ba chủ đề đẹp. Bạn có thể chọn giữa chúng qua _Appearance > Theme_ trong Omarchy Menu (`Super + Space`) hoặc nhảy thẳng tới trình chọn chủ đề bằng `Super + Ctrl + T`.
+SigmaOS đi kèm với hai mươi ba chủ đề đẹp. Bạn có thể chọn giữa chúng qua _Appearance > Theme_ trong SigmaOS Menu (`Super + Space`) hoặc nhảy thẳng tới trình chọn chủ đề bằng `Super + Ctrl + T`.
 
-Mỗi chủ đề tạo phong cách cho desktop, terminal, neovim, màn hình hoạt động (btop), trình duyệt của bạn (Chrome, Chromium, Edge hoặc Brave), và toàn bộ shell của Omarchy: thanh trên cùng, menu, thông báo, OSD và màn hình khóa. (Đối với Obsidian, bạn phải tự chọn chủ đề Omarchy qua _Appearance > Themes_ bên trong ứng dụng).
+Mỗi chủ đề tạo phong cách cho desktop, terminal, neovim, màn hình hoạt động (btop), trình duyệt của bạn (Chrome, Chromium, Edge hoặc Brave), và toàn bộ shell của SigmaOS: thanh trên cùng, menu, thông báo, OSD và màn hình khóa. (Đối với Obsidian, bạn phải tự chọn chủ đề SigmaOS qua _Appearance > Themes_ bên trong ứng dụng).
 
 Các chủ đề có một bộ hình nền mà bạn có thể chọn qua lại bằng `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Các biểu tượng trong trình khởi chạy ứng dụng và dock được v
 - _Arcade_ vẽ cùng các ứng dụng đó dưới dạng pixel art 8-bit, giống như một máy chơi game console cũ sẽ làm vậy.
 - _Original_ hiển thị mọi ứng dụng với biểu tượng mà nhà phát triển của nó đã tạo cho nó.
 
-Bạn có thể cài đặt một bộ biểu tượng do người khác tạo bằng _Install > Style > Icons_ (hoặc `omarchy icons install <git url>`), và gỡ bỏ nó lại tại _Remove > Icons_. _Update > Extra Icons_ sẽ tải phiên bản mới nhất của các bộ bạn đã cài đặt.
+Bạn có thể cài đặt một bộ biểu tượng do người khác tạo bằng _Install > Style > Icons_ (hoặc `sigmaos icons install <git url>`), và gỡ bỏ nó lại tại _Remove > Icons_. _Update > Extra Icons_ sẽ tải phiên bản mới nhất của các bộ bạn đã cài đặt.
 
-Để tự tạo bộ của riêng bạn, hãy đặt các biểu tượng của bạn vào `~/.config/omarchy/icons/<name>/`, mỗi ứng dụng một tệp, được đặt tên theo dòng `Icon=` trong tệp `.desktop` của ứng dụng. Một tệp kết thúc bằng `.svg` sẽ được hiển thị nguyên trạng. Một tệp kết thúc bằng `.svg.tpl` sẽ được vẽ bằng màu sắc của chủ đề: hãy viết `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` hoặc `{{ icon_shadow }}` tại vị trí cần đặt màu. Bộ mặc định tại `/usr/share/omarchy/icons/papercraft/` là một nơi tốt để bắt đầu. Hãy thêm một tệp `preview.png` để hiển thị bộ của bạn trong trình chọn; nếu không có, Omarchy sẽ tự vẽ một bản xem trước từ các biểu tượng của bạn. Để thay đổi một biểu tượng duy nhất của bộ mặc định, hãy đặt phiên bản của bạn vào `~/.config/omarchy/icons/papercraft/`.
+Để tự tạo bộ của riêng bạn, hãy đặt các biểu tượng của bạn vào `~/.config/sigmaos/icons/<name>/`, mỗi ứng dụng một tệp, được đặt tên theo dòng `Icon=` trong tệp `.desktop` của ứng dụng. Một tệp kết thúc bằng `.svg` sẽ được hiển thị nguyên trạng. Một tệp kết thúc bằng `.svg.tpl` sẽ được vẽ bằng màu sắc của chủ đề: hãy viết `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` hoặc `{{ icon_shadow }}` tại vị trí cần đặt màu. Bộ mặc định tại `/usr/share/sigmaos/icons/papercraft/` là một nơi tốt để bắt đầu. Hãy thêm một tệp `preview.png` để hiển thị bộ của bạn trong trình chọn; nếu không có, SigmaOS sẽ tự vẽ một bản xem trước từ các biểu tượng của bạn. Để thay đổi một biểu tượng duy nhất của bộ mặc định, hãy đặt phiên bản của bạn vào `~/.config/sigmaos/icons/papercraft/`.
 
 ### Mở khóa
 

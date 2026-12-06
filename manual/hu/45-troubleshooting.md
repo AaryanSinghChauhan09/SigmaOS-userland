@@ -2,23 +2,23 @@
 
 ### Elrontottam a rendszeremet egy frissítéssel!
 
-Először próbáld meg [visszaállítani a rendszeredet](47-system-snapshots.md) a legutóbbi frissítés előtti verzióra. Ha ez nem működik, használd az `omarchy-debug` parancsot, hogy megoszd a problémádat a #omarchy-help csatornán a Discordon. És ha minden kötél szakad, az `omarchy-reinstall` segítségével újratelepítheted az alapértelmezett konfigurációkat és csomagokat.
+Először próbáld meg [visszaállítani a rendszeredet](47-system-snapshots.md) a legutóbbi frissítés előtti verzióra. Ha ez nem működik, használd az `sigmaos-debug` parancsot, hogy megoszd a problémádat a #sigmaos-help csatornán a Discordon. És ha minden kötél szakad, az `sigmaos-reinstall` segítségével újratelepítheted az alapértelmezett konfigurációkat és csomagokat.
 
 ### Miért olyan nagyok egyes alkalmazások a kijelzőmön?
 
-Az Omarchy 2x-es, nagy felbontású kijelzőből indul ki, ezért a `GDK_SCALE` értékét 2-re állítja, amíg ki nem választasz egy méretezést a monitorpanelen. Ha 1x-es kijelződ van, és a GTK- vagy X11-alkalmazások túlméretezetten jelennek meg, válaszd hozzá az 1x-et a monitorpanelen, vagy add hozzá a `hl.env("GDK_SCALE", "1")` sort a `~/.config/hypr/monitors.lua` fájlhoz (majd indíts újra minden túlméretezett alkalmazást). Lásd [a monitorokról szóló kézikönyvet](33-monitors.md).
+Az SigmaOS 2x-es, nagy felbontású kijelzőből indul ki, ezért a `GDK_SCALE` értékét 2-re állítja, amíg ki nem választasz egy méretezést a monitorpanelen. Ha 1x-es kijelződ van, és a GTK- vagy X11-alkalmazások túlméretezetten jelennek meg, válaszd hozzá az 1x-et a monitorpanelen, vagy add hozzá a `hl.env("GDK_SCALE", "1")` sort a `~/.config/hypr/monitors.lua` fájlhoz (majd indíts újra minden túlméretezett alkalmazást). Lásd [a monitorokról szóló kézikönyvet](33-monitors.md).
 
 Spotify esetén a `Ctrl + Minus` billentyűkombinációval kicsinyítheted a felületet (a `Ctrl + Plus` kombinációval pedig nagyobbra veheted).
 
 ### Miért nem működik többé egyetlen Super billentyűkombinációm sem?
 
-Egyes ASUS ROG és TUF laptopokon az `Fn + Super` egy könnyen észrevétlenül lenyomható kombináció, amely egy firmware-szintű Windows-billentyűzárat kapcsol be vagy ki (játékhoz találták ki, hogy véletlenül se lépj ki a játékból). Semmi sem jelzi a képernyőn, hogy megtörtént. Amíg a zár be van kapcsolva, a Super egyáltalán nem küld jelet — így minden Omarchy-kombináció, amely Supert használ, egyszerűen leáll, és úgy tűnik, mintha a Hyprland romlott volna el.
+Egyes ASUS ROG és TUF laptopokon az `Fn + Super` egy könnyen észrevétlenül lenyomható kombináció, amely egy firmware-szintű Windows-billentyűzárat kapcsol be vagy ki (játékhoz találták ki, hogy véletlenül se lépj ki a játékból). Semmi sem jelzi a képernyőn, hogy megtörtént. Amíg a zár be van kapcsolva, a Super egyáltalán nem küld jelet — így minden SigmaOS-kombináció, amely Supert használ, egyszerűen leáll, és úgy tűnik, mintha a Hyprland romlott volna el.
 
 Nyomd meg egyszer az `Fn + Super` kombinációt, mielőtt nekiállnál turkálni a `~/.config/hypr/` könyvtárban, és ha ez nem hozza vissza a Supert, nyomd meg újra, hogy ne hagyd bekapcsolva a zárat. Ez nem az Fn-lock, az csak azt változtatja meg, hogyan működik az F-billentyűk sora.
 
 ### Egyszer csak leállt a Wi-Fi, a Bluetooth, a hang vagy az érintőpad
 
-Újraindítás előtt próbáld meg önmagában újraindítani a rakoncátlankodó alrendszert. Az Omarchy menü _Update > Hardware_ pontjában megtalálod a Wi-Fi, Bluetooth, Audio és Trackpad lehetőségeket, és ezek egyikének újratöltése megoldja az „öt perce még működött” helyzetek többségét — egy Bluetooth-headsetet, amely nem hajlandó újracsatlakozni, egy érintőpadot, amely elaludt felfüggesztés után, vagy hangot, amely eltűnt, amikor kihúztál egy monitort.
+Újraindítás előtt próbáld meg önmagában újraindítani a rakoncátlankodó alrendszert. Az SigmaOS menü _Update > Hardware_ pontjában megtalálod a Wi-Fi, Bluetooth, Audio és Trackpad lehetőségeket, és ezek egyikének újratöltése megoldja az „öt perce még működött” helyzetek többségét — egy Bluetooth-headsetet, amely nem hajlandó újracsatlakozni, egy érintőpadot, amely elaludt felfüggesztés után, vagy hangot, amely eltűnt, amikor kihúztál egy monitort.
 
 ### Miért nem szólnak a külső hangszóróim?
 
@@ -26,7 +26,7 @@ Valószínűleg azért, mert nincsenek beállítva elsődleges kimenetként. Kat
 
 ### Furcsán szólnak a laptopom hangszórói
 
-Egyes laptopokon az Omarchy automatikusan alkalmaz egy hangszóró-hangolást, amely korrigálja a beépített hangszórók frekvenciaválaszát. Az `omarchy audio tuning status` megmondja, aktív-e ilyen a gépeden, az `omarchy audio tuning off` pedig kikapcsolja, ha inkább nyersen hallanád a hangszórókat.
+Egyes laptopokon az SigmaOS automatikusan alkalmaz egy hangszóró-hangolást, amely korrigálja a beépített hangszórók frekvenciaválaszát. Az `sigmaos audio tuning status` megmondja, aktív-e ilyen a gépeden, az `sigmaos audio tuning off` pedig kikapcsolja, ha inkább nyersen hallanád a hangszórókat.
 
 ### Miért nem tudok bejelentkezni vagy sudózni a jelszavammal?
 

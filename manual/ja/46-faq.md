@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ hl.config({
 バーにある時計を右クリックすると、12時間形式を含む一般的な形式を順に切り替えられます。形式を直接設定することもできます：
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 これにより、日曜日 10:55 AM と表示されます。
 
 ### タイムゾーンを変更するには？
 
-Omarchyメニューで _設定 > 地域 > タイムゾーン_ を実行し、一覧から選んでください。タイムゾーンは正しいのに時計自体がずれている場合は、_アップデート > 時刻_ が時刻同期を再起動してくれます。
+SigmaOSメニューで _設定 > 地域 > タイムゾーン_ を実行し、一覧から選んでください。タイムゾーンは正しいのに時計自体がずれている場合は、_アップデート > 時刻_ が時刻同期を再起動してくれます。
 
 ### DNSを変更したり、Wi-Fiを共有したり、接続速度を確認したりするには？
 
@@ -36,7 +36,7 @@ Omarchyメニューで _設定 > 地域 > タイムゾーン_ を実行し、一
 
 ### ディスクの速度を確認するには？
 
-_トリガー > スピードテスト > ディスクスピードテスト_ でドライブの読み取り速度と書き込み速度をリアルタイムに測定できます。ターミナルから `omarchy disk speedtest` を実行しても測定できます。
+_トリガー > スピードテスト > ディスクスピードテスト_ でドライブの読み取り速度と書き込み速度をリアルタイムに測定できます。ターミナルから `sigmaos disk speedtest` を実行しても測定できます。
 
 ### プリンターを追加するには？
 
@@ -56,15 +56,15 @@ _追加_ を選んで、少し待ってください。USBで接続されたプ�
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-画面録画についても `OMARCHY_SCREENRECORD_DIR` を使って同じことができます。
+画面録画についても `SIGMAOS_SCREENRECORD_DIR` を使って同じことができます。
 
-Omasnapはスクリーンショット用のディレクトリを自動的に作成します。画面録画用のディレクトリは自分で作成してください。その後、どちらの環境変更も有効にするためにOmarchyを再起動してください。
+Omasnapはスクリーンショット用のディレクトリを自動的に作成します。画面録画用のディレクトリは自分で作成してください。その後、どちらの環境変更も有効にするためにSigmaOSを再起動してください。
 
 ### Apple Studio Displayでスピーカーとウェブカメラを動作させるには？
 
 USB Cを差すだけで全部そのまま動くはずだ、と思うでしょう。でも残念ながらそうはいきません。確実に動かすために私が見つけた解決策は、[WJESOG DisplayPort + USB-A => USB-Cケーブル](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/) を使うことです。そうすればスピーカーとウェブカメラが嘘のように快調に動きます。
 
-OmarchyにはApple Displays（StudioとXDRの両方）向けの明るさ調整が組み込まれていて、通常のキーボードの明るさボタンで使えることも覚えておいてください。
+SigmaOSにはApple Displays（StudioとXDRの両方）向けの明るさ調整が組み込まれていて、通常のキーボードの明るさボタンで使えることも覚えておいてください。
 
 ### 余分なソフトウェアをすべて取り除くには？
 
@@ -72,7 +72,7 @@ ObsidianやLibreOffice、その他のプリインストール済みプログラ�
 
 _削除 > パッケージ_ を実行すると、インストールされているすべてのパッケージが表示されます。Tabで削除したいパッケージを選び、Returnで選んだものの削除を開始できます。
 
-Omarchyメニューの _削除 > Webアプリ_ を使えば、不要なプリインストール済みWebアプリも削除できます。
+SigmaOSメニューの _削除 > Webアプリ_ を使えば、不要なプリインストール済みWebアプリも削除できます。
 
 あるいは _削除 > プリインストール_ を実行すれば、Webアプリ、TUI、オプションのアプリケーションといったプリインストール済みの追加ソフトウェアを一気に一掃できます。それらを起動していたホットキーも一緒に消えるので、`~/.config/hypr/bindings.lua` に自分の設定で埋めるための、すっきりしたバインディングだけが残ります。
 

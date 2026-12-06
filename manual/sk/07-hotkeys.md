@@ -8,7 +8,7 @@ Každá klávesová skratka leží v jednej rovine, určenej jej modifikátormi,
 
 | Rovina | Čo tam patrí | Príklady |
 | --- | --- | --- |
-| `Super + key` | Systém: okná, pracovné plochy, rozloženia a hlavné ponuky | `Super + Space` ponuka Omarchy, `Super + W` zatvoriť okno, `Super + F` celá obrazovka |
+| `Super + key` | Systém: okná, pracovné plochy, rozloženia a hlavné ponuky | `Super + Space` ponuka SigmaOS, `Super + W` zatvoriť okno, `Super + F` celá obrazovka |
 | `Super + Shift + key` | Aplikácie | `Super + Shift + B` prehliadač, `Super + Shift + E` email, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Panely a systémové ponuky | `Super + Ctrl + A` zvuk, `Super + Ctrl + N` sieť, `Super + Ctrl + C` ponuka zachytávania |
 | `Super + Ctrl + Alt + key` | Rýchle akcie a oznámenia | `Super + Ctrl + Alt + T` zobraziť čas, `Super + Ctrl + Alt + B` batéria, `Super + Ctrl + Alt + C` snímka obrazovky |
@@ -34,7 +34,7 @@ Ak vám predvolená skratka nevyhovuje (povedzme, že chcete `Super + Shift + S`
 
 | Klávesová skratka                  | Funkcia              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Ponuka Omarchy (aplikácie a všetko ostatné)    |
+| `Super + Space`           | Ponuka SigmaOS (aplikácie a všetko ostatné)    |
 | `Super + Alt + Space` | Mriežka aplikácií |
 | `Super + Escape` | Systémová ponuka (uspanie, reštart atď.)  |
 | `Super + Ctrl + L` | Uzamknúť počítač |
@@ -123,7 +123,7 @@ Skratky na zmenu veľkosti používajú fyzické klávesy `code:20` a `code:21` 
 | `Super + Ctrl + .` | Prekódovať médiá |
 | `Super + Shift + Ctrl + A` | Spustiť predvoleného agenta |
 | `Power` key | Systémová ponuka |
-| `Super + Shift + Copilot` key | Ponuka Omarchy |
+| `Super + Shift + Copilot` key | Ponuka SigmaOS |
 
 ## Úpravy
 
@@ -189,7 +189,7 @@ Zmeňte/pridajte skratky v `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Prilepiť    |
 | `Super + Ctrl + V`           | Správca schránky    |
 
-V Linuxe zvyčajne potrebujete `Ctrl + Shift + C/V` na kopírovanie a prilepenie v termináli a `Ctrl + C/V` na to isté všade inde. Tieto zjednotené klávesové skratky schránky v Omarchy fungujú všade.
+V Linuxe zvyčajne potrebujete `Ctrl + Shift + C/V` na kopírovanie a prilepenie v termináli a `Ctrl + C/V` na to isté všade inde. Tieto zjednotené klávesové skratky schránky v SigmaOS fungujú všade.
 
 ## Zachytávanie
 
@@ -211,7 +211,7 @@ V Linuxe zvyčajne potrebujete `Ctrl + Shift + C/V` na kopírovanie a prilepenie
 
 Pri nahrávaní obrazovky sa skratka najprv opýta, aký zvuk chcete, a potom spustí nahrávanie. Opätovným stlačením ho zastavíte. Podrobnosti nájdete v časti [snímky obrazovky a nahrávanie](12-screenshots-recording.md).
 
-Všetky možnosti zachytávania sú dostupné aj v ponuke Omarchy (`Super + Space`) v časti _Spúšťač > Zachytávanie_.
+Všetky možnosti zachytávania sú dostupné aj v ponuke SigmaOS (`Super + Space`) v časti _Spúšťač > Zachytávanie_.
 
 ## Upozornenia
 
@@ -233,9 +233,9 @@ Všetky možnosti zachytávania sú dostupné aj v ponuke Omarchy (`Super + Spac
 | `Super + Backspace` | Prepnúť priehľadnosť okna |
 | `Super + Ctrl + Backspace` | Prepnúť štvorcový pomer strán jedného okna |
 
-Ďalšie obrázky pozadia sa nachádzajú v `~/.config/omarchy/backgrounds/<theme name>`. Dostupné aj cez _Inštalácia > Štýl > Pozadie_ v ponuke Omarchy.
+Ďalšie obrázky pozadia sa nachádzajú v `~/.config/sigmaos/backgrounds/<theme name>`. Dostupné aj cez _Inštalácia > Štýl > Pozadie_ v ponuke SigmaOS.
 
-Všetky možnosti štýlu sú dostupné aj v ponuke Omarchy (`Super + Space`) v časti _Vzhľad_.
+Všetky možnosti štýlu sú dostupné aj v ponuke SigmaOS (`Super + Space`) v časti _Vzhľad_.
 
 ## Prepínače
 
@@ -336,7 +336,7 @@ Tieto funkcie musíte spustiť vnútri relácie Tmux.
 
 ## Terminál Ghostty
 
-Terminál Ghostty sa inštaluje pomocou _Inštalácia > Terminál_ cez ponuku Omarchy.
+Terminál Ghostty sa inštaluje pomocou _Inštalácia > Terminál_ cez ponuku SigmaOS.
 
 | Klávesová skratka                  | Funkcia              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Pomocou `Super + Ctrl + E` môžete zobraziť kompletný výber emoji, ktorý um
 | `Shift + CapsLock Space N` | Vaše meno (ako bolo zadané pri nastavení)  |
 | `Shift + CapsLock Space E` | Váš email (ako bol zadaný pri nastavení)  |
 
-Ďalšie vlastné môžete pridať úpravou `~/.XCompose` a následným spustením `omarchy restart xcompose` v termináli, aby sa zmeny načítali.
+Ďalšie vlastné môžete pridať úpravou `~/.XCompose` a následným spustením `sigmaos restart xcompose` v termináli, aby sa zmeny načítali.

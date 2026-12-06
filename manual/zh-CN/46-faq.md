@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ hl.config({
 右键点击状态栏中的时钟，可在常用格式之间循环切换，包括 12 小时制格式。你也可以直接设置格式：
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 这将显示为星期日 10:55 AM。
 
 ### 如何更改我的时区？
 
-在 Omarchy 菜单中运行 _设置 > 区域 > 时区_，并从列表中选择。如果时区正确，但时钟本身已经漂移，_更新 > 时间_ 会为你重启时间同步。
+在 SigmaOS 菜单中运行 _设置 > 区域 > 时区_，并从列表中选择。如果时区正确，但时钟本身已经漂移，_更新 > 时间_ 会为你重启时间同步。
 
 ### 如何更改我的 DNS、共享我的 Wi-Fi 或检查我的连接速度？
 
@@ -36,7 +36,7 @@ omarchy bar set omarchy.clock format "dddd h:mm AP"
 
 ### 如何检查我的磁盘速度有多快？
 
-_触发 > 速度测试 > 磁盘速度测试_ 可以实时测量你驱动器上的读取和写入速度，或者在终端中运行 `omarchy disk speedtest`。
+_触发 > 速度测试 > 磁盘速度测试_ 可以实时测量你驱动器上的读取和写入速度，或者在终端中运行 `sigmaos disk speedtest`。
 
 ### 如何添加打印机？
 
@@ -56,15 +56,15 @@ _触发 > 速度测试 > 磁盘速度测试_ 可以实时测量你驱动器上�
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-你也可以使用 `OMARCHY_SCREENRECORD_DIR` 对录屏做同样的操作。
+你也可以使用 `SIGMAOS_SCREENRECORD_DIR` 对录屏做同样的操作。
 
-Omasnap 会自动创建其截图目录。录屏目录请自行创建，然后重启 Omarchy，让任一环境更改生效。
+Omasnap 会自动创建其截图目录。录屏目录请自行创建，然后重启 SigmaOS，让任一环境更改生效。
 
 ### 如何让我的 Apple Studio Display 上的扬声器 + 摄像头正常工作？
 
 你会以为只要插上 USB C 就应该一切正常，但遗憾的是并非如此。我发现能让它可靠工作的方法是使用 [WJESOG DisplayPort + USB-A => USB-C 线缆](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/)。然后扬声器和摄像头就运转得无比顺畅。
 
-请记住，Omarchy 为 Apple Displays（Studio 和 XDR 均包括在内）内置了亮度控制，使用常规的键盘亮度按钮即可。
+请记住，SigmaOS 为 Apple Displays（Studio 和 XDR 均包括在内）内置了亮度控制，使用常规的键盘亮度按钮即可。
 
 ### 如何去掉所有多余的软件？
 
@@ -72,7 +72,7 @@ Omasnap 会自动创建其截图目录。录屏目录请自行创建，然后重
 
 运行 _移除 > 软件包_ 可查看已安装的每一个软件包。然后你可以用 tab 选择任何你想要移除的软件包，并用 return 开始移除你选中的所有内容。
 
-你也可以使用 Omarchy 菜单中的 _移除 > Web 应用_ 来移除任何你不想要的预装 Web 应用。
+你也可以使用 SigmaOS 菜单中的 _移除 > Web 应用_ 来移除任何你不想要的预装 Web 应用。
 
 或者运行 _移除 > 预装软件_，一次性扫除所有预装的额外内容——Web 应用、TUIs 和可选应用程序。启动它们的热键也会随之消失，因此你会得到一份干净的绑定空白清单，可以在 `~/.config/hypr/bindings.lua` 中填入你自己的绑定。
 

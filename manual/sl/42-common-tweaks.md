@@ -1,8 +1,8 @@
 # Pogoste prilagoditve
 
-To je zbirka pogostih prilagoditev namestitve Omarchy. Vedi, da bo pri posodobitvah sistema občasno morda treba nekatere konfiguracije povrniti v prvotno stanje. Če se to zgodi, tvoje spremembe ne bodo izgubljene, ampak bodo shranjene v datoteki `.bak.<timestamp>` poleg izvirnika.
+To je zbirka pogostih prilagoditev namestitve SigmaOS. Vedi, da bo pri posodobitvah sistema občasno morda treba nekatere konfiguracije povrniti v prvotno stanje. Če se to zgodi, tvoje spremembe ne bodo izgubljene, ampak bodo shranjene v datoteki `.bak.<timestamp>` poleg izvirnika.
 
-Če kaj zamočiš, lahko posamezne konfiguracije povrneš v prvotno namestitev prek _Posodobitev > Konfiguracija_ v meniju Omarchy. Če _res_ zamočiš vse, lahko vse konfiguracije ponastaviš z `omarchy reinstall configs` ali pa z `omarchy reinstall` znova namestiš vse privzete pakete in konfiguracije.
+Če kaj zamočiš, lahko posamezne konfiguracije povrneš v prvotno namestitev prek _Posodobitev > Konfiguracija_ v meniju SigmaOS. Če _res_ zamočiš vse, lahko vse konfiguracije ponastaviš z `sigmaos reinstall configs` ali pa z `sigmaos reinstall` znova namestiš vse privzete pakete in konfiguracije.
 
 ### Vedno prikaži vse ikone sistemskega pladnja
 
@@ -10,7 +10,7 @@ Ikone sistemskega pladnja, kot so Dropbox, 1password ali Steam, so privzeto skri
 
 ### Zaobljeni vogali oken
 
-Privzeta zasnova Omarchy ima oglate vogale, če pa jo želiš nekoliko zmehčati, v meniju Omarchy izberi _Videz > Okna > Vogali oken > Zaobljeni vogali_ ali zaženi `omarchy hyprland corners rounded`. _Vogali teme_ se vrne na tisto, kar uporablja tema. Če želiš izbrati lasten polmer, ostani na _Vogali teme_ (`omarchy hyprland corners theme`), saj se Zaobljeni in Ostri naložita za tvojo konfiguracijo in jo prepišeta, ter odkomentiraj zaobljenje v `~/.config/hypr/looknfeel.lua`:
+Privzeta zasnova SigmaOS ima oglate vogale, če pa jo želiš nekoliko zmehčati, v meniju SigmaOS izberi _Videz > Okna > Vogali oken > Zaobljeni vogali_ ali zaženi `sigmaos hyprland corners rounded`. _Vogali teme_ se vrne na tisto, kar uporablja tema. Če želiš izbrati lasten polmer, ostani na _Vogali teme_ (`sigmaos hyprland corners theme`), saj se Zaobljeni in Ostri naložita za tvojo konfiguracijo in jo prepišeta, ter odkomentiraj zaobljenje v `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

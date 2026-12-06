@@ -22,7 +22,7 @@ Athugasemdaritillinn getur teiknað örvar, línur, form, áherslur, númeraða 
 
 Vistaðar skjámyndir lenda sjálfgefið í `~/Pictures/Screenshots`, með nafni eins og `screenshot-2026-08-13_14-22-05-firefox.png`. Stilltu `OMASNAP_SCREENSHOT_DIR` til að nota aðra möppu — sjá [algengar spurningar](46-faq.md) um hvar á að setja umhverfisbreytur lotunnar. Omasnap býr möppuna til þegar það vistar fyrstu myndina. Stilltu `[output] autosave = false` í `~/.config/omasnap/omasnap.conf` til að slökkva á sjálfvirkri vistun; myndir eru þá aðeins afritaðar og sýndar í forskoðun í 7 sekúndur sem þú getur haldið á skjánum með festihnappinum hennar eða `Ctrl + P`.
 
-Frá flugstöðinni opnar `omarchy screenshot` sömu yfirlögnina, og þú getur valið upphafsham hennar: `omarchy capture screenshot region`, `windows`, `fullscreen` eða `scroll`. Annað viðfang af gerðinni `copy` eða `save` sendir myndina beint á þann áfangastað. Til að breyta fyrir úttak notar þú `omarchy screenshot --editor=overlay` fyrir ritil á fullum skjá eða `omarchy screenshot --editor=window` fyrir sérstakan glugga.
+Frá flugstöðinni opnar `sigmaos screenshot` sömu yfirlögnina, og þú getur valið upphafsham hennar: `sigmaos capture screenshot region`, `windows`, `fullscreen` eða `scroll`. Annað viðfang af gerðinni `copy` eða `save` sendir myndina beint á þann áfangastað. Til að breyta fyrir úttak notar þú `sigmaos screenshot --editor=overlay` fyrir ritil á fullum skjá eða `sigmaos screenshot --editor=window` fyrir sérstakan glugga.
 
 ### Að stýra veljaranum með lyklaborðinu
 
@@ -41,9 +41,9 @@ Frá flugstöðinni opnar `omarchy screenshot` sömu yfirlögnina, og þú getur
 
 ## Skjáupptaka
 
-`Alt + Print Screen` opnar _Trigger > Capture > Screenrecord_, sem spyr hvað þú vilt hafa á hljóðrásinni: ekkert hljóð, hljóð úr tölvunni, hljóð úr tölvunni plús hljóðnema, eða hljóð úr tölvunni plús hljóðnema plús vefmyndavél. Sá síðasti birtist aðeins ef þú ert í raun með myndavél tengda. Veldu einn og upptökuveljari Omarchy lætur þig draga svæði eða smella á glugga eða skjá.
+`Alt + Print Screen` opnar _Trigger > Capture > Screenrecord_, sem spyr hvað þú vilt hafa á hljóðrásinni: ekkert hljóð, hljóð úr tölvunni, hljóð úr tölvunni plús hljóðnema, eða hljóð úr tölvunni plús hljóðnema plús vefmyndavél. Sá síðasti birtist aðeins ef þú ert í raun með myndavél tengda. Veldu einn og upptökuveljari SigmaOS lætur þig draga svæði eða smella á glugga eða skjá.
 
-Upptakan keyrir á gpu-screen-recorder, sem kóðar á GPU á 60fps og grípur til CPU ef það þarf; á GPU-um sem það styður ekki, eins og þeim í Apple Silicon, tekur Omarchy þess í stað upp með wf-recorder. Útkoman er MP4 í `~/Videos`, sem heitir `screenrecording-2026-08-13_14-22-05.mp4`. Stilltu `OMARCHY_SCREENRECORD_DIR` til að breyta því — en athugaðu að ólíkt skjámyndamöppunni verður þessi að vera til þegar, annars neitar upptakan að hefjast.
+Upptakan keyrir á gpu-screen-recorder, sem kóðar á GPU á 60fps og grípur til CPU ef það þarf; á GPU-um sem það styður ekki, eins og þeim í Apple Silicon, tekur SigmaOS þess í stað upp með wf-recorder. Útkoman er MP4 í `~/Videos`, sem heitir `screenrecording-2026-08-13_14-22-05.mp4`. Stilltu `SIGMAOS_SCREENRECORD_DIR` til að breyta því — en athugaðu að ólíkt skjámyndamöppunni verður þessi að vera til þegar, annars neitar upptakan að hefjast.
 
 Á meðan þú tekur upp birtist lítill vísir í stönginni. Smelltu á hann til að stöðva. Þú getur líka stöðvað með `Alt + Print Screen` aftur, eða með færslunni _Stop Screenrecording_ undir _Trigger > Capture > Screenrecord_, sem birtist aðeins á meðan eitthvað er í raun verið að taka upp.
 
@@ -60,7 +60,7 @@ Upptakan keyrir á gpu-screen-recorder, sem kóðar á GPU á 60fps og grípur t
 
 Það eru þrjár stærðir — lítil, meðal og stór — og flýtilyklarnir þrepa á milli þeirra. Meðal er sjálfgefið. Þær eru í hlutfalli við upptökuna, svo myndavélin tekur sama hlutfall rammans hvort sem þú tekur upp 1080p skjá eða 6K skjá. Og ef þú tókst upp svæði frekar en heilan skjá festist yfirlögnin við horn þess svæðis frekar en skjásins, svo hún helst innan myndarinnar.
 
-Þú getur líka kallað beint í það með `omarchy-capture-webcam-resize small`, eða `reset` til að fara aftur í meðal.
+Þú getur líka kallað beint í það með `sigmaos-capture-webcam-resize small`, eða `reset` til að fara aftur í meðal.
 
 ## Texti, QR-kóðar og litir
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ gerir sama bragð fyrir QR-kóða. Veldu svæðið
 
 Myndir fara í jpg eða png á háu, meðal eða lágu, sem takmarka breiddina við 3160, 2160 og 1080 pixla. Myndbönd fara í mp4 eða hreyft gif á 4k, 1080p eða 720p. Umbreytta skráin er skrifuð við hliðina á frumritinu með upplausninni í nafninu — `demo-1080p.mp4` — og slóðin er afrituð á klemmuspjaldið sem skráar-URI, svo þú getur límt hana beint inn í forrit sem tekur við skráum sem sleppt er.
 
-Það virkar líka frá flugstöðinni, ef þú veist þegar hvað þú vilt: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Það er líka `omarchy transcode ascii`, sem breytir mynd í ASCII-list — sú er aðallega fyrir [vörumerking](41-branding.md).
+Það virkar líka frá flugstöðinni, ef þú veist þegar hvað þú vilt: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Það er líka `sigmaos transcode ascii`, sem breytir mynd í ASCII-list — sú er aðallega fyrir [vörumerking](41-branding.md).
 
 ## Að senda það eitthvert
 

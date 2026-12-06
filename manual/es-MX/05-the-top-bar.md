@@ -1,14 +1,14 @@
 # La barra superior
 
-La franja a lo largo de la parte superior de tu pantalla es la barra de Omarchy. No es una barra de estado añadida a la fuerza, sino parte del shell de Omarchy, el único proceso de larga duración de Quickshell que también dibuja el menú, las notificaciones, las ventanas emergentes OSD y la pantalla de bloqueo. Por eso combina a la perfección con todo lo demás y por eso un panel se abre al instante en lugar de iniciar una app nueva.
+La franja a lo largo de la parte superior de tu pantalla es la barra de SigmaOS. No es una barra de estado añadida a la fuerza, sino parte del shell de SigmaOS, el único proceso de larga duración de Quickshell que también dibuja el menú, las notificaciones, las ventanas emergentes OSD y la pantalla de bloqueo. Por eso combina a la perfección con todo lo demás y por eso un panel se abre al instante en lugar de iniciar una app nueva.
 
 También es la única pieza del escritorio que siempre está en pantalla, así que vale la pena saber qué hacen todos esos glifos pequeños.
 
 ## Qué trae por defecto
 
-La barra tiene tres secciones. A la izquierda está el logotipo de Omarchy (el lanzador del menú) y los indicadores de espacios de trabajo. En el centro obtienes los indicadores de estado, el reloj, Elsewhen (un reloj mundial), el clima y una insignia de actualización de Omarchy. A la derecha: la bandeja del sistema, la distribución del teclado (cuando hay más de una distribución o método de entrada configurado), agentes, bluetooth, red, audio, pantalla y energía.
+La barra tiene tres secciones. A la izquierda está el logotipo de SigmaOS (el lanzador del menú) y los indicadores de espacios de trabajo. En el centro obtienes los indicadores de estado, el reloj, Elsewhen (un reloj mundial), el clima y una insignia de actualización de SigmaOS. A la derecha: la bandeja del sistema, la distribución del teclado (cuando hay más de una distribución o método de entrada configurado), agentes, bluetooth, red, audio, pantalla y energía.
 
-Algunos de esos solo aparecen cuando tienen algo que decir. La distribución del teclado aparece solo si has configurado más de una distribución o método de entrada. La insignia de actualización aparece solo cuando hay una actualización de Omarchy en espera.
+Algunos de esos solo aparecen cuando tienen algo que decir. La distribución del teclado aparece solo si has configurado más de una distribución o método de entrada. La insignia de actualización aparece solo cuando hay una actualización de SigmaOS en espera.
 
 ## Hacer clic por ahí
 
@@ -16,7 +16,7 @@ Casi todos los widgets hacen algo con el clic izquierdo, derecho y central, y va
 
 | Widget | Izquierdo | Derecho | Central / desplazamiento |
 | --- | --- | --- | --- |
-| Menú | Menú de Omarchy | Nueva terminal | — |
+| Menú | Menú de SigmaOS | Nueva terminal | — |
 | Espacios de trabajo | Enfocar ese espacio de trabajo en este monitor | — | Desplazamiento: espacio de trabajo siguiente/anterior |
 | Reloj | Ventana emergente del calendario | Recorrer los formatos de la etiqueta | Central: selector de zona horaria |
 | Reloj mundial | Panel del reloj mundial | Actualizar | Central: actualizar |
@@ -30,7 +30,7 @@ Casi todos los widgets hacen algo con el clic izquierdo, derecho y central, y va
 | Medios | Reproducir/pausar | Ventana emergente de la portada | Central: siguiente · desplazamiento: anterior/siguiente |
 | Agentes | Panel de agentes | Iniciar tu agente | Central: actualizar el uso |
 | Bandeja | Pasar el cursor para mostrar el cajón | Clic derecho en el chevron para administrar | — |
-| Actualización de Omarchy | Ejecutar la actualización | — | — |
+| Actualización de SigmaOS | Ejecutar la actualización | — | — |
 
 No todo lo que está en esa tabla está en tu barra desde el inicio. El widget de medios (lo que se está reproduciendo en MPRIS, con la pista y el artista desplazándose) y el widget de micrófono ya vienen incluidos pero están desactivados por defecto: agrégalos si los quieres, como se describe a continuación.
 
@@ -68,7 +68,7 @@ Todos los paneles aceptan el teclado además del mouse: las flechas se mueven, R
 
 Aparecen dos widgets más en la barra solo una vez que instalas el servicio correspondiente desde **Instalar → Servicio**, y vale la pena conocerlos porque hacen más que reportar el estado.
 
-El panel de **Tailscale** conecta y desconecta la tailnet, cambia entre cuentas y elige un nodo de salida (tanto tus propias máquinas como las regiones de Mullvad aparecen en esa lista). También explora tus máquinas, y con una seleccionada, `s` le envía archivos a través de Taildrop, que es la forma más rápida de mover un archivo a tu teléfono u otra laptop. `c` copia la IP de la máquina, `n` su nombre y `d` su nombre DNS completo. También hay un botón de enviar en cada fila de máquina, por si prefieres hacer clic. Lo mismo desde la terminal es `omarchy tailscale send <machine> [file...]`.
+El panel de **Tailscale** conecta y desconecta la tailnet, cambia entre cuentas y elige un nodo de salida (tanto tus propias máquinas como las regiones de Mullvad aparecen en esa lista). También explora tus máquinas, y con una seleccionada, `s` le envía archivos a través de Taildrop, que es la forma más rápida de mover un archivo a tu teléfono u otra laptop. `c` copia la IP de la máquina, `n` su nombre y `d` su nombre DNS completo. También hay un botón de enviar en cada fila de máquina, por si prefieres hacer clic. Lo mismo desde la terminal es `sigmaos tailscale send <machine> [file...]`.
 
 El panel de **Dropbox** se encarga del inicio de sesión, muestra cuánto almacenamiento has usado y enumera los archivos sincronizados recientemente.
 
@@ -95,19 +95,19 @@ Si prefieres elegir desde un menú, **Apariencia → Barra de menú** tiene la p
 Las mismas cosas tienen comandos, que es lo que quieres para una configuración de [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Para agregar o quitar un widget por completo, usa los comandos de plugins. `omarchy plugin list` imprime todos los widgets que el shell conoce con su id, y luego:
+Para agregar o quitar un widget por completo, usa los comandos de plugins. `sigmaos plugin list` imprime todos los widgets que el shell conoce con su id, y luego:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Ocultar la barra
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## El archivo de configuración
 
-Todo se almacena en `~/.config/omarchy/shell.json`, bajo la clave `bar`. Aquí hay una versión recortada:
+Todo se almacena en `~/.config/sigmaos/shell.json`, bajo la clave `bar`. Aquí hay una versión recortada:
 
 ```json
 {
@@ -125,20 +125,20 @@ Todo se almacena en `~/.config/omarchy/shell.json`, bajo la clave `bar`. Aquí h
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Cada widget es una entrada en uno de los cinco arreglos de disposición, y su configuración está en línea en esa entrada: no hay un archivo de configuración aparte ni un subobjeto `config`. El `format`, el `formatAlt` del reloj (a lo que el clic derecho recorre) y `verticalFormat` viven todos ahí mismo en `{ "id": "omarchy.clock" }`.
+Cada widget es una entrada en uno de los cinco arreglos de disposición, y su configuración está en línea en esa entrada: no hay un archivo de configuración aparte ni un subobjeto `config`. El `format`, el `formatAlt` del reloj (a lo que el clic derecho recorre) y `verticalFormat` viven todos ahí mismo en `{ "id": "sigmaos.clock" }`.
 
 `center` es la caja en el centro de la barra: todo lo que hay en ella está centrado en la pantalla como un solo grupo. `centerBegin` y `centerEnd` cuelgan a cada lado de la caja, que es como el reloj se mantiene justo en el centro incluso cuando el clima y la insignia de actualización van y vienen. Pon más de un widget en `center` y se centran juntos; déjalo vacío y `centerBegin` y `centerEnd` se encuentran en el centro de la barra.
 
-Una regla que vale la pena interiorizar: **una vez que tienes tu propio `shell.json`, es el canónico**. Hasta que personalizas algo, el shell lee el archivo predeterminado de Omarchy. En el momento en que arrastras un widget, ejecutas `omarchy bar` o editas el archivo tú mismo, es tuyo: no hay una fusión profunda, así que los nuevos widgets predeterminados en futuras versiones de Omarchy no aparecerán en tu barra automáticamente. `omarchy bar defaults` vuelve a poner la disposición que viene de fábrica cuando quieras empezar de cero.
+Una regla que vale la pena interiorizar: **una vez que tienes tu propio `shell.json`, es el canónico**. Hasta que personalizas algo, el shell lee el archivo predeterminado de SigmaOS. En el momento en que arrastras un widget, ejecutas `sigmaos bar` o editas el archivo tú mismo, es tuyo: no hay una fusión profunda, así que los nuevos widgets predeterminados en futuras versiones de SigmaOS no aparecerán en tu barra automáticamente. `sigmaos bar defaults` vuelve a poner la disposición que viene de fábrica cuando quieras empezar de cero.
 
 El mismo archivo también guarda tus tiempos de inactividad en el nivel superior, fuera de la clave `bar`: `idle.screensaver` e `idle.lock`, ambos en segundos desde que te quedaste inactivo. Así que el protector de pantalla predeterminado entra a los 150 segundos y el bloqueo a los 300.

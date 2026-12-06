@@ -8,7 +8,7 @@ Toda tecla de atalho fica em um plano, definido pelos seus modificadores, e cada
 
 | Plano | O que fica lá | Exemplos |
 | --- | --- | --- |
-| `Super + key` | O sistema: janelas, áreas de trabalho, layouts e menus principais | `Super + Space` menu do Omarchy, `Super + W` fechar janela, `Super + F` tela cheia |
+| `Super + key` | O sistema: janelas, áreas de trabalho, layouts e menus principais | `Super + Space` menu do SigmaOS, `Super + W` fechar janela, `Super + F` tela cheia |
 | `Super + Shift + key` | Aplicativos | `Super + Shift + B` navegador, `Super + Shift + E` e-mail, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Painéis e menus do sistema | `Super + Ctrl + A` áudio, `Super + Ctrl + N` rede, `Super + Ctrl + C` menu de captura |
 | `Super + Ctrl + Alt + key` | Ações rápidas e avisos | `Super + Ctrl + Alt + T` mostrar a hora, `Super + Ctrl + Alt + B` bateria, `Super + Ctrl + Alt + C` captura de tela |
@@ -34,7 +34,7 @@ Se um padrão não combina com você (digamos que você queira `Super + Shift + 
 
 | Tecla de atalho                  | Função              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Menu do Omarchy (aplicativos e todo o resto)    |
+| `Super + Space`           | Menu do SigmaOS (aplicativos e todo o resto)    |
 | `Super + Alt + Space` | Grade de aplicativos |
 | `Super + Escape` | Menu do sistema (suspender, reiniciar, etc.)  |
 | `Super + Ctrl + L` | Bloquear o computador |
@@ -123,7 +123,7 @@ Os atalhos de redimensionamento usam as teclas físicas `code:20` e `code:21` (X
 | `Super + Ctrl + .` | Transcodificar mídia |
 | `Super + Shift + Ctrl + A` | Iniciar seu agente padrão |
 | `Power` key | Menu do sistema |
-| `Super + Shift + Copilot` key | Menu do Omarchy |
+| `Super + Shift + Copilot` key | Menu do SigmaOS |
 
 ## Ajustes
 
@@ -189,7 +189,7 @@ Altere/adicione combinações em `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Colar    |
 | `Super + Ctrl + V`           | Gerenciador da área de transferência    |
 
-Normalmente no Linux, você precisa de `Ctrl + Shift + C/V` para copiar e colar no terminal e de `Ctrl + C/V` para fazer isso em qualquer outro lugar. Essas teclas de atalho unificadas da área de transferência do Omarchy funcionam em qualquer lugar.
+Normalmente no Linux, você precisa de `Ctrl + Shift + C/V` para copiar e colar no terminal e de `Ctrl + C/V` para fazer isso em qualquer outro lugar. Essas teclas de atalho unificadas da área de transferência do SigmaOS funcionam em qualquer lugar.
 
 ## Captura
 
@@ -211,7 +211,7 @@ Normalmente no Linux, você precisa de `Ctrl + Shift + C/V` para copiar e colar 
 
 Com as gravações de tela, a tecla de atalho primeiro pergunta qual áudio você quer, depois começa a gravar. Pressione de novo para parar. Veja [capturas de tela e gravação](12-screenshots-recording.md) para ver os detalhes.
 
-Todas as opções de captura também estão acessíveis em _Acionar > Captura_ no menu do Omarchy (`Super + Space`).
+Todas as opções de captura também estão acessíveis em _Acionar > Captura_ no menu do SigmaOS (`Super + Space`).
 
 ## Notificações
 
@@ -233,9 +233,9 @@ Todas as opções de captura também estão acessíveis em _Acionar > Captura_ n
 | `Super + Backspace` | Alternar a transparência de uma janela |
 | `Super + Ctrl + Backspace` | Alternar o aspecto quadrado de janela única |
 
-Imagens de fundo extras ficam em `~/.config/omarchy/backgrounds/<theme name>`. Também disponíveis em _Instalar > Estilo > Fundo_ no menu do Omarchy.
+Imagens de fundo extras ficam em `~/.config/sigmaos/backgrounds/<theme name>`. Também disponíveis em _Instalar > Estilo > Fundo_ no menu do SigmaOS.
 
-Todas as opções de estilo também estão acessíveis em _Aparência_ no menu do Omarchy (`Super + Space`).
+Todas as opções de estilo também estão acessíveis em _Aparência_ no menu do SigmaOS (`Super + Space`).
 
 ## Alternâncias
 
@@ -336,7 +336,7 @@ Essas funções precisam ser executadas dentro de uma sessão do Tmux.
 
 ## Terminal Ghostty
 
-O terminal Ghostty é instalado usando _Instalar > Terminal_ pelo menu do Omarchy.
+O terminal Ghostty é instalado usando _Instalar > Terminal_ pelo menu do SigmaOS.
 
 | Tecla de atalho                  | Função              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Você pode usar `Super + Ctrl + E` para mostrar um seletor de emojis completo qu
 | `Shift + CapsLock Space N` | Seu nome (como inserido na configuração)  |
 | `Shift + CapsLock Space E` | Seu e-mail (como inserido na configuração)  |
 
-Você pode adicionar mais itens seus editando `~/.XCompose`, depois executando `omarchy restart xcompose` no terminal para que as alterações sejam reconhecidas.
+Você pode adicionar mais itens seus editando `~/.XCompose`, depois executando `sigmaos restart xcompose` no terminal para que as alterações sejam reconhecidas.

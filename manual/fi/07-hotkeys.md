@@ -8,7 +8,7 @@ Jokainen pikanäppäin sijaitsee tasolla, jonka sen muunnosnäppäimet määrä�
 
 | Taso | Mitä siellä on | Esimerkkejä |
 | --- | --- | --- |
-| `Super + key` | Järjestelmä: ikkunat, työtilat, asettelut ja ydinvalikot | `Super + Space` Omarchy-valikko, `Super + W` sulje ikkuna, `Super + F` koko näyttö |
+| `Super + key` | Järjestelmä: ikkunat, työtilat, asettelut ja ydinvalikot | `Super + Space` SigmaOS-valikko, `Super + W` sulje ikkuna, `Super + F` koko näyttö |
 | `Super + Shift + key` | Sovellukset | `Super + Shift + B` selain, `Super + Shift + E` sähköposti, `Super + Shift + N` editori |
 | `Super + Ctrl + key` | Paneelit ja järjestelmävalikot | `Super + Ctrl + A` ääni, `Super + Ctrl + N` verkko, `Super + Ctrl + C` kaappausvalikko |
 | `Super + Ctrl + Alt + key` | Pikatoiminnot ja ilmoitukset | `Super + Ctrl + Alt + T` näytä aika, `Super + Ctrl + Alt + B` akku, `Super + Ctrl + Alt + C` kuvakaappaus |
@@ -34,7 +34,7 @@ Jos oletus ei sovi sinulle (sanotaan, että haluat näppäimet `Super + Shift + 
 
 | Pikanäppäin                  | Toiminto              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy-valikko (sovellukset ja kaikki muu)    |
+| `Super + Space`           | SigmaOS-valikko (sovellukset ja kaikki muu)    |
 | `Super + Alt + Space` | Sovellusruudukko |
 | `Super + Escape` | Järjestelmävalikko (lepotila, uudelleenkäynnistys jne.)  |
 | `Super + Ctrl + L` | Lukitse tietokone |
@@ -123,7 +123,7 @@ Koonmuutospikanäppäimet käyttävät fyysisiä näppäimiä `code:20` ja `code
 | `Super + Ctrl + .` | Transkoodaa media |
 | `Super + Shift + Ctrl + A` | Käynnistä oletusagenttisi |
 | `Power`-näppäin | Järjestelmävalikko |
-| `Super + Shift + Copilot` -näppäin | Omarchy-valikko |
+| `Super + Shift + Copilot` -näppäin | SigmaOS-valikko |
 
 ## Säädöt
 
@@ -189,7 +189,7 @@ Muuta/lisää sidontoja tiedostossa `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Liitä    |
 | `Super + Ctrl + V`           | Leikepöydän hallinta    |
 
-Yleensä Linuxissa tarvitset näppäimet `Ctrl + Shift + C/V` kopiointiin ja liittämiseen päätteessä ja näppäimet `Ctrl + C/V` tehdäksesi sen kaikkialla muualla. Nämä Omarchyn yhtenäistetyt leikepöydän pikanäppäimet toimivat kaikkialla.
+Yleensä Linuxissa tarvitset näppäimet `Ctrl + Shift + C/V` kopiointiin ja liittämiseen päätteessä ja näppäimet `Ctrl + C/V` tehdäksesi sen kaikkialla muualla. Nämä SigmaOSn yhtenäistetyt leikepöydän pikanäppäimet toimivat kaikkialla.
 
 ## Kaappaus
 
@@ -211,7 +211,7 @@ Yleensä Linuxissa tarvitset näppäimet `Ctrl + Shift + C/V` kopiointiin ja lii
 
 Näytön tallennuksissa pikanäppäin kysyy ensin, mitä ääntä haluat, ja aloittaa sitten tallennuksen. Paina sitä uudelleen lopettaaksesi. Katso yksityiskohdat kohdasta [kuvakaappaukset ja tallennus](12-screenshots-recording.md).
 
-Kaikki kaappausvaihtoehdot ovat käytettävissä myös Omarchy-valikon kohdassa _Trigger > Capture_ (`Super + Space`).
+Kaikki kaappausvaihtoehdot ovat käytettävissä myös SigmaOS-valikon kohdassa _Trigger > Capture_ (`Super + Space`).
 
 ## Ilmoitukset
 
@@ -233,9 +233,9 @@ Kaikki kaappausvaihtoehdot ovat käytettävissä myös Omarchy-valikon kohdassa 
 | `Super + Backspace` | Vaihda ikkunan läpinäkyvyyttä |
 | `Super + Ctrl + Backspace` | Vaihda yhden ikkunan neliönmuotoista kuvasuhdetta |
 
-Lisätaustakuvat sijaitsevat kansiossa `~/.config/omarchy/backgrounds/<theme name>`. Saatavilla myös Omarchy-valikon kohdan _Install > Style > Background_ kautta.
+Lisätaustakuvat sijaitsevat kansiossa `~/.config/sigmaos/backgrounds/<theme name>`. Saatavilla myös SigmaOS-valikon kohdan _Install > Style > Background_ kautta.
 
-Kaikki tyylivaihtoehdot ovat käytettävissä myös Omarchy-valikon kohdassa _Appearance_ (`Super + Space`).
+Kaikki tyylivaihtoehdot ovat käytettävissä myös SigmaOS-valikon kohdassa _Appearance_ (`Super + Space`).
 
 ## Vaihtotoiminnot
 
@@ -336,7 +336,7 @@ Nämä toiminnot on suoritettava Tmux-istunnon sisällä.
 
 ## Ghostty-pääte
 
-Ghostty-pääte asennetaan Omarchy-valikon kohdan _Install > Terminal_ avulla.
+Ghostty-pääte asennetaan SigmaOS-valikon kohdan _Install > Terminal_ avulla.
 
 | Pikanäppäin                  | Toiminto              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Voit käyttää näppäimiä `Super + Ctrl + E` näyttääksesi täydellisen hym
 | `Shift + CapsLock Space N` | Nimesi (kuten se syötettiin asennuksessa)  |
 | `Shift + CapsLock Space E` | Sähköpostisi (kuten se syötettiin asennuksessa)  |
 
-Voit lisätä omiasi muokkaamalla tiedostoa `~/.XCompose` ja suorittamalla sitten päätteessä komennon `omarchy restart xcompose`, jotta muutokset otetaan käyttöön.
+Voit lisätä omiasi muokkaamalla tiedostoa `~/.XCompose` ja suorittamalla sitten päätteessä komennon `sigmaos restart xcompose`, jotta muutokset otetaan käyttöön.

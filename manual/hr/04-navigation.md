@@ -1,8 +1,8 @@
 # Navigacija
 
-Sve se u Omarchyju događa putem tipkovnice — _SVE!_ Kad se sustav prvi put pokrene, doslovno ne možete učiniti ništa samo mišem. Ali možete pritisnuti `Super + Space` da biste otkrili Omarchy izbornik i odavde možete učiniti gotovo sve.
+Sve se u SigmaOSju događa putem tipkovnice — _SVE!_ Kad se sustav prvi put pokrene, doslovno ne možete učiniti ništa samo mišem. Ali možete pritisnuti `Super + Space` da biste otkrili SigmaOS izbornik i odavde možete učiniti gotovo sve.
 
-Ali Omarchy izbornik većinu vremena čak nije ni zamišljen kao glavni način upravljanja sustavom. Možemo i brže od toga! Sve najvažnije aplikacije izravno su vezane uz pojedinačne prečace. Terminal pokrećete s `Super + Return`, a preglednik s `Super + Shift + Return`. Pokušajte učiniti jedno za drugim i vidjet ćete čaroliju Hyprlandova popločavanja na djelu:
+Ali SigmaOS izbornik većinu vremena čak nije ni zamišljen kao glavni način upravljanja sustavom. Možemo i brže od toga! Sve najvažnije aplikacije izravno su vezane uz pojedinačne prečace. Terminal pokrećete s `Super + Return`, a preglednik s `Super + Shift + Return`. Pokušajte učiniti jedno za drugim i vidjet ćete čaroliju Hyprlandova popločavanja na djelu:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Također možete prijeći na cijeli zaslon s `Super + F` ili čak samo na punu �
 
 ### Dwindle naspram scrolling rasporeda
 
-Omarchyjev zadani raspored naziva se dwindle. Svi prozori koje otvorite na jednom radnom prostoru ostaju vidljivi u svakom trenutku, čak i ako ih mora smanjiti.
+SigmaOSjev zadani raspored naziva se dwindle. Svi prozori koje otvorite na jednom radnom prostoru ostaju vidljivi u svakom trenutku, čak i ako ih mora smanjiti.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Plutajući radni prostor radi kao tradicionalna radna površina: prozori se preklapaju, a sami ih pomičete i mijenjate im veličinu. Svaki prozor dobiva naslovnu traku u bojama vaše teme, s gumbima za minimiziranje, maksimiziranje i zatvaranje. `Super + M` također minimizira fokusirani prozor. Minimizirani prozor čeka u docku; kliknite njegovu aplikaciju da ga vratite. Kliknite prozor da ga iznesete u prvi plan. Mijenjajte mu veličinu s bilo kojeg ruba ili kuta. Dvaput kliknite naslovnu traku da maksimizirate prozor uz zadržavanje gornje trake u vidnom polju, i ponovno da mu vratite staru veličinu. Chrome i drugi preglednici temeljeni na Chromiumu, Disks i Document Viewer preskaču naslovnu traku i umjesto nje koriste vlastito zaglavlje; `Super + Alt + F` ih maksimizira, a `Super + M` ih minimizira.
 
-Plutajući radni prostor također prikazuje dock, s vašim prikvačenim aplikacijama, svime što je pokrenuto i mrežom svih aplikacija iza gumba za aplikacije, koji također otvaraju `Super + Alt + Space` i _Apps_ u Omarchy izborniku. Desnom tipkom miša kliknite aplikaciju na mreži, ili pritisnite `Delete`, da je deinstalirate. Kliknite aplikaciju da je otvorite, ili da iznesete njezin prozor u prvi plan; kliknite ponovno da kružite kroz njezine prozore. Files vraća samo prozor s radnog prostora na kojem se nalazite i inače otvara novi, a Terminal i Agent uvijek pokreću još jedan, iako se minimizirani prozor najprije vraća. Srednji klik otvara novi prozor. Povucite ikonu duž docka da je premjestite; povlačenje pokrenute aplikacije među ostale zadržava je ondje. Kliknite desnom tipkom miša da zadržite aplikaciju u docku, izvadite je ili je zatvorite. Dock se sklanja s puta prozoru preko cijelog zaslona. Desnom tipkom miša kliknite gumb za aplikacije da premjestite dock na drugi rub ili da se skriva dok pokazivač ne dođe do njegova ruba. Položaj je također pod _Appearance > Dock > Dock Position_, a `omarchy dock position left` i `omarchy dock autohide on` postavljaju oboje iz terminala. Aplikacije koje držite u docku izblijedjele su dok nisu pokrenute.
+Plutajući radni prostor također prikazuje dock, s vašim prikvačenim aplikacijama, svime što je pokrenuto i mrežom svih aplikacija iza gumba za aplikacije, koji također otvaraju `Super + Alt + Space` i _Apps_ u SigmaOS izborniku. Desnom tipkom miša kliknite aplikaciju na mreži, ili pritisnite `Delete`, da je deinstalirate. Kliknite aplikaciju da je otvorite, ili da iznesete njezin prozor u prvi plan; kliknite ponovno da kružite kroz njezine prozore. Files vraća samo prozor s radnog prostora na kojem se nalazite i inače otvara novi, a Terminal i Agent uvijek pokreću još jedan, iako se minimizirani prozor najprije vraća. Srednji klik otvara novi prozor. Povucite ikonu duž docka da je premjestite; povlačenje pokrenute aplikacije među ostale zadržava je ondje. Kliknite desnom tipkom miša da zadržite aplikaciju u docku, izvadite je ili je zatvorite. Dock se sklanja s puta prozoru preko cijelog zaslona. Desnom tipkom miša kliknite gumb za aplikacije da premjestite dock na drugi rub ili da se skriva dok pokazivač ne dođe do njegova ruba. Položaj je također pod _Appearance > Dock > Dock Position_, a `sigmaos dock position left` i `sigmaos dock autohide on` postavljaju oboje iz terminala. Aplikacije koje držite u docku izblijedjele su dok nisu pokrenute.
 
-Novi radni prostori, i svi kojima niste dali vlastiti raspored s `Super + L`, koriste zadani raspored. Promjena zadanoga svaki radni prostor bez prozora vraća na njega, dok onaj s prozorima na sebi zadržava raspored koji ima. Minimizirani prozor u docku i dalje se računa kao prozor na radnom prostoru koji je napustio. Odaberite ga pod _Appearance > Workspace Layout_: Tiling, Scrolling ili Floating. `omarchy hyprland workspace layout default scrolling` postavlja ga iz terminala.
+Novi radni prostori, i svi kojima niste dali vlastiti raspored s `Super + L`, koriste zadani raspored. Promjena zadanoga svaki radni prostor bez prozora vraća na njega, dok onaj s prozorima na sebi zadržava raspored koji ima. Minimizirani prozor u docku i dalje se računa kao prozor na radnom prostoru koji je napustio. Odaberite ga pod _Appearance > Workspace Layout_: Tiling, Scrolling ili Floating. `sigmaos hyprland workspace layout default scrolling` postavlja ga iz terminala.
 
 ### Grupiranje prozora
 

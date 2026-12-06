@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ A barra vai mostrar automaticamente a disposição de teclado atual assim que ti
 Clique com o botão direito no relógio na barra para percorrer os formatos comuns, incluindo os de 12 horas. Também pode definir o formato diretamente:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Isto vai mostrar Domingo 10:55 AM.
 
 ### Como altero o fuso horário?
 
-Execute _Setup > Region > Timezone_ no menu do Omarchy e escolha um da lista. Se o fuso horário estiver certo mas o próprio relógio estiver desfasado, _Update > Time_ reinicia a sincronização da hora por si.
+Execute _Setup > Region > Timezone_ no menu do SigmaOS e escolha um da lista. Se o fuso horário estiver certo mas o próprio relógio estiver desfasado, _Update > Time_ reinicia a sincronização da hora por si.
 
 ### Como altero o DNS, partilho o Wi-Fi ou verifico a velocidade da ligação?
 
@@ -36,7 +36,7 @@ Está tudo em [rede](35-networking.md).
 
 ### Como verifico a velocidade do disco?
 
-_Trigger > Speed Test > Disk Speed Test_ mede a velocidade de leitura e escrita em tempo real no disco, ou `omarchy disk speedtest` a partir do terminal.
+_Trigger > Speed Test > Disk Speed Test_ mede a velocidade de leitura e escrita em tempo real no disco, ou `sigmaos disk speedtest` a partir do terminal.
 
 ### Como adiciono uma impressora?
 
@@ -56,15 +56,15 @@ As capturas de ecrã guardadas vão para `~/Pictures/Screenshots` por predefini�
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Pode fazer o mesmo para as gravações de ecrã utilizando `OMARCHY_SCREENRECORD_DIR`.
+Pode fazer o mesmo para as gravações de ecrã utilizando `SIGMAOS_SCREENRECORD_DIR`.
 
-O Omasnap cria automaticamente o respetivo diretório de capturas de ecrã. Crie manualmente o diretório de gravações de ecrã e depois reinicie o Omarchy para qualquer uma das alterações ao ambiente entrar em vigor.
+O Omasnap cria automaticamente o respetivo diretório de capturas de ecrã. Crie manualmente o diretório de gravações de ecrã e depois reinicie o SigmaOS para qualquer uma das alterações ao ambiente entrar em vigor.
 
 ### Como ponho as colunas + a webcam a funcionar no Apple Studio Display?
 
 Seria de pensar que bastava ligar por USB C para tudo funcionar, mas infelizmente não é o caso. A solução que encontrei para pôr tudo a funcionar de forma fiável é utilizar [o cabo WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Depois, as colunas e a webcam funcionam que é uma maravilha.
 
-Lembre-se de que tem controlo de brilho integrado no Omarchy para os ecrãs Apple (tanto o Studio como o XDR) utilizando os botões normais de brilho do teclado.
+Lembre-se de que tem controlo de brilho integrado no SigmaOS para os ecrãs Apple (tanto o Studio como o XDR) utilizando os botões normais de brilho do teclado.
 
 ### Como me livro de todo o software extra?
 
@@ -72,7 +72,7 @@ Se não quiser programas como o Obsidian ou o LibreOffice ou qualquer outro mate
 
 Execute _Remove > Package_ para ver todos os pacotes instalados. Depois pode selecionar qualquer pacote que queira remover com tab e começar a remover tudo o que selecionou com return.
 
-E pode utilizar _Remove > Web App_ a partir do menu do Omarchy para remover qualquer uma das aplicações web pré-instaladas que não queira.
+E pode utilizar _Remove > Web App_ a partir do menu do SigmaOS para remover qualquer uma das aplicações web pré-instaladas que não queira.
 
 Ou execute _Remove > Preinstalls_ para varrer todos os extras pré-instalados — aplicações web, TUIs e aplicações opcionais — de uma só vez. Os atalhos de teclado que as lançavam desaparecem com elas, pelo que fica com as associações de teclas em branco para preencher com as suas em `~/.config/hypr/bindings.lua`.
 

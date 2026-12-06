@@ -1,14 +1,14 @@
 # Ang Bar sa Itaas
 
-Ang strip sa kahabaan ng itaas ng screen mo ay ang Omarchy bar. Hindi ito isang status bar na ikinabit lang, kundi bahagi ng Omarchy shell, ang iisang matagalang tumatakbong proseso ng Quickshell na siya ring gumuguhit ng menu, ng mga notification, ng mga OSD popup, at ng lock screen. Kaya perpekto itong tumutugma sa tema ng lahat ng iba pa, at kaya agad-agad nagbubukas ang isang panel sa halip na magpatakbo ng bagong app.
+Ang strip sa kahabaan ng itaas ng screen mo ay ang SigmaOS bar. Hindi ito isang status bar na ikinabit lang, kundi bahagi ng SigmaOS shell, ang iisang matagalang tumatakbong proseso ng Quickshell na siya ring gumuguhit ng menu, ng mga notification, ng mga OSD popup, at ng lock screen. Kaya perpekto itong tumutugma sa tema ng lahat ng iba pa, at kaya agad-agad nagbubukas ang isang panel sa halip na magpatakbo ng bagong app.
 
 Ito rin ang nag-iisang bahagi ng desktop na laging nasa screen, kaya sulit na malaman kung ano ang ginagawa ng lahat ng maliliit na glyph na iyon.
 
 ## Ano ang nandito bilang default
 
-May tatlong seksyon ang bar. Sa kaliwa nakaupo ang logo ng Omarchy (ang launcher ng menu) at ang mga indicator ng workspace. Sa gitna makukuha mo ang mga status indicator, ang orasan, ang Elsewhen (isang world clock), ang panahon, at isang badge ng update ng Omarchy. Sa kanan: ang system tray, ang layout ng keyboard (kapag higit sa isang layout o input method ang naka-configure), mga agent, bluetooth, network, audio, display, at power.
+May tatlong seksyon ang bar. Sa kaliwa nakaupo ang logo ng SigmaOS (ang launcher ng menu) at ang mga indicator ng workspace. Sa gitna makukuha mo ang mga status indicator, ang orasan, ang Elsewhen (isang world clock), ang panahon, at isang badge ng update ng SigmaOS. Sa kanan: ang system tray, ang layout ng keyboard (kapag higit sa isang layout o input method ang naka-configure), mga agent, bluetooth, network, audio, display, at power.
 
-Ilang sa mga iyon ay lumalabas lang kapag may sasabihin sila. Lumalabas lang ang layout ng keyboard kung nag-configure ka ng higit sa isang layout o input method. Lumalabas lang ang badge ng update kapag may naghihintay na update ng Omarchy.
+Ilang sa mga iyon ay lumalabas lang kapag may sasabihin sila. Lumalabas lang ang layout ng keyboard kung nag-configure ka ng higit sa isang layout o input method. Lumalabas lang ang badge ng update kapag may naghihintay na update ng SigmaOS.
 
 ## Pag-click sa paligid
 
@@ -16,7 +16,7 @@ Halos bawat widget ay may ginagawa sa left, right, at middle click, at ilan ang 
 
 | Widget | Kaliwa | Kanan | Gitna / scroll |
 | --- | --- | --- | --- |
-| Menu | Menu ng Omarchy | Bagong terminal | — |
+| Menu | Menu ng SigmaOS | Bagong terminal | — |
 | Mga workspace | Ituon ang workspace na iyon sa monitor na ito | — | Scroll: susunod/nakaraang workspace |
 | Orasan | Popup ng kalendaryo | Paikutin ang format ng label | Gitna: tagapili ng timezone |
 | World clock | Panel ng world clock | I-refresh | Gitna: i-refresh |
@@ -30,7 +30,7 @@ Halos bawat widget ay may ginagawa sa left, right, at middle click, at ilan ang 
 | Media | I-play/i-pause | Popup ng cover art | Gitna: susunod · scroll: nakaraan/susunod |
 | Mga agent | Panel ng mga agent | Ilunsad ang agent mo | Gitna: i-refresh ang usage |
 | Tray | I-hover para ipakita ang drawer | Right-click sa chevron para pamahalaan | — |
-| Update ng Omarchy | Patakbuhin ang update | — | — |
+| Update ng SigmaOS | Patakbuhin ang update | — | — |
 
 Hindi lahat ng nasa talahanayang iyon ay nasa bar mo agad-agad. Ang media widget (MPRIS now-playing, na may nag-i-scroll na track at artist) at ang microphone widget ay parehong built-in pero naka-off bilang default — idagdag mo sila kung gusto mo, gaya ng inilalarawan sa ibaba.
 
@@ -68,7 +68,7 @@ Binibilang ng `Super + Ctrl + 1-9` ang mga panel mula kaliwa pakanan sa kanang s
 
 Dalawa pang widget ang lumalabas sa bar kapag na-install mo na ang katugmang serbisyo mula sa **Install → Service**, at sulit na malaman ang dalawa dahil higit pa sa pag-uulat ng status ang ginagawa nila.
 
-Kinokonekta at dinidiskonekta ng **Tailscale** panel ang tailnet, nagpapalit-palit sa pagitan ng mga account, at pumipili ng exit node (parehong lumalabas sa listahang iyon ang sarili mong mga makina at ang mga rehiyon ng Mullvad). Nagba-browse din ito ng mga makina mo — at kapag may napili na, ipinapadala ng `s` ang mga file dito sa pamamagitan ng Taildrop, na pinakamabilis na paraan para ilipat ang isang file sa telepono mo o sa ibang laptop. Kinokopya ng `c` ang IP ng makina, ng `n` ang pangalan nito, at ng `d` ang buong DNS name nito. May send button din sa bawat hilera ng makina, kung mas gusto mong mag-click. Ang parehong bagay mula sa terminal ay `omarchy tailscale send <machine> [file...]`.
+Kinokonekta at dinidiskonekta ng **Tailscale** panel ang tailnet, nagpapalit-palit sa pagitan ng mga account, at pumipili ng exit node (parehong lumalabas sa listahang iyon ang sarili mong mga makina at ang mga rehiyon ng Mullvad). Nagba-browse din ito ng mga makina mo — at kapag may napili na, ipinapadala ng `s` ang mga file dito sa pamamagitan ng Taildrop, na pinakamabilis na paraan para ilipat ang isang file sa telepono mo o sa ibang laptop. Kinokopya ng `c` ang IP ng makina, ng `n` ang pangalan nito, at ng `d` ang buong DNS name nito. May send button din sa bawat hilera ng makina, kung mas gusto mong mag-click. Ang parehong bagay mula sa terminal ay `sigmaos tailscale send <machine> [file...]`.
 
 Hinahawakan ng **Dropbox** panel ang login, ipinapakita kung gaano karaming storage ang nagamit mo na, at inililista ang mga file na kamakailang na-sync.
 
@@ -95,19 +95,19 @@ Kung mas gusto mong pumili mula sa isang menu, nasa **Appearance → Menu Bar** 
 Ang parehong mga bagay ay may mga command, na siyang gusto mo para sa isang setup ng [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Para magdagdag o mag-alis ng widget nang buo, gamitin ang mga plugin command. Ini-print ng `omarchy plugin list` ang bawat widget na alam ng shell kasama ang id nito, at pagkatapos:
+Para magdagdag o mag-alis ng widget nang buo, gamitin ang mga plugin command. Ini-print ng `sigmaos plugin list` ang bawat widget na alam ng shell kasama ang id nito, at pagkatapos:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Pagtatago ng bar
@@ -116,7 +116,7 @@ Ino-toggle ng `Super + Shift + Space` ang bar na naka-off at naka-on ulit nang h
 
 ## Ang config file
 
-Lahat ng ito ay nakaimbak sa `~/.config/omarchy/shell.json`, sa ilalim ng `bar` key. Narito ang isang pinaikling bersyon:
+Lahat ng ito ay nakaimbak sa `~/.config/sigmaos/shell.json`, sa ilalim ng `bar` key. Narito ang isang pinaikling bersyon:
 
 ```json
 {
@@ -125,20 +125,20 @@ Lahat ng ito ay nakaimbak sa `~/.config/omarchy/shell.json`, sa ilalim ng `bar` 
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Bawat widget ay isang entry sa isa sa limang layout array, at ang mga setting nito ay nakaupo nang inline sa entry na iyon — walang hiwalay na file ng mga setting at walang `config` sub-object. Ang `format`, `formatAlt` (kung saan umiikot ang right-click) ng orasan, at ang `verticalFormat` ay lahat nakatira mismo roon sa `{ "id": "omarchy.clock" }`.
+Bawat widget ay isang entry sa isa sa limang layout array, at ang mga setting nito ay nakaupo nang inline sa entry na iyon — walang hiwalay na file ng mga setting at walang `config` sub-object. Ang `format`, `formatAlt` (kung saan umiikot ang right-click) ng orasan, at ang `verticalFormat` ay lahat nakatira mismo roon sa `{ "id": "sigmaos.clock" }`.
 
 Ang `center` ay ang kahon sa gitna ng bar: lahat ng nasa loob nito ay nakagitna sa screen bilang isang grupo. Nakasabit ang `centerBegin` at `centerEnd` sa magkabilang panig ng kahon, kaya nananatiling eksaktong nasa gitna ang orasan kahit dumarating at umaalis ang panahon at ang badge ng update. Maglagay ng higit sa isang widget sa `center` at magkakasama silang nakagitna; iwan itong walang laman at magkikita ang `centerBegin` at `centerEnd` sa gitna ng bar.
 
-Isang patakarang sulit isaloob: **kapag may sarili ka nang `shell.json`, ito ang canonical**. Hanggang wala ka pang kino-customize, binabasa ng shell ang default file ng Omarchy. Sa sandaling mag-drag ka ng widget, magpatakbo ng `omarchy bar`, o ikaw mismo ang mag-edit ng file, sa iyo na ito — walang deep merge, kaya ang mga bagong default widget sa mga susunod na release ng Omarchy ay hindi awtomatikong lalabas sa bar mo. Ibinabalik ng `omarchy bar defaults` ang kasamang layout tuwing gusto mo ng malinis na panimula.
+Isang patakarang sulit isaloob: **kapag may sarili ka nang `shell.json`, ito ang canonical**. Hanggang wala ka pang kino-customize, binabasa ng shell ang default file ng SigmaOS. Sa sandaling mag-drag ka ng widget, magpatakbo ng `sigmaos bar`, o ikaw mismo ang mag-edit ng file, sa iyo na ito — walang deep merge, kaya ang mga bagong default widget sa mga susunod na release ng SigmaOS ay hindi awtomatikong lalabas sa bar mo. Ibinabalik ng `sigmaos bar defaults` ang kasamang layout tuwing gusto mo ng malinis na panimula.
 
 Hawak din ng parehong file ang iyong mga idle timing sa top level, sa labas ng `bar` key: `idle.screensaver` at `idle.lock`, parehong nasa segundo mula nang naging idle ka. Kaya ang default na screensaver ay gumagana sa 150 segundo at ang lock sa 300.

@@ -1,14 +1,14 @@
 # La barra superior
 
-La franja de la part superior de la pantalla és la barra d'Omarchy. No és una barra d'estat acoblada, sinó part de la shell d'Omarchy, l'únic procés Quickshell de llarga durada que també dibuixa el menú, les notificacions, les finestres emergents OSD i la pantalla de bloqueig. Per això el tema s'adapta perfectament a tota la resta i per això un panell s'obre a l'instant en lloc d'iniciar una aplicació nova.
+La franja de la part superior de la pantalla és la barra d'SigmaOS. No és una barra d'estat acoblada, sinó part de la shell d'SigmaOS, l'únic procés Quickshell de llarga durada que també dibuixa el menú, les notificacions, les finestres emergents OSD i la pantalla de bloqueig. Per això el tema s'adapta perfectament a tota la resta i per això un panell s'obre a l'instant en lloc d'iniciar una aplicació nova.
 
 També és l'única peça de l'escriptori que sempre és a la pantalla, així que val la pena saber què fan tots aquells glifs petits.
 
 ## Què hi ha per defecte
 
-La barra té tres seccions. A l'esquerra hi ha el logotip d'Omarchy (el llançador del menú) i els indicadors d'espais de treball. Al centre hi ha els indicadors d'estat, el rellotge, Elsewhen (un rellotge mundial), el temps i una insígnia d'actualització d'Omarchy. A la dreta: la safata del sistema, la disposició del teclat (quan hi ha configurada més d'una disposició o mètode d'entrada), agents, bluetooth, xarxa, àudio, pantalla i energia.
+La barra té tres seccions. A l'esquerra hi ha el logotip d'SigmaOS (el llançador del menú) i els indicadors d'espais de treball. Al centre hi ha els indicadors d'estat, el rellotge, Elsewhen (un rellotge mundial), el temps i una insígnia d'actualització d'SigmaOS. A la dreta: la safata del sistema, la disposició del teclat (quan hi ha configurada més d'una disposició o mètode d'entrada), agents, bluetooth, xarxa, àudio, pantalla i energia.
 
-Alguns d'aquests només apareixen quan tenen alguna cosa a dir. La disposició del teclat només apareix si has configurat més d'una disposició o mètode d'entrada. La insígnia d'actualització només apareix quan hi ha una actualització d'Omarchy esperant.
+Alguns d'aquests només apareixen quan tenen alguna cosa a dir. La disposició del teclat només apareix si has configurat més d'una disposició o mètode d'entrada. La insígnia d'actualització només apareix quan hi ha una actualització d'SigmaOS esperant.
 
 ## Fer clic
 
@@ -16,7 +16,7 @@ Gairebé tots els widgets fan alguna cosa amb el clic esquerre, dret i central, 
 
 | Widget | Esquerre | Dret | Central / desplaçament |
 | --- | --- | --- | --- |
-| Menú | Menú d'Omarchy | Terminal nou | — |
+| Menú | Menú d'SigmaOS | Terminal nou | — |
 | Espais de treball | Centra aquell espai de treball en aquest monitor | — | Desplaçament: espai de treball següent/anterior |
 | Rellotge | Finestra emergent del calendari | Canvia cíclicament el format de l'etiqueta | Central: selector de fus horari |
 | Rellotge mundial | Panell del rellotge mundial | Actualitza | Central: actualitza |
@@ -30,7 +30,7 @@ Gairebé tots els widgets fan alguna cosa amb el clic esquerre, dret i central, 
 | Multimèdia | Reprodueix/pausa | Finestra emergent de la portada | Central: següent · desplaçament: anterior/següent |
 | Agents | Panell d'agents | Inicia el teu agent | Central: actualitza l'ús |
 | Safata | Passa el cursor per damunt per revelar el calaix | Clic dret sobre el galó per gestionar-ho | — |
-| Actualització d'Omarchy | Executa l'actualització | — | — |
+| Actualització d'SigmaOS | Executa l'actualització | — | — |
 
 No tot el que hi ha en aquesta taula és a la teva barra de sèrie. El widget multimèdia (MPRIS de reproducció actual, amb una pista i un artista que es desplacen) i el widget del micròfon estan integrats però desactivats per defecte: afegeix-los si els vols, tal com es descriu més avall.
 
@@ -68,7 +68,7 @@ Cada panell accepta el teclat a més del ratolí: les fletxes mouen, Return acti
 
 Dos widgets més apareixen a la barra només quan instal·les el servei corresponent des d'**Instal·la → Servei**, i val la pena conèixer tots dos perquè fan més que informar de l'estat.
 
-El panell de **Tailscale** connecta i desconnecta de la tailnet, canvia entre comptes i tria un node de sortida (tant les teves màquines com les regions de Mullvad apareixen en aquella llista). També explora les teves màquines — i, amb una de seleccionada, `s` li envia fitxers mitjançant Taildrop, que és la manera més ràpida de traslladar un fitxer al teu telèfon o a un altre portàtil. `c` copia la IP de la màquina, `n` el seu nom i `d` el seu nom DNS complet. També hi ha un botó d'enviament a cada fila de màquina, si prefereixes fer clic. La mateixa cosa des del terminal és `omarchy tailscale send <machine> [file...]`.
+El panell de **Tailscale** connecta i desconnecta de la tailnet, canvia entre comptes i tria un node de sortida (tant les teves màquines com les regions de Mullvad apareixen en aquella llista). També explora les teves màquines — i, amb una de seleccionada, `s` li envia fitxers mitjançant Taildrop, que és la manera més ràpida de traslladar un fitxer al teu telèfon o a un altre portàtil. `c` copia la IP de la màquina, `n` el seu nom i `d` el seu nom DNS complet. També hi ha un botó d'enviament a cada fila de màquina, si prefereixes fer clic. La mateixa cosa des del terminal és `sigmaos tailscale send <machine> [file...]`.
 
 El panell de **Dropbox** s'encarrega de l'inici de sessió, mostra quant d'emmagatzematge has fet servir i llista els fitxers sincronitzats recentment.
 
@@ -95,19 +95,19 @@ Si prefereixes triar-ho des d'un menú, **Aparença → Barra de menú** té la 
 Les mateixes coses tenen ordres, que és el que vols per a una configuració de [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Per afegir o eliminar un widget completament, fes servir les ordres de complements. `omarchy plugin list` imprimeix tots els widgets que la shell coneix amb el seu id, i després:
+Per afegir o eliminar un widget completament, fes servir les ordres de complements. `sigmaos plugin list` imprimeix tots els widgets que la shell coneix amb el seu id, i després:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Amagar la barra
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## El fitxer de configuració
 
-Tot això s'emmagatzema a `~/.config/omarchy/shell.json`, sota la clau `bar`. Aquí en tens una versió retallada:
+Tot això s'emmagatzema a `~/.config/sigmaos/shell.json`, sota la clau `bar`. Aquí en tens una versió retallada:
 
 ```json
 {
@@ -125,20 +125,20 @@ Tot això s'emmagatzema a `~/.config/omarchy/shell.json`, sota la clau `bar`. Aq
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Tots els widgets són una entrada d'una de les cinc matrius de disposició, i la seva configuració és en línia en aquella entrada: no hi ha cap fitxer de configuració separat ni cap subobjecte `config`. El `format`, el `formatAlt` (al que passa el clic dret en cicle) i el `verticalFormat` del rellotge viuen just allà a `{ "id": "omarchy.clock" }`.
+Tots els widgets són una entrada d'una de les cinc matrius de disposició, i la seva configuració és en línia en aquella entrada: no hi ha cap fitxer de configuració separat ni cap subobjecte `config`. El `format`, el `formatAlt` (al que passa el clic dret en cicle) i el `verticalFormat` del rellotge viuen just allà a `{ "id": "sigmaos.clock" }`.
 
 `center` és la caixa del mig de la barra: tot el que hi ha a dins es centra a la pantalla com un sol grup. `centerBegin` i `centerEnd` pengen de cada costat de la caixa, i així és com el rellotge es manté ben bé al centre encara que el temps i la insígnia d'actualització vagin i vinguin. Posa més d'un widget a `center` i es centraran junts; deixa'l buit i `centerBegin` i `centerEnd` es trobaran al mig de la barra.
 
-Una regla que val la pena interioritzar: **un cop tens el teu propi `shell.json`, és canònic**. Fins que no personalitzis res, la shell llegeix el fitxer per defecte d'Omarchy. En el moment en què arrossegues un widget, executes `omarchy bar` o edites el fitxer tu mateix, és teu: no hi ha cap fusió profunda, de manera que els nous widgets per defecte de les futures versions d'Omarchy no apareixeran automàticament a la teva barra. `omarchy bar defaults` restableix la disposició subministrada sempre que vulguis començar de zero.
+Una regla que val la pena interioritzar: **un cop tens el teu propi `shell.json`, és canònic**. Fins que no personalitzis res, la shell llegeix el fitxer per defecte d'SigmaOS. En el moment en què arrossegues un widget, executes `sigmaos bar` o edites el fitxer tu mateix, és teu: no hi ha cap fusió profunda, de manera que els nous widgets per defecte de les futures versions d'SigmaOS no apareixeran automàticament a la teva barra. `sigmaos bar defaults` restableix la disposició subministrada sempre que vulguis començar de zero.
 
 El mateix fitxer també conté els teus temps d'inactivitat al nivell superior, fora de la clau `bar`: `idle.screensaver` i `idle.lock`, tots dos en segons des que vas passar a estar inactiu. Així, l'estalvi de pantalla per defecte entra en funcionament als 150 segons i el bloqueig als 300.

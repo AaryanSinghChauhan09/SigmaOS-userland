@@ -1,8 +1,8 @@
 [Metadata]
-Name=Omarchy
+Name=SigmaOS
 Version=1
-Author=Omarchy
-Description=Generated from the current Omarchy theme
+Author=SigmaOS
+Description=Generated from the current SigmaOS theme
 ScaleWithDPI=True
 
 [InputPanel]

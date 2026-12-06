@@ -1,14 +1,14 @@
 # Zgornja vrstica
 
-Trak vzdolž vrha zaslona je vrstica Omarchy. Ni privijačena vrstica stanja, ampak del lupine Omarchy, enega dolgo živečega procesa Quickshell, ki riše tudi meni, obvestila, pojavna okna OSD in zaklenjeni zaslon. Zato se popolnoma ujema z vsem ostalim in zato se plošča odpre takoj, namesto da bi zagnala novo aplikacijo.
+Trak vzdolž vrha zaslona je vrstica SigmaOS. Ni privijačena vrstica stanja, ampak del lupine SigmaOS, enega dolgo živečega procesa Quickshell, ki riše tudi meni, obvestila, pojavna okna OSD in zaklenjeni zaslon. Zato se popolnoma ujema z vsem ostalim in zato se plošča odpre takoj, namesto da bi zagnala novo aplikacijo.
 
 Je tudi edini del namizja, ki je vedno na zaslonu, zato se splača vedeti, kaj počnejo vsi tisti majhni znaki.
 
 ## Kaj je na njej privzeto
 
-Vrstica ima tri dele. Na levi sta logotip Omarchy (zaganjalnik menija) in kazalniki delovnih prostorov. V sredini so kazalniki stanja, ura, Elsewhen (svetovna ura), vreme in značka za posodobitev Omarchy. Na desni: sistemski pladenj, razporeditev tipkovnice (kadar je konfigurirana več kot ena razporeditev ali način vnosa), agenti, bluetooth, omrežje, zvok, zaslon in napajanje.
+Vrstica ima tri dele. Na levi sta logotip SigmaOS (zaganjalnik menija) in kazalniki delovnih prostorov. V sredini so kazalniki stanja, ura, Elsewhen (svetovna ura), vreme in značka za posodobitev SigmaOS. Na desni: sistemski pladenj, razporeditev tipkovnice (kadar je konfigurirana več kot ena razporeditev ali način vnosa), agenti, bluetooth, omrežje, zvok, zaslon in napajanje.
 
-Nekateri od teh se pokažejo samo, kadar imajo kaj povedati. Razporeditev tipkovnice se prikaže samo, če ste konfigurirali več kot eno razporeditev ali način vnosa. Značka za posodobitev se prikaže samo, kadar čaka posodobitev Omarchy.
+Nekateri od teh se pokažejo samo, kadar imajo kaj povedati. Razporeditev tipkovnice se prikaže samo, če ste konfigurirali več kot eno razporeditev ali način vnosa. Značka za posodobitev se prikaže samo, kadar čaka posodobitev SigmaOS.
 
 ## Klikanje naokrog
 
@@ -16,7 +16,7 @@ Skoraj vsak gradnik nekaj naredi ob levem, desnem in srednjem kliku, več pa se 
 
 | Gradnik | Levi | Desni | Srednji / pomikanje |
 | --- | --- | --- | --- |
-| Meni | Meni Omarchy | Nov terminal | — |
+| Meni | Meni SigmaOS | Nov terminal | — |
 | Delovni prostori | Preklopi na ta delovni prostor na tem monitorju | — | Pomikanje: naslednji/prejšnji delovni prostor |
 | Ura | Pojavno okno koledarja | Preklopi med oblikama zapisa oznake | Srednji: izbira časovnega pasu |
 | Svetovna ura | Plošča svetovne ure | Osveži | Srednji: osveži |
@@ -30,7 +30,7 @@ Skoraj vsak gradnik nekaj naredi ob levem, desnem in srednjem kliku, več pa se 
 | Mediji | Predvajaj/premor | Pojavno okno s sliko naslovnice | Srednji: naslednja · pomikanje: prejšnja/naslednja |
 | Agenti | Plošča agentov | Zaženi svojega agenta | Srednji: osveži porabo |
 | Pladenj | Z miško pokaži nad njim, da razkriješ predal | Desni klik na puščico za upravljanje | — |
-| Posodobitev Omarchy | Zaženi posodobitev | — | — |
+| Posodobitev SigmaOS | Zaženi posodobitev | — | — |
 
 Vsega v tej tabeli ni na vaši vrstici takoj po namestitvi. Gradnik za medije (MPRIS zdaj se predvaja, s pomikajočo se skladbo in izvajalcem) in gradnik za mikrofon sta vgrajena, a privzeto izklopljena — dodajte ju, če ju želite, kot je opisano spodaj.
 
@@ -68,7 +68,7 @@ Vsaka plošča sprejema tako tipkovnico kot miško: puščice premikajo, Return 
 
 Še dva gradnika se na vrstici pojavita šele, ko iz **Namesti → Storitev** namestite ustrezno storitev, in oba je vredno poznati, ker naredita več kot le poročata o stanju.
 
-Plošča **Tailscale** povezuje in prekinja povezavo s tailnetom, preklaplja med računi in izbere izhodno vozlišče (na tem seznamu se pojavijo tako vaše naprave kot regije Mullvad). Brska tudi po vaših napravah — in ko je ena izbrana, `s` pošlje datoteke nanjo prek Taildrop, kar je najhitrejši način, da datoteko premaknete na telefon ali drug prenosnik. `c` kopira IP naprave, `n` njeno ime in `d` njeno polno ime DNS. Na vsaki vrstici naprave je tudi gumb za pošiljanje, če raje klikate. Enako iz terminala je `omarchy tailscale send <machine> [file...]`.
+Plošča **Tailscale** povezuje in prekinja povezavo s tailnetom, preklaplja med računi in izbere izhodno vozlišče (na tem seznamu se pojavijo tako vaše naprave kot regije Mullvad). Brska tudi po vaših napravah — in ko je ena izbrana, `s` pošlje datoteke nanjo prek Taildrop, kar je najhitrejši način, da datoteko premaknete na telefon ali drug prenosnik. `c` kopira IP naprave, `n` njeno ime in `d` njeno polno ime DNS. Na vsaki vrstici naprave je tudi gumb za pošiljanje, če raje klikate. Enako iz terminala je `sigmaos tailscale send <machine> [file...]`.
 
 Plošča **Dropbox** skrbi za prijavo, pokaže, koliko prostora za shranjevanje ste porabili, in navede nedavno sinhronizirane datoteke.
 
@@ -95,19 +95,19 @@ Gradnik, ki ga želite imeti pri roki, a ne vedno na očeh, lahko gre v predal p
 Enake stvari imajo ukaze, kar želite za namestitev z [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Da gradnik v celoti dodate ali odstranite, uporabite ukaze za vtičnike. `omarchy plugin list` izpiše vsak gradnik, ki ga lupina pozna, z njegovim id, nato pa:
+Da gradnik v celoti dodate ali odstranite, uporabite ukaze za vtičnike. `sigmaos plugin list` izpiše vsak gradnik, ki ga lupina pozna, z njegovim id, nato pa:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Skrivanje vrstice
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfiguracijska datoteka
 
-Vse je shranjeno v `~/.config/omarchy/shell.json`, pod ključem `bar`. Tukaj je okleščena različica:
+Vse je shranjeno v `~/.config/sigmaos/shell.json`, pod ključem `bar`. Tukaj je okleščena različica:
 
 ```json
 {
@@ -125,20 +125,20 @@ Vse je shranjeno v `~/.config/omarchy/shell.json`, pod ključem `bar`. Tukaj je 
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Vsak gradnik je en vnos v eni od petih tabel postavitve, njegove nastavitve pa sedijo neposredno na tem vnosu — ni ločene datoteke z nastavitvami in ni podobjekta `config`. Ure `format`, `formatAlt` (tisto, na kar preklopi desni klik) in `verticalFormat` živijo prav tam na `{ "id": "omarchy.clock" }`.
+Vsak gradnik je en vnos v eni od petih tabel postavitve, njegove nastavitve pa sedijo neposredno na tem vnosu — ni ločene datoteke z nastavitvami in ni podobjekta `config`. Ure `format`, `formatAlt` (tisto, na kar preklopi desni klik) in `verticalFormat` živijo prav tam na `{ "id": "sigmaos.clock" }`.
 
 `center` je škatla v sredini vrstice: vse v njej je centrirano na zaslonu kot ena skupina. `centerBegin` in `centerEnd` visita z obeh strani škatle, tako pa ura ostane točno v sredini, tudi ko značka za vreme in posodobitev prihajata in odhajata. Dajte v `center` več kot en gradnik in centrirani so skupaj; pustite ga praznega in `centerBegin` ter `centerEnd` se srečata v sredini vrstice.
 
-Eno pravilo, ki si ga je vredno zapomniti: **ko imate svoj `shell.json`, je ta kanoničen**. Dokler ničesar ne prilagodite, lupina bere privzeto datoteko Omarchy. V trenutku, ko povlečete gradnik, zaženete `omarchy bar` ali datoteko uredite sami, je vaša — globokega spajanja ni, zato se novi privzeti gradniki v prihodnjih izdajah Omarchy na vaši vrstici ne bodo pojavili samodejno. `omarchy bar defaults` vrne dobavljeno postavitev, kadar koli želite čist začetek.
+Eno pravilo, ki si ga je vredno zapomniti: **ko imate svoj `shell.json`, je ta kanoničen**. Dokler ničesar ne prilagodite, lupina bere privzeto datoteko SigmaOS. V trenutku, ko povlečete gradnik, zaženete `sigmaos bar` ali datoteko uredite sami, je vaša — globokega spajanja ni, zato se novi privzeti gradniki v prihodnjih izdajah SigmaOS na vaši vrstici ne bodo pojavili samodejno. `sigmaos bar defaults` vrne dobavljeno postavitev, kadar koli želite čist začetek.
 
 Ista datoteka na najvišji ravni, zunaj ključa `bar`, hrani tudi vaše časovnike nedejavnosti: `idle.screensaver` in `idle.lock`, oba v sekundah od takrat, ko ste postali nedejavni. Privzeti ohranjevalnik zaslona se torej vklopi pri 150 sekundah, zaklepanje pa pri 300.

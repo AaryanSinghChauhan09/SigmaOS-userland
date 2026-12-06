@@ -1,8 +1,8 @@
 # Các tinh chỉnh phổ biến
 
-Đây là một tuyển tập các tùy biến thường gặp cho thiết lập Omarchy. Nên biết rằng đôi khi các bản cập nhật hệ thống có thể cần khôi phục một số cấu hình về trạng thái ban đầu. Nếu điều đó xảy ra, các thay đổi của bạn sẽ không bị mất, mà được đặt vào một tệp `.bak.<timestamp>` bên cạnh tệp gốc.
+Đây là một tuyển tập các tùy biến thường gặp cho thiết lập SigmaOS. Nên biết rằng đôi khi các bản cập nhật hệ thống có thể cần khôi phục một số cấu hình về trạng thái ban đầu. Nếu điều đó xảy ra, các thay đổi của bạn sẽ không bị mất, mà được đặt vào một tệp `.bak.<timestamp>` bên cạnh tệp gốc.
 
-Nếu bạn làm hỏng thứ gì đó, bạn có thể khôi phục từng cấu hình riêng lẻ về thiết lập ban đầu của chúng thông qua _Update > Config_ trong menu Omarchy. Nếu bạn _thực sự_ làm hỏng mọi thứ, bạn có thể đặt lại tất cả các cấu hình bằng `omarchy reinstall configs`, hoặc cài đặt lại mọi gói và cấu hình mặc định bằng `omarchy reinstall`.
+Nếu bạn làm hỏng thứ gì đó, bạn có thể khôi phục từng cấu hình riêng lẻ về thiết lập ban đầu của chúng thông qua _Update > Config_ trong menu SigmaOS. Nếu bạn _thực sự_ làm hỏng mọi thứ, bạn có thể đặt lại tất cả các cấu hình bằng `sigmaos reinstall configs`, hoặc cài đặt lại mọi gói và cấu hình mặc định bằng `sigmaos reinstall`.
 
 ### Luôn hiển thị tất cả các biểu tượng trên khay
 
@@ -10,7 +10,7 @@ Theo mặc định, các biểu tượng trên khay, như Dropbox, 1password ho�
 
 ### Các góc cửa sổ bo tròn
 
-Thiết kế mặc định của Omarchy là các góc vuông, nhưng nếu bạn muốn làm mềm điều đó đi một chút, hãy chọn _Appearance > Windows > Window Corners > Rounded Corners_ trong menu Omarchy, hoặc chạy `omarchy hyprland corners rounded`. _Theme Corners_ quay trở lại bất kỳ kiểu nào mà chủ đề sử dụng. Để chọn bán kính của riêng bạn, hãy giữ nguyên _Theme Corners_ (`omarchy hyprland corners theme`), vì Rounded và Sharp tải sau cấu hình của bạn và ghi đè lên nó, đồng thời bỏ chú thích cho phần rounding trong `~/.config/hypr/looknfeel.lua`:
+Thiết kế mặc định của SigmaOS là các góc vuông, nhưng nếu bạn muốn làm mềm điều đó đi một chút, hãy chọn _Appearance > Windows > Window Corners > Rounded Corners_ trong menu SigmaOS, hoặc chạy `sigmaos hyprland corners rounded`. _Theme Corners_ quay trở lại bất kỳ kiểu nào mà chủ đề sử dụng. Để chọn bán kính của riêng bạn, hãy giữ nguyên _Theme Corners_ (`sigmaos hyprland corners theme`), vì Rounded và Sharp tải sau cấu hình của bạn và ghi đè lên nó, đồng thời bỏ chú thích cho phần rounding trong `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

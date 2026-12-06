@@ -6,7 +6,7 @@ Ha teljesen új vagy a vim-stílusú szerkesztésben, ajánlom, hogy nézd meg [
 
 A Neovim alapvetően végtelenül konfigurálható. Ha tényleg meg akarsz őrülni, létrehozhatod a saját Neovim-konfigurációdat a nulláról. Van egy remek tanfolyam Typecrafttól [a Neovim beállításáról a nulláról](https://www.youtube.com/watch?v=zHTeCSVAFNY). És [ThePrimeagennek is van egy](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-De az Omarchy egy teljes Neovim-beállítással érkezik — az `omarchy-nvim` csomaggal —, amelyet szeretettel hangoltak úgy, hogy dobozból kivéve megmutassa a legjobbat abból, ami lehetséges. Anélkül, hogy egyetlen sor konfigurációt is írnod kellene! A [LazyVimre](https://www.lazyvim.org/) épül, amely Neovim-pluginok és -konfigurációk disztribúciója. Fantasztikus.
+De az SigmaOS egy teljes Neovim-beállítással érkezik — az `sigmaos-nvim` csomaggal —, amelyet szeretettel hangoltak úgy, hogy dobozból kivéve megmutassa a legjobbat abból, ami lehetséges. Anélkül, hogy egyetlen sor konfigurációt is írnod kellene! A [LazyVimre](https://www.lazyvim.org/) épül, amely Neovim-pluginok és -konfigurációk disztribúciója. Fantasztikus.
 
 ## A LazyVim alapjai
 

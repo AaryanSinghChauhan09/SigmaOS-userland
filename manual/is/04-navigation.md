@@ -1,8 +1,8 @@
 # Flakk
 
-Allt í Omarchy gerist með lyklaborðinu — _ALLT!_ Þegar kerfið ræsist í fyrsta sinn geturðu bókstaflega ekki gert neitt með músinni einni saman. En þú getur ýtt á `Super + Space` til að opna Omarchy-valmyndina og þaðan geturðu gert nánast allt.
+Allt í SigmaOS gerist með lyklaborðinu — _ALLT!_ Þegar kerfið ræsist í fyrsta sinn geturðu bókstaflega ekki gert neitt með músinni einni saman. En þú getur ýtt á `Super + Space` til að opna SigmaOS-valmyndina og þaðan geturðu gert nánast allt.
 
-En Omarchy-valmyndin er ekki einu sinni ætluð sem helsta leiðin til að stjórna kerfinu mestan tímann. Við getum verið hraðari en það! Öll mikilvægustu forritin eru bundin beint við einstaka flýtilykla. Þú ræsir terminal með `Super + Return` og vafra með `Super + Shift + Return`. Prófaðu annað á eftir hinu og þú sérð töfra flísalags Hyprland í verki:
+En SigmaOS-valmyndin er ekki einu sinni ætluð sem helsta leiðin til að stjórna kerfinu mestan tímann. Við getum verið hraðari en það! Öll mikilvægustu forritin eru bundin beint við einstaka flýtilykla. Þú ræsir terminal með `Super + Return` og vafra með `Super + Shift + Return`. Prófaðu annað á eftir hinu og þú sérð töfra flísalags Hyprland í verki:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Ef þú heldur inni `Super` og notar músina til að smella á glugga geturðu e
 
 ### Dwindle á móti skrunskipulagi
 
-Sjálfgefið skipulag Omarchy heitir dwindle. Það heldur öllum gluggunum sem þú opnar á einu vinnusvæði sýnilegum öllum stundum, jafnvel þótt það þurfi að minnka þá.
+Sjálfgefið skipulag SigmaOS heitir dwindle. Það heldur öllum gluggunum sem þú opnar á einu vinnusvæði sýnilegum öllum stundum, jafnvel þótt það þurfi að minnka þá.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Fljótandi vinnusvæði virkar eins og hefðbundið skjáborð: gluggar skarast og þú færir þá og breytir stærð þeirra sjálfur. Hver gluggi fær titilstiku í litum þemans þíns, með hnöppum til að lágmarka, hámarka og loka. `Super + M` lágmarkar líka gluggann sem er í fókus. Lágmarkaður gluggi bíður í bryggjunni; smelltu á forritið hans til að fá hann til baka. Smelltu á glugga til að koma honum fram. Breyttu stærð hans frá hvaða jaðri eða horni sem er. Tvísmelltu á titilstiku til að hámarka gluggann en halda efstu stikunni sýnilegri, og aftur til að fá gömlu stærðina hans til baka. Chrome og aðrir vafrar byggðir á Chromium, Disks og Document Viewer sleppa titilstikunni og nota sinn eigin haus í staðinn; `Super + Alt + F` hámarkar þá og `Super + M` lágmarkar þá.
 
-Fljótandi vinnusvæði sýnir líka bryggju, með festum forritunum þínum, öllu sem er í gangi og rist af öllum forritum á bak við forritahnappinn, sem `Super + Alt + Space` og _Forrit_ í Omarchy-valmyndinni opna líka. Hægrismelltu á forrit á ristinni, eða ýttu á `Delete`, til að fjarlægja það. Smelltu á forrit til að opna það, eða til að koma glugganum þess fram; smelltu aftur til að fara í gegnum glugga þess. Files fær aðeins til baka glugga frá vinnusvæðinu sem þú ert á og opnar annars nýjan, og Terminal og Agent ræsa alltaf annan til viðbótar, þótt lágmarkaður gluggi komi fyrst til baka. Að smella með miðhnappi opnar nýjan glugga. Dragðu tákn eftir bryggjunni til að færa það; að draga forrit í gangi inn á milli hinna heldur því þar. Hægrismelltu til að halda forriti í bryggjunni, taka það þaðan út eða hætta í því. Bryggjan víkur fyrir glugga á fullum skjá. Hægrismelltu á forritahnappinn til að flytja bryggjuna á annan jaðar eða láta hana felast þar til bendillinn nær á jaðar hennar. Staðsetningin er líka undir _Útlit > Bryggja > Staðsetning bryggju_, og `omarchy dock position left` og `omarchy dock autohide on` stilla hvort tveggja úr terminal. Forrit sem þú heldur í bryggjunni eru dauf á meðan þau eru ekki í gangi.
+Fljótandi vinnusvæði sýnir líka bryggju, með festum forritunum þínum, öllu sem er í gangi og rist af öllum forritum á bak við forritahnappinn, sem `Super + Alt + Space` og _Forrit_ í SigmaOS-valmyndinni opna líka. Hægrismelltu á forrit á ristinni, eða ýttu á `Delete`, til að fjarlægja það. Smelltu á forrit til að opna það, eða til að koma glugganum þess fram; smelltu aftur til að fara í gegnum glugga þess. Files fær aðeins til baka glugga frá vinnusvæðinu sem þú ert á og opnar annars nýjan, og Terminal og Agent ræsa alltaf annan til viðbótar, þótt lágmarkaður gluggi komi fyrst til baka. Að smella með miðhnappi opnar nýjan glugga. Dragðu tákn eftir bryggjunni til að færa það; að draga forrit í gangi inn á milli hinna heldur því þar. Hægrismelltu til að halda forriti í bryggjunni, taka það þaðan út eða hætta í því. Bryggjan víkur fyrir glugga á fullum skjá. Hægrismelltu á forritahnappinn til að flytja bryggjuna á annan jaðar eða láta hana felast þar til bendillinn nær á jaðar hennar. Staðsetningin er líka undir _Útlit > Bryggja > Staðsetning bryggju_, og `sigmaos dock position left` og `sigmaos dock autohide on` stilla hvort tveggja úr terminal. Forrit sem þú heldur í bryggjunni eru dauf á meðan þau eru ekki í gangi.
 
-Ný vinnusvæði, og öll sem þú hefur ekki gefið sitt eigið skipulag með `Super + L`, nota sjálfgefna skipulagið. Að breyta sjálfgefna skipulaginu endurstillir hvert vinnusvæði án glugga yfir á það, en vinnusvæði með glugga á heldur skipulaginu sem það hefur. Gluggi sem er lágmarkaður í bryggjuna telst enn vera gluggi á vinnusvæðinu sem hann fór frá. Veldu það undir _Útlit > Skipulag vinnusvæðis_: Flísalag, Skrun eða Fljótandi. `omarchy hyprland workspace layout default scrolling` stillir það úr terminal.
+Ný vinnusvæði, og öll sem þú hefur ekki gefið sitt eigið skipulag með `Super + L`, nota sjálfgefna skipulagið. Að breyta sjálfgefna skipulaginu endurstillir hvert vinnusvæði án glugga yfir á það, en vinnusvæði með glugga á heldur skipulaginu sem það hefur. Gluggi sem er lágmarkaður í bryggjuna telst enn vera gluggi á vinnusvæðinu sem hann fór frá. Veldu það undir _Útlit > Skipulag vinnusvæðis_: Flísalag, Skrun eða Fljótandi. `sigmaos hyprland workspace layout default scrolling` stillir það úr terminal.
 
 ### Að flokka glugga saman
 

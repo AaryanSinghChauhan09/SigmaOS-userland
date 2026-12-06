@@ -6,7 +6,7 @@
 
 இப்போது Neovim அடிப்படையில் எல்லையின்றி configure செய்யக்கூடியது. உண்மையிலேயே முழு வீச்சில் இறங்க விரும்பினால், உங்கள் சொந்த Neovim configuration-ஐ புதிதாக உருவாக்கலாம். [புதிதாக Neovim-ஐ அமைப்பது குறித்த Typecraft-இன் சிறந்த பாடநெறி ஒன்று உள்ளது](https://www.youtube.com/watch?v=zHTeCSVAFNY). [ThePrimeagen-க்கும் ஒன்று உள்ளது](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-ஆனால் Omarchy முழுமையான Neovim அமைப்புடன் வருகிறது — `omarchy-nvim` package — நீங்கள் ஒரு வரி configuration கூட எழுத வேண்டியதில்லாமல், box-இலிருந்து எடுத்தவுடனே சாத்தியமானவற்றில் சிறந்ததைக் காட்ட அன்புடன் நேர்த்தியாக்கப்பட்டது. இது Neovim plugin-கள் மற்றும் configuration-களின் distribution ஆன [LazyVim](https://www.lazyvim.org/) மீது கட்டமைக்கப்பட்டுள்ளது. இது அருமை.
+ஆனால் SigmaOS முழுமையான Neovim அமைப்புடன் வருகிறது — `sigmaos-nvim` package — நீங்கள் ஒரு வரி configuration கூட எழுத வேண்டியதில்லாமல், box-இலிருந்து எடுத்தவுடனே சாத்தியமானவற்றில் சிறந்ததைக் காட்ட அன்புடன் நேர்த்தியாக்கப்பட்டது. இது Neovim plugin-கள் மற்றும் configuration-களின் distribution ஆன [LazyVim](https://www.lazyvim.org/) மீது கட்டமைக்கப்பட்டுள்ளது. இது அருமை.
 
 ## LazyVim அடிப்படைகள்
 

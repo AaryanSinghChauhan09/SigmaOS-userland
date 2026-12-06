@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Panel automaticky zobrazí vaše aktuálne rozloženie klávesnice, keď budete 
 Kliknite pravým tlačidlom na hodiny v paneli a cyklicky prepínajte medzi bežnými formátmi vrátane 12-hodinových. Formát môžete nastaviť aj priamo:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Zobrazí sa nedeľa 10:55 AM.
 
 ### Ako zmeniť časové pásmo?
 
-Spustite _Nastavenie > Región > Časové pásmo_ v ponuke Omarchy a vyberte zo zoznamu. Ak je časové pásmo správne, ale samotné hodiny sa posunuli, _Aktualizácia > Čas_ za vás reštartuje synchronizáciu času.
+Spustite _Nastavenie > Región > Časové pásmo_ v ponuke SigmaOS a vyberte zo zoznamu. Ak je časové pásmo správne, ale samotné hodiny sa posunuli, _Aktualizácia > Čas_ za vás reštartuje synchronizáciu času.
 
 ### Ako zmeniť DNS, zdieľať Wi-Fi alebo skontrolovať rýchlosť pripojenia?
 
@@ -36,7 +36,7 @@ To všetko nájdete v časti [sieťové nastavenia](35-networking.md).
 
 ### Ako skontrolovať, aký rýchly je môj disk?
 
-_Spúšťač > Test rýchlosti > Test rýchlosti disku_ meria aktuálnu rýchlosť čítania a zápisu na vašom disku, alebo `omarchy disk speedtest` z terminálu.
+_Spúšťač > Test rýchlosti > Test rýchlosti disku_ meria aktuálnu rýchlosť čítania a zápisu na vašom disku, alebo `sigmaos disk speedtest` z terminálu.
 
 ### Ako pridať tlačiareň?
 
@@ -56,15 +56,15 @@ Uložené snímky obrazovky idú predvolene do `~/Pictures/Screenshots`. Ak chce
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-To isté môžete urobiť pre nahrávky obrazovky pomocou `OMARCHY_SCREENRECORD_DIR`.
+To isté môžete urobiť pre nahrávky obrazovky pomocou `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap vytvorí svoj adresár pre snímky obrazovky automaticky. Adresár pre nahrávky obrazovky si vytvorte sami a potom reštartujte Omarchy, aby sa ktorákoľvek zmena prostredia prejavila.
+Omasnap vytvorí svoj adresár pre snímky obrazovky automaticky. Adresár pre nahrávky obrazovky si vytvorte sami a potom reštartujte SigmaOS, aby sa ktorákoľvek zmena prostredia prejavila.
 
 ### Ako rozbehnúť reproduktory + webkameru na mojom Apple Studio Display?
 
 Človek by čakal, že všetko bude fungovať len po zapojení USB C, ale bohužiaľ to tak nie je. Riešenie, ktoré som našiel a vďaka ktorému to funguje spoľahlivo, je použiť [kábel WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Potom reproduktory a webkamera fungujú ako po masle.
 
-Pamätajte, že v Omarchy máte zabudované ovládanie jasu pre Apple displeje (Studio aj XDR) pomocou bežných klávesov na ovládanie jasu na klávesnici.
+Pamätajte, že v SigmaOS máte zabudované ovládanie jasu pre Apple displeje (Studio aj XDR) pomocou bežných klávesov na ovládanie jasu na klávesnici.
 
 ### Ako sa zbaviť všetkého softvéru navyše?
 
@@ -72,7 +72,7 @@ Ak nechcete programy ako Obsidian alebo LibreOffice alebo čokoľvek iné z pred
 
 Spustite _Odstrániť > Balíček_, aby ste videli každý nainštalovaný balíček. Potom môžete klávesom tab vybrať ľubovoľný balíček, ktorý chcete odstrániť, a klávesom return začať odstraňovať všetko, čo ste vybrali.
 
-A z ponuky Omarchy môžete použiť _Odstrániť > Webová aplikácia_ na odstránenie ktorejkoľvek z predinštalovaných webových aplikácií, ktoré nechcete.
+A z ponuky SigmaOS môžete použiť _Odstrániť > Webová aplikácia_ na odstránenie ktorejkoľvek z predinštalovaných webových aplikácií, ktoré nechcete.
 
 Alebo spustite _Odstrániť > Predinštalované_ a jedným ťahom vymetiete všetky predinštalované doplnky — webové aplikácie, TUI a voliteľné aplikácie. Klávesové skratky, ktoré ich spúšťali, zmiznú spolu s nimi, takže vám zostane čistý štít skratiek, ktorý si zaplníte vlastnými v `~/.config/hypr/bindings.lua`.
 

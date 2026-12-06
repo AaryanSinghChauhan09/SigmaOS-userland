@@ -1,10 +1,10 @@
 # Web-Apps
 
-Du kannst deine eigenen Web-Apps über _Install > Web App_ im Omarchy-Menü (`Super + Space`) hinzufügen. Es fragt dich nach dem App-Namen, der App-URL und der Icon-URL, falls es das Icon nicht über das Favicon abrufen kann. Tolle PNG-Icons für viele beliebte Web-Apps findest du auf [Dashboard Icons](https://dashboardicons.com).
+Du kannst deine eigenen Web-Apps über _Install > Web App_ im SigmaOS-Menü (`Super + Space`) hinzufügen. Es fragt dich nach dem App-Namen, der App-URL und der Icon-URL, falls es das Icon nicht über das Favicon abrufen kann. Tolle PNG-Icons für viele beliebte Web-Apps findest du auf [Dashboard Icons](https://dashboardicons.com).
 
 Sie sind dann über den App Launcher (`Super + Space`) erreichbar und nutzen das wunderschöne rahmenlose Web-App-Fenster.
 
-Wenn du eine Web-App entfernen möchtest, gehe einfach zu _Remove > Web App_ im Omarchy-Menü.
+Wenn du eine Web-App entfernen möchtest, gehe einfach zu _Remove > Web App_ im SigmaOS-Menü.
 
 Am besten meldest du dich bei all deinen Konten in einem normalen Browser an, bevor du die Web-App-Verknüpfungen verwendest. Der schlanke Wrapper-Rahmen funktioniert nicht gut mit 1password, deshalb ist es einfach einfacher, dich vorher direkt anzumelden.
 
@@ -12,17 +12,17 @@ Alle Tastaturkürzel für diese Web-Apps können in `~/.config/hypr/bindings.lua
 
 Wenn du in einer Web-App bist, kannst du die aktuelle URL mit `Shift + Alt + L` in die Zwischenablage kopieren.
 
-Standardmäßig liefert Omarchy bereits eine Auswahl an Standard-Apps mit:
+Standardmäßig liefert SigmaOS bereits eine Auswahl an Standard-Apps mit:
 
 ## HEY
 
-[HEY](https://www.hey.com/) ist ein E-Mail- und Kalenderdienst, der eine großartige Alternative für alle ist, die Gmail, Outlook oder Apple Mail leid sind. Er wird von [37signals](https://37signals.com/) entwickelt, wo Omarchy seinen Ursprung hat.
+[HEY](https://www.hey.com/) ist ein E-Mail- und Kalenderdienst, der eine großartige Alternative für alle ist, die Gmail, Outlook oder Apple Mail leid sind. Er wird von [37signals](https://37signals.com/) entwickelt, wo SigmaOS seinen Ursprung hat.
 
 Du kannst HEY Email mit `Super + Shift + E` starten, mit `Super + Shift + Alt + E` direkt zum Verfassen einer neuen E-Mail springen und HEY Calendar mit `Super + Shift + C` starten.
 
 ## Basecamp
 
-[Basecamp](https://basecamp.com/) ist ein Projektmanagement-Dienst, der kleinen Teams hilft, schneller voranzukommen und mehr Fortschritte zu machen. Statt ein Flickwerk aus Trello, Slack, Asana, Notion oder was auch immer zusammenzustückeln, kannst du mit Basecamp alles an einem Ort haben. Er wird von [37signals](https://37signals.com/) entwickelt, wo Omarchy seinen Ursprung hat.
+[Basecamp](https://basecamp.com/) ist ein Projektmanagement-Dienst, der kleinen Teams hilft, schneller voranzukommen und mehr Fortschritte zu machen. Statt ein Flickwerk aus Trello, Slack, Asana, Notion oder was auch immer zusammenzustückeln, kannst du mit Basecamp alles an einem Ort haben. Er wird von [37signals](https://37signals.com/) entwickelt, wo SigmaOS seinen Ursprung hat.
 
 Du kannst Basecamp über den Application Launcher (`Super + Space`) starten
 
@@ -42,7 +42,7 @@ Du kannst Grok mit `Super + Shift + Alt + A` starten.
 
 [WhatsApp](https://www.whatsapp.com/) ist einer der beliebtesten Nachrichtendienste der Welt, und die Web-Version ist eine großartige Option für Linux.
 
-Du kannst WhatsApp mit `Super + Shift + Alt + G` starten. Es öffnet sich mit Omarchys WhatsApp Slim-Erweiterung, durch die es deinem Theme folgt und die Chat-Liste einklappt, wenn das Fenster schmal ist.
+Du kannst WhatsApp mit `Super + Shift + Alt + G` starten. Es öffnet sich mit SigmaOSs WhatsApp Slim-Erweiterung, durch die es deinem Theme folgt und die Chat-Liste einklappt, wenn das Fenster schmal ist.
 
 ## Google-Apps
 
@@ -70,19 +70,19 @@ Du startest Netflix über den Application Launcher (`Super + Space`).
 
 ## Zoom
 
-[Zoom](https://zoom.us/) ist das beliebteste Videochat-System in den USA. Großartige Verbindungen auf der ganzen Welt. Und 40-minütige Meetings können ohne kostenpflichtiges Konto abgehalten werden. Omarchy verpackt den Web-Client von Zoom, und Zoom-Meeting-Links öffnen sich direkt darin.
+[Zoom](https://zoom.us/) ist das beliebteste Videochat-System in den USA. Großartige Verbindungen auf der ganzen Welt. Und 40-minütige Meetings können ohne kostenpflichtiges Konto abgehalten werden. SigmaOS verpackt den Web-Client von Zoom, und Zoom-Meeting-Links öffnen sich direkt darin.
 
 Du startest Zoom über den Application Launcher (`Super + Space`).
 
 ## Discord
 
-[Discord](https://discord.com/) ist der Ort, an dem sich die meisten Gaming- und Open-Source-Communitys treffen, darunter auch [Omarchys eigene](https://discord.gg/tXFUdasqhY).
+[Discord](https://discord.com/) ist der Ort, an dem sich die meisten Gaming- und Open-Source-Communitys treffen, darunter auch [SigmaOSs eigene](https://discord.gg/tXFUdasqhY).
 
 Du startest Discord über den Application Launcher (`Super + Space`).
 
 ## Microsoft-Apps
 
-Wähle _Install > Service > Microsoft_, um Outlook, Word, Excel, PowerPoint, Teams und OneDrive als Web-Apps hinzuzufügen. Jede App hat ihren eigenen Launcher und öffnet sich direkt, unter Verwendung der kommerziellen Microsoft 365-URLs und deines vorhandenen Browserprofils. Sie öffnen sich in denselben Browser-App-Fenstern wie die anderen Web-Apps von Omarchy; sie installieren nicht den separaten Teams for Linux-Client.
+Wähle _Install > Service > Microsoft_, um Outlook, Word, Excel, PowerPoint, Teams und OneDrive als Web-Apps hinzuzufügen. Jede App hat ihren eigenen Launcher und öffnet sich direkt, unter Verwendung der kommerziellen Microsoft 365-URLs und deines vorhandenen Browserprofils. Sie öffnen sich in denselben Browser-App-Fenstern wie die anderen Web-Apps von SigmaOS; sie installieren nicht den separaten Teams for Linux-Client.
 
 Entferne das Bundle mit _Remove > Services > Microsoft_ oder entferne einzelne Apps mit _Remove > Web App_. Du kannst über _Install > Web App_ auch nur die Apps installieren, die du möchtest.
 
@@ -91,7 +91,7 @@ Für eine behördliche oder souveräne Cloud bearbeite die URL in der `Exec=`-Ze
 Um berufliche Anmeldungen getrennt zu halten, hänge an die `Exec=`-Zeile jedes Launchers ein Browser-Datenverzeichnis an:
 
 ```ini
-Exec=omarchy-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
+Exec=sigmaos-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
 ```
 
-Ersetze das Beispielverzeichnis durch einen absoluten Pfad deiner Wahl und verwende für alle sechs Launcher denselben Pfad, um berufliche Anmeldungen zwischen ihnen zu teilen. Die Web-Apps verwenden den von Omarchy ausgewählten unterstützten Browser und fallen auf Chrome zurück, wenn der Standardbrowser nicht unterstützt wird.
+Ersetze das Beispielverzeichnis durch einen absoluten Pfad deiner Wahl und verwende für alle sechs Launcher denselben Pfad, um berufliche Anmeldungen zwischen ihnen zu teilen. Die Web-Apps verwenden den von SigmaOS ausgewählten unterstützten Browser und fallen auf Chrome zurück, wenn der Standardbrowser nicht unterstützt wird.

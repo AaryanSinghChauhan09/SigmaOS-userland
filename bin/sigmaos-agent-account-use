@@ -1,15 +1,15 @@
 #!/bin/bash
 
-# omarchy:summary=Choose which Claude, Codex, or Grok account sessions use
-# omarchy:args=[claude|codex|grok] [account|next]
-# omarchy:examples=omarchy agent account use work | omarchy agent account use main | omarchy agent account use codex next
+# sigmaos:summary=Choose which Claude, Codex, or Grok account sessions use
+# sigmaos:args=[claude|codex|grok] [account|next]
+# sigmaos:examples=sigmaos agent account use work | sigmaos agent account use main | sigmaos agent account use codex next
 
 set -uo pipefail
 
 # The provider can be left out when it's your default agent:
-# `omarchy agent account use work`.
+# `sigmaos agent account use work`.
 if [[ ${1:-} != "claude" && ${1:-} != "codex" && ${1:-} != "grok" ]]; then
-  default=$(omarchy-default-agent)
+  default=$(sigmaos-default-agent)
   [[ $default == "claude" || $default == "codex" || $default == "grok" ]] && set -- "$default" "$@"
 fi
 
@@ -18,12 +18,12 @@ claude) name="Claude" ;;
 codex) name="Codex" ;;
 grok) name="Grok" ;;
 *)
-  echo "Usage: omarchy-agent-account-use [claude|codex|grok] [account|next]" >&2
+  echo "Usage: sigmaos-agent-account-use [claude|codex|grok] [account|next]" >&2
   exit 1
   ;;
 esac
 
-result=$(omarchy-agent-account-state use "$1" "${2:-next}") || exit 1
+result=$(sigmaos-agent-account-state use "$1" "${2:-next}") || exit 1
 
 # Who running sessions are on, which differs from the previous choice while an
 # earlier switch is still held back.
@@ -39,8 +39,8 @@ elif [[ $seated == "true" ]]; then
   # The login moved into the home every session runs in, so running sessions
   # pick it up on their next message.
   echo "$name sessions now use $active, running ones included."
-  omarchy-notification-send -g 󰚩 "$(omarchy-i18n agents.sessionsUse "$name" "$label")" "$(omarchy-i18n agents.runningFollow)"
-  omarchy-agent-usage-update --limits-only "$1" >/dev/null 2>&1 &
+  sigmaos-notification-send -g 󰚩 "$(sigmaos-i18n agents.sessionsUse "$name" "$label")" "$(sigmaos-i18n agents.runningFollow)"
+  sigmaos-agent-usage-update --limits-only "$1" >/dev/null 2>&1 &
 else
   echo "New $name sessions now use $active. Running sessions stay on $running."
   holders=$(jq -r '.holders | map(tostring) | join(" ")' <<<"$result")
@@ -50,7 +50,7 @@ else
     echo "Sessions started as $label still hold its login (pid $holders). Once they quit, running sessions move to it too."
   fi
   # The headline leaves out the plan, so it stays on one line.
-  omarchy-notification-send -g 󰚩 "$(omarchy-i18n agents.newSessionsUse "$name" "$label")" "$(omarchy-i18n agents.runningStayOn "$running")"
+  sigmaos-notification-send -g 󰚩 "$(sigmaos-i18n agents.newSessionsUse "$name" "$label")" "$(sigmaos-i18n agents.runningStayOn "$running")"
   # The usage record's own limits describe the active account.
-  omarchy-agent-usage-update --limits-only "$1" >/dev/null 2>&1 &
+  sigmaos-agent-usage-update --limits-only "$1" >/dev/null 2>&1 &
 fi

@@ -10,7 +10,7 @@ A kártyák azt kínálják, amit hordoznak: _Kód másolása_ az ellenőrző k�
 
 A `Super + ,` bezárja a legújabb értesítést, vagy megnyitja, amire mutat, ha felkínálja azt, a `Super + Alt + ,` csak az utolsót zárja be, a `Super + Shift + ,` mindet bezárja, a `Super + Shift + Alt + ,` pedig megnyitja az előzményeket. Ha egér nélkül használnád őket, nyomd meg a `Super + Ctrl + ,` billentyűkombinációt. A legújabb értesítés lesz kiválasztva, a gombjai pedig számozva jelennek meg: nyomj meg egy számot az egyik használatához, `Enter` billentyűt az értesítésre kattintáshoz, `↑` és `↓` billentyűt az értesítések közötti mozgáshoz, `Delete` billentyűt az egyik bezárásához, és `Esc` billentyűt a billentyűzet visszaadásához. Néhány másodpercnyi tétlenség után magától is elenged.
 
-Az értesítések némítása visszatartja őket, kivéve az Omarchy saját megerősítéseit, a vészjelzéseket és az ellenőrző kódokat, amelyeket egy pillanattal ezelőtt kértél. Az utolsó néhányat, akár visszatartották őket, akár nem, a `Super + Shift + Alt + ,` billentyűkombinációval teheted vissza a képernyőre. Az előzményeket egy napig őrzi meg.
+Az értesítések némítása visszatartja őket, kivéve az SigmaOS saját megerősítéseit, a vészjelzéseket és az ellenőrző kódokat, amelyeket egy pillanattal ezelőtt kértél. Az utolsó néhányat, akár visszatartották őket, akár nem, a `Super + Shift + Alt + ,` billentyűkombinációval teheted vissza a képernyőre. Az előzményeket egy napig őrzi meg.
 
 ## Gyorsbillentyűs értesítések
 
@@ -26,7 +26,7 @@ Az értesítések némítása visszatartja őket, kivéve az Omarchy saját mege
 
  ![notice-weather](images/notice-weather.webp)
 
-A helyet az IP-címed alapján határozza meg, ami általában elég pontos, de nem mindig. Rögzítheted az `omarchy weather location --set Malibu` paranccsal, vagy pontos lehetsz koordináták hozzáadásával: `omarchy weather location --set Malibu 34.0259,-118.7798`. Futtasd önmagában az `omarchy weather location` parancsot, hogy lásd, hol gondol téged, a `--clear` kapcsolóval pedig visszatérhetsz az automatikus érzékeléshez.
+A helyet az IP-címed alapján határozza meg, ami általában elég pontos, de nem mindig. Rögzítheted az `sigmaos weather location --set Malibu` paranccsal, vagy pontos lehetsz koordináták hozzáadásával: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Futtasd önmagában az `sigmaos weather location` parancsot, hogy lásd, hol gondol téged, a `--clear` kapcsolóval pedig visszatérhetsz az automatikus érzékeléshez.
 
 ### Akkumulátor
 

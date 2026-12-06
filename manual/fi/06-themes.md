@@ -1,8 +1,8 @@
 # Teemat
 
-Omarchyssa on mukana kaksikymmentäkolme kaunista teemaa. Voit valita niiden välillä Omarchy-valikon kohdasta _Ulkoasu > Teema_ (`Super + Space`) tai siirtyä suoraan teemavalitsimeen näppäinyhdistelmällä `Super + Ctrl + T`.
+SigmaOSssa on mukana kaksikymmentäkolme kaunista teemaa. Voit valita niiden välillä SigmaOS-valikon kohdasta _Ulkoasu > Teema_ (`Super + Space`) tai siirtyä suoraan teemavalitsimeen näppäinyhdistelmällä `Super + Ctrl + T`.
 
-Jokainen teema tyylittää työpöydän, terminaalin, neovimin, aktiivisuusnäytön (btop), selaimesi (Chrome, Chromium, Edge tai Brave) ja koko Omarchy-kuoren: yläpalkin, valikon, ilmoitukset, OSD:n ja lukitusnäytön. (Obsidianissa sinun on valittava Omarchy-teema manuaalisesti sovelluksen sisältä kohdasta _Ulkoasu > Teemat_).
+Jokainen teema tyylittää työpöydän, terminaalin, neovimin, aktiivisuusnäytön (btop), selaimesi (Chrome, Chromium, Edge tai Brave) ja koko SigmaOS-kuoren: yläpalkin, valikon, ilmoitukset, OSD:n ja lukitusnäytön. (Obsidianissa sinun on valittava SigmaOS-teema manuaalisesti sovelluksen sisältä kohdasta _Ulkoasu > Teemat_).
 
 Teemoilla on joukko taustakuvia, joiden välillä voit valita näppäinyhdistelmällä `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Sovelluskäynnistimen ja telakan kuvakkeet piirretään teemasi väreissä, jote
 - _Arcade_ piirtää samat sovellukset 8-bittisenä pikselitaiteena, niin kuin vanha pelikonsoli piirtäisi.
 - _Original_ näyttää jokaisen sovelluksen kuvakkeella, jonka sen tekijä on sille antanut.
 
-Voit asentaa jonkun toisen tekemän kuvakejoukon kohdasta _Asenna > Tyyli > Kuvakkeet_ (tai komennolla `omarchy icons install <git url>`), ja poistaa sen uudelleen kohdasta _Poista > Kuvakkeet_. _Päivitä > Lisäkuvakkeet_ hakee asentamiesi joukkojen uusimman version.
+Voit asentaa jonkun toisen tekemän kuvakejoukon kohdasta _Asenna > Tyyli > Kuvakkeet_ (tai komennolla `sigmaos icons install <git url>`), ja poistaa sen uudelleen kohdasta _Poista > Kuvakkeet_. _Päivitä > Lisäkuvakkeet_ hakee asentamiesi joukkojen uusimman version.
 
-Tehdäksesi oman joukkosi laita kuvakkeesi hakemistoon `~/.config/omarchy/icons/<name>/`, yksi tiedosto sovellusta kohden, nimettynä sovelluksen `.desktop`-tiedoston `Icon=`-rivin mukaan. `.svg`-päätteinen tiedosto näytetään sellaisenaan. `.svg.tpl`-päätteinen tiedosto piirretään teeman väreissä: kirjoita `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` tai `{{ icon_shadow }}` kohtaan, johon väri tulee. Oletusjoukko hakemistossa `/usr/share/omarchy/icons/papercraft/` on hyvä lähtökohta. Lisää `preview.png` näyttääksesi joukkosi valitsimessa; ilman sitä Omarchy piirtää esikatselun kuvakkeistasi. Muuttaaksesi oletusjoukon yksittäistä kuvaketta laita oma versiosi hakemistoon `~/.config/omarchy/icons/papercraft/`.
+Tehdäksesi oman joukkosi laita kuvakkeesi hakemistoon `~/.config/sigmaos/icons/<name>/`, yksi tiedosto sovellusta kohden, nimettynä sovelluksen `.desktop`-tiedoston `Icon=`-rivin mukaan. `.svg`-päätteinen tiedosto näytetään sellaisenaan. `.svg.tpl`-päätteinen tiedosto piirretään teeman väreissä: kirjoita `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` tai `{{ icon_shadow }}` kohtaan, johon väri tulee. Oletusjoukko hakemistossa `/usr/share/sigmaos/icons/papercraft/` on hyvä lähtökohta. Lisää `preview.png` näyttääksesi joukkosi valitsimessa; ilman sitä SigmaOS piirtää esikatselun kuvakkeistasi. Muuttaaksesi oletusjoukon yksittäistä kuvaketta laita oma versiosi hakemistoon `~/.config/sigmaos/icons/papercraft/`.
 
 ### Avausnäytöt
 

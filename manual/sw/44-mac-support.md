@@ -1,10 +1,10 @@
 # Usaidizi wa Mac
 
-## Omarchy kwa Apple Silicon
+## SigmaOS kwa Apple Silicon
 
-Omarchy kwa Apple Silicon ni suluhisho rasmi la Omacom, iliyotolewa kwa mara ya kwanza na Omarchy 4.5. Inasakinishwa kando ya macOS, na unachagua kati ya hizo mbili Mac yako inapoanza.
+SigmaOS kwa Apple Silicon ni suluhisho rasmi la Omacom, iliyotolewa kwa mara ya kwanza na SigmaOS 4.5. Inasakinishwa kando ya macOS, na unachagua kati ya hizo mbili Mac yako inapoanza.
 
-Umepokea arifa kuhusu Omarchy Mac? Nenda kwenye [Kutoka Omarchy Mac](#coming-from-omarchy-mac).
+Umepokea arifa kuhusu SigmaOS Mac? Nenda kwenye [Kutoka SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Inafanya kazi kwenye Mac hizi:
 
@@ -20,39 +20,39 @@ Inafanya kazi kwenye Mac hizi:
 
 Mac za M4 na mpya zaidi bado haziungwi mkono. Usaidizi wa M4 unajaribiwa kwenye chaneli ya edge na utakuja baadaye. Kisakinishi hukagua Mac yako kabla ya kubadilisha chochote.
 
-Kwenye Mac yoyote ya Apple Silicon, ikijumuisha M4 na mpya zaidi, unaweza kuendesha Omarchy kwenye mashine pepe ukitumia [Try Omarchy](https://github.com/omacom/try-omarchy).
+Kwenye Mac yoyote ya Apple Silicon, ikijumuisha M4 na mpya zaidi, unaweza kuendesha SigmaOS kwenye mashine pepe ukitumia [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Unachohitaji
 
 - macOS 15 Sequoia au mpya zaidi, na akaunti ya msimamizi
-- Nafasi tupu ya diski kwa ajili ya Omarchy. Kisakinishi hupendekeza ukubwa na hukuruhusu kuubadilisha.
+- Nafasi tupu ya diski kwa ajili ya SigmaOS. Kisakinishi hupendekeza ukubwa na hukuruhusu kuubadilisha.
 - Nakala rudufu ya Mac yako, nishati, na muunganisho wa intaneti. Usakinishaji hupakua gigabaiti kadhaa.
 
 ### Kusakinisha
 
-Unasakinisha kutoka macOS. Sakinisha Omarchy Installer ukitumia [Homebrew](https://brew.sh):
+Unasakinisha kutoka macOS. Sakinisha SigmaOS Installer ukitumia [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Au pakua Omarchy Installer mpya zaidi kutoka [ukurasa wake wa matoleo](https://github.com/omacom/omarchy-mac-installer/releases) na uifungue.
+Au pakua SigmaOS Installer mpya zaidi kutoka [ukurasa wake wa matoleo](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) na uifungue.
 
-Kisakinishi hukagua Mac yako, hukuonyesha mpango, na hutengeneza nafasi kwa ajili ya Omarchy kwa kupunguza sehemu ya diski ya macOS. macOS hubaki kwenye diski na hakuna diski ya USB inayohitajika. Hatua ya kwanza ikikamilika, hukuongoza kukamilisha usanidi katika macOS Recovery: zima, shikilia kitufe cha kuwasha hadi "Loading startup options" ionekane, chagua Omarchy, na ufuate hatua.
+Kisakinishi hukagua Mac yako, hukuonyesha mpango, na hutengeneza nafasi kwa ajili ya SigmaOS kwa kupunguza sehemu ya diski ya macOS. macOS hubaki kwenye diski na hakuna diski ya USB inayohitajika. Hatua ya kwanza ikikamilika, hukuongoza kukamilisha usanidi katika macOS Recovery: zima, shikilia kitufe cha kuwasha hadi "Loading startup options" ionekane, chagua SigmaOS, na ufuate hatua.
 
-Katika kuwasha kwa mara ya kwanza, Omarchy huomba nenosiri linalosimba diski yake kwa njia fiche. Hakuna ufunguo wa kurejesha: ukisahau nenosiri, faili zako za Omarchy haziwezi kurejeshwa.
+Katika kuwasha kwa mara ya kwanza, SigmaOS huomba nenosiri linalosimba diski yake kwa njia fiche. Hakuna ufunguo wa kurejesha: ukisahau nenosiri, faili zako za SigmaOS haziwezi kurejeshwa.
 
-Ili kubadilisha kati ya Omarchy na macOS baadaye, zima, kisha shikilia kitufe cha kuwasha hadi chaguo za kuanzisha zionekane na uchague moja.
+Ili kubadilisha kati ya SigmaOS na macOS baadaye, zima, kisha shikilia kitufe cha kuwasha hadi chaguo za kuanzisha zionekane na uchague moja.
 
-### Kutoka Omarchy Mac
+### Kutoka SigmaOS Mac
 
-Omarchy Mac sasa ni sehemu ya Omarchy kwa Apple Silicon, na kila Mac iliyoiendesha inaungwa mkono. Usakinishaji wako wa sasa unaendelea kufanya kazi, na vifurushi vyake vya mfumo bado husasishwa, lakini haupati tena sasisho za Omarchy. Hakuna tarehe ya mwisho na hakuna uboreshaji wa mahali palepale: unatengeneza nakala rudufu, unaondoa usakinishaji wa zamani, unasakinisha upya, na unarejesha. Hatua 2 hadi 5 hufanyika katika macOS, kwa hiyo fungua ukurasa huu kwenye simu yako kabla ya kuanzisha upya.
+SigmaOS Mac sasa ni sehemu ya SigmaOS kwa Apple Silicon, na kila Mac iliyoiendesha inaungwa mkono. Usakinishaji wako wa sasa unaendelea kufanya kazi, na vifurushi vyake vya mfumo bado husasishwa, lakini haupati tena sasisho za SigmaOS. Hakuna tarehe ya mwisho na hakuna uboreshaji wa mahali palepale: unatengeneza nakala rudufu, unaondoa usakinishaji wa zamani, unasakinisha upya, na unarejesha. Hatua 2 hadi 5 hufanyika katika macOS, kwa hiyo fungua ukurasa huu kwenye simu yako kabla ya kuanzisha upya.
 
-1. **Tengeneza nakala rudufu kutoka Omarchy, nje ya Mac.** Kuondoa usakinishaji wa zamani huufuta, na macOS haiwezi kusoma diski ya Omarchy. Nakili folda yako ya nyumbani kwenye diski ya nje au kompyuta nyingine, ikijumuisha funguo za SSH na GPG, wasifu wa kivinjari na kazi ambayo haijasukumwa. Hifadhi orodha yako ya vifurushi ukitumia `pacman -Qqe > ~/packages.txt`. Tengeneza nakala rudufu ya macOS pia, kwa kuwa kuondoa na kusakinisha vyote hubadilisha ukubwa wa diski yake.
+1. **Tengeneza nakala rudufu kutoka SigmaOS, nje ya Mac.** Kuondoa usakinishaji wa zamani huufuta, na macOS haiwezi kusoma diski ya SigmaOS. Nakili folda yako ya nyumbani kwenye diski ya nje au kompyuta nyingine, ikijumuisha funguo za SSH na GPG, wasifu wa kivinjari na kazi ambayo haijasukumwa. Hifadhi orodha yako ya vifurushi ukitumia `pacman -Qqe > ~/packages.txt`. Tengeneza nakala rudufu ya macOS pia, kwa kuwa kuondoa na kusakinisha vyote hubadilisha ukubwa wa diski yake.
 2. **Anzisha Mac yako katika macOS.** Zima, shikilia kitufe cha kuwasha hadi chaguo za kuanzisha zionekane, na uchague macOS.
-3. **Sakinisha Omarchy Installer** kama inavyoonyeshwa katika [Kusakinisha](#installing).
-4. **Ondoa usakinishaji wa zamani.** Fungua Omarchy Installer na uchague Installation > Remove Omarchy. Inaonyesha kitakachofutwa na hurudisha nafasi kwa macOS. Kama haitambui usakinishaji wako, husimama bila kubadilisha diski. Omba msaada katika [Discord](https://discord.gg/tXFUdasqhY) badala ya kufuta sehemu za diski kwa mkono, jambo linaloweza kufuta macOS.
-5. **Sakinisha Omarchy kwa Apple Silicon** ukitumia kisakinishi.
+3. **Sakinisha SigmaOS Installer** kama inavyoonyeshwa katika [Kusakinisha](#installing).
+4. **Ondoa usakinishaji wa zamani.** Fungua SigmaOS Installer na uchague Installation > Remove SigmaOS. Inaonyesha kitakachofutwa na hurudisha nafasi kwa macOS. Kama haitambui usakinishaji wako, husimama bila kubadilisha diski. Omba msaada katika [Discord](https://discord.gg/tXFUdasqhY) badala ya kufuta sehemu za diski kwa mkono, jambo linaloweza kufuta macOS.
+5. **Sakinisha SigmaOS kwa Apple Silicon** ukitumia kisakinishi.
 6. **Rejesha faili zako.** Rudisha mipangilio yako kipande kimoja baada ya kingine badala ya kunakili `~/.config` yote juu ya chaguo-msingi mpya, kwa kuwa mipangilio ya zamani inaweza kuzibatilisha.
 
 ### Vizuri kujua
@@ -60,17 +60,17 @@ Omarchy Mac sasa ni sehemu ya Omarchy kwa Apple Silicon, na kila Mac iliyoiendes
 - Kwenye MacBook za M1 na M2, amka kutoka usingizini kwa kufungua kifuniko au kubonyeza kitufe cha kuwasha.
 - Maswali au matatizo: uliza katika [Discord](https://discord.gg/tXFUdasqhY) yetu.
 
-[README ya kisakinishi](https://github.com/omacom/omarchy-mac-installer#readme) inashughulikia chaneli za matoleo, kusasisha kisakinishi na kuondoa Omarchy.
+[README ya kisakinishi](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) inashughulikia chaneli za matoleo, kusasisha kisakinishi na kuondoa SigmaOS.
 
 ## Mac za Intel
 
-Katika jaribio rahisi, tuliweza kupata ongezeko la utendaji la 36% kwenye MacBook Pro ya 2019 kwa kusakinisha tu Omarchy.
+Katika jaribio rahisi, tuliweza kupata ongezeko la utendaji la 36% kwenye MacBook Pro ya 2019 kwa kusakinisha tu SigmaOS.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Kusakinisha Omarchy kwenye Mac
+### Kusakinisha SigmaOS kwenye Mac
 
-Omarchy kwa sasa inaunga mkono kuwa mfumo wa uendeshaji **pekee** uliosakinishwa. Wakati wa usakinishaji, diski itafutwa na MacOS haitaweza kuwashwa tena.
+SigmaOS kwa sasa inaunga mkono kuwa mfumo wa uendeshaji **pekee** uliosakinishwa. Wakati wa usakinishaji, diski itafutwa na MacOS haitaweza kuwashwa tena.
 
 Bado unaweza kuirejesha baadaye kupitia Internet Recovery ukipenda.
 
@@ -99,13 +99,13 @@ Kisakinishi hugundua vifaa vya Mac na kutumia marekebisho yanayohitajika kiotoma
 
 ### Vikwazo Vinavyojulikana
 
-Wanachama wa jamii wanaendelea kufanyia kazi suluhisho la changamoto hizi kwa hiyo kama hizi zinakusumbua, jiunge na #omarchy-on-other katika [Discord](https://discord.gg/tXFUdasqhY) yetu na uone kama kuna mbinu zozote za kisasa za kuzitatua.
+Wanachama wa jamii wanaendelea kufanyia kazi suluhisho la changamoto hizi kwa hiyo kama hizi zinakusumbua, jiunge na #sigmaos-on-other katika [Discord](https://discord.gg/tXFUdasqhY) yetu na uone kama kuna mbinu zozote za kisasa za kuzitatua.
 
 #### FaceTime HD Camera
 
 Kiendeshi cha kamera hukwamisha mashine kikipakiwa wakati Mac inapokuwa katika hibernation, kwa hiyo hupakuliwa kwanza. Hakiwezi kupakuliwa wakati programu ina kamera wazi, kwa hiyo hibernation hubatilishwa kwa arifa inayotaja programu: ifunge na uingie katika hibernation tena. Hiyo inajumuisha kuingia katika hibernation kiotomatiki betri ikiwa katika hali mbaya, na suspend-then-hibernate, ambayo hukataliwa kabla haijasitisha. Usitishaji wa kawaida hukataliwa na kiendeshi chenyewe wakati kamera iko wazi, bila arifa.
 
-Programu dhibiti ya kamera hupakuliwa kutoka Apple, kwa hiyo kamera hufanya kazi tu mara Mac inapokuwa imekuwa mtandaoni. Upakuaji huanza wakati wa kuwasha na hujaribiwa tena kila dakika 15 wakati mtandao ndio tatizo; kama faili ya Apple imebadilika, husimama na hungoja sasisho la Omarchy. Kama kamera haionekani, `journalctl -u facetimehd-firmware-fetcher` hueleza kwa nini, `sudo systemctl restart facetimehd-firmware-fetcher` hujaribu tena, na kuwasha upya hupakia kiendeshi kama upakuaji umekamilika lakini kamera bado haipo.
+Programu dhibiti ya kamera hupakuliwa kutoka Apple, kwa hiyo kamera hufanya kazi tu mara Mac inapokuwa imekuwa mtandaoni. Upakuaji huanza wakati wa kuwasha na hujaribiwa tena kila dakika 15 wakati mtandao ndio tatizo; kama faili ya Apple imebadilika, husimama na hungoja sasisho la SigmaOS. Kama kamera haionekani, `journalctl -u facetimehd-firmware-fetcher` hueleza kwa nini, `sudo systemctl restart facetimehd-firmware-fetcher` hujaribu tena, na kuwasha upya hupakia kiendeshi kama upakuaji umekamilika lakini kamera bado haipo.
 
 #### Vifaa vyenye Chipu ya T1
 
@@ -150,4 +150,4 @@ Kwenye miundo hii, kisakinishi huweka kiotomatiki kerneli ya `linux-t2` iliyorek
 - Kidhibiti cha mwangaza hakina athari
 - Usingizi hukwamisha mashine; kuzima na kuwasha tu ndiko huirejesha
 
-Kirekebishaji cha jamii kwa muundo huu hurekebisha onyesho, sauti na mwangaza: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Kirekebishaji cha jamii kwa muundo huu hurekebisha onyesho, sauti na mwangaza: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

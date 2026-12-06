@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ A sáv automatikusan mutatni fogja az aktuális billentyűzetkiosztást, amint t
 Kattints jobb gombbal az órára a sávban, hogy végiglépegethess a gyakori formátumokon, köztük a 12 órásakon is. A formátumot közvetlenül is beállíthatod:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Ez a következőt jeleníti meg: Vasárnap 10:55 AM.
 
 ### Hogyan módosíthatom az időzónámat?
 
-Indítsd el a _Setup > Region > Timezone_ menüpontot az Omarchy menüben, és válassz a listából. Ha az időzóna helyes, de maga az óra eltért, az _Update > Time_ újraindítja neked az időszinkronizálást.
+Indítsd el a _Setup > Region > Timezone_ menüpontot az SigmaOS menüben, és válassz a listából. Ha az időzóna helyes, de maga az óra eltért, az _Update > Time_ újraindítja neked az időszinkronizálást.
 
 ### Hogyan módosíthatom a DNS-emet, oszthatom meg a Wi-Fi-met, vagy ellenőrizhetem a kapcsolatom sebességét?
 
@@ -36,7 +36,7 @@ Mindez a [hálózatkezelés](35-networking.md) részben található.
 
 ### Hogyan ellenőrizhetem, milyen gyors a lemezem?
 
-A _Trigger > Speed Test > Disk Speed Test_ valós időben méri a meghajtód olvasási és írási sebességét, vagy használd az `omarchy disk speedtest` parancsot a terminálból.
+A _Trigger > Speed Test > Disk Speed Test_ valós időben méri a meghajtód olvasási és írási sebességét, vagy használd az `sigmaos disk speedtest` parancsot a terminálból.
 
 ### Hogyan adhatok hozzá nyomtatót?
 
@@ -56,15 +56,15 @@ A mentett képernyőképek alapértelmezés szerint a `~/Pictures/Screenshots` m
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Ugyanezt megteheted a képernyőfelvételeknél is az `OMARCHY_SCREENRECORD_DIR` használatával.
+Ugyanezt megteheted a képernyőfelvételeknél is az `SIGMAOS_SCREENRECORD_DIR` használatával.
 
-Az Omasnap automatikusan létrehozza a képernyőképek könyvtárát. A képernyőfelvételek könyvtárát magad hozd létre, majd indítsd újra az Omarchy rendszert, hogy bármelyik környezeti változtatás érvénybe lépjen.
+Az Omasnap automatikusan létrehozza a képernyőképek könyvtárát. A képernyőfelvételek könyvtárát magad hozd létre, majd indítsd újra az SigmaOS rendszert, hogy bármelyik környezeti változtatás érvénybe lépjen.
 
 ### Hogyan hozhatom működésre a hangszórókat + webkamerát az Apple Studio Display monitoromon?
 
 Azt hinné az ember, hogy minden működik, ha egyszerűen bedugja az USB C-t, de sajnos nem ez a helyzet. A megoldás, amely nálam megbízhatóan működik, [a WJESOG DisplayPort + USB-A => USB-C kábel](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/) használata. Onnantól a hangszórók és a webkamera remekül működnek.
 
-Ne feledd, hogy az Omarchy beépített fényerő-szabályozással rendelkezik az Apple Displays monitorokhoz (Studio és XDR esetén egyaránt) a szokásos billentyűzeti fényerőgombokkal.
+Ne feledd, hogy az SigmaOS beépített fényerő-szabályozással rendelkezik az Apple Displays monitorokhoz (Studio és XDR esetén egyaránt) a szokásos billentyűzeti fényerőgombokkal.
 
 ### Hogyan szabadulhatok meg az összes felesleges szoftvertől?
 
@@ -72,7 +72,7 @@ Ha nem kérsz olyan programokból, mint az Obsidian vagy a LibreOffice, vagy bá
 
 Indítsd el a _Remove > Package_ menüpontot, hogy lásd az összes telepített csomagot. Ezután a tab billentyűvel kiválaszthatod bármelyik eltávolítani kívánt csomagot, és a return billentyűvel elkezdheted az összes kiválasztott elem eltávolítását.
 
-Az Omarchy menü _Remove > Web App_ menüpontjával pedig eltávolíthatod bármelyik előre telepített webalkalmazást, amelyre nincs szükséged.
+Az SigmaOS menü _Remove > Web App_ menüpontjával pedig eltávolíthatod bármelyik előre telepített webalkalmazást, amelyre nincs szükséged.
 
 Vagy indítsd el a _Remove > Preinstalls_ menüpontot, hogy egy menetben kisöpörhesd az összes előre telepített extrát — webalkalmazásokat, TUI-kat és opcionális alkalmazásokat. Az őket indító gyorsbillentyűk velük együtt eltűnnek, így tiszta lappal indulhatsz a billentyűkiosztások terén, amelyeket a sajátjaiddal tölthetsz meg a `~/.config/hypr/bindings.lua` fájlban.
 

@@ -1,8 +1,8 @@
 # 導覽
 
-在 Omarchy 中，一切都透過鍵盤完成 — _一切！_ 系統首次啟動時，你真的光靠滑鼠什麼也做不了。但你可以按下 `Super + Space` 叫出 Omarchy Menu，從這裡你幾乎可以做任何事。
+在 SigmaOS 中，一切都透過鍵盤完成 — _一切！_ 系統首次啟動時，你真的光靠滑鼠什麼也做不了。但你可以按下 `Super + Space` 叫出 SigmaOS Menu，從這裡你幾乎可以做任何事。
 
-但 Omarchy menu 甚至根本不是設計來在大多數時候作為操作系統的主要方式。我們可以比那更快！所有最重要的應用程式都直接綁定到個別快捷鍵。你可以用 `Super + Return` 啟動終端機，用 `Super + Shift + Return` 啟動瀏覽器。試著接連啟動這兩者，你就會看到 Hyprland 平鋪功能的神奇之處：
+但 SigmaOS menu 甚至根本不是設計來在大多數時候作為操作系統的主要方式。我們可以比那更快！所有最重要的應用程式都直接綁定到個別快捷鍵。你可以用 `Super + Return` 啟動終端機，用 `Super + Shift + Return` 啟動瀏覽器。試著接連啟動這兩者，你就會看到 Hyprland 平鋪功能的神奇之處：
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@
 
 ### Dwindle vs 捲動版面配置
 
-Omarchy 的預設版面配置稱為 dwindle。它讓你在單一工作區上開啟的所有視窗始終保持可見，即使必須將它們縮小也一樣。
+SigmaOS 的預設版面配置稱為 dwindle。它讓你在單一工作區上開啟的所有視窗始終保持可見，即使必須將它們縮小也一樣。
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 浮動工作區的運作方式就像傳統桌面：視窗彼此重疊，由你自行移動和調整大小。每個視窗都有一個以你的主題色彩顯示的標題列，附有最小化、最大化和關閉的按鈕。`Super + M` 也會將聚焦的視窗最小化。最小化的視窗會在 dock 中等待；點擊它的 app 即可將它帶回。點擊視窗即可將它移到最前面。從任何邊緣或角落調整它的大小。在標題列上按兩下，即可最大化視窗，同時讓頂部列保持可見，再按兩下即可恢復它原來的大小。Chrome 和其他基於 Chromium 的瀏覽器、Disks 和 Document Viewer 會跳過標題列，改用它們自己的標頭；`Super + Alt + F` 將它們最大化，而 `Super + M` 將它們最小化。
 
-浮動工作區也會顯示一個 dock，其中包含你釘選的 app、所有正在執行的項目，以及 apps 按鈕後方每個 app 的格狀檢視，`Super + Alt + Space` 和 Omarchy menu 中的 _Apps_ 也能開啟它。在格狀檢視中以滑鼠右鍵點擊 app，或按下 `Delete`，即可將它解除安裝。點擊 app 即可開啟它，或將它的視窗移到最前面；再次點擊則可在它的視窗之間循環切換。Files 只會帶回你所在工作區中的一個視窗，否則就會開啟一個新視窗，而 Terminal 和 Agent 則總是啟動另一個，不過最小化的視窗會先回來。以滑鼠中鍵點擊會開啟新視窗。沿著 dock 拖曳圖示即可移動它；將正在執行的 app 拖曳到其他項目之中，便會讓它留在那裡。按滑鼠右鍵即可將 app 留在 dock 中、將它從 dock 移除，或結束它。dock 會避開全螢幕視窗。以滑鼠右鍵點擊 apps 按鈕，即可將 dock 移到另一個邊緣，或讓它隱藏，直到指標抵達其邊緣為止。位置也在 _Appearance > Dock > Dock Position_ 下，而 `omarchy dock position left` 和 `omarchy dock autohide on` 都能從終端機設定這兩者。你留在 dock 中的 app 在未執行時會淡化顯示。
+浮動工作區也會顯示一個 dock，其中包含你釘選的 app、所有正在執行的項目，以及 apps 按鈕後方每個 app 的格狀檢視，`Super + Alt + Space` 和 SigmaOS menu 中的 _Apps_ 也能開啟它。在格狀檢視中以滑鼠右鍵點擊 app，或按下 `Delete`，即可將它解除安裝。點擊 app 即可開啟它，或將它的視窗移到最前面；再次點擊則可在它的視窗之間循環切換。Files 只會帶回你所在工作區中的一個視窗，否則就會開啟一個新視窗，而 Terminal 和 Agent 則總是啟動另一個，不過最小化的視窗會先回來。以滑鼠中鍵點擊會開啟新視窗。沿著 dock 拖曳圖示即可移動它；將正在執行的 app 拖曳到其他項目之中，便會讓它留在那裡。按滑鼠右鍵即可將 app 留在 dock 中、將它從 dock 移除，或結束它。dock 會避開全螢幕視窗。以滑鼠右鍵點擊 apps 按鈕，即可將 dock 移到另一個邊緣，或讓它隱藏，直到指標抵達其邊緣為止。位置也在 _Appearance > Dock > Dock Position_ 下，而 `sigmaos dock position left` 和 `sigmaos dock autohide on` 都能從終端機設定這兩者。你留在 dock 中的 app 在未執行時會淡化顯示。
 
-新的工作區，以及任何你尚未用 `Super + L` 給予其專屬版面配置的工作區，都使用預設版面配置。變更預設會將每個沒有視窗的工作區重置為該預設，而上面有視窗的工作區會保留它目前的版面配置。最小化到 dock 的視窗仍計為它所離開的工作區上的一個視窗。在 _Appearance > Workspace Layout_ 下選取它：Tiling、Scrolling 或 Floating。`omarchy hyprland workspace layout default scrolling` 會從終端機設定它。
+新的工作區，以及任何你尚未用 `Super + L` 給予其專屬版面配置的工作區，都使用預設版面配置。變更預設會將每個沒有視窗的工作區重置為該預設，而上面有視窗的工作區會保留它目前的版面配置。最小化到 dock 的視窗仍計為它所離開的工作區上的一個視窗。在 _Appearance > Workspace Layout_ 下選取它：Tiling、Scrolling 或 Floating。`sigmaos hyprland workspace layout default scrolling` 會從終端機設定它。
 
 ### 將視窗分組
 

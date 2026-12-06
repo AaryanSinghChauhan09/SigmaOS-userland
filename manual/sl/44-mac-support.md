@@ -1,10 +1,10 @@
 # Podpora za Mac
 
-## Omarchy za Apple Silicon
+## SigmaOS za Apple Silicon
 
-Omarchy za Apple Silicon je uradna rešitev Omacom, prvič izdana z Omarchy 4.5. Namesti se poleg macOS, med njima pa izbirate ob zagonu vašega Maca.
+SigmaOS za Apple Silicon je uradna rešitev Omacom, prvič izdana z SigmaOS 4.5. Namesti se poleg macOS, med njima pa izbirate ob zagonu vašega Maca.
 
-Ste prejeli obvestilo o Omarchy Mac? Pojdite na [Prihod iz Omarchy Mac](#coming-from-omarchy-mac).
+Ste prejeli obvestilo o SigmaOS Mac? Pojdite na [Prihod iz SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Deluje na teh Macih:
 
@@ -20,39 +20,39 @@ Deluje na teh Macih:
 
 Maci M4 in novejši še niso podprti. Podpora za M4 se testira na kanalu edge in prihaja naslednja. Namestitveni program preveri vaš Mac, preden karkoli spremeni.
 
-Na kateremkoli Macu z Apple Silicon, vključno z M4 in novejšimi, lahko Omarchy poganjate v virtualni napravi z [Try Omarchy](https://github.com/omacom/try-omarchy).
+Na kateremkoli Macu z Apple Silicon, vključno z M4 in novejšimi, lahko SigmaOS poganjate v virtualni napravi z [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Kaj potrebujete
 
 - macOS 15 Sequoia ali novejši in skrbniški račun
-- Prostor na disku za Omarchy. Namestitveni program predlaga velikost in vam omogoča, da jo spremenite.
+- Prostor na disku za SigmaOS. Namestitveni program predlaga velikost in vam omogoča, da jo spremenite.
 - Varnostno kopijo vašega Maca, napajanje in internetno povezavo. Namestitev prenese več gigabajtov.
 
 ### Namestitev
 
-Nameščate iz macOS. Omarchy Installer namestite s [Homebrew](https://brew.sh):
+Nameščate iz macOS. SigmaOS Installer namestite s [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Ali pa prenesite najnovejši Omarchy Installer z njegove [strani z izdajami](https://github.com/omacom/omarchy-mac-installer/releases) in ga odprite.
+Ali pa prenesite najnovejši SigmaOS Installer z njegove [strani z izdajami](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) in ga odprite.
 
-Namestitveni program preveri vaš Mac, vam pokaže načrt in naredi prostor za Omarchy tako, da skrči particijo macOS. macOS ostane na disku in pogon USB ni potreben. Ko je prva faza končana, vas vodi skozi dokončanje nastavitve v macOS Recovery: zaustavite sistem, držite gumb za vklop, dokler se ne prikaže "Loading startup options", izberite Omarchy in sledite korakom.
+Namestitveni program preveri vaš Mac, vam pokaže načrt in naredi prostor za SigmaOS tako, da skrči particijo macOS. macOS ostane na disku in pogon USB ni potreben. Ko je prva faza končana, vas vodi skozi dokončanje nastavitve v macOS Recovery: zaustavite sistem, držite gumb za vklop, dokler se ne prikaže "Loading startup options", izberite SigmaOS in sledite korakom.
 
-Ob prvem zagonu Omarchy zahteva geslo, ki šifrira njegov disk. Obnovitvenega ključa ni: če geslo pozabite, vaših datotek Omarchy ni mogoče obnoviti.
+Ob prvem zagonu SigmaOS zahteva geslo, ki šifrira njegov disk. Obnovitvenega ključa ni: če geslo pozabite, vaših datotek SigmaOS ni mogoče obnoviti.
 
-Za kasnejše preklapljanje med Omarchy in macOS zaustavite sistem, nato držite gumb za vklop, dokler se ne prikažejo možnosti zagona, in izberite eno.
+Za kasnejše preklapljanje med SigmaOS in macOS zaustavite sistem, nato držite gumb za vklop, dokler se ne prikažejo možnosti zagona, in izberite eno.
 
-### Prihod iz Omarchy Mac
+### Prihod iz SigmaOS Mac
 
-Omarchy Mac je zdaj del Omarchy za Apple Silicon in vsi Maci, ki so ga poganjali, so podprti. Vaša trenutna namestitev še naprej deluje in njeni sistemski paketi se še vedno posodabljajo, vendar ne prejema več posodobitev Omarchy. Roka ni in nadgradnje na mestu ni: naredite varnostno kopijo, odstranite staro namestitev, namestite svežo in obnovite. Koraki od 2 do 5 potekajo v macOS, zato to stran odprite na telefonu, preden znova zaženete sistem.
+SigmaOS Mac je zdaj del SigmaOS za Apple Silicon in vsi Maci, ki so ga poganjali, so podprti. Vaša trenutna namestitev še naprej deluje in njeni sistemski paketi se še vedno posodabljajo, vendar ne prejema več posodobitev SigmaOS. Roka ni in nadgradnje na mestu ni: naredite varnostno kopijo, odstranite staro namestitev, namestite svežo in obnovite. Koraki od 2 do 5 potekajo v macOS, zato to stran odprite na telefonu, preden znova zaženete sistem.
 
-1. **Varnostno kopirajte iz Omarchy, zunaj Maca.** Odstranitev stare namestitve jo izbriše, macOS pa ne more brati diska Omarchy. Kopirajte svojo domačo mapo na zunanji pogon ali drug računalnik, vključno s ključi SSH in GPG, profili brskalnika in delom, ki še ni bilo potisnjeno. Seznam paketov shranite z `pacman -Qqe > ~/packages.txt`. Varnostno kopirajte tudi macOS, saj odstranjevanje in nameščanje spremenita velikost njegovega diska.
+1. **Varnostno kopirajte iz SigmaOS, zunaj Maca.** Odstranitev stare namestitve jo izbriše, macOS pa ne more brati diska SigmaOS. Kopirajte svojo domačo mapo na zunanji pogon ali drug računalnik, vključno s ključi SSH in GPG, profili brskalnika in delom, ki še ni bilo potisnjeno. Seznam paketov shranite z `pacman -Qqe > ~/packages.txt`. Varnostno kopirajte tudi macOS, saj odstranjevanje in nameščanje spremenita velikost njegovega diska.
 2. **Zaženite svoj Mac v macOS.** Zaustavite sistem, držite gumb za vklop, dokler se ne prikažejo možnosti zagona, in izberite macOS.
-3. **Namestite Omarchy Installer**, kot je prikazano v [Namestitev](#installing).
-4. **Odstranite staro namestitev.** Odprite Omarchy Installer in izberite Installation > Remove Omarchy. Pokaže, kaj bo izbrisal, in vrne prostor macOS. Če vaše namestitve ne prepozna, se ustavi, ne da bi spremenil disk. Za pomoč prosite v [Discord](https://discord.gg/tXFUdasqhY), namesto da particije brišete ročno, kar lahko izbriše macOS.
-5. **Namestite Omarchy za Apple Silicon** z namestitvenim programom.
+3. **Namestite SigmaOS Installer**, kot je prikazano v [Namestitev](#installing).
+4. **Odstranite staro namestitev.** Odprite SigmaOS Installer in izberite Installation > Remove SigmaOS. Pokaže, kaj bo izbrisal, in vrne prostor macOS. Če vaše namestitve ne prepozna, se ustavi, ne da bi spremenil disk. Za pomoč prosite v [Discord](https://discord.gg/tXFUdasqhY), namesto da particije brišete ročno, kar lahko izbriše macOS.
+5. **Namestite SigmaOS za Apple Silicon** z namestitvenim programom.
 6. **Obnovite svoje datoteke.** Nastavitve vračajte po delih, namesto da vse `~/.config` kopirate čez nove privzete vrednosti, saj jih lahko stare nastavitve prepišejo.
 
 ### Dobro je vedeti
@@ -60,17 +60,17 @@ Omarchy Mac je zdaj del Omarchy za Apple Silicon in vsi Maci, ki so ga poganjali
 - Na MacBookih M1 in M2 sistem iz spanja zbudite tako, da odprete pokrov ali pritisnete gumb za vklop.
 - Vprašanja ali težave: vprašajte v našem [Discord](https://discord.gg/tXFUdasqhY).
 
-[README namestitvenega programa](https://github.com/omacom/omarchy-mac-installer#readme) pokriva kanale izdaj, posodabljanje namestitvenega programa in odstranjevanje Omarchy.
+[README namestitvenega programa](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) pokriva kanale izdaj, posodabljanje namestitvenega programa in odstranjevanje SigmaOS.
 
 ## Maci z Intel
 
-V preprostem testu smo samo z namestitvijo Omarchy na MacBook Pro iz leta 2019 dosegli 36 % boljšo zmogljivost.
+V preprostem testu smo samo z namestitvijo SigmaOS na MacBook Pro iz leta 2019 dosegli 36 % boljšo zmogljivost.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Namestitev Omarchy na Mac
+### Namestitev SigmaOS na Mac
 
-Omarchy trenutno podpira samo to, da je **edini** nameščeni OS. Med namestitvijo bo pogon izbrisan in MacOS ne bo več zagonski.
+SigmaOS trenutno podpira samo to, da je **edini** nameščeni OS. Med namestitvijo bo pogon izbrisan in MacOS ne bo več zagonski.
 
 Če želite, ga lahko pozneje še vedno obnovite prek Internet Recovery.
 
@@ -99,13 +99,13 @@ Namestitveni program zazna strojno opremo Mac in samodejno uporabi potrebne popr
 
 ### Znane omejitve
 
-Člani skupnosti nenehno delajo na rešitvah za te izzive, zato se, če so za vas težavni, pridružite #omarchy-on-other v našem [Discord](https://discord.gg/tXFUdasqhY) in preverite, ali obstajajo kakšne posodobljene metode za njihovo reševanje.
+Člani skupnosti nenehno delajo na rešitvah za te izzive, zato se, če so za vas težavni, pridružite #sigmaos-on-other v našem [Discord](https://discord.gg/tXFUdasqhY) in preverite, ali obstajajo kakšne posodobljene metode za njihovo reševanje.
 
 #### FaceTime HD Camera
 
 Gonilnik kamere zamrzne napravo, če je naložen, ko Mac preide v hibernacijo, zato se najprej razloži. Ni ga mogoče razložiti, medtem ko ima aplikacija odprto kamero, zato je hibernacija preklicana z obvestilom, ki poimenuje aplikacijo: zaprite jo in znova preidite v hibernacijo. To vključuje samodejno hibernacijo pri kritični ravni baterije in suspend-then-hibernate, ki je zavrnjena, preden preide v mirovanje. Običajno mirovanje sam gonilnik zavrne, medtem ko je kamera odprta, brez obvestila.
 
-Vdelana programska oprema kamere se prenese od Apple, zato kamera deluje šele, ko je bil Mac na spletu. Prenos se začne ob zagonu in se ponovi vsakih 15 minut, dokler je težava omrežje; če se je Applova datoteka spremenila, se ustavi in čaka na posodobitev Omarchy. Če se kamera ne prikaže, `journalctl -u facetimehd-firmware-fetcher` pove, zakaj, `sudo systemctl restart facetimehd-firmware-fetcher` poskusi znova, ponovni zagon pa naloži gonilnik, če se je prenos končal, kamera pa še vedno ni na voljo.
+Vdelana programska oprema kamere se prenese od Apple, zato kamera deluje šele, ko je bil Mac na spletu. Prenos se začne ob zagonu in se ponovi vsakih 15 minut, dokler je težava omrežje; če se je Applova datoteka spremenila, se ustavi in čaka na posodobitev SigmaOS. Če se kamera ne prikaže, `journalctl -u facetimehd-firmware-fetcher` pove, zakaj, `sudo systemctl restart facetimehd-firmware-fetcher` poskusi znova, ponovni zagon pa naloži gonilnik, če se je prenos končal, kamera pa še vedno ni na voljo.
 
 #### Naprave s čipom T1
 
@@ -150,4 +150,4 @@ Na teh modelih namestitveni program samodejno nastavi popravljeno jedro `linux-t
 - Nadzor svetlosti nima učinka
 - Spanje zamrzne napravo; obnovi jo samo izklop in ponovni vklop
 
-Popravljalnik skupnosti za ta model odpravi težave z zaslonom, zvokom in svetlostjo: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Popravljalnik skupnosti za ta model odpravi težave z zaslonom, zvokom in svetlostjo: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

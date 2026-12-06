@@ -10,7 +10,7 @@ Kort tilbyder det, de bærer: _Kopiér kode_ til bekræftelseskoder (holdt ude a
 
 `Super + ,` afviser den nyeste notifikation, eller åbner det, den peger på, når den tilbyder det, `Super + Alt + ,` afviser kun den sidste, `Super + Shift + ,` afviser dem alle, og `Super + Shift + Alt + ,` åbner historikken. For at bruge dem uden musen skal du trykke på `Super + Ctrl + ,`. Den nyeste notifikation er valgt, og dens knapper er nummereret: tryk på et nummer for at bruge en, `Enter` for at klikke på notifikationen, `↑` og `↓` for at bevæge dig mellem notifikationer, `Delete` for at afvise en, og `Esc` for at give tastaturet tilbage. Den giver også slip af sig selv efter et par sekunders inaktivitet.
 
-At slå notifikationer fra holder dem tilbage, undtagen Omarchys egne bekræftelser, nødalarmer og bekræftelseskoder, som du bad om for et øjeblik siden. Sæt de sidste par tilbage på skærmen, holdt tilbage eller ej, med `Super + Shift + Alt + ,`. Historikken gemmes i en dag.
+At slå notifikationer fra holder dem tilbage, undtagen SigmaOSs egne bekræftelser, nødalarmer og bekræftelseskoder, som du bad om for et øjeblik siden. Sæt de sidste par tilbage på skærmen, holdt tilbage eller ej, med `Super + Shift + Alt + ,`. Historikken gemmes i en dag.
 
 ## Genvejsmeddelelser
 
@@ -26,7 +26,7 @@ At slå notifikationer fra holder dem tilbage, undtagen Omarchys egne bekræftel
 
  ![notice-weather](images/notice-weather.webp)
 
-Placeringen registreres ud fra din IP-adresse, hvilket normalt er tæt nok på, men ikke altid. Du kan fastlåse den med `omarchy weather location --set Malibu`, eller være præcis ved at tilføje koordinater: `omarchy weather location --set Malibu 34.0259,-118.7798`. Kør `omarchy weather location` alene for at se, hvor den tror, du er, og `--clear` for at gå tilbage til automatisk registrering.
+Placeringen registreres ud fra din IP-adresse, hvilket normalt er tæt nok på, men ikke altid. Du kan fastlåse den med `sigmaos weather location --set Malibu`, eller være præcis ved at tilføje koordinater: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Kør `sigmaos weather location` alene for at se, hvor den tror, du er, og `--clear` for at gå tilbage til automatisk registrering.
 
 ### Batteri
 

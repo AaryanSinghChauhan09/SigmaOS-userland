@@ -2,23 +2,23 @@
 
 ### Yangilanish bilan tizimimni buzib qo'ydim!
 
-Avval [tizimingizni orqaga qaytarib](47-system-snapshots.md), so'nggi yangilanishingizdan oldingi versiyaga qaytishga harakat qiling. Agar bu ish bermasa, muammoingizni Discord dagi #omarchy-help da ulashish uchun `omarchy-debug` dan foydalaning. Agar bularning barchasi ish bermasa, `omarchy-reinstall` yordamida standart konfiguratsiyalar va paketlarni qayta o'rnatishingiz mumkin.
+Avval [tizimingizni orqaga qaytarib](47-system-snapshots.md), so'nggi yangilanishingizdan oldingi versiyaga qaytishga harakat qiling. Agar bu ish bermasa, muammoingizni Discord dagi #sigmaos-help da ulashish uchun `sigmaos-debug` dan foydalaning. Agar bularning barchasi ish bermasa, `sigmaos-reinstall` yordamida standart konfiguratsiyalar va paketlarni qayta o'rnatishingiz mumkin.
 
 ### Nega ba'zi ilovalar displeyimda bunchalik katta ko'rinadi?
 
-Omarchy 2x yuqori aniqlikdagi displeyni nazarda tutadi, shuning uchun monitor panelida masshtabni tanlamaguningizcha `GDK_SCALE` ni 2 qilib belgilaydi. Agar siz 1x displeyda bo'lsangiz va GTK yoki X11 ilovalari haddan tashqari katta chiqsa, monitor panelida u uchun 1x ni tanlang yoki `~/.config/hypr/monitors.lua` ga `hl.env("GDK_SCALE", "1")` ni qo'shing (so'ngra haddan tashqari katta bo'lgan har qanday ilovani qayta ishga tushiring). Qarang: [monitorlar bo'yicha qo'llanma](33-monitors.md).
+SigmaOS 2x yuqori aniqlikdagi displeyni nazarda tutadi, shuning uchun monitor panelida masshtabni tanlamaguningizcha `GDK_SCALE` ni 2 qilib belgilaydi. Agar siz 1x displeyda bo'lsangiz va GTK yoki X11 ilovalari haddan tashqari katta chiqsa, monitor panelida u uchun 1x ni tanlang yoki `~/.config/hypr/monitors.lua` ga `hl.env("GDK_SCALE", "1")` ni qo'shing (so'ngra haddan tashqari katta bo'lgan har qanday ilovani qayta ishga tushiring). Qarang: [monitorlar bo'yicha qo'llanma](33-monitors.md).
 
 Spotify uchun UI ni kichraytirish uchun `Ctrl + Minus` dan foydalanishingiz mumkin (kattalashtirish uchun esa `Ctrl + Plus`).
 
 ### Nega barcha Super tugmasi bog'lanishlarim ishlamay qoldi?
 
-Ba'zi ASUS ROG va TUF noutbuklarida `Fn + Super` — osonlikcha sezilmay qoladigan kombinatsiya bo'lib, u proshivka darajasidagi Windows tugmasi qulfini yoqib-o'chiradi (o'yin paytida tasodifan o'yindan chiqib ketmasligingiz uchun mo'ljallangan). Bu sodir bo'lgani haqida ekranda hech narsa xabar bermaydi. Qulf yoqilgan paytda Super umuman hech narsa yubormaydi — shuning uchun Super dan foydalanadigan har bir Omarchy bog'lanishi shunchaki to'xtaydi va Hyprland buzilgandek ko'rinadi.
+Ba'zi ASUS ROG va TUF noutbuklarida `Fn + Super` — osonlikcha sezilmay qoladigan kombinatsiya bo'lib, u proshivka darajasidagi Windows tugmasi qulfini yoqib-o'chiradi (o'yin paytida tasodifan o'yindan chiqib ketmasligingiz uchun mo'ljallangan). Bu sodir bo'lgani haqida ekranda hech narsa xabar bermaydi. Qulf yoqilgan paytda Super umuman hech narsa yubormaydi — shuning uchun Super dan foydalanadigan har bir SigmaOS bog'lanishi shunchaki to'xtaydi va Hyprland buzilgandek ko'rinadi.
 
 `~/.config/hypr/` ni kovlashdan oldin `Fn + Super` ni bir marta bosing, agar bu Super ni qaytarmasa, qulfni yoqilgan holda qoldirmaslik uchun uni yana bosing. Bu Fn-lock emas, u faqat F-tugmalar qatori nima qilishini o'zgartiradi.
 
 ### Wi-Fi, Bluetooth, audio yoki trekpadim birdan ishlamay qoldi
 
-Qayta yuklashdan oldin, muammoli quyi tizimning o'zini alohida qayta ishga tushirib ko'ring. Omarchy menyusidagi _Update > Hardware_ da Wi-Fi, Bluetooth, Audio va Trackpad bor, ulardan birini qayta yuklash «besh daqiqa oldin ishlayotgan edi» holatlarining aksariyatini hal qiladi — qayta ulanmayotgan Bluetooth garniturasi, uyqu rejimidan keyin o'chib qolgan trekpad, monitorni uzganingizda yo'qolgan ovoz.
+Qayta yuklashdan oldin, muammoli quyi tizimning o'zini alohida qayta ishga tushirib ko'ring. SigmaOS menyusidagi _Update > Hardware_ da Wi-Fi, Bluetooth, Audio va Trackpad bor, ulardan birini qayta yuklash «besh daqiqa oldin ishlayotgan edi» holatlarining aksariyatini hal qiladi — qayta ulanmayotgan Bluetooth garniturasi, uyqu rejimidan keyin o'chib qolgan trekpad, monitorni uzganingizda yo'qolgan ovoz.
 
 ### Nega tashqi karnaylarim ovoz chiqarmayapti?
 
@@ -26,7 +26,7 @@ Ehtimol, ular asosiy chiqish sifatida belgilanmagani uchun. Panelning o'ng tomon
 
 ### Noutbuk karnaylarim g'alati eshitilyapti
 
-Ba'zi noutbuklarda Omarchy o'rnatilgan karnaylarning chastota javobini to'g'rilaydigan karnay sozlamasini avtomatik qo'llaydi. `omarchy audio tuning status` sizning mashinangizda shunday sozlama faol yoki yo'qligini aytadi, `omarchy audio tuning off` esa karnaylarni xom holida eshitishni afzal ko'rsangiz, uni o'chiradi.
+Ba'zi noutbuklarda SigmaOS o'rnatilgan karnaylarning chastota javobini to'g'rilaydigan karnay sozlamasini avtomatik qo'llaydi. `sigmaos audio tuning status` sizning mashinangizda shunday sozlama faol yoki yo'qligini aytadi, `sigmaos audio tuning off` esa karnaylarni xom holida eshitishni afzal ko'rsangiz, uni o'chiradi.
 
 ### Nega parolim bilan kira olmayman yoki sudo qila olmayman?
 

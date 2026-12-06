@@ -1,22 +1,22 @@
 #!/bin/bash
 
-# omarchy:summary=Run a command while holding the Omarchy update lock
-# omarchy:args=<held|run> [command] [args...]
-# omarchy:hidden=true
+# sigmaos:summary=Run a command while holding the SigmaOS update lock
+# sigmaos:args=<held|run> [command] [args...]
+# sigmaos:hidden=true
 
 set -e
 
 lock_dir="${XDG_RUNTIME_DIR:-/tmp}"
-lock_path="$lock_dir/omarchy-update.lock"
+lock_path="$lock_dir/sigmaos-update.lock"
 
 lock_is_held() {
   local lock_fd_path=""
 
-  [[ -n ${OMARCHY_UPDATE_LOCK_FD:-} && -e /proc/$$/fd/$OMARCHY_UPDATE_LOCK_FD ]] || return 1
+  [[ -n ${SIGMAOS_UPDATE_LOCK_FD:-} && -e /proc/$$/fd/$SIGMAOS_UPDATE_LOCK_FD ]] || return 1
 
-  lock_fd_path=$(readlink -f "/proc/$$/fd/$OMARCHY_UPDATE_LOCK_FD" 2>/dev/null || true)
+  lock_fd_path=$(readlink -f "/proc/$$/fd/$SIGMAOS_UPDATE_LOCK_FD" 2>/dev/null || true)
   [[ $lock_fd_path == "$(readlink -m "$lock_path")" ]] &&
-    flock -n "$OMARCHY_UPDATE_LOCK_FD"
+    flock -n "$SIGMAOS_UPDATE_LOCK_FD"
 }
 
 case "${1:-}" in
@@ -26,15 +26,15 @@ case "${1:-}" in
   run)
     shift
     if (( $# == 0 )); then
-      echo "Usage: omarchy-update-lock run <command> [args...]" >&2
+      echo "Usage: sigmaos-update-lock run <command> [args...]" >&2
       exit 2
     fi
 
     mkdir -p "$lock_dir" 2>/dev/null || true
     # Opening a contender must not erase the holder's diagnostic PID.
-    exec {OMARCHY_UPDATE_LOCK_FD}<>"$lock_path"
-    if ! flock -n "$OMARCHY_UPDATE_LOCK_FD"; then
-      echo "$(omarchy-i18n update.alreadyRunning)"
+    exec {SIGMAOS_UPDATE_LOCK_FD}<>"$lock_path"
+    if ! flock -n "$SIGMAOS_UPDATE_LOCK_FD"; then
+      echo "$(sigmaos-i18n update.alreadyRunning)"
       owner_pid=""
       read -r owner_pid <"$lock_path" || true
       if [[ $owner_pid =~ ^[0-9]+$ ]]; then
@@ -46,11 +46,11 @@ case "${1:-}" in
     # Informational only: children can inherit the flock and PIDs can be reused.
     # Never use this value (or the file's existence) to decide to unlock.
     printf '%s\n' "$$" >"$lock_path"
-    export OMARCHY_UPDATE_LOCK_FD
+    export SIGMAOS_UPDATE_LOCK_FD
     exec "$@"
     ;;
   *)
-    echo "Usage: omarchy-update-lock <held|run> [command] [args...]" >&2
+    echo "Usage: sigmaos-update-lock <held|run> [command] [args...]" >&2
     exit 2
     ;;
 esac

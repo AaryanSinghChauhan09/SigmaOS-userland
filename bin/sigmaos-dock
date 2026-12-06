@@ -1,21 +1,21 @@
 #!/bin/bash
 
-# omarchy:summary=Configure the dock shown on floating workspaces
-# omarchy:group=dock
-# omarchy:subcommand=position [top|bottom|left|right] — Set the dock position, or print it when given none
-# omarchy:subcommand=autohide [on|off|toggle] — Hide the dock until the pointer reaches its edge, or print the setting
-# omarchy:subcommand=pinned [<desktop-id>...] — Set the pinned apps in dock order, or print them
-# omarchy:subcommand=pin <desktop-id> — Keep an app in the dock
-# omarchy:subcommand=unpin <desktop-id> — Remove an app from the dock
-# omarchy:examples=omarchy dock position left | omarchy dock pin folio
+# sigmaos:summary=Configure the dock shown on floating workspaces
+# sigmaos:group=dock
+# sigmaos:subcommand=position [top|bottom|left|right] — Set the dock position, or print it when given none
+# sigmaos:subcommand=autohide [on|off|toggle] — Hide the dock until the pointer reaches its edge, or print the setting
+# sigmaos:subcommand=pinned [<desktop-id>...] — Set the pinned apps in dock order, or print them
+# sigmaos:subcommand=pin <desktop-id> — Keep an app in the dock
+# sigmaos:subcommand=unpin <desktop-id> — Remove an app from the dock
+# sigmaos:examples=sigmaos dock position left | sigmaos dock pin folio
 
 set -euo pipefail
 
-source omarchy-shell-config
+source sigmaos-shell-config
 
 usage() {
   cat <<USAGE
-Usage: omarchy dock <command> [args...]
+Usage: sigmaos dock <command> [args...]
 
   position [top|bottom|left|right]     Dock position; prints the current one
                                        when given none

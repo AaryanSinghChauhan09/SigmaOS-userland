@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Bar akan memaparkan susun atur papan kekunci semasa anda secara automatik sebaik
 Klik kanan pada jam dalam bar untuk beralih melalui format-format biasa, termasuk format 12 jam. Anda juga boleh menetapkan format tersebut secara langsung:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Ini akan memaparkan Ahad 10:55 AM.
 
 ### Bagaimanakah cara saya menukar zon waktu saya?
 
-Jalankan _Setup > Region > Timezone_ dalam menu Omarchy dan pilih daripada senarai. Jika zon waktu sudah betul tetapi jam itu sendiri telah menyimpang, _Update > Time_ akan memulakan semula penyegerakan masa untuk anda.
+Jalankan _Setup > Region > Timezone_ dalam menu SigmaOS dan pilih daripada senarai. Jika zon waktu sudah betul tetapi jam itu sendiri telah menyimpang, _Update > Time_ akan memulakan semula penyegerakan masa untuk anda.
 
 ### Bagaimanakah cara saya menukar DNS saya, berkongsi Wi-Fi saya, atau menyemak kelajuan sambungan saya?
 
@@ -36,7 +36,7 @@ Semua itu ada dalam [rangkaian](35-networking.md).
 
 ### Bagaimanakah cara saya menyemak kelajuan cakera saya?
 
-_Trigger > Speed Test > Disk Speed Test_ mengukur kelajuan baca dan tulis langsung pada pemacu anda, atau `omarchy disk speedtest` daripada terminal.
+_Trigger > Speed Test > Disk Speed Test_ mengukur kelajuan baca dan tulis langsung pada pemacu anda, atau `sigmaos disk speedtest` daripada terminal.
 
 ### Bagaimanakah cara saya menambah pencetak?
 
@@ -56,15 +56,15 @@ Tangkapan skrin yang disimpan pergi ke `~/Pictures/Screenshots` secara lalai. Un
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Anda boleh melakukan perkara yang sama untuk rakaman skrin menggunakan `OMARCHY_SCREENRECORD_DIR`.
+Anda boleh melakukan perkara yang sama untuk rakaman skrin menggunakan `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap mencipta direktori tangkapan skrinnya secara automatik. Cipta direktori rakaman skrin sendiri, kemudian mulakan semula Omarchy supaya mana-mana perubahan persekitaran berkuat kuasa.
+Omasnap mencipta direktori tangkapan skrinnya secara automatik. Cipta direktori rakaman skrin sendiri, kemudian mulakan semula SigmaOS supaya mana-mana perubahan persekitaran berkuat kuasa.
 
 ### Bagaimanakah cara saya memastikan pembesar suara + kamera web berfungsi pada Apple Studio Display saya?
 
 Anda mungkin menyangka semuanya akan berfungsi hanya dengan memasang USB C, tetapi malangnya bukan begitu. Penyelesaian yang saya temui untuk menjadikannya berfungsi dengan pasti ialah menggunakan [kabel WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Kemudian pembesar suara dan kamera web berfungsi dengan sempurna.
 
-Ingat bahawa anda mempunyai kawalan kecerahan terbina dalam dalam Omarchy untuk Apple Displays (kedua-dua Studio dan XDR) menggunakan butang kecerahan papan kekunci biasa.
+Ingat bahawa anda mempunyai kawalan kecerahan terbina dalam dalam SigmaOS untuk Apple Displays (kedua-dua Studio dan XDR) menggunakan butang kecerahan papan kekunci biasa.
 
 ### Bagaimanakah cara saya menyingkirkan semua perisian tambahan?
 
@@ -72,7 +72,7 @@ Jika anda tidak mahu program seperti Obsidian atau LibreOffice atau mana-mana pe
 
 Jalankan _Remove > Package_ untuk melihat setiap pakej yang dipasang. Kemudian anda boleh memilih mana-mana pakej yang anda ingin singkirkan dengan tab, dan mula menyingkirkan semua yang telah anda pilih dengan return.
 
-Dan anda boleh menggunakan _Remove > Web App_ daripada menu Omarchy untuk menyingkirkan mana-mana aplikasi web prapasang yang anda tidak mahu.
+Dan anda boleh menggunakan _Remove > Web App_ daripada menu SigmaOS untuk menyingkirkan mana-mana aplikasi web prapasang yang anda tidak mahu.
 
 Atau jalankan _Remove > Preinstalls_ untuk menyapu keluar semua tambahan prapasang — aplikasi web, TUI, dan aplikasi pilihan — sekali gus. Kekunci pintas yang melancarkannya turut hilang bersamanya, jadi anda tinggal dengan senarai ikatan yang bersih untuk diisi dengan ikatan anda sendiri dalam `~/.config/hypr/bindings.lua`.
 

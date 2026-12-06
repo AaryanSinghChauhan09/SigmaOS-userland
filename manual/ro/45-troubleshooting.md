@@ -2,23 +2,23 @@
 
 ### Mi-am stricat sistemul cu o actualizare!
 
-Încearcă mai întâi să [revii la un snapshot de sistem](47-system-snapshots.md) la versiunea dinaintea actualizării recente. Dacă asta nu funcționează, folosește `omarchy-debug` pentru a împărtăși problema ta pe #omarchy-help în Discord. Și dacă toate astea eșuează, poți reinstala configurațiile și pachetele implicite folosind `omarchy-reinstall`.
+Încearcă mai întâi să [revii la un snapshot de sistem](47-system-snapshots.md) la versiunea dinaintea actualizării recente. Dacă asta nu funcționează, folosește `sigmaos-debug` pentru a împărtăși problema ta pe #sigmaos-help în Discord. Și dacă toate astea eșuează, poți reinstala configurațiile și pachetele implicite folosind `sigmaos-reinstall`.
 
 ### De ce sunt unele aplicații atât de mari pe ecranul meu?
 
-Omarchy presupune un ecran de înaltă rezoluție cu scalare 2x, așa că setează `GDK_SCALE` la 2 până când alegi o scalare în panoul pentru monitoare. Dacă ești pe un ecran 1x și aplicațiile GTK sau X11 apar supradimensionate, alege 1x pentru el în panoul pentru monitoare sau adaugă `hl.env("GDK_SCALE", "1")` în `~/.config/hypr/monitors.lua` (și apoi repornește orice aplicație supradimensionată). Vezi [manualul despre monitoare](33-monitors.md).
+SigmaOS presupune un ecran de înaltă rezoluție cu scalare 2x, așa că setează `GDK_SCALE` la 2 până când alegi o scalare în panoul pentru monitoare. Dacă ești pe un ecran 1x și aplicațiile GTK sau X11 apar supradimensionate, alege 1x pentru el în panoul pentru monitoare sau adaugă `hl.env("GDK_SCALE", "1")` în `~/.config/hypr/monitors.lua` (și apoi repornește orice aplicație supradimensionată). Vezi [manualul despre monitoare](33-monitors.md).
 
 Pentru Spotify, poți folosi `Ctrl + Minus` pentru a micșora interfața (și `Ctrl + Plus` pentru a o mări).
 
 ### De ce au încetat să funcționeze toate combinațiile mele de taste cu Super?
 
-Pe unele laptopuri ASUS ROG și TUF, `Fn + Super` este o combinație ușor de apăsat din greșeală care comută o blocare firmware a tastei Windows (gândită pentru gaming, ca să nu ieși dintr-un joc din greșeală). Nimic de pe ecran nu îți spune că s-a întâmplat. Cât timp blocarea este activă, Super nu emite absolut nimic — așa că orice combinație Omarchy care folosește Super pur și simplu nu mai merge, și pare că s-a stricat Hyprland.
+Pe unele laptopuri ASUS ROG și TUF, `Fn + Super` este o combinație ușor de apăsat din greșeală care comută o blocare firmware a tastei Windows (gândită pentru gaming, ca să nu ieși dintr-un joc din greșeală). Nimic de pe ecran nu îți spune că s-a întâmplat. Cât timp blocarea este activă, Super nu emite absolut nimic — așa că orice combinație SigmaOS care folosește Super pur și simplu nu mai merge, și pare că s-a stricat Hyprland.
 
 Apasă `Fn + Super` o dată înainte să te apuci să sapi prin `~/.config/hypr/`, iar dacă asta nu aduce Super înapoi, apasă din nou ca să nu lași blocarea activată. Asta nu este Fn-lock, care schimbă doar ce face rândul de taste F.
 
 ### Wi-Fi-ul, Bluetooth-ul, sunetul sau trackpadul meu tocmai au încetat să funcționeze
 
-Înainte să repornești, încearcă să repornești separat subsistemul cu probleme. _Update > Hardware_ din meniul Omarchy are Wi-Fi, Bluetooth, Audio și Trackpad, iar reîncărcarea unuia dintre ele rezolvă majoritatea situațiilor de tipul „funcționa acum cinci minute” — o cască Bluetooth care nu se reconectează, un trackpad care a murit după o suspendare, sunet care a dispărut când ai deconectat un monitor.
+Înainte să repornești, încearcă să repornești separat subsistemul cu probleme. _Update > Hardware_ din meniul SigmaOS are Wi-Fi, Bluetooth, Audio și Trackpad, iar reîncărcarea unuia dintre ele rezolvă majoritatea situațiilor de tipul „funcționa acum cinci minute” — o cască Bluetooth care nu se reconectează, un trackpad care a murit după o suspendare, sunet care a dispărut când ai deconectat un monitor.
 
 ### De ce nu redau nimic difuzoarele mele externe?
 
@@ -26,7 +26,7 @@ Probabil pentru că nu sunt setate ca ieșire principală. Dă clic pe pictogram
 
 ### Difuzoarele laptopului meu sună ciudat
 
-Pe unele laptopuri, Omarchy aplică automat o reglare a difuzoarelor care corectează răspunsul în frecvență al difuzoarelor încorporate. `omarchy audio tuning status` îți spune dacă una este activă pe mașina ta, iar `omarchy audio tuning off` o dezactivează dacă preferi să auzi difuzoarele fără nicio corecție.
+Pe unele laptopuri, SigmaOS aplică automat o reglare a difuzoarelor care corectează răspunsul în frecvență al difuzoarelor încorporate. `sigmaos audio tuning status` îți spune dacă una este activă pe mașina ta, iar `sigmaos audio tuning off` o dezactivează dacă preferi să auzi difuzoarele fără nicio corecție.
 
 ### De ce nu mă pot autentifica sau folosi sudo cu parola mea?
 

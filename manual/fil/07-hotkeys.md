@@ -8,7 +8,7 @@ Bawat hotkey ay nasa isang plane, na itinakda ng mga modifier nito, at bawat pla
 
 | Plane | Ano ang nakatira doon | Mga halimbawa |
 | --- | --- | --- |
-| `Super + key` | Ang sistema: mga window, workspace, layout, at pangunahing menu | `Super + Space` menu ng Omarchy, `Super + W` isara ang window, `Super + F` full screen |
+| `Super + key` | Ang sistema: mga window, workspace, layout, at pangunahing menu | `Super + Space` menu ng SigmaOS, `Super + W` isara ang window, `Super + F` full screen |
 | `Super + Shift + key` | Mga app | `Super + Shift + B` browser, `Super + Shift + E` email, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Mga panel at menu ng sistema | `Super + Ctrl + A` audio, `Super + Ctrl + N` network, `Super + Ctrl + C` menu ng pag-capture |
 | `Super + Ctrl + Alt + key` | Mga mabilisang aksyon at abiso | `Super + Ctrl + Alt + T` ipakita ang oras, `Super + Ctrl + Alt + B` baterya, `Super + Ctrl + Alt + C` screenshot |
@@ -34,7 +34,7 @@ Kung hindi bagay sa iyo ang isang default (halimbawa gusto mo ang `Super + Shift
 
 | Hotkey                  | Gamit              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Menu ng Omarchy (mga app at lahat ng iba pa)    |
+| `Super + Space`           | Menu ng SigmaOS (mga app at lahat ng iba pa)    |
 | `Super + Alt + Space` | Grid ng mga app |
 | `Super + Escape` | Menu ng sistema (suspend, restart, atbp.)  |
 | `Super + Ctrl + L` | I-lock ang computer |
@@ -123,7 +123,7 @@ Ang mga shortcut sa pag-resize ay gumagamit ng mga pisikal na key na `code:20` a
 | `Super + Ctrl + .` | I-transcode ang media |
 | `Super + Shift + Ctrl + A` | Simulan ang iyong default na agent |
 | `Power` key | Menu ng sistema |
-| `Super + Shift + Copilot` key | Menu ng Omarchy |
+| `Super + Shift + Copilot` key | Menu ng SigmaOS |
 
 ## Mga pagsasaayos
 
@@ -189,7 +189,7 @@ Baguhin/magdagdag ng mga binding sa `~/.config/hypr/bindings.lua`.
 | `Super + V`           | I-paste    |
 | `Super + Ctrl + V`           | Tagapamahala ng clipboard    |
 
-Karaniwan sa Linux, kailangan mo ng `Ctrl + Shift + C/V` para mag-copy'n'paste sa terminal at `Ctrl + C/V` para gawin ito sa lahat ng iba pang lugar. Gumagana saanman ang mga pinag-isang clipboard hotkey na ito ng Omarchy.
+Karaniwan sa Linux, kailangan mo ng `Ctrl + Shift + C/V` para mag-copy'n'paste sa terminal at `Ctrl + C/V` para gawin ito sa lahat ng iba pang lugar. Gumagana saanman ang mga pinag-isang clipboard hotkey na ito ng SigmaOS.
 
 ## Pag-capture
 
@@ -211,7 +211,7 @@ Karaniwan sa Linux, kailangan mo ng `Ctrl + Shift + C/V` para mag-copy'n'paste s
 
 Sa mga screenrecording, tatanungin ka muna ng hotkey kung aling audio ang gusto mo, pagkatapos ay magsisimula ang pag-record. Pindutin itong muli para ihinto. Tingnan ang [mga screenshot at recording](12-screenshots-recording.md) para sa mga detalye.
 
-Lahat ng opsyon sa pag-capture ay maa-access din sa ilalim ng _Trigger > Capture_ sa menu ng Omarchy (`Super + Space`).
+Lahat ng opsyon sa pag-capture ay maa-access din sa ilalim ng _Trigger > Capture_ sa menu ng SigmaOS (`Super + Space`).
 
 ## Mga notification
 
@@ -233,9 +233,9 @@ Lahat ng opsyon sa pag-capture ay maa-access din sa ilalim ng _Trigger > Capture
 | `Super + Backspace` | I-toggle ang transparency sa isang window |
 | `Super + Ctrl + Backspace` | I-toggle ang square aspect ng iisang window |
 
-Ang mga karagdagang background image ay nakatira sa `~/.config/omarchy/backgrounds/<theme name>`. Available din sa pamamagitan ng _Install > Style > Background_ sa menu ng Omarchy.
+Ang mga karagdagang background image ay nakatira sa `~/.config/sigmaos/backgrounds/<theme name>`. Available din sa pamamagitan ng _Install > Style > Background_ sa menu ng SigmaOS.
 
-Lahat ng opsyon sa estilo ay maa-access din sa ilalim ng _Appearance_ sa menu ng Omarchy (`Super + Space`).
+Lahat ng opsyon sa estilo ay maa-access din sa ilalim ng _Appearance_ sa menu ng SigmaOS (`Super + Space`).
 
 ## Mga toggle
 
@@ -336,7 +336,7 @@ Dapat patakbuhin ang mga function na ito sa loob ng isang session ng Tmux.
 
 ## Terminal ng Ghostty
 
-Ini-install ang terminal ng Ghostty gamit ang _Install > Terminal_ sa pamamagitan ng menu ng Omarchy.
+Ini-install ang terminal ng Ghostty gamit ang _Install > Terminal_ sa pamamagitan ng menu ng SigmaOS.
 
 | Hotkey                  | Gamit              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Maaari mong gamitin ang `Super + Ctrl + E` para ipakita ang kumpletong emoji pic
 | `Shift + CapsLock Space N` | Ang pangalan mo (tulad ng inilagay sa setup)  |
 | `Shift + CapsLock Space E` | Ang email mo (tulad ng inilagay sa setup)  |
 
-Maaari kang magdagdag pa ng sarili mo sa pamamagitan ng pag-edit sa `~/.XCompose`, pagkatapos ay patakbuhin ang `omarchy restart xcompose` sa terminal para makuha ang mga pagbabago.
+Maaari kang magdagdag pa ng sarili mo sa pamamagitan ng pag-edit sa `~/.XCompose`, pagkatapos ay patakbuhin ang `sigmaos restart xcompose` sa terminal para makuha ang mga pagbabago.

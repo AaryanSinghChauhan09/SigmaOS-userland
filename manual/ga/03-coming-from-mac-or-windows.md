@@ -1,12 +1,12 @@
 # Ag Teacht ó Mac nó Windows
 
-Má tá blianta caite agat ar macOS nó Windows, tá céad rud ar eolas ag do mhéara nach cuimhin le d'inchinn gur fhoghlaim sí riamh. Is é an chaibidil seo an ciseal aistriúcháin: cá dtéann na hintinn sin in Omarchy. Tá na gnéithe féin clúdaithe go domhain in áiteanna eile — níl anseo ach an léarscáil.
+Má tá blianta caite agat ar macOS nó Windows, tá céad rud ar eolas ag do mhéara nach cuimhin le d'inchinn gur fhoghlaim sí riamh. Is é an chaibidil seo an ciseal aistriúcháin: cá dtéann na hintinn sin in SigmaOS. Tá na gnéithe féin clúdaithe go domhain in áiteanna eile — níl anseo ach an léarscáil.
 
 ### Is é Super lár gach ní
 
-Gach cuimhne mhatánach atá tógtha agat timpeall Cmd nó eochair Windows, aistríonn sí go heochair amháin: Super. Sin eochair Windows ar mhéarchlár PC, agus is í ancaire beagnach gach eochair aicearra in Omarchy.
+Gach cuimhne mhatánach atá tógtha agat timpeall Cmd nó eochair Windows, aistríonn sí go heochair amháin: Super. Sin eochair Windows ar mhéarchlár PC, agus is í ancaire beagnach gach eochair aicearra in SigmaOS.
 
-Éiríonn do fhrithluail Spotlight nó Raycast nó roghchlár Start mar `Super + Space`. Osclaíonn sin roghchlár Omarchy, a sheolann aipeanna, a athraíonn socruithe, a shuiteálann bogearraí, a ghabhann an scáileán — beagnach gach rud. Tosaigh ag clóscríobh chun scagadh. Taispeánann `Super + Alt + Space` gach aip ar ghreille amháin, mar a dhéanann Launchpad. Féach [nascleanúint](04-navigation.md).
+Éiríonn do fhrithluail Spotlight nó Raycast nó roghchlár Start mar `Super + Space`. Osclaíonn sin roghchlár SigmaOS, a sheolann aipeanna, a athraíonn socruithe, a shuiteálann bogearraí, a ghabhann an scáileán — beagnach gach rud. Tosaigh ag clóscríobh chun scagadh. Taispeánann `Super + Alt + Space` gach aip ar ghreille amháin, mar a dhéanann Launchpad. Féach [nascleanúint](04-navigation.md).
 
 ### Gan deilbhíní deisce, agus ní thaispeántar an doc ach amháin nuair a bhíonn tú ar snámh
 
@@ -22,20 +22,20 @@ Beidh spásanna oibre eolach: is iad macOS Spaces nó deasca fíorúla Windows i
 
 ### Oibríonn cóipeáil agus greamú gan stró
 
-Ar an Mac bhí Cmd + C agat i ngach áit. Ar Windows bhí Ctrl + C agat i ngach áit — ach amháin sa teirminéal, áit a maraíonn sé do chlár. Tugann Omarchy `Super + C`, `Super + X`, agus `Super + V` duit, agus oibríonn siad i ngach áit, an teirminéal san áireamh. Gan aon fhrithluail ar leith le foghlaim don bhlaosc.
+Ar an Mac bhí Cmd + C agat i ngach áit. Ar Windows bhí Ctrl + C agat i ngach áit — ach amháin sa teirminéal, áit a maraíonn sé do chlár. Tugann SigmaOS `Super + C`, `Super + X`, agus `Super + V` duit, agus oibríonn siad i ngach áit, an teirminéal san áireamh. Gan aon fhrithluail ar leith le foghlaim don bhlaosc.
 
 A lucht Windows: tá do stair ghearrthaisce Win + V ar `Super + Ctrl + V`, agus coinníonn sí íomhánna chomh maith le téacs. Féach [gearrthaisce aontaithe & stair](08-unified-clipboard-history.md).
 
 ### An tábla aistriúcháin
 
-| A shíneann tú chuige | In Omarchy |
+| A shíneann tú chuige | In SigmaOS |
 | ------------- | ---------- |
-| Spotlight / Raycast / Roghchlár Start | `Super + Space` — roghchlár Omarchy |
+| Spotlight / Raycast / Roghchlár Start | `Super + Space` — roghchlár SigmaOS |
 | AirDrop | LocalSend, via `Super + Ctrl + S` — féach [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` nó `Print Screen` — féach [seatanna scáileáin & taifeadadh](12-screenshots-recording.md) |
 | Notification Center | Stair fógraí ar `Super + Shift + Alt + ,` |
 | Time Machine (don chóras) | [Seatanna córais](47-system-snapshots.md) uathoibríocha ar gach nuashonrú |
-| App Store / suiteálaí a íoslódáil | _Install_ sa roghchlár, nó `omarchy pkg add` — féach [pacáistí eile](29-other-packages.md) |
+| App Store / suiteálaí a íoslódáil | _Install_ sa roghchlár, nó `sigmaos pkg add` — féach [pacáistí eile](29-other-packages.md) |
 | Socruithe Córais / Painéal Rialaithe | _Setup_ sa roghchlár, a chuireann gnáthchomhaid chumraíochta in eagar — féach [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, ar `Super + Shift + F` — féach [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome ar `Super + Shift + Return`; roghnaigh ceann eile faoi _Setup > Defaults > Browser_ — féach [brabhsálaithe](23-browsers.md) |
@@ -46,7 +46,7 @@ A lucht Windows: tá do stair ghearrthaisce Win + V ar `Super + Ctrl + V`, agus 
 
 Tá go leor socruithe i gcomhaid téacs a chuireann tú in eagar, ní i bpainéil a chliceálann tú tríothu. Fuaimeann sé sin bunúsach go dtí go dtuigeann tú go gciallaíonn sé gur féidir gach mionathrú a fheiceáil, a chóipeáil chuig do chéad mheaisín eile, agus a chur faoi rialú leaganacha. Cuireann roghchlár _Setup_ díreach isteach sa chomhad ceart thú agus atosaíonn sé cibé rud is gá a atosú nuair atá tú críochnaithe.
 
-Tagann nuashonruithe trí ordú amháin — _Update > Omarchy_ — a nuashonraíonn Omarchy féin agus gach pacáiste ar an gcóras, agus a thógann seat ar dtús. Gan nuashonraitheoirí aipeanna aonair ag crá thú go randamach. Féach [nuashonruithe](30-updates.md).
+Tagann nuashonruithe trí ordú amháin — _Update > SigmaOS_ — a nuashonraíonn SigmaOS féin agus gach pacáiste ar an gcóras, agus a thógann seat ar dtús. Gan nuashonraitheoirí aipeanna aonair ag crá thú go randamach. Féach [nuashonruithe](30-updates.md).
 
 Tagann bogearraí ó bhainisteoir pacáistí, ní ó shuiteálaithe íoslódáilte.
 
@@ -54,7 +54,7 @@ Agus nuair a dhúnann tú fuinneog, scoireann an aip i ndáiríre. Níl aon limb
 
 ### Ar chrua-earraí Mac
 
-Ritheann Omarchy go maith ar Mhacanna Intel, agus ar Mhacanna M1, M2 agus M3 le Omarchy for Apple Silicon. Féach [tacaíocht Mac](44-mac-support.md). Agus tá an méarchlár cineálta leat: ní athmhapálann Omarchy aon rud, agus caitheann Linux leis an eochair Command mar Super, mar sin suíonn Super san áit go díreach ina raibh Cmd i gcónaí. Ní thabharfaidh d'ordóg an t-aistriú faoi deara.
+Ritheann SigmaOS go maith ar Mhacanna Intel, agus ar Mhacanna M1, M2 agus M3 le SigmaOS for Apple Silicon. Féach [tacaíocht Mac](44-mac-support.md). Agus tá an méarchlár cineálta leat: ní athmhapálann SigmaOS aon rud, agus caitheann Linux leis an eochair Command mar Super, mar sin suíonn Super san áit go díreach ina raibh Cmd i gcónaí. Ní thabharfaidh d'ordóg an t-aistriú faoi deara.
 
 ### Tabhair coicís dó
 

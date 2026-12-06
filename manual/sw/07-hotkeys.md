@@ -8,7 +8,7 @@ Kila kitufe cha mkato kiko kwenye tabaka, inayowekwa na virekebishaji vyake, na 
 
 | Tabaka | Kinachoishi hapo | Mifano |
 | --- | --- | --- |
-| `Super + key` | Mfumo: madirisha, nafasi za kazi, mipangilio, na menyu kuu | `Super + Space` menyu ya Omarchy, `Super + W` funga dirisha, `Super + F` skrini nzima |
+| `Super + key` | Mfumo: madirisha, nafasi za kazi, mipangilio, na menyu kuu | `Super + Space` menyu ya SigmaOS, `Super + W` funga dirisha, `Super + F` skrini nzima |
 | `Super + Shift + key` | Programu | `Super + Shift + B` kivinjari, `Super + Shift + E` barua pepe, `Super + Shift + N` kihariri |
 | `Super + Ctrl + key` | Paneli na menyu za mfumo | `Super + Ctrl + A` sauti, `Super + Ctrl + N` mtandao, `Super + Ctrl + C` menyu ya kunasa |
 | `Super + Ctrl + Alt + key` | Vitendo vya haraka na taarifa | `Super + Ctrl + Alt + T` onyesha saa, `Super + Ctrl + Alt + B` betri, `Super + Ctrl + Alt + C` picha ya skrini |
@@ -34,7 +34,7 @@ Ikiwa chaguo-msingi halikufai (tuseme unataka `Super + Shift + S` kwa picha za s
 
 | Kitufe cha Mkato | Kazi |
 | ----------------------- | --------------------- |
-| `Super + Space` | Menyu ya Omarchy (programu na kila kitu kingine) |
+| `Super + Space` | Menyu ya SigmaOS (programu na kila kitu kingine) |
 | `Super + Alt + Space` | Gridi ya programu |
 | `Super + Escape` | Menyu ya mfumo (sitisha, anzisha upya, n.k.) |
 | `Super + Ctrl + L` | Funga kompyuta |
@@ -123,7 +123,7 @@ Mikato ya kubadilisha ukubwa hutumia vitufe halisi `code:20` na `code:21` (XKB `
 | `Super + Ctrl + .` | Badilisha usimbaji wa media |
 | `Super + Shift + Ctrl + A` | Anzisha wakala wako chaguo-msingi |
 | Kitufe cha `Power` | Menyu ya mfumo |
-| Kitufe cha `Super + Shift + Copilot` | Menyu ya Omarchy |
+| Kitufe cha `Super + Shift + Copilot` | Menyu ya SigmaOS |
 
 ## Marekebisho
 
@@ -189,7 +189,7 @@ Badilisha/ongeza vifungo katika `~/.config/hypr/bindings.lua`.
 | `Super + V` | Bandika |
 | `Super + Ctrl + V` | Kidhibiti ubao wa kunakili |
 
-Kwa kawaida kwenye Linux, unahitaji `Ctrl + Shift + C/V` kunakili na kubandika kwenye terminali na `Ctrl + C/V` kufanya hivyo kila mahali pengine. Vitufe hivi vya mkato vya ubao wa kunakili vilivyounganishwa vya Omarchy hufanya kazi kila mahali.
+Kwa kawaida kwenye Linux, unahitaji `Ctrl + Shift + C/V` kunakili na kubandika kwenye terminali na `Ctrl + C/V` kufanya hivyo kila mahali pengine. Vitufe hivi vya mkato vya ubao wa kunakili vilivyounganishwa vya SigmaOS hufanya kazi kila mahali.
 
 ## Kunasa
 
@@ -211,7 +211,7 @@ Kwa kawaida kwenye Linux, unahitaji `Ctrl + Shift + C/V` kunakili na kubandika k
 
 Kwa rekodi za skrini, kitufe cha mkato kwanza huuliza sauti unayotaka, kisha huanza kurekodi. Kibonyeze tena kusitisha. Tazama [picha za skrini na kurekodi](12-screenshots-recording.md) kwa maelezo.
 
-Chaguo zote za kunasa pia zinapatikana chini ya _Anzisha > Kunasa_ katika menyu ya Omarchy (`Super + Space`).
+Chaguo zote za kunasa pia zinapatikana chini ya _Anzisha > Kunasa_ katika menyu ya SigmaOS (`Super + Space`).
 
 ## Arifa
 
@@ -233,9 +233,9 @@ Chaguo zote za kunasa pia zinapatikana chini ya _Anzisha > Kunasa_ katika menyu 
 | `Super + Backspace` | Geuza uwazi kwenye dirisha |
 | `Super + Ctrl + Backspace` | Geuza uwiano wa mraba wa dirisha moja |
 
-Picha za ziada za mandharinyuma ziko katika `~/.config/omarchy/backgrounds/<theme name>`. Pia zinapatikana kupitia _Sakinisha > Mtindo > Mandharinyuma_ katika menyu ya Omarchy.
+Picha za ziada za mandharinyuma ziko katika `~/.config/sigmaos/backgrounds/<theme name>`. Pia zinapatikana kupitia _Sakinisha > Mtindo > Mandharinyuma_ katika menyu ya SigmaOS.
 
-Chaguo zote za mtindo pia zinapatikana chini ya _Mwonekano_ katika menyu ya Omarchy (`Super + Space`).
+Chaguo zote za mtindo pia zinapatikana chini ya _Mwonekano_ katika menyu ya SigmaOS (`Super + Space`).
 
 ## Vigeuzi
 
@@ -336,7 +336,7 @@ Vitendakazi hivi lazima viendeshwe ndani ya kipindi cha Tmux.
 
 ## Terminali ya Ghostty
 
-Terminali ya Ghostty husakinishwa kwa kutumia _Sakinisha > Terminali_ kupitia menyu ya Omarchy.
+Terminali ya Ghostty husakinishwa kwa kutumia _Sakinisha > Terminali_ kupitia menyu ya SigmaOS.
 
 | Kitufe cha Mkato | Kazi |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Unaweza kutumia `Super + Ctrl + E` kuonyesha kichagua emoji kamili kitakachoweka
 | `Shift + CapsLock Space N` | Jina lako (kama lilivyoingizwa wakati wa usanidi) |
 | `Shift + CapsLock Space E` | Barua pepe yako (kama ilivyoingizwa wakati wa usanidi) |
 
-Unaweza kuongeza zaidi yako mwenyewe kwa kuhariri `~/.XCompose`, kisha kuendesha `omarchy restart xcompose` kwenye terminali ili mabadiliko yachukuliwe.
+Unaweza kuongeza zaidi yako mwenyewe kwa kuhariri `~/.XCompose`, kisha kuendesha `sigmaos restart xcompose` kwenye terminali ili mabadiliko yachukuliwe.

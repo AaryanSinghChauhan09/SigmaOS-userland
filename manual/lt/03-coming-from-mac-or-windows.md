@@ -1,12 +1,12 @@
 # Ateinate iš „Mac“ ar „Windows“
 
-Jei metų metus naudojote macOS arba Windows, jūsų pirštai žino šimtą dalykų, kuriuos jūsų smegenys jau pamiršo kada nors išmokusios. Šis skyrius yra vertimo sluoksnis: kur Omarchy atsiduria tie instinktai. Pačios funkcijos išsamiai aptariamos kitur — čia tik žemėlapis.
+Jei metų metus naudojote macOS arba Windows, jūsų pirštai žino šimtą dalykų, kuriuos jūsų smegenys jau pamiršo kada nors išmokusios. Šis skyrius yra vertimo sluoksnis: kur SigmaOS atsiduria tie instinktai. Pačios funkcijos išsamiai aptariamos kitur — čia tik žemėlapis.
 
 ### Super yra viso ko centras
 
-Visa raumenų atmintis, kurią susikūrėte apie Cmd arba Windows klavišą, perkeliama į vieną klavišą: Super. Tai Windows klavišas PC klaviatūroje, ir jis yra beveik kiekvieno sparčiojo klavišo Omarchy pagrindas.
+Visa raumenų atmintis, kurią susikūrėte apie Cmd arba Windows klavišą, perkeliama į vieną klavišą: Super. Tai Windows klavišas PC klaviatūroje, ir jis yra beveik kiekvieno sparčiojo klavišo SigmaOS pagrindas.
 
-Jūsų Spotlight, Raycast ar Start meniu refleksas tampa `Super + Space`. Tai atidaro Omarchy meniu, kuris paleidžia programas, keičia nustatymus, įdiegia programinę įrangą, fiksuoja ekraną — beveik viską. Pradėkite rašyti, kad filtruotumėte. `Super + Alt + Space` rodo visas programas viename tinklelyje, kaip tai daro Launchpad. Žr. [navigacija](04-navigation.md).
+Jūsų Spotlight, Raycast ar Start meniu refleksas tampa `Super + Space`. Tai atidaro SigmaOS meniu, kuris paleidžia programas, keičia nustatymus, įdiegia programinę įrangą, fiksuoja ekraną — beveik viską. Pradėkite rašyti, kad filtruotumėte. `Super + Alt + Space` rodo visas programas viename tinklelyje, kaip tai daro Launchpad. Žr. [navigacija](04-navigation.md).
 
 ### Jokių darbalaukio piktogramų, o dokas pasirodo tik plaukiojančioje darbo srityje
 
@@ -22,20 +22,20 @@ Darbo sritys atrodys pažįstamos: tai macOS Spaces arba Windows virtualūs darb
 
 ### Kopijavimas ir įklijavimas tiesiog veikia
 
-„Mac“ kompiuteryje visur turėjote Cmd + C. Windows kompiuteryje visur turėjote Ctrl + C — išskyrus terminalą, kur tai užmuša jūsų programą. Omarchy suteikia jums `Super + C`, `Super + X` ir `Super + V`, ir jie veikia visur, įskaitant terminalą. Nereikia mokytis atskiro reflekso apvalkalui.
+„Mac“ kompiuteryje visur turėjote Cmd + C. Windows kompiuteryje visur turėjote Ctrl + C — išskyrus terminalą, kur tai užmuša jūsų programą. SigmaOS suteikia jums `Super + C`, `Super + X` ir `Super + V`, ir jie veikia visur, įskaitant terminalą. Nereikia mokytis atskiro reflekso apvalkalui.
 
 Windows žmonės: jūsų Win + V iškarpinės istorija yra `Super + Ctrl + V`, ir joje laikomi ne tik tekstai, bet ir vaizdai. Žr. [vieninga iškarpinė ir istorija](08-unified-clipboard-history.md).
 
 ### Vertimo lentelė
 
-| Ko ieškote | Omarchy aplinkoje |
+| Ko ieškote | SigmaOS aplinkoje |
 | ------------- | ---------- |
-| Spotlight / Raycast / Start meniu | `Super + Space` — Omarchy meniu |
+| Spotlight / Raycast / Start meniu | `Super + Space` — SigmaOS meniu |
 | AirDrop | LocalSend, per `Super + Ctrl + S` — žr. [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` arba `Print Screen` — žr. [ekrano nuotraukos ir įrašymas](12-screenshots-recording.md) |
 | Notification Center | Pranešimų istorija per `Super + Shift + Alt + ,` |
 | Time Machine (sistemai) | Automatinės [sistemos momentinės kopijos](47-system-snapshots.md) kiekvieno atnaujinimo metu |
-| App Store / diegimo programos atsisiuntimas | _Install_ meniu arba `omarchy pkg add` — žr. [kiti paketai](29-other-packages.md) |
+| App Store / diegimo programos atsisiuntimas | _Install_ meniu arba `sigmaos pkg add` — žr. [kiti paketai](29-other-packages.md) |
 | System Settings / Control Panel | _Setup_ meniu, kuris redaguoja paprastus konfigūracijos failus — žr. [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, per `Super + Shift + F` — žr. [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome per `Super + Shift + Return`; kitą pasirinkite _Setup > Defaults > Browser_ — žr. [naršyklės](23-browsers.md) |
@@ -46,7 +46,7 @@ Windows žmonės: jūsų Win + V iškarpinės istorija yra `Super + Ctrl + V`, i
 
 Daug nustatymų yra tekstiniuose failuose, kuriuos redaguojate, o ne skydeliuose, kuriuos spustelėjate. Tai skamba primityviai, kol nesuvokiate, kad tai reiškia, jog kiekvieną pakeitimą galima pamatyti, nukopijuoti į kitą kompiuterį ir įtraukti į versijų kontrolę. _Setup_ meniu nukelia jus tiesiai į tinkamą failą ir, kai baigsite, paleidžia iš naujo tai, ką reikia paleisti iš naujo.
 
-Atnaujinimai ateina per vieną komandą — _Update > Omarchy_ — kuri atnaujina patį Omarchy ir kiekvieną sistemos paketą, prieš tai padarydama momentinę kopiją. Jokių atskirų programų atnaujintojų, kurie jus trukdytų atsitiktiniais momentais. Žr. [atnaujinimai](30-updates.md).
+Atnaujinimai ateina per vieną komandą — _Update > SigmaOS_ — kuri atnaujina patį SigmaOS ir kiekvieną sistemos paketą, prieš tai padarydama momentinę kopiją. Jokių atskirų programų atnaujintojų, kurie jus trukdytų atsitiktiniais momentais. Žr. [atnaujinimai](30-updates.md).
 
 Programinė įranga ateina iš paketų tvarkytuvės, o ne iš atsisiųstų diegimo programų.
 
@@ -54,7 +54,7 @@ O kai uždarote langą, programa iš tikrųjų išsijungia. Nėra macOS nežinio
 
 ### „Mac“ aparatinėje įrangoje
 
-Omarchy gerai veikia Intel Mac kompiuteriuose, o M1, M2 ir M3 Mac kompiuteriuose — su Omarchy for Apple Silicon. Žr. [Mac palaikymas](44-mac-support.md). O klaviatūra jums palanki: Omarchy nieko neperpriskiria, o Linux laiko Command klavišą kaip Super, todėl Super yra būtent ten, kur visada buvo Cmd. Jūsų nykštys persikėlimo nepastebės.
+SigmaOS gerai veikia Intel Mac kompiuteriuose, o M1, M2 ir M3 Mac kompiuteriuose — su SigmaOS for Apple Silicon. Žr. [Mac palaikymas](44-mac-support.md). O klaviatūra jums palanki: SigmaOS nieko neperpriskiria, o Linux laiko Command klavišą kaip Super, todėl Super yra būtent ten, kur visada buvo Cmd. Jūsų nykštys persikėlimo nepastebės.
 
 ### Skirkite tam dvi savaites
 

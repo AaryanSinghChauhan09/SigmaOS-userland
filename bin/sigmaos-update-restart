@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Prompt for required reboot or service restarts after updates
-# omarchy:args=[--services-only|--reboot-only]
+# sigmaos:summary=Prompt for required reboot or service restarts after updates
+# sigmaos:args=[--services-only|--reboot-only]
 
-kernel_modules_path="${OMARCHY_KERNEL_MODULES_PATH:-/usr/lib/modules}"
+kernel_modules_path="${SIGMAOS_KERNEL_MODULES_PATH:-/usr/lib/modules}"
 
 mode="${1:-all}"
 case "$mode" in
@@ -13,10 +13,10 @@ esac
 
 echo
 confirm_reboot() {
-  if [[ ${OMARCHY_UPDATE_UNATTENDED:-0} == "1" ]]; then
-    echo "$(omarchy-i18n update.rebootLater "$1" "omarchy-system reboot")"
-  elif gum confirm --affirmative "$(omarchy-i18n common.yes)" --negative "$(omarchy-i18n common.no)" "$1"; then
-    omarchy-system reboot
+  if [[ ${SIGMAOS_UPDATE_UNATTENDED:-0} == "1" ]]; then
+    echo "$(sigmaos-i18n update.rebootLater "$1" "sigmaos-system reboot")"
+  elif gum confirm --affirmative "$(sigmaos-i18n common.yes)" --negative "$(sigmaos-i18n common.no)" "$1"; then
+    sigmaos-system reboot
     exit 0
   fi
 }
@@ -38,32 +38,32 @@ if [[ $mode != "--services-only" ]]; then
   done
 
   if [[ $kernel_updated == "true" ]]; then
-    confirm_reboot "$(omarchy-i18n update.kernelReboot)"
-  elif [[ -f $HOME/.local/state/omarchy/reboot-required ]]; then
-    confirm_reboot "$(omarchy-i18n update.rebootRequired)"
+    confirm_reboot "$(sigmaos-i18n update.kernelReboot)"
+  elif [[ -f $HOME/.local/state/sigmaos/reboot-required ]]; then
+    confirm_reboot "$(sigmaos-i18n update.rebootRequired)"
   fi
 
   running_hyprland=$(readlink /proc/$(pgrep -x Hyprland)/exe 2>/dev/null)
   if [[ $running_hyprland == *"(deleted)"* ]]; then
-    confirm_reboot "$(omarchy-i18n update.hyprlandReboot)"
+    confirm_reboot "$(sigmaos-i18n update.hyprlandReboot)"
   fi
 fi
 
 if [[ $mode != "--reboot-only" ]]; then
-  for file in "$HOME"/.local/state/omarchy/restart-*-required; do
+  for file in "$HOME"/.local/state/sigmaos/restart-*-required; do
     if [[ -f $file ]]; then
       filename=$(basename "$file")
       service=$(echo "$filename" | sed 's/restart-\(.*\)-required/\1/')
-      echo "$(omarchy-i18n update.restartingService "$service")"
-      omarchy-state clear "$filename"
-      omarchy-restart-"$service"
+      echo "$(sigmaos-i18n update.restartingService "$service")"
+      sigmaos-state clear "$filename"
+      sigmaos-restart-"$service"
     fi
   done
 
   # Updates routinely replace the shell's QML, and a stale process can lazy-load
   # new files into old code. A restart failure (locked session, ssh, TTY) only
   # prints its reason: the next update or login gets a fresh shell anyway.
-  echo -e "\e[32m\n$(omarchy-i18n update.restartingShell)\e[0m"
-  echo "$(omarchy-i18n update.pluginsReloaded)"
-  omarchy-restart-shell || true
+  echo -e "\e[32m\n$(sigmaos-i18n update.restartingShell)\e[0m"
+  echo "$(sigmaos-i18n update.pluginsReloaded)"
+  sigmaos-restart-shell || true
 fi

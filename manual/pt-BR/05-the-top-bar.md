@@ -1,14 +1,14 @@
 # A barra superior
 
-A faixa ao longo do topo da sua tela é a barra do Omarchy. Ela não é uma barra de status encaixada por cima, mas parte do shell do Omarchy, o único processo Quickshell de longa duração que também desenha o menu, as notificações, os popups OSD e a tela de bloqueio. É por isso que ela combina perfeitamente com todo o resto e que um painel abre instantaneamente em vez de iniciar um novo aplicativo.
+A faixa ao longo do topo da sua tela é a barra do SigmaOS. Ela não é uma barra de status encaixada por cima, mas parte do shell do SigmaOS, o único processo Quickshell de longa duração que também desenha o menu, as notificações, os popups OSD e a tela de bloqueio. É por isso que ela combina perfeitamente com todo o resto e que um painel abre instantaneamente em vez de iniciar um novo aplicativo.
 
 Ela também é a única parte da área de trabalho que está sempre na tela, então vale a pena saber o que todos aqueles glifinhos fazem.
 
 ## O que vem nela por padrão
 
-A barra tem três seções. À esquerda fica o logotipo do Omarchy (o lançador do menu) e os indicadores de espaços de trabalho. No centro, você tem os indicadores de status, o relógio, o Elsewhen (um relógio mundial), o clima e um selo de atualização do Omarchy. À direita: a bandeja do sistema, o layout do teclado (quando mais de um layout ou método de entrada está configurado), agentes, bluetooth, rede, áudio, tela e energia.
+A barra tem três seções. À esquerda fica o logotipo do SigmaOS (o lançador do menu) e os indicadores de espaços de trabalho. No centro, você tem os indicadores de status, o relógio, o Elsewhen (um relógio mundial), o clima e um selo de atualização do SigmaOS. À direita: a bandeja do sistema, o layout do teclado (quando mais de um layout ou método de entrada está configurado), agentes, bluetooth, rede, áudio, tela e energia.
 
-Alguns deles só aparecem quando têm algo a dizer. O layout do teclado aparece apenas se você configurou mais de um layout ou método de entrada. O selo de atualização aparece apenas quando há uma atualização do Omarchy esperando.
+Alguns deles só aparecem quando têm algo a dizer. O layout do teclado aparece apenas se você configurou mais de um layout ou método de entrada. O selo de atualização aparece apenas quando há uma atualização do SigmaOS esperando.
 
 ## Clicando por aí
 
@@ -16,7 +16,7 @@ Quase todos os widgets fazem algo ao clicar com o botão esquerdo, direito e do 
 
 | Widget | Esquerdo | Direito | Meio / rolagem |
 | --- | --- | --- | --- |
-| Menu | Menu do Omarchy | Novo terminal | — |
+| Menu | Menu do SigmaOS | Novo terminal | — |
 | Espaços de trabalho | Dar foco àquele espaço de trabalho neste monitor | — | Rolagem: espaço de trabalho seguinte/anterior |
 | Relógio | Popup de calendário | Alternar o formato do rótulo | Meio: seletor de fuso horário |
 | Relógio mundial | Painel do relógio mundial | Atualizar | Meio: atualizar |
@@ -30,7 +30,7 @@ Quase todos os widgets fazem algo ao clicar com o botão esquerdo, direito e do 
 | Mídia | Reproduzir/pausar | Popup da capa | Meio: próxima · rolagem: anterior/próxima |
 | Agentes | Painel de agentes | Abrir seu agente | Meio: atualizar o uso |
 | Bandeja | Passar o mouse para revelar a gaveta | Clique com o botão direito na seta para gerenciar | — |
-| Atualização do Omarchy | Executar a atualização | — | — |
+| Atualização do SigmaOS | Executar a atualização | — | — |
 
 Nem tudo nessa tabela está na sua barra de fábrica. O widget de mídia (MPRIS tocando agora, com faixa e artista em rolagem) e o widget de microfone são ambos integrados, mas vêm desligados por padrão — adicione-os se quiser, como descrito abaixo.
 
@@ -68,7 +68,7 @@ Todo painel aceita o teclado além do mouse: as setas movem, Return ativa, Tab p
 
 Mais dois widgets aparecem na barra somente depois que você instala o serviço correspondente em **Instalar → Serviço**, e vale a pena conhecer os dois porque eles fazem mais do que relatar status.
 
-O painel do **Tailscale** conecta e desconecta a tailnet, alterna entre contas e escolhe um nó de saída (suas próprias máquinas e as regiões do Mullvad aparecem nessa lista). Ele também navega pelas suas máquinas — e, com uma selecionada, `s` envia arquivos para ela via Taildrop, que é a maneira mais rápida de mover um arquivo para o seu celular ou outro laptop. `c` copia o IP da máquina, `n` o nome dela e `d` o nome DNS completo dela. Também há um botão de enviar em cada linha de máquina, se você preferir clicar. A mesma coisa pelo terminal é `omarchy tailscale send <machine> [file...]`.
+O painel do **Tailscale** conecta e desconecta a tailnet, alterna entre contas e escolhe um nó de saída (suas próprias máquinas e as regiões do Mullvad aparecem nessa lista). Ele também navega pelas suas máquinas — e, com uma selecionada, `s` envia arquivos para ela via Taildrop, que é a maneira mais rápida de mover um arquivo para o seu celular ou outro laptop. `c` copia o IP da máquina, `n` o nome dela e `d` o nome DNS completo dela. Também há um botão de enviar em cada linha de máquina, se você preferir clicar. A mesma coisa pelo terminal é `sigmaos tailscale send <machine> [file...]`.
 
 O painel do **Dropbox** cuida do login, mostra quanto do armazenamento você já usou e lista os arquivos sincronizados recentemente.
 
@@ -95,19 +95,19 @@ Se você preferir escolher em um menu, **Aparência → Barra de Menu** tem a po
 As mesmas coisas têm comandos, que é o que você quer para uma configuração de [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Para adicionar ou remover um widget por completo, use os comandos de plugin. `omarchy plugin list` exibe todos os widgets que o shell conhece, com o id deles, e então:
+Para adicionar ou remover um widget por completo, use os comandos de plugin. `sigmaos plugin list` exibe todos os widgets que o shell conhece, com o id deles, e então:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Ocultando a barra
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## O arquivo de configuração
 
-Tudo isso fica guardado em `~/.config/omarchy/shell.json`, sob a chave `bar`. Aqui está uma versão resumida:
+Tudo isso fica guardado em `~/.config/sigmaos/shell.json`, sob a chave `bar`. Aqui está uma versão resumida:
 
 ```json
 {
@@ -125,20 +125,20 @@ Tudo isso fica guardado em `~/.config/omarchy/shell.json`, sob a chave `bar`. Aq
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Cada widget é uma entrada em um dos cinco arrays de layout, e as configurações dele ficam inline naquela entrada — não há um arquivo de configurações separado e nenhum sub-objeto `config`. O `format`, o `formatAlt` (para onde o clique com o botão direito alterna) e o `verticalFormat` do relógio vivem todos ali mesmo em `{ "id": "omarchy.clock" }`.
+Cada widget é uma entrada em um dos cinco arrays de layout, e as configurações dele ficam inline naquela entrada — não há um arquivo de configurações separado e nenhum sub-objeto `config`. O `format`, o `formatAlt` (para onde o clique com o botão direito alterna) e o `verticalFormat` do relógio vivem todos ali mesmo em `{ "id": "sigmaos.clock" }`.
 
 `center` é a caixa no meio da barra: tudo nela fica centralizado na tela como um único grupo. `centerBegin` e `centerEnd` ficam pendurados de cada lado da caixa, que é como o relógio fica bem no centro mesmo quando o clima e o selo de atualização vêm e vão. Coloque mais de um widget em `center` e eles ficam centralizados juntos; deixe-o vazio e `centerBegin` e `centerEnd` se encontram no meio da barra.
 
-Uma regra que vale a pena internalizar: **depois que você tem seu próprio `shell.json`, ele é canônico**. Até você personalizar qualquer coisa, o shell lê o arquivo padrão do Omarchy. No momento em que você arrasta um widget, executa `omarchy bar` ou edita o arquivo por conta própria, ele é seu — não há uma mesclagem profunda, então widgets padrão novos em versões futuras do Omarchy não vão aparecer na sua barra automaticamente. `omarchy bar defaults` restaura o layout de fábrica sempre que você quiser começar do zero.
+Uma regra que vale a pena internalizar: **depois que você tem seu próprio `shell.json`, ele é canônico**. Até você personalizar qualquer coisa, o shell lê o arquivo padrão do SigmaOS. No momento em que você arrasta um widget, executa `sigmaos bar` ou edita o arquivo por conta própria, ele é seu — não há uma mesclagem profunda, então widgets padrão novos em versões futuras do SigmaOS não vão aparecer na sua barra automaticamente. `sigmaos bar defaults` restaura o layout de fábrica sempre que você quiser começar do zero.
 
 O mesmo arquivo também guarda seus tempos de inatividade no nível superior, fora da chave `bar`: `idle.screensaver` e `idle.lock`, ambos em segundos desde que você ficou inativo. Então o protetor de tela padrão entra em ação aos 150 segundos e o bloqueio, aos 300.

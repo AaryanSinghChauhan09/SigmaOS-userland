@@ -1,14 +1,14 @@
 # Horný panel
 
-Pruh na vrchu vašej obrazovky je panel Omarchy. Nie je to prišróbovaný stavový panel, ale súčasť shellu Omarchy, jediného dlho bežiaceho procesu Quickshell, ktorý kreslí aj menu, oznámenia, vyskakovacie okná OSD a uzamykaciu obrazovku. Preto perfektne ladí témou so všetkým ostatným a preto sa panel otvára okamžite namiesto spúšťania novej aplikácie.
+Pruh na vrchu vašej obrazovky je panel SigmaOS. Nie je to prišróbovaný stavový panel, ale súčasť shellu SigmaOS, jediného dlho bežiaceho procesu Quickshell, ktorý kreslí aj menu, oznámenia, vyskakovacie okná OSD a uzamykaciu obrazovku. Preto perfektne ladí témou so všetkým ostatným a preto sa panel otvára okamžite namiesto spúšťania novej aplikácie.
 
 Je to aj jediná časť pracovnej plochy, ktorá je stále na obrazovke, takže sa oplatí vedieť, čo robia všetky tie malé glyfy.
 
 ## Čo na ňom je predvolene
 
-Panel má tri časti. Vľavo sedí logo Omarchy (spúšťač menu) a indikátory pracovných plôch. V strede dostanete indikátory stavu, hodiny, Elsewhen (svetové hodiny), počasie a odznak aktualizácie Omarchy. Vpravo: systémovú lištu, rozloženie klávesnice (keď je nakonfigurované viac než jedno rozloženie alebo metóda vstupu), agentov, bluetooth, sieť, zvuk, displej a napájanie.
+Panel má tri časti. Vľavo sedí logo SigmaOS (spúšťač menu) a indikátory pracovných plôch. V strede dostanete indikátory stavu, hodiny, Elsewhen (svetové hodiny), počasie a odznak aktualizácie SigmaOS. Vpravo: systémovú lištu, rozloženie klávesnice (keď je nakonfigurované viac než jedno rozloženie alebo metóda vstupu), agentov, bluetooth, sieť, zvuk, displej a napájanie.
 
-Niektoré z nich sa ukážu len vtedy, keď majú čo povedať. Rozloženie klávesnice sa zobrazí len vtedy, ak ste nakonfigurovali viac než jedno rozloženie alebo metódu vstupu. Odznak aktualizácie sa zobrazí len vtedy, keď čaká aktualizácia Omarchy.
+Niektoré z nich sa ukážu len vtedy, keď majú čo povedať. Rozloženie klávesnice sa zobrazí len vtedy, ak ste nakonfigurovali viac než jedno rozloženie alebo metódu vstupu. Odznak aktualizácie sa zobrazí len vtedy, keď čaká aktualizácia SigmaOS.
 
 ## Klikanie
 
@@ -16,7 +16,7 @@ Takmer každý widget niečo robí pri kliknutí ľavým, pravým a stredným tl
 
 | Widget | Ľavé | Pravé | Stredné / posúvanie |
 | --- | --- | --- | --- |
-| Menu | Menu Omarchy | Nový terminál | — |
+| Menu | Menu SigmaOS | Nový terminál | — |
 | Pracovné plochy | Zamerať túto pracovnú plochu na tomto monitore | — | Posúvanie: ďalšia/predchádzajúca pracovná plocha |
 | Hodiny | Vyskakovacie okno kalendára | Prepnúť formát popisku | Stredné: výber časového pásma |
 | Svetové hodiny | Panel svetových hodín | Obnoviť | Stredné: obnoviť |
@@ -30,7 +30,7 @@ Takmer každý widget niečo robí pri kliknutí ľavým, pravým a stredným tl
 | Médiá | Prehrať/pozastaviť | Vyskakovacie okno obalu | Stredné: ďalšie · posúvanie: predchádzajúce/ďalšie |
 | Agenti | Panel agentov | Spustiť vášho agenta | Stredné: obnoviť využitie |
 | Lišta | Umiestnením kurzora odhaliť zásuvku | Pravým na šípku spravovať | — |
-| Aktualizácia Omarchy | Spustiť aktualizáciu | — | — |
+| Aktualizácia SigmaOS | Spustiť aktualizáciu | — | — |
 
 Nie všetko v tejto tabuľke je na vašom paneli hneď po vybalení. Widget médií (MPRIS práve prehrávané, s posúvajúcou sa skladbou a interpretom) a widget mikrofónu sú oba zabudované, ale predvolene vypnuté — pridajte si ich, ak ich chcete, ako je opísané nižšie.
 
@@ -68,7 +68,7 @@ Každý panel prijíma klávesnicu aj myš: šípky sa pohybujú, Return aktivuj
 
 Ďalšie dva widgety sa na paneli objavia až vtedy, keď nainštalujete zodpovedajúcu službu z **Inštalácia → Služba**, a oba sa oplatí poznať, pretože robia viac než len hlásia stav.
 
-Panel **Tailscale** pripája a odpája tailnet, prepína medzi účtami a vyberá exit node (vaše vlastné stroje aj regióny Mullvad sa zobrazia v tomto zozname). Tiež prehliada vaše stroje — a keď je jeden vybraný, `s` mu pošle súbory cez Taildrop, čo je najrýchlejší spôsob, ako presunúť súbor do vášho telefónu alebo iného notebooku. `c` kopíruje IP stroja, `n` jeho meno a `d` jeho úplné meno DNS. Na každom riadku stroja je aj tlačidlo odoslania, ak radšej klikáte. To isté z terminálu je `omarchy tailscale send <machine> [file...]`.
+Panel **Tailscale** pripája a odpája tailnet, prepína medzi účtami a vyberá exit node (vaše vlastné stroje aj regióny Mullvad sa zobrazia v tomto zozname). Tiež prehliada vaše stroje — a keď je jeden vybraný, `s` mu pošle súbory cez Taildrop, čo je najrýchlejší spôsob, ako presunúť súbor do vášho telefónu alebo iného notebooku. `c` kopíruje IP stroja, `n` jeho meno a `d` jeho úplné meno DNS. Na každom riadku stroja je aj tlačidlo odoslania, ak radšej klikáte. To isté z terminálu je `sigmaos tailscale send <machine> [file...]`.
 
 Panel **Dropbox** rieši prihlásenie, ukazuje, koľko úložiska ste využili, a uvádza nedávno synchronizované súbory.
 
@@ -95,19 +95,19 @@ Ak si radšej vyberáte z menu, **Vzhľad → Panel ponúk** má pozíciu a **Po
 Tie isté veci majú príkazy, čo je to, čo chcete pre nastavenie [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Ak chcete widget úplne pridať alebo odstrániť, použite príkazy pluginov. `omarchy plugin list` vypíše každý widget, ktorý shell pozná, s jeho id, a potom:
+Ak chcete widget úplne pridať alebo odstrániť, použite príkazy pluginov. `sigmaos plugin list` vypíše každý widget, ktorý shell pozná, s jeho id, a potom:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Skrytie panela
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfiguračný súbor
 
-Všetko je uložené v `~/.config/omarchy/shell.json`, pod kľúčom `bar`. Tu je orezaná verzia:
+Všetko je uložené v `~/.config/sigmaos/shell.json`, pod kľúčom `bar`. Tu je orezaná verzia:
 
 ```json
 {
@@ -125,20 +125,20 @@ Všetko je uložené v `~/.config/omarchy/shell.json`, pod kľúčom `bar`. Tu j
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Každý widget je jedna položka v jednom z piatich polí rozloženia a jeho nastavenia sedia inline na tejto položke — nie je žiadny samostatný súbor nastavení a žiadny podobjekt `config`. `format` hodín, `formatAlt` (to, na čo pravé kliknutie prepína) a `verticalFormat` žijú všetky priamo tam na `{ "id": "omarchy.clock" }`.
+Každý widget je jedna položka v jednom z piatich polí rozloženia a jeho nastavenia sedia inline na tejto položke — nie je žiadny samostatný súbor nastavení a žiadny podobjekt `config`. `format` hodín, `formatAlt` (to, na čo pravé kliknutie prepína) a `verticalFormat` žijú všetky priamo tam na `{ "id": "sigmaos.clock" }`.
 
 `center` je krabica v strede panela: všetko v nej je vycentrované na obrazovke ako jedna skupina. `centerBegin` a `centerEnd` visia z oboch strán krabice, čo je spôsob, ako hodiny zostávajú presne v strede, aj keď počasie a odznak aktualizácie prichádzajú a odchádzajú. Dajte do `center` viac než jeden widget a budú vycentrované spolu; nechajte ho prázdny a `centerBegin` a `centerEnd` sa stretnú v strede panela.
 
-Jedno pravidlo, ktoré sa oplatí zvnútorniť: **keď máte vlastný `shell.json`, je kanonický**. Kým si nič neprispôsobíte, shell číta predvolený súbor Omarchy. V okamihu, keď potiahnete widget, spustíte `omarchy bar` alebo súbor upravíte sami, vlastníte ho — nie je žiadne hlboké zlučovanie, takže nové predvolené widgety v budúcich vydaniach Omarchy sa na vašom paneli automaticky neobjavia. `omarchy bar defaults` vráti dodávané rozloženie späť, kedykoľvek chcete čistý štít.
+Jedno pravidlo, ktoré sa oplatí zvnútorniť: **keď máte vlastný `shell.json`, je kanonický**. Kým si nič neprispôsobíte, shell číta predvolený súbor SigmaOS. V okamihu, keď potiahnete widget, spustíte `sigmaos bar` alebo súbor upravíte sami, vlastníte ho — nie je žiadne hlboké zlučovanie, takže nové predvolené widgety v budúcich vydaniach SigmaOS sa na vašom paneli automaticky neobjavia. `sigmaos bar defaults` vráti dodávané rozloženie späť, kedykoľvek chcete čistý štít.
 
 Ten istý súbor tiež drží vaše časovania nečinnosti na najvyššej úrovni, mimo kľúča `bar`: `idle.screensaver` a `idle.lock`, obe v sekundách odvtedy, čo ste šli do nečinnosti. Takže predvolený šetrič obrazovky naskočí pri 150 sekundách a zámok pri 300.

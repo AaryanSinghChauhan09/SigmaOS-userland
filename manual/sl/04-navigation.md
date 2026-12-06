@@ -1,8 +1,8 @@
 # Navigacija
 
-Vse v Omarchyju se dogaja prek tipkovnice — _VSE!_ Ko se sistem prvič zažene, z miško samo dobesedno ne morete storiti ničesar. Lahko pa pritisnete `Super + Space`, da prikažete Meni Omarchy, in od tu lahko storite skoraj vse.
+Vse v SigmaOSju se dogaja prek tipkovnice — _VSE!_ Ko se sistem prvič zažene, z miško samo dobesedno ne morete storiti ničesar. Lahko pa pritisnete `Super + Space`, da prikažete Meni SigmaOS, in od tu lahko storite skoraj vse.
 
-Toda meni Omarchy večinoma sploh ni namenjen kot glavni način upravljanja sistema. Lahko smo hitrejši od tega! Vse najpomembnejše aplikacije so vezane neposredno na posamezne bližnjice. Terminal zaženete s `Super + Return`, brskalnik pa s `Super + Shift + Return`. Poskusite storiti eno za drugim in videli boste čarobnost Hyprlandovega tlakovanja v akciji:
+Toda meni SigmaOS večinoma sploh ni namenjen kot glavni način upravljanja sistema. Lahko smo hitrejši od tega! Vse najpomembnejše aplikacije so vezane neposredno na posamezne bližnjice. Terminal zaženete s `Super + Return`, brskalnik pa s `Super + Shift + Return`. Poskusite storiti eno za drugim in videli boste čarobnost Hyprlandovega tlakovanja v akciji:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Lahko greste tudi na cel zaslon s `Super + F` ali celo le na celo širino (pri �
 
 ### Postavitev dwindle v primerjavi z drsno postavitvijo
 
-Privzeta postavitev v Omarchyju se imenuje dwindle. Vsa okna, ki jih odprete na enem delovnem prostoru, ves čas ohranja vidna, tudi če jih mora zaradi tega zmanjšati.
+Privzeta postavitev v SigmaOSju se imenuje dwindle. Vsa okna, ki jih odprete na enem delovnem prostoru, ves čas ohranja vidna, tudi če jih mora zaradi tega zmanjšati.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Lebdeči delovni prostor deluje kot tradicionalno namizje: okna se prekrivajo, premikate in velikost jim spreminjate sami. Vsako okno dobi naslovno vrstico v barvah vaše teme, z gumbi za minimiziranje, maksimiziranje in zapiranje. `Super + M` minimizira tudi fokusirano okno. Minimizirano okno čaka v docku; kliknite njegovo aplikacijo, da ga prikličete nazaj. Kliknite okno, da ga postavite v ospredje. Velikost mu spreminjajte s katerega koli roba ali vogala. Dvokliknite naslovno vrstico, da okno maksimizirate, medtem ko zgornja vrstica ostane vidna, in znova, da dobite nazaj njegovo staro velikost. Chrome in drugi brskalniki na osnovi Chromiuma, Disks in Document Viewer preskočijo naslovno vrstico in namesto nje uporabljajo svojo glavo; `Super + Alt + F` jih maksimizira, `Super + M` pa jih minimizira.
 
-Lebdeči delovni prostor prikazuje tudi dock, z vašimi pripetimi aplikacijami, vsemi, ki se izvajajo, in mrežo vseh aplikacij za gumbom za aplikacije, ki ga odpreta tudi `Super + Alt + Space` in _Apps_ v meniju Omarchy. Z desno tipko kliknite aplikacijo v mreži ali pritisnite `Delete`, da jo odstranite. Kliknite aplikacijo, da jo odprete ali da njeno okno postavite v ospredje; kliknite znova, da krožite med njenimi okni. Files prikliče nazaj le okno iz delovnega prostora, na katerem ste, sicer pa odpre novo, Terminal in Agent pa vedno zaženeta drugo, čeprav se minimizirano okno vrne prvo. Srednji klik odpre novo okno. Povlecite ikono vzdolž docka, da jo premaknete; če delujočo aplikacijo povlečete med druge, tam ostane. Z desno tipko kliknite, da aplikacijo obdržite v docku, jo vzamete iz njega ali jo zaprete. Dock se umakne celozaslonskemu oknu. Z desno tipko kliknite gumb za aplikacije, da dock premaknete na drug rob ali da se skriva, dokler kazalec ne doseže njegovega roba. Položaj je tudi pod _Appearance > Dock > Dock Position_, `omarchy dock position left` in `omarchy dock autohide on` pa oboje nastavita iz terminala. Aplikacije, ki jih obdržite v docku, so zbledele, medtem ko se ne izvajajo.
+Lebdeči delovni prostor prikazuje tudi dock, z vašimi pripetimi aplikacijami, vsemi, ki se izvajajo, in mrežo vseh aplikacij za gumbom za aplikacije, ki ga odpreta tudi `Super + Alt + Space` in _Apps_ v meniju SigmaOS. Z desno tipko kliknite aplikacijo v mreži ali pritisnite `Delete`, da jo odstranite. Kliknite aplikacijo, da jo odprete ali da njeno okno postavite v ospredje; kliknite znova, da krožite med njenimi okni. Files prikliče nazaj le okno iz delovnega prostora, na katerem ste, sicer pa odpre novo, Terminal in Agent pa vedno zaženeta drugo, čeprav se minimizirano okno vrne prvo. Srednji klik odpre novo okno. Povlecite ikono vzdolž docka, da jo premaknete; če delujočo aplikacijo povlečete med druge, tam ostane. Z desno tipko kliknite, da aplikacijo obdržite v docku, jo vzamete iz njega ali jo zaprete. Dock se umakne celozaslonskemu oknu. Z desno tipko kliknite gumb za aplikacije, da dock premaknete na drug rob ali da se skriva, dokler kazalec ne doseže njegovega roba. Položaj je tudi pod _Appearance > Dock > Dock Position_, `sigmaos dock position left` in `sigmaos dock autohide on` pa oboje nastavita iz terminala. Aplikacije, ki jih obdržite v docku, so zbledele, medtem ko se ne izvajajo.
 
-Novi delovni prostori in vsi, ki jim s `Super + L` niste dali lastne postavitve, uporabljajo privzeto postavitev. Sprememba privzete postavitve vsak delovni prostor brez oken ponastavi nanjo, tisti z okni na njem pa obdrži postavitev, ki jo ima. Okno, minimizirano v dock, še vedno šteje kot okno na delovnem prostoru, ki ga je zapustilo. Izberite jo pod _Appearance > Workspace Layout_: Tiling, Scrolling ali Floating. `omarchy hyprland workspace layout default scrolling` jo nastavi iz terminala.
+Novi delovni prostori in vsi, ki jim s `Super + L` niste dali lastne postavitve, uporabljajo privzeto postavitev. Sprememba privzete postavitve vsak delovni prostor brez oken ponastavi nanjo, tisti z okni na njem pa obdrži postavitev, ki jo ima. Okno, minimizirano v dock, še vedno šteje kot okno na delovnem prostoru, ki ga je zapustilo. Izberite jo pod _Appearance > Workspace Layout_: Tiling, Scrolling ali Floating. `sigmaos hyprland workspace layout default scrolling` jo nastavi iz terminala.
 
 ### Združevanje oken v skupine
 

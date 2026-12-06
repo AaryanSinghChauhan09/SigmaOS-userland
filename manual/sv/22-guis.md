@@ -20,11 +20,11 @@ Obsidian är gratis för alla ändamål, inklusive personligt, kommersiellt och 
 
 Obsidian erbjuder också ett [kommersiellt tillägg för synkronisering](https://obsidian.md/sync) med mobilappar på iOS och Android. (https://obsidian.md/pricing).
 
-Du startar Obsidian med `Super + Shift + O`. För att använda temasynkronisering måste du välja temat `Omarchy` under inställningar.
+Du startar Obsidian med `Super + Shift + O`. För att använda temasynkronisering måste du välja temat `SigmaOS` under inställningar.
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) är Omarchys egen superenkla app för att skriva Markdown. Inga valv, inga insticksprogram, bara du och orden.
+[Omawrite](https://github.com/omacom-io/omawrite) är SigmaOSs egen superenkla app för att skriva Markdown. Inga valv, inga insticksprogram, bara du och orden.
 
 Du startar Omawrite med `Super + Shift + W`.
 
@@ -44,18 +44,18 @@ Du startar Aether via appstartaren (`Super + Space`).
 
 [LocalSend](https://localsend.org/) låter dig skicka filer till andra enheter på samma nätverk som kör appen, som Apples AirDrop. Den är dock plattformsoberoende, så du kan skicka filer till och från Windows, macOS, Android, iOS och så klart Linux.
 
-Du kan öppna Share-menyn med `Super + Ctrl + S` eller under _Trigger > Share_ i Omarchy-menyn. Den ger dig fyra alternativ:
+Du kan öppna Share-menyn med `Super + Ctrl + S` eller under _Trigger > Share_ i SigmaOS-menyn. Den ger dig fyra alternativ:
 
 - **Clipboard** skickar det du har kopierat som en textfil. Perfekt för att få över en länk eller ett kodstycke till telefonen utan att mejla dig själv.
 - **File** öppnar en filväljare där du kan välja flera på en gång.
 - **Folder** skickar en hel katalog.
 - **Receive** öppnar LocalSend på riktigt så att en annan enhet kan skicka något till dig.
 
-Samma sak fungerar från terminalen med `omarchy share clipboard`, `omarchy share file [path]` och `omarchy share folder [path]`. Utelämna sökvägen så får du väljaren.
+Samma sak fungerar från terminalen med `sigmaos share clipboard`, `sigmaos share file [path]` och `sigmaos share folder [path]`. Utelämna sökvägen så får du väljaren.
 
 Du kan också skicka direkt från filhanteraren: högerklicka på ett urval i Files och dela det med LocalSend.
 
-Omarchys brandvägg är stängd som standard förutom för LocalSends port, så detta fungerar direkt på en ny installation. Se [säkerhet](48-security.md).
+SigmaOSs brandvägg är stängd som standard förutom för LocalSends port, så detta fungerar direkt på en ny installation. Se [säkerhet](48-security.md).
 
 ## LibreOffice
 
@@ -65,25 +65,25 @@ Du startar LibreOffice via appstartaren (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) är Omarchys egen superenkla presentationsapp. Din presentation är en enda Markdown-fil med sina bilder och videor bredvid den: skriv varje presentationsbild nedanför en liveförhandsvisning, dra presentationsbilderna i ordning, presentera sedan i helskärm eller exportera till PDF och PowerPoint. Den plockar till och med upp ditt Omarchy-tema.
+[Hype](https://github.com/omacom/hype) är SigmaOSs egen superenkla presentationsapp. Din presentation är en enda Markdown-fil med sina bilder och videor bredvid den: skriv varje presentationsbild nedanför en liveförhandsvisning, dra presentationsbilderna i ordning, presentera sedan i helskärm eller exportera till PDF och PowerPoint. Den plockar till och med upp ditt SigmaOS-tema.
 
 Du startar Hype via appstartaren (`Super + Space`). Tryck på `?` inuti den för att se alla kortkommandon.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) är Omarchys eget superenkla sätt att signera PDF:er och fylla i dem. Placera din sparade signatur, text och dagens datum var som helst på en sida och spara sedan en signerad kopia bredvid originalet. Se [Fylla i PDF:er](27-filling-out-pdfs.md) för hur du gör.
+[Signed](https://github.com/omacom/signed) är SigmaOSs eget superenkla sätt att signera PDF:er och fylla i dem. Placera din sparade signatur, text och dagens datum var som helst på en sida och spara sedan en signerad kopia bredvid originalet. Se [Fylla i PDF:er](27-filling-out-pdfs.md) för hur du gör.
 
 Du startar Signed via appstartaren (`Super + Space`), eller öppnar en PDF med den från filhanteraren.
 
 ## Game Vibes
 
-Game Vibes, i appstartaren (`Super + Space`), är där Omarchys små spel bor: Checkmate, ett 3D-schackspel mot en vän eller den inbyggda motståndaren; Cards, Klondike-patiens; Death Wish, ett pixelprecist plattformsspel med tio rum fulla av spikar och sågar; och Neon Swarm, ett arkadskjutspel. Varje spel är en enda webbsida som följer ditt tema. Välj ett med pilarna och `Enter`, och kom tillbaka till listan med `Esc` från ett spels titelskärm eller `Q` medan det är pausat. Det öppnas i helskärm: `Super + F` gör det till ett fönster och `Super + W` stänger det.
+Game Vibes, i appstartaren (`Super + Space`), är där SigmaOSs små spel bor: Checkmate, ett 3D-schackspel mot en vän eller den inbyggda motståndaren; Cards, Klondike-patiens; Death Wish, ett pixelprecist plattformsspel med tio rum fulla av spikar och sågar; och Neon Swarm, ett arkadskjutspel. Varje spel är en enda webbsida som följer ditt tema. Välj ett med pilarna och `Enter`, och kom tillbaka till listan med `Esc` från ett spels titelskärm eller `Q` medan det är pausat. Det öppnas i helskärm: `Super + F` gör det till ett fönster och `Super + W` stänger det.
 
-Spelen du gör med en agent dyker också upp här: välj _Make something cool → Game_ i agentpanelen och beskriv ett, eller namnge ett spel som redan finns i Game Vibes för att fortsätta arbeta på det. Agenten kopierar det till `~/Games/vibes`, där det är ditt att ändra, och öppnar det när det är klart. Du kan göra den kopian själv med `omarchy games vibes copy <game>`. Ett spel som någon annan delar installeras som ett tema: välj _Install > Gaming > Game Vibes_ och klistra in dess git-adress, eller kör `omarchy games vibes install <git-repo-url>`. _Remove > Gaming_ tar bort ett igen, och _Update > Game Vibes Games_ hämtar nya versioner. Spel laddar three.js från webben, så de behöver en anslutning för att starta.
+Spelen du gör med en agent dyker också upp här: välj _Make something cool → Game_ i agentpanelen och beskriv ett, eller namnge ett spel som redan finns i Game Vibes för att fortsätta arbeta på det. Agenten kopierar det till `~/Games/vibes`, där det är ditt att ändra, och öppnar det när det är klart. Du kan göra den kopian själv med `sigmaos games vibes copy <game>`. Ett spel som någon annan delar installeras som ett tema: välj _Install > Gaming > Game Vibes_ och klistra in dess git-adress, eller kör `sigmaos games vibes install <git-repo-url>`. _Remove > Gaming_ tar bort ett igen, och _Update > Game Vibes Games_ hämtar nya versioner. Spel laddar three.js från webben, så de behöver en anslutning för att starta.
 
 ## Omacalc
 
-[Omacalc](https://github.com/omacom-io/omacalc) är Omarchys egen superenkla miniräknare, som öppnas i ett flytande fönster.
+[Omacalc](https://github.com/omacom-io/omacalc) är SigmaOSs egen superenkla miniräknare, som öppnas i ett flytande fönster.
 
 Du startar Omacalc med `Super + Shift + Q` (eller miniräknartangenten, om ditt tangentbord har en).
 
@@ -91,11 +91,11 @@ Du startar Omacalc med `Super + Shift + Q` (eller miniräknartangenten, om ditt 
 
 [Signal](https://signal.org/) är pionjären inom E2E-krypterad meddelandehantering, och ett utmärkt kommunikationsalternativ för alla som föredrar att inte gå via någon av de stora teknikjättarna.
 
-Du startar Signal med `Super + Shift + G`. Den ingår inte i grundinstallationen, så första gången du trycker på det kommer Omarchy att erbjuda sig att installera den åt dig (den finns också under _Install > Service_ i Omarchy-menyn).
+Du startar Signal med `Super + Shift + G`. Den ingår inte i grundinstallationen, så första gången du trycker på det kommer SigmaOS att erbjuda sig att installera den åt dig (den finns också under _Install > Service_ i SigmaOS-menyn).
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) är Omarchys egen superenkla bildvisare och mediaspelare: ett fönster för dina foton, videor och din musik. Öppna ett foto så stegar piltangenterna genom resten av dess mapp, `N` och `P` gör det för vad som helst, och `Ctrl + M` visar hela mappen som ett rutnät. Den visar också HEIC-, AVIF- och JPEG XL-foton, och fortsätter där du slutade i allt som är långt.
+[Omaview](https://github.com/omacom/omaview) är SigmaOSs egen superenkla bildvisare och mediaspelare: ett fönster för dina foton, videor och din musik. Öppna ett foto så stegar piltangenterna genom resten av dess mapp, `N` och `P` gör det för vad som helst, och `Ctrl + M` visar hela mappen som ett rutnät. Den visar också HEIC-, AVIF- och JPEG XL-foton, och fortsätter där du slutade i allt som är långt.
 
 Tryck på `F` för helskärm, `E` för att redigera en bild i Omasnap eller trimma en video i Omacut, `Ctrl + P` för att skriva ut en bild och `Delete` för att flytta en fil till papperskorgen (`Ctrl + Z` tar tillbaka den). Tryck på `?` inuti den för att se alla kortkommandon.
 
@@ -103,13 +103,13 @@ Du startar Omaview som _Media Viewer_ via appstartaren (`Super + Space`), eller 
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) är Omarchys egen superenkla videotrimmare. När allt du behöver är att klippa bort början och slutet av ett klipp slår det att starta ett fullfjädrat videoredigeringsprogram.
+[Omacut](https://github.com/omacom-io/omacut) är SigmaOSs egen superenkla videotrimmare. När allt du behöver är att klippa bort början och slutet av ett klipp slår det att starta ett fullfjädrat videoredigeringsprogram.
 
 Du startar Omacut via appstartaren (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) är Omarchys egen superenkla webbkamerainspelare. Välj din kamera och mikrofon en gång, tryck sedan på `Space` för att spela in, och igen för att pausa och återuppta samma tagning. Den spelar alltid in i din kameras högsta upplösning, med en livemätare för mikrofonen så att du kan kontrollera dina nivåer innan du börjar.
+[Monologue](https://github.com/omacom/monologue) är SigmaOSs egen superenkla webbkamerainspelare. Välj din kamera och mikrofon en gång, tryck sedan på `Space` för att spela in, och igen för att pausa och återuppta samma tagning. Den spelar alltid in i din kameras högsta upplösning, med en livemätare för mikrofonen så att du kan kontrollera dina nivåer innan du börjar.
 
 Stoppa tagningen så öppnas den direkt i en inbyggd redigerare. Dubbelklicka på ett klipp för att dela det, dra i handtagen för att trimma varje del och ta bort de delar du inte vill ha. Spara det sedan som en MP4. Din originalinspelning behålls tills du kastar den, så du kan alltid komma tillbaka och klippa den annorlunda.
 

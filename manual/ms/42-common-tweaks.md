@@ -1,8 +1,8 @@
 # Pelarasan lazim
 
-Ini ialah koleksi pelarasan lazim untuk persediaan Omarchy. Perlu diketahui bahawa kadangkala kemas kini sistem mungkin perlu memulihkan sesetengah konfigurasi kepada keadaan asalnya. Jika ini berlaku, perubahan anda tidak akan hilang, tetapi akan disimpan dalam fail `.bak.<timestamp>` di sebelah fail asal.
+Ini ialah koleksi pelarasan lazim untuk persediaan SigmaOS. Perlu diketahui bahawa kadangkala kemas kini sistem mungkin perlu memulihkan sesetengah konfigurasi kepada keadaan asalnya. Jika ini berlaku, perubahan anda tidak akan hilang, tetapi akan disimpan dalam fail `.bak.<timestamp>` di sebelah fail asal.
 
-Kalau anda merosakkan sesuatu, anda boleh memulihkan konfigurasi individu kepada persediaan asalnya melalui _Update > Config_ dalam menu Omarchy. Kalau anda *betul-betul* merosakkan semuanya, anda boleh menetapkan semula semua konfigurasi melalui `omarchy reinstall configs`, atau memasang semula setiap pakej dan konfigurasi lalai dengan `omarchy reinstall`.
+Kalau anda merosakkan sesuatu, anda boleh memulihkan konfigurasi individu kepada persediaan asalnya melalui _Update > Config_ dalam menu SigmaOS. Kalau anda *betul-betul* merosakkan semuanya, anda boleh menetapkan semula semua konfigurasi melalui `sigmaos reinstall configs`, atau memasang semula setiap pakej dan konfigurasi lalai dengan `sigmaos reinstall`.
 
 ### Tunjukkan semua ikon dulang sepanjang masa
 
@@ -10,7 +10,7 @@ Secara lalai, ikon dulang, seperti Dropbox, 1password, atau Steam, tersembunyi d
 
 ### Sudut tetingkap bulat
 
-Reka bentuk lalai Omarchy menggunakan sudut segi empat sama, tetapi jika anda mahu melembutkannya sedikit, pilih _Appearance > Windows > Window Corners > Rounded Corners_ dalam menu Omarchy, atau jalankan `omarchy hyprland corners rounded`. _Theme Corners_ kembali kepada apa sahaja yang digunakan oleh tema. Untuk memilih radius anda sendiri, kekal pada _Theme Corners_ (`omarchy hyprland corners theme`), kerana Rounded dan Sharp dimuatkan selepas konfigurasi anda dan akan mengatasinya, dan nyahkomen pembulatan dalam `~/.config/hypr/looknfeel.lua`:
+Reka bentuk lalai SigmaOS menggunakan sudut segi empat sama, tetapi jika anda mahu melembutkannya sedikit, pilih _Appearance > Windows > Window Corners > Rounded Corners_ dalam menu SigmaOS, atau jalankan `sigmaos hyprland corners rounded`. _Theme Corners_ kembali kepada apa sahaja yang digunakan oleh tema. Untuk memilih radius anda sendiri, kekal pada _Theme Corners_ (`sigmaos hyprland corners theme`), kerana Rounded dan Sharp dimuatkan selepas konfigurasi anda dan akan mengatasinya, dan nyahkomen pembulatan dalam `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

@@ -10,7 +10,7 @@ Kartice nude ono što nose: _Kopiraj kod_ za verifikacijske kodove (ne ulaze u [
 
 `Super + ,` odbacuje najnoviju obavijest ili otvara ono na što upućuje kada to nudi, `Super + Alt + ,` odbacuje samo posljednju, `Super + Shift + ,` odbacuje sve, a `Super + Shift + Alt + ,` otvara povijest. Da ih koristite bez miša, pritisnite `Super + Ctrl + ,`. Odabire se najnovija obavijest i njezini se gumbi numeriraju: pritisnite broj da upotrijebite jedan, `Enter` da kliknete obavijest, `↑` i `↓` da se pomičete između obavijesti, `Delete` da odbacite jednu i `Esc` da vratite tipkovnicu. Nakon nekoliko sekundi mirovanja i sama je pušta.
 
-Utišavanje obavijesti zadržava ih, osim Omarchyjevih vlastitih potvrda, hitnih upozorenja i verifikacijskih kodova, koje ste zatražili prije trenutak. Posljednjih nekoliko vratite na zaslon, zadržane ili ne, pomoću `Super + Shift + Alt + ,`. Povijest se čuva jedan dan.
+Utišavanje obavijesti zadržava ih, osim SigmaOSjevih vlastitih potvrda, hitnih upozorenja i verifikacijskih kodova, koje ste zatražili prije trenutak. Posljednjih nekoliko vratite na zaslon, zadržane ili ne, pomoću `Super + Shift + Alt + ,`. Povijest se čuva jedan dan.
 
 ## Obavijesti prečacima
 
@@ -26,7 +26,7 @@ Utišavanje obavijesti zadržava ih, osim Omarchyjevih vlastitih potvrda, hitnih
 
  ![notice-weather](images/notice-weather.webp)
 
-Lokacija se određuje prema vašoj IP adresi, što je obično dovoljno točno, ali ne uvijek. Možete je precizirati pomoću `omarchy weather location --set Malibu` ili biti posve precizni dodavanjem koordinata: `omarchy weather location --set Malibu 34.0259,-118.7798`. Pokrenite `omarchy weather location` samostalno da vidite gdje misli da se nalazite, a `--clear` da se vratite na automatsko otkrivanje.
+Lokacija se određuje prema vašoj IP adresi, što je obično dovoljno točno, ali ne uvijek. Možete je precizirati pomoću `sigmaos weather location --set Malibu` ili biti posve precizni dodavanjem koordinata: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Pokrenite `sigmaos weather location` samostalno da vidite gdje misli da se nalazite, a `--clear` da se vratite na automatsko otkrivanje.
 
 ### Baterija
 

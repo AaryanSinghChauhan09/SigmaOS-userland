@@ -1,10 +1,10 @@
 # Sokongan Mac
 
-## Omarchy untuk Apple Silicon
+## SigmaOS untuk Apple Silicon
 
-Omarchy untuk Apple Silicon ialah penyelesaian rasmi Omacom, pertama kali dikeluarkan dengan Omarchy 4.5. Ia dipasang bersebelahan dengan macOS, dan anda memilih antara kedua-duanya apabila Mac anda dimulakan.
+SigmaOS untuk Apple Silicon ialah penyelesaian rasmi Omacom, pertama kali dikeluarkan dengan SigmaOS 4.5. Ia dipasang bersebelahan dengan macOS, dan anda memilih antara kedua-duanya apabila Mac anda dimulakan.
 
-Menerima notis tentang Omarchy Mac? Pergi ke [Beralih daripada Omarchy Mac](#coming-from-omarchy-mac).
+Menerima notis tentang SigmaOS Mac? Pergi ke [Beralih daripada SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Ia berjalan pada Mac berikut:
 
@@ -20,39 +20,39 @@ Ia berjalan pada Mac berikut:
 
 Mac M4 dan yang lebih baharu belum disokong lagi. Sokongan M4 sedang diuji pada saluran edge dan akan menyusul. Pemasang akan menyemak Mac anda sebelum ia mengubah apa-apa.
 
-Pada mana-mana Mac Apple Silicon, termasuk M4 dan yang lebih baharu, anda boleh menjalankan Omarchy dalam mesin maya dengan [Try Omarchy](https://github.com/omacom/try-omarchy).
+Pada mana-mana Mac Apple Silicon, termasuk M4 dan yang lebih baharu, anda boleh menjalankan SigmaOS dalam mesin maya dengan [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Apa yang anda perlukan
 
 - macOS 15 Sequoia atau yang lebih baharu, dan akaun pentadbir
-- Ruang cakera kosong untuk Omarchy. Pemasang mencadangkan satu saiz dan membenarkan anda mengubahnya.
+- Ruang cakera kosong untuk SigmaOS. Pemasang mencadangkan satu saiz dan membenarkan anda mengubahnya.
 - Sandaran Mac anda, kuasa, dan sambungan internet. Pemasangan akan memuat turun beberapa gigabait.
 
 ### Pemasangan
 
-Anda memasangnya daripada macOS. Pasang Omarchy Installer dengan [Homebrew](https://brew.sh):
+Anda memasangnya daripada macOS. Pasang SigmaOS Installer dengan [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Atau muat turun Omarchy Installer terbaharu daripada [halaman keluarannya](https://github.com/omacom/omarchy-mac-installer/releases) dan bukanya.
+Atau muat turun SigmaOS Installer terbaharu daripada [halaman keluarannya](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) dan bukanya.
 
-Pemasang akan menyemak Mac anda, menunjukkan pelannya kepada anda, dan menyediakan ruang untuk Omarchy dengan mengecilkan partition macOS. macOS kekal pada cakera dan tiada pemacu USB diperlukan. Apabila peringkat pertama selesai, ia akan memandu anda menyelesaikan persediaan dalam macOS Recovery: matikan, tahan butang kuasa sehingga "Loading startup options" muncul, pilih Omarchy, dan ikuti langkah-langkahnya.
+Pemasang akan menyemak Mac anda, menunjukkan pelannya kepada anda, dan menyediakan ruang untuk SigmaOS dengan mengecilkan partition macOS. macOS kekal pada cakera dan tiada pemacu USB diperlukan. Apabila peringkat pertama selesai, ia akan memandu anda menyelesaikan persediaan dalam macOS Recovery: matikan, tahan butang kuasa sehingga "Loading startup options" muncul, pilih SigmaOS, dan ikuti langkah-langkahnya.
 
-Pada but pertama, Omarchy meminta kata laluan yang menyulitkan cakeranya. Tiada kunci pemulihan: jika anda terlupa kata laluan itu, fail Omarchy anda tidak boleh dipulihkan.
+Pada but pertama, SigmaOS meminta kata laluan yang menyulitkan cakeranya. Tiada kunci pemulihan: jika anda terlupa kata laluan itu, fail SigmaOS anda tidak boleh dipulihkan.
 
-Untuk bertukar antara Omarchy dan macOS kemudian, matikan, kemudian tahan butang kuasa sehingga pilihan permulaan muncul dan pilih satu daripadanya.
+Untuk bertukar antara SigmaOS dan macOS kemudian, matikan, kemudian tahan butang kuasa sehingga pilihan permulaan muncul dan pilih satu daripadanya.
 
-### Beralih daripada Omarchy Mac
+### Beralih daripada SigmaOS Mac
 
-Omarchy Mac kini sebahagian daripada Omarchy untuk Apple Silicon, dan setiap Mac yang menjalankannya disokong. Pemasangan semasa anda terus berjalan, dan pakej sistemnya masih dikemas kini, tetapi ia tidak lagi menerima kemas kini Omarchy. Tiada tarikh akhir dan tiada naik taraf di tempat: anda membuat sandaran, membuang pemasangan lama, memasang semula dari awal, dan memulihkan. Langkah 2 hingga 5 berlaku dalam macOS, jadi buka halaman ini pada telefon anda sebelum anda memulakan semula.
+SigmaOS Mac kini sebahagian daripada SigmaOS untuk Apple Silicon, dan setiap Mac yang menjalankannya disokong. Pemasangan semasa anda terus berjalan, dan pakej sistemnya masih dikemas kini, tetapi ia tidak lagi menerima kemas kini SigmaOS. Tiada tarikh akhir dan tiada naik taraf di tempat: anda membuat sandaran, membuang pemasangan lama, memasang semula dari awal, dan memulihkan. Langkah 2 hingga 5 berlaku dalam macOS, jadi buka halaman ini pada telefon anda sebelum anda memulakan semula.
 
-1. **Buat sandaran daripada Omarchy, di luar Mac.** Membuang pemasangan lama akan memadamkannya, dan macOS tidak boleh membaca cakera Omarchy. Salin folder utama anda ke pemacu luaran atau komputer lain, termasuk kunci SSH dan GPG, profil pelayar dan kerja yang belum ditolak. Simpan senarai pakej anda dengan `pacman -Qqe > ~/packages.txt`. Buat sandaran macOS juga, kerana membuang dan memasang kedua-duanya mengubah saiz cakeranya.
+1. **Buat sandaran daripada SigmaOS, di luar Mac.** Membuang pemasangan lama akan memadamkannya, dan macOS tidak boleh membaca cakera SigmaOS. Salin folder utama anda ke pemacu luaran atau komputer lain, termasuk kunci SSH dan GPG, profil pelayar dan kerja yang belum ditolak. Simpan senarai pakej anda dengan `pacman -Qqe > ~/packages.txt`. Buat sandaran macOS juga, kerana membuang dan memasang kedua-duanya mengubah saiz cakeranya.
 2. **Mulakan Mac anda dalam macOS.** Matikan, tahan butang kuasa sehingga pilihan permulaan muncul, dan pilih macOS.
-3. **Pasang Omarchy Installer** seperti yang ditunjukkan dalam [Pemasangan](#installing).
-4. **Buang pemasangan lama.** Buka Omarchy Installer dan pilih Installation > Remove Omarchy. Ia menunjukkan apa yang akan dipadamkannya dan mengembalikan ruang itu kepada macOS. Jika ia tidak mengenali pemasangan anda, ia berhenti tanpa mengubah cakera. Minta bantuan dalam [Discord](https://discord.gg/tXFUdasqhY) dan bukannya memadam partition secara manual, yang boleh memadam macOS.
-5. **Pasang Omarchy untuk Apple Silicon** dengan pemasang tersebut.
+3. **Pasang SigmaOS Installer** seperti yang ditunjukkan dalam [Pemasangan](#installing).
+4. **Buang pemasangan lama.** Buka SigmaOS Installer dan pilih Installation > Remove SigmaOS. Ia menunjukkan apa yang akan dipadamkannya dan mengembalikan ruang itu kepada macOS. Jika ia tidak mengenali pemasangan anda, ia berhenti tanpa mengubah cakera. Minta bantuan dalam [Discord](https://discord.gg/tXFUdasqhY) dan bukannya memadam partition secara manual, yang boleh memadam macOS.
+5. **Pasang SigmaOS untuk Apple Silicon** dengan pemasang tersebut.
 6. **Pulihkan fail anda.** Bawa kembali tetapan anda sedikit demi sedikit dan bukannya menyalin semua `~/.config` ke atas tetapan lalai baharu, kerana tetapan lama boleh menggantikannya.
 
 ### Perkara yang perlu diketahui
@@ -60,17 +60,17 @@ Omarchy Mac kini sebahagian daripada Omarchy untuk Apple Silicon, dan setiap Mac
 - Pada MacBook M1 dan M2, bangunkan daripada tidur dengan membuka penutupnya atau menekan butang kuasa.
 - Soalan atau masalah: tanya dalam [Discord](https://discord.gg/tXFUdasqhY) kami.
 
-[README pemasang](https://github.com/omacom/omarchy-mac-installer#readme) merangkumi saluran keluaran, mengemas kini pemasang dan membuang Omarchy.
+[README pemasang](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) merangkumi saluran keluaran, mengemas kini pemasang dan membuang SigmaOS.
 
 ## Mac Intel
 
-Dalam satu ujian ringkas, kami berjaya mencapai peningkatan prestasi sebanyak 36% pada MacBook Pro 2019 hanya dengan memasang Omarchy.
+Dalam satu ujian ringkas, kami berjaya mencapai peningkatan prestasi sebanyak 36% pada MacBook Pro 2019 hanya dengan memasang SigmaOS.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Memasang Omarchy pada Mac
+### Memasang SigmaOS pada Mac
 
-Omarchy pada masa ini hanya menyokong menjadi **satu-satunya** OS yang dipasang. Semasa pemasangan, pemacu akan dipadamkan sepenuhnya dan MacOS tidak lagi boleh dibut.
+SigmaOS pada masa ini hanya menyokong menjadi **satu-satunya** OS yang dipasang. Semasa pemasangan, pemacu akan dipadamkan sepenuhnya dan MacOS tidak lagi boleh dibut.
 
 Anda masih boleh memulihkannya kemudian melalui Internet Recovery jika anda mahu.
 
@@ -99,13 +99,13 @@ Pemasang mengesan perkakasan Mac dan menggunakan pembaikan yang diperlukan secar
 
 ### Had yang Diketahui
 
-Ahli komuniti sentiasa berusaha mencari penyelesaian kepada cabaran ini jadi jika perkara ini bermasalah untuk anda, sertai #omarchy-on-other dalam [Discord](https://discord.gg/tXFUdasqhY) kami dan lihat jika terdapat sebarang kaedah terkini untuk menyelesaikannya.
+Ahli komuniti sentiasa berusaha mencari penyelesaian kepada cabaran ini jadi jika perkara ini bermasalah untuk anda, sertai #sigmaos-on-other dalam [Discord](https://discord.gg/tXFUdasqhY) kami dan lihat jika terdapat sebarang kaedah terkini untuk menyelesaikannya.
 
 #### Kamera FaceTime HD
 
 Pemacu kamera menyebabkan mesin tergantung jika ia dimuatkan ketika Mac berhibernasi, jadi ia dinyahmuatkan terlebih dahulu. Ia tidak boleh dinyahmuatkan semasa aplikasi membuka kamera, jadi hibernasi dibatalkan dengan pemberitahuan yang menamakan aplikasi tersebut: tutup aplikasi itu dan berhibernasi semula. Ini termasuk berhibernasi secara automatik ketika bateri kritikal, dan suspend-then-hibernate, yang ditolak sebelum ia digantung. Penggantungan biasa ditolak oleh pemacu itu sendiri semasa kamera terbuka, tanpa pemberitahuan.
 
-Perisian tegar kamera dimuat turun daripada Apple, jadi kamera hanya berfungsi sebaik sahaja Mac telah berada dalam talian. Muat turun bermula pada masa but dan dicuba semula setiap 15 minit selagi rangkaian menjadi masalah; jika fail Apple telah berubah, ia berhenti dan menunggu kemas kini Omarchy. Jika kamera tidak muncul, `journalctl -u facetimehd-firmware-fetcher` memberitahu sebabnya, `sudo systemctl restart facetimehd-firmware-fetcher` mencuba lagi, dan but semula memuatkan pemacu jika muat turun telah selesai tetapi kamera masih tiada di sana.
+Perisian tegar kamera dimuat turun daripada Apple, jadi kamera hanya berfungsi sebaik sahaja Mac telah berada dalam talian. Muat turun bermula pada masa but dan dicuba semula setiap 15 minit selagi rangkaian menjadi masalah; jika fail Apple telah berubah, ia berhenti dan menunggu kemas kini SigmaOS. Jika kamera tidak muncul, `journalctl -u facetimehd-firmware-fetcher` memberitahu sebabnya, `sudo systemctl restart facetimehd-firmware-fetcher` mencuba lagi, dan but semula memuatkan pemacu jika muat turun telah selesai tetapi kamera masih tiada di sana.
 
 #### Peranti dengan Cip T1
 
@@ -150,4 +150,4 @@ Pada model ini, pemasang menyediakan secara automatik kernel `linux-t2` yang tel
 - Kawalan kecerahan tiada kesan
 - Tidur menyebabkan mesin tergantung; hanya kitaran kuasa dapat memulihkannya
 
-Penampal komuniti untuk model ini membaiki paparan, bunyi dan kecerahan: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Penampal komuniti untuk model ini membaiki paparan, bunyi dan kecerahan: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

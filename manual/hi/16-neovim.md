@@ -6,7 +6,7 @@
 
 अब, Neovim को मूल रूप से असीमित रूप से configure किया जा सकता है। अगर आप सचमुच पागलपन की हद तक जाना चाहते हैं, तो आप शुरू से अपनी खुद की Neovim configuration बना सकते हैं। [Typecraft का Neovim को शुरू से setup करने पर एक बेहतरीन course](https://www.youtube.com/watch?v=zHTeCSVAFNY) है। और [ThePrimeagen का भी एक course है](https://www.youtube.com/watch?v=w7i4amO_zaE)।
 
-लेकिन Omarchy एक संपूर्ण Neovim setup के साथ आता है — `omarchy-nvim` package — जिसे बड़े प्यार से इस तरह tune किया गया है कि यह out of the box जो कुछ भी संभव है, उसका सर्वश्रेष्ठ रूप दिखाए। आपको configuration की एक भी line लिखने की ज़रूरत नहीं! यह [LazyVim](https://www.lazyvim.org/) पर बना है, जो Neovim plugins और configurations का एक distribution है। यह कमाल का है।
+लेकिन SigmaOS एक संपूर्ण Neovim setup के साथ आता है — `sigmaos-nvim` package — जिसे बड़े प्यार से इस तरह tune किया गया है कि यह out of the box जो कुछ भी संभव है, उसका सर्वश्रेष्ठ रूप दिखाए। आपको configuration की एक भी line लिखने की ज़रूरत नहीं! यह [LazyVim](https://www.lazyvim.org/) पर बना है, जो Neovim plugins और configurations का एक distribution है। यह कमाल का है।
 
 ## LazyVim की बुनियादी बातें
 

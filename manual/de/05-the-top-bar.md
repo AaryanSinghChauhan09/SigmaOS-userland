@@ -1,14 +1,14 @@
 # Die obere Leiste
 
-Der Streifen am oberen Rand deines Bildschirms ist die Omarchy-Leiste. Sie ist keine drangeschraubte Statusleiste, sondern Teil der Omarchy-Shell, des einen, langlaufenden Quickshell-Prozesses, der auch das Menü, die Benachrichtigungen, die OSD-Popups und den Sperrbildschirm zeichnet. Darum passt ihr Theme perfekt zu allem anderen und darum öffnet sich ein Panel sofort, statt eine neue App zu starten.
+Der Streifen am oberen Rand deines Bildschirms ist die SigmaOS-Leiste. Sie ist keine drangeschraubte Statusleiste, sondern Teil der SigmaOS-Shell, des einen, langlaufenden Quickshell-Prozesses, der auch das Menü, die Benachrichtigungen, die OSD-Popups und den Sperrbildschirm zeichnet. Darum passt ihr Theme perfekt zu allem anderen und darum öffnet sich ein Panel sofort, statt eine neue App zu starten.
 
 Sie ist auch das einzige Desktop-Element, das immer auf dem Bildschirm ist, also lohnt es sich zu wissen, was all diese kleinen Glyphen tun.
 
 ## Was standardmäßig darauf ist
 
-Die Leiste hat drei Abschnitte. Links sitzt das Omarchy-Logo (der Menü-Launcher) und die Arbeitsbereichsanzeigen. In der Mitte bekommst du die Statusanzeigen, die Uhr, Elsewhen (eine Weltuhr), das Wetter und ein Omarchy-Update-Badge. Rechts: die Systemablage, das Tastaturlayout (wenn mehr als ein Layout oder eine Eingabemethode konfiguriert ist), Agenten, Bluetooth, Netzwerk, Audio, Anzeige und Energie.
+Die Leiste hat drei Abschnitte. Links sitzt das SigmaOS-Logo (der Menü-Launcher) und die Arbeitsbereichsanzeigen. In der Mitte bekommst du die Statusanzeigen, die Uhr, Elsewhen (eine Weltuhr), das Wetter und ein SigmaOS-Update-Badge. Rechts: die Systemablage, das Tastaturlayout (wenn mehr als ein Layout oder eine Eingabemethode konfiguriert ist), Agenten, Bluetooth, Netzwerk, Audio, Anzeige und Energie.
 
-Einige davon erscheinen nur, wenn sie etwas zu sagen haben. Das Tastaturlayout erscheint nur, wenn du mehr als ein Layout oder eine Eingabemethode konfiguriert hast. Das Update-Badge erscheint nur, wenn ein Omarchy-Update wartet.
+Einige davon erscheinen nur, wenn sie etwas zu sagen haben. Das Tastaturlayout erscheint nur, wenn du mehr als ein Layout oder eine Eingabemethode konfiguriert hast. Das Update-Badge erscheint nur, wenn ein SigmaOS-Update wartet.
 
 ## Herumklicken
 
@@ -16,7 +16,7 @@ Fast jedes Widget tut etwas bei Links-, Rechts- und Mittelklick, und mehrere rea
 
 | Widget | Links | Rechts | Mitte / Scrollen |
 | --- | --- | --- | --- |
-| Menü | Omarchy-Menü | Neues Terminal | — |
+| Menü | SigmaOS-Menü | Neues Terminal | — |
 | Arbeitsbereiche | Diesen Arbeitsbereich auf diesem Monitor fokussieren | — | Scrollen: nächster/vorheriger Arbeitsbereich |
 | Uhr | Kalender-Popup | Anzeigeformat durchschalten | Mitte: Zeitzonenauswahl |
 | Weltuhr | Weltuhr-Panel | Aktualisieren | Mitte: aktualisieren |
@@ -30,7 +30,7 @@ Fast jedes Widget tut etwas bei Links-, Rechts- und Mittelklick, und mehrere rea
 | Medien | Wiedergabe/Pause | Cover-Art-Popup | Mitte: weiter · Scrollen: zurück/weiter |
 | Agenten | Agenten-Panel | Deinen Agenten starten | Mitte: Nutzung aktualisieren |
 | Systemablage | Darüberfahren, um die Schublade zu enthüllen | Rechtsklick auf den Chevron, um zu verwalten | — |
-| Omarchy-Update | Das Update ausführen | — | — |
+| SigmaOS-Update | Das Update ausführen | — | — |
 
 Nicht alles in dieser Tabelle ist von Haus aus auf deiner Leiste. Das Medien-Widget (MPRIS Now-Playing, mit scrollendem Track und Künstler) und das Mikrofon-Widget sind beide eingebaut, aber standardmäßig aus — füge sie hinzu, wenn du sie willst, wie unten beschrieben.
 
@@ -68,7 +68,7 @@ Jedes Panel nimmt ebenso die Tastatur wie die Maus: Pfeile bewegen, Return aktiv
 
 Zwei weitere Widgets erscheinen auf der Leiste erst, sobald du den passenden Dienst aus **Install → Service** installierst, und beide lohnen sich zu kennen, weil sie mehr tun, als nur Status zu melden.
 
-Das **Tailscale**-Panel verbindet und trennt das Tailnet, wechselt zwischen Konten und wählt einen Exit-Node (deine eigenen Maschinen und Mullvad-Regionen tauchen beide in dieser Liste auf). Es durchsucht auch deine Maschinen — und mit einer ausgewählten sendet `s` Dateien per Taildrop an sie, was der schnellste Weg ist, eine Datei auf dein Telefon oder einen anderen Laptop zu bewegen. `c` kopiert die IP der Maschine, `n` ihren Namen und `d` ihren vollständigen DNS-Namen. Auf jeder Maschinenzeile gibt es auch einen Senden-Button, falls du lieber klickst. Dasselbe aus dem Terminal ist `omarchy tailscale send <machine> [file...]`.
+Das **Tailscale**-Panel verbindet und trennt das Tailnet, wechselt zwischen Konten und wählt einen Exit-Node (deine eigenen Maschinen und Mullvad-Regionen tauchen beide in dieser Liste auf). Es durchsucht auch deine Maschinen — und mit einer ausgewählten sendet `s` Dateien per Taildrop an sie, was der schnellste Weg ist, eine Datei auf dein Telefon oder einen anderen Laptop zu bewegen. `c` kopiert die IP der Maschine, `n` ihren Namen und `d` ihren vollständigen DNS-Namen. Auf jeder Maschinenzeile gibt es auch einen Senden-Button, falls du lieber klickst. Dasselbe aus dem Terminal ist `sigmaos tailscale send <machine> [file...]`.
 
 Das **Dropbox**-Panel übernimmt den Login, zeigt, wie viel Speicher du verbraucht hast, und listet kürzlich synchronisierte Dateien.
 
@@ -95,19 +95,19 @@ Wenn du lieber aus einem Menü wählst, hat **Appearance → Menu Bar** die Posi
 Dasselbe gibt es als Befehle, was du für ein [dotfiles](31-dotfiles.md)-Setup willst:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Um ein Widget ganz hinzuzufügen oder zu entfernen, benutze die Plugin-Befehle. `omarchy plugin list` gibt jedes Widget aus, das die Shell kennt, mit seiner id, und dann:
+Um ein Widget ganz hinzuzufügen oder zu entfernen, benutze die Plugin-Befehle. `sigmaos plugin list` gibt jedes Widget aus, das die Shell kennt, mit seiner id, und dann:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Die Leiste verstecken
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Die Konfigurationsdatei
 
-Das alles wird in `~/.config/omarchy/shell.json` unter dem `bar`-Key gespeichert. Hier ist eine gekürzte Version:
+Das alles wird in `~/.config/sigmaos/shell.json` unter dem `bar`-Key gespeichert. Hier ist eine gekürzte Version:
 
 ```json
 {
@@ -125,20 +125,20 @@ Das alles wird in `~/.config/omarchy/shell.json` unter dem `bar`-Key gespeichert
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Jedes Widget ist ein Eintrag in einem der fünf Layout-Arrays, und seine Einstellungen sitzen inline auf diesem Eintrag — es gibt keine separate Einstellungsdatei und kein `config`-Unterobjekt. `format`, `formatAlt` (wohin der Rechtsklick durchschaltet) und `verticalFormat` der Uhr leben alle direkt dort auf `{ "id": "omarchy.clock" }`.
+Jedes Widget ist ein Eintrag in einem der fünf Layout-Arrays, und seine Einstellungen sitzen inline auf diesem Eintrag — es gibt keine separate Einstellungsdatei und kein `config`-Unterobjekt. `format`, `formatAlt` (wohin der Rechtsklick durchschaltet) und `verticalFormat` der Uhr leben alle direkt dort auf `{ "id": "sigmaos.clock" }`.
 
 `center` ist die Box in der Mitte der Leiste: Alles darin wird als eine Gruppe auf dem Bildschirm zentriert. `centerBegin` und `centerEnd` hängen an beiden Seiten der Box, wodurch die Uhr exakt in der Mitte bleibt, auch wenn Wetter und Update-Badge kommen und gehen. Stecke mehr als ein Widget in `center`, und sie werden zusammen zentriert; lass es leer, und `centerBegin` und `centerEnd` treffen sich in der Mitte der Leiste.
 
-Eine Regel, die es wert ist, verinnerlicht zu werden: **Sobald du deine eigene `shell.json` hast, ist sie kanonisch**. Bis du irgendetwas anpasst, liest die Shell Omarchys Standarddatei. In dem Moment, in dem du ein Widget ziehst, `omarchy bar` ausführst oder die Datei selbst bearbeitest, gehört sie dir — es gibt kein Deep-Merge, also werden neue Standard-Widgets in künftigen Omarchy-Releases nicht automatisch auf deiner Leiste erscheinen. `omarchy bar defaults` stellt das ausgelieferte Layout wieder her, wann immer du eine saubere Ausgangslage willst.
+Eine Regel, die es wert ist, verinnerlicht zu werden: **Sobald du deine eigene `shell.json` hast, ist sie kanonisch**. Bis du irgendetwas anpasst, liest die Shell SigmaOSs Standarddatei. In dem Moment, in dem du ein Widget ziehst, `sigmaos bar` ausführst oder die Datei selbst bearbeitest, gehört sie dir — es gibt kein Deep-Merge, also werden neue Standard-Widgets in künftigen SigmaOS-Releases nicht automatisch auf deiner Leiste erscheinen. `sigmaos bar defaults` stellt das ausgelieferte Layout wieder her, wann immer du eine saubere Ausgangslage willst.
 
 Dieselbe Datei hält auch deine Leerlauf-Zeiten auf oberster Ebene, außerhalb des `bar`-Keys: `idle.screensaver` und `idle.lock`, beide in Sekunden, seit du inaktiv bist. Also setzt der Standard-Bildschirmschoner bei 150 Sekunden ein und die Sperre bei 300.

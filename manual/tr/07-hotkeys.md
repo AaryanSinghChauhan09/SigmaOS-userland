@@ -8,7 +8,7 @@ Her kısayol tuşu, değiştiricileri tarafından belirlenen bir düzlemde yer a
 
 | Düzlem | Orada ne var | Örnekler |
 | --- | --- | --- |
-| `Super + key` | Sistem: pencereler, çalışma alanları, düzenler ve temel menüler | `Super + Space` Omarchy menüsü, `Super + W` pencereyi kapat, `Super + F` tam ekran |
+| `Super + key` | Sistem: pencereler, çalışma alanları, düzenler ve temel menüler | `Super + Space` SigmaOS menüsü, `Super + W` pencereyi kapat, `Super + F` tam ekran |
 | `Super + Shift + key` | Uygulamalar | `Super + Shift + B` tarayıcı, `Super + Shift + E` e-posta, `Super + Shift + N` düzenleyici |
 | `Super + Ctrl + key` | Paneller ve sistem menüleri | `Super + Ctrl + A` ses, `Super + Ctrl + N` ağ, `Super + Ctrl + C` yakalama menüsü |
 | `Super + Ctrl + Alt + key` | Hızlı eylemler ve bildirimler | `Super + Ctrl + Alt + T` saati göster, `Super + Ctrl + Alt + B` pil, `Super + Ctrl + Alt + C` ekran görüntüsü |
@@ -34,7 +34,7 @@ Bir varsayılan sana uymuyorsa (örneğin Windows'taki gibi ekran görüntüleri
 
 | Kısayol Tuşu                  | İşlev              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy menüsü (uygulamalar ve diğer her şey)    |
+| `Super + Space`           | SigmaOS menüsü (uygulamalar ve diğer her şey)    |
 | `Super + Alt + Space` | Uygulama ızgarası |
 | `Super + Escape` | Sistem menüsü (askıya al, yeniden başlat vb.)  |
 | `Super + Ctrl + L` | Bilgisayarı kilitle |
@@ -123,7 +123,7 @@ Boyutlandırma kısayolları, klavyede basılı karakterlerden bağımsız olara
 | `Super + Ctrl + .` | Medyayı dönüştür |
 | `Super + Shift + Ctrl + A` | Varsayılan ajanını başlat |
 | `Power` key | Sistem menüsü |
-| `Super + Shift + Copilot` key | Omarchy menüsü |
+| `Super + Shift + Copilot` key | SigmaOS menüsü |
 
 ## Ayarlamalar
 
@@ -189,7 +189,7 @@ Bağlantıları `~/.config/hypr/bindings.lua` içinde değiştir/ekle.
 | `Super + V`           | Yapıştır    |
 | `Super + Ctrl + V`           | Pano yöneticisi    |
 
-Linux'ta genellikle terminalde kopyalayıp yapıştırmak için `Ctrl + Shift + C/V`, diğer her yerde yapmak için `Ctrl + C/V` gerekir. Bu Omarchy birleşik pano kısayol tuşları her yerde çalışır.
+Linux'ta genellikle terminalde kopyalayıp yapıştırmak için `Ctrl + Shift + C/V`, diğer her yerde yapmak için `Ctrl + C/V` gerekir. Bu SigmaOS birleşik pano kısayol tuşları her yerde çalışır.
 
 ## Yakalama
 
@@ -211,7 +211,7 @@ Linux'ta genellikle terminalde kopyalayıp yapıştırmak için `Ctrl + Shift + 
 
 Ekran kayıtlarında, kısayol tuşu önce hangi sesi istediğini sorar, sonra kaydı başlatır. Durdurmak için tekrar bas. Ayrıntılar için bkz. [ekran görüntüleri ve kayıt](12-screenshots-recording.md).
 
-Tüm yakalama seçeneklerine Omarchy menüsünde (`Super + Space`) _Tetikleyici > Yakalama_ altından da erişilebilir.
+Tüm yakalama seçeneklerine SigmaOS menüsünde (`Super + Space`) _Tetikleyici > Yakalama_ altından da erişilebilir.
 
 ## Bildirimler
 
@@ -233,9 +233,9 @@ Tüm yakalama seçeneklerine Omarchy menüsünde (`Super + Space`) _Tetikleyici 
 | `Super + Backspace` | Bir pencerede şeffaflığı aç/kapat |
 | `Super + Ctrl + Backspace` | Tek pencere kare en-boy oranını aç/kapat |
 
-Ekstra arka plan görselleri `~/.config/omarchy/backgrounds/<theme name>` içinde bulunur. Omarchy menüsünde _Kur > Stil > Arka Plan_ üzerinden de kullanılabilir.
+Ekstra arka plan görselleri `~/.config/sigmaos/backgrounds/<theme name>` içinde bulunur. SigmaOS menüsünde _Kur > Stil > Arka Plan_ üzerinden de kullanılabilir.
 
-Tüm stil seçeneklerine Omarchy menüsünde (`Super + Space`) _Görünüm_ altından da erişilebilir.
+Tüm stil seçeneklerine SigmaOS menüsünde (`Super + Space`) _Görünüm_ altından da erişilebilir.
 
 ## Aç/Kapat
 
@@ -336,7 +336,7 @@ Bu işlevler bir Tmux oturumu içinde çalıştırılmalıdır.
 
 ## Ghostty Terminal
 
-Ghostty terminali, Omarchy menüsünde _Kur > Terminal_ kullanılarak kurulur.
+Ghostty terminali, SigmaOS menüsünde _Kur > Terminal_ kullanılarak kurulur.
 
 | Kısayol Tuşu                  | İşlev              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Seçimi panoya koyacak eksiksiz bir emoji seçici göstermek için `Super + Ctrl
 | `Shift + CapsLock Space N` | Adın (kurulumda girildiği gibi)  |
 | `Shift + CapsLock Space E` | E-postan (kurulumda girildiği gibi)  |
 
-`~/.XCompose` dosyasını düzenleyerek kendininkilerden daha fazlasını ekleyebilir, ardından değişikliklerin alınması için terminalde `omarchy restart xcompose` çalıştırabilirsin.
+`~/.XCompose` dosyasını düzenleyerek kendininkilerden daha fazlasını ekleyebilir, ardından değişikliklerin alınması için terminalde `sigmaos restart xcompose` çalıştırabilirsin.

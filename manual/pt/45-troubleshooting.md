@@ -2,23 +2,23 @@
 
 ### Estraguei o meu sistema com uma atualização!
 
-Primeiro, tenta [reverter o sistema](47-system-snapshots.md) para a versão anterior à tua atualização recente. Se isso não funcionar, usa `omarchy-debug` para partilhares o teu problema no #omarchy-help no Discord. E se tudo isso falhar, podes reinstalar as configurações e os pacotes predefinidos com `omarchy-reinstall`.
+Primeiro, tenta [reverter o sistema](47-system-snapshots.md) para a versão anterior à tua atualização recente. Se isso não funcionar, usa `sigmaos-debug` para partilhares o teu problema no #sigmaos-help no Discord. E se tudo isso falhar, podes reinstalar as configurações e os pacotes predefinidos com `sigmaos-reinstall`.
 
 ### Porque é que algumas aplicações aparecem tão grandes no meu ecrã?
 
-O Omarchy parte do princípio de que tens um ecrã de alta resolução 2x, por isso define `GDK_SCALE` como 2 até escolheres uma escala no painel do monitor. Se estiveres num ecrã 1x e as aplicações GTK ou X11 aparecerem sobredimensionadas, escolhe 1x para ele no painel do monitor, ou adiciona `hl.env("GDK_SCALE", "1")` a `~/.config/hypr/monitors.lua` (e depois reinicia qualquer aplicação que esteja sobredimensionada). Consulta [o manual sobre monitores](33-monitors.md).
+O SigmaOS parte do princípio de que tens um ecrã de alta resolução 2x, por isso define `GDK_SCALE` como 2 até escolheres uma escala no painel do monitor. Se estiveres num ecrã 1x e as aplicações GTK ou X11 aparecerem sobredimensionadas, escolhe 1x para ele no painel do monitor, ou adiciona `hl.env("GDK_SCALE", "1")` a `~/.config/hypr/monitors.lua` (e depois reinicia qualquer aplicação que esteja sobredimensionada). Consulta [o manual sobre monitores](33-monitors.md).
 
 Para o Spotify, podes usar `Ctrl + Minus` para encolher a interface (e `Ctrl + Plus` para a aumentar).
 
 ### Porque é que todos os meus atalhos com a tecla Super deixaram de funcionar?
 
-Em alguns portáteis ASUS ROG e TUF, `Fn + Super` é uma combinação que passa facilmente despercebida e que liga e desliga um bloqueio da tecla Windows no firmware (pensado para jogar, para não saíres de um jogo por acidente). Não aparece nada no ecrã a indicar que isso aconteceu. Enquanto o bloqueio estiver ligado, a Super não emite absolutamente nada — por isso, todos os atalhos do Omarchy que usam Super simplesmente deixam de funcionar, e parece que foi o Hyprland que avariou.
+Em alguns portáteis ASUS ROG e TUF, `Fn + Super` é uma combinação que passa facilmente despercebida e que liga e desliga um bloqueio da tecla Windows no firmware (pensado para jogar, para não saíres de um jogo por acidente). Não aparece nada no ecrã a indicar que isso aconteceu. Enquanto o bloqueio estiver ligado, a Super não emite absolutamente nada — por isso, todos os atalhos do SigmaOS que usam Super simplesmente deixam de funcionar, e parece que foi o Hyprland que avariou.
 
 Prime `Fn + Super` uma vez antes de ires mexer em `~/.config/hypr/` e, se isso não fizer a Super voltar, prime-a outra vez para não deixares o bloqueio ligado. Isto não é o Fn-lock, que só altera o que a linha de teclas F faz.
 
 ### O meu Wi-Fi, Bluetooth, áudio ou trackpad deixou simplesmente de funcionar
 
-Antes de reiniciares, tenta reiniciar isoladamente o subsistema que está a dar problemas. _Update > Hardware_ no menu do Omarchy tem Wi-Fi, Bluetooth, Audio e Trackpad, e recarregar um deles resolve a maioria das situações "estava a funcionar há cinco minutos" — uns auscultadores Bluetooth que não voltam a ligar-se, um trackpad que deixou de responder depois de uma suspensão, o som que desapareceu quando desligaste um monitor.
+Antes de reiniciares, tenta reiniciar isoladamente o subsistema que está a dar problemas. _Update > Hardware_ no menu do SigmaOS tem Wi-Fi, Bluetooth, Audio e Trackpad, e recarregar um deles resolve a maioria das situações "estava a funcionar há cinco minutos" — uns auscultadores Bluetooth que não voltam a ligar-se, um trackpad que deixou de responder depois de uma suspensão, o som que desapareceu quando desligaste um monitor.
 
 ### Porque é que as minhas colunas externas não estão a reproduzir som?
 
@@ -26,7 +26,7 @@ Provavelmente porque não estão definidas como a saída principal. Clica no íc
 
 ### As colunas do meu portátil soam estranhas
 
-Em alguns portáteis, o Omarchy aplica automaticamente um ajuste às colunas que corrige a resposta de frequência das colunas integradas. `omarchy audio tuning status` indica-te se está algum ativo na tua máquina, e `omarchy audio tuning off` desliga-o se preferires ouvir as colunas sem qualquer ajuste.
+Em alguns portáteis, o SigmaOS aplica automaticamente um ajuste às colunas que corrige a resposta de frequência das colunas integradas. `sigmaos audio tuning status` indica-te se está algum ativo na tua máquina, e `sigmaos audio tuning off` desliga-o se preferires ouvir as colunas sem qualquer ajuste.
 
 ### Porque é que não consigo iniciar sessão nem usar sudo com a minha palavra-passe?
 

@@ -1,12 +1,12 @@
 #!/usr/bin/python3
-# omarchy:summary=Add branded glyphs to the Omarchy icon font
-# omarchy:subcommand=list [--font PATH] — Show the marks the font carries
-# omarchy:subcommand=add <name> <svg-file-or-url> [--codepoint U+E9xx] [--font PATH] — Append a mark from a monochrome SVG
-# omarchy:examples=omarchy dev font list | omarchy dev font add ollama https://simpleicons.org/icons/ollama.svg
-"""Append monochrome SVG marks to default/fonts/omarchy/omarchy.ttf.
+# sigmaos:summary=Add branded glyphs to the SigmaOS icon font
+# sigmaos:subcommand=list [--font PATH] — Show the marks the font carries
+# sigmaos:subcommand=add <name> <svg-file-or-url> [--codepoint U+E9xx] [--font PATH] — Append a mark from a monochrome SVG
+# sigmaos:examples=sigmaos dev font list | sigmaos dev font add ollama https://simpleicons.org/icons/ollama.svg
+"""Append monochrome SVG marks to default/fonts/sigmaos/sigmaos.ttf.
 
 The font is a private-use icon font: the menu renders a mark by setting
-"iconFont":"omarchy" on an entry and using the glyph's codepoint as its
+"iconFont":"sigmaos" on an entry and using the glyph's codepoint as its
 icon. Adding a mark means appending a glyph here, then pointing a menu
 entry at the codepoint this prints.
 
@@ -554,7 +554,7 @@ def read_svg(location):
     if not location.startswith(('http://', 'https://')):
         return open(location, encoding='utf-8').read()
     # Icon sites reject the stock urllib agent, so ask like a browser would.
-    req = urllib.request.Request(location, headers={'User-Agent': 'omarchy-dev-font'})
+    req = urllib.request.Request(location, headers={'User-Agent': 'sigmaos-dev-font'})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.read().decode('utf-8')
@@ -575,10 +575,10 @@ def svg_contours(svg, location):
 
 
 def default_font():
-    root = os.environ.get('OMARCHY_PATH')
+    root = os.environ.get('SIGMAOS_PATH')
     if not root:
-        sys.exit('OMARCHY_PATH is not set')
-    return os.path.join(root, 'default/fonts/omarchy/omarchy.ttf')
+        sys.exit('SIGMAOS_PATH is not set')
+    return os.path.join(root, 'default/fonts/sigmaos/sigmaos.ttf')
 
 
 def readme_for(font_path):
@@ -603,9 +603,9 @@ def record_source(font_path, codepoint, label, location):
 def main():
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument('--font', help='font to edit '
-                        '(default: $OMARCHY_PATH/default/fonts/omarchy/omarchy.ttf)')
+                        '(default: $SIGMAOS_PATH/default/fonts/sigmaos/sigmaos.ttf)')
 
-    p = argparse.ArgumentParser(prog='omarchy dev font', parents=[common],
+    p = argparse.ArgumentParser(prog='sigmaos dev font', parents=[common],
                                 description=__doc__.split('\n')[0])
     sub = p.add_subparsers(dest='command')
     sub.add_parser('list', parents=[common], help='show the marks the font carries')
@@ -643,9 +643,9 @@ def main():
     print('Next:')
     if readme:
         print('  - check the new line in %s' % os.path.relpath(readme))
-    print('  - point a menu entry at it: "icon":"%s","iconFont":"omarchy"' % chr(cp))
+    print('  - point a menu entry at it: "icon":"%s","iconFont":"sigmaos"' % chr(cp))
     print('  - the font is package-owned, so it reaches the desktop through an')
-    print('    omarchy-settings release, not through omarchy update')
+    print('    sigmaos-settings release, not through sigmaos update')
 
 
 if __name__ == '__main__':

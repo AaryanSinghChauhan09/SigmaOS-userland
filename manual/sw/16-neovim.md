@@ -6,7 +6,7 @@ Kama wewe ni mgeni kabisa katika uhariri wa mtindo wa vim, nakupendekezea uangal
 
 Sasa Neovim kimsingi inaweza kusanidiwa bila kikomo. Kama kweli unataka kwenda mbali kabisa, unaweza kuunda usanidi wako mwenyewe wa Neovim kuanzia mwanzo. Kuna kozi nzuri kutoka [Typecraft kuhusu kusanidi Neovim kuanzia mwanzo](https://www.youtube.com/watch?v=zHTeCSVAFNY). Na [ThePrimeagen pia ana yake](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Lakini Omarchy inakuja na usanidi kamili wa Neovim — kifurushi cha `omarchy-nvim` — ambacho kimetengenezwa kwa upendo kuonyesha kilicho bora zaidi kinachowezekana mara tu unapoanza kuitumia. Bila wewe kulazimika kuandika hata mstari mmoja wa usanidi! Imejengwa juu ya [LazyVim](https://www.lazyvim.org/), usambazaji wa programu-jalizi na usanidi wa Neovim. Ni ya ajabu.
+Lakini SigmaOS inakuja na usanidi kamili wa Neovim — kifurushi cha `sigmaos-nvim` — ambacho kimetengenezwa kwa upendo kuonyesha kilicho bora zaidi kinachowezekana mara tu unapoanza kuitumia. Bila wewe kulazimika kuandika hata mstari mmoja wa usanidi! Imejengwa juu ya [LazyVim](https://www.lazyvim.org/), usambazaji wa programu-jalizi na usanidi wa Neovim. Ni ya ajabu.
 
 ## Misingi ya LazyVim
 

@@ -1,12 +1,12 @@
 # Mac veya Windows'tan Geliyorsanız
 
-Yıllarınızı macOS veya Windows'ta geçirdiyseniz, parmaklarınız beyninizin öğrendiğini bile unuttuğu yüzlerce şeyi biliyor. Bu bölüm çeviri katmanı: bu içgüdülerin Omarchy'de nereye gittiği. Özelliklerin kendileri başka yerlerde derinlemesine anlatılıyor — bu yalnızca harita.
+Yıllarınızı macOS veya Windows'ta geçirdiyseniz, parmaklarınız beyninizin öğrendiğini bile unuttuğu yüzlerce şeyi biliyor. Bu bölüm çeviri katmanı: bu içgüdülerin SigmaOS'de nereye gittiği. Özelliklerin kendileri başka yerlerde derinlemesine anlatılıyor — bu yalnızca harita.
 
 ### Super her şeyin merkezinde
 
-Cmd veya Windows tuşu etrafında edindiğiniz tüm kas hafızası tek bir tuşa aktarılıyor: Super. Bu, PC klavyesindeki Windows tuşu ve Omarchy'deki neredeyse her kısayolun dayanağı.
+Cmd veya Windows tuşu etrafında edindiğiniz tüm kas hafızası tek bir tuşa aktarılıyor: Super. Bu, PC klavyesindeki Windows tuşu ve SigmaOS'deki neredeyse her kısayolun dayanağı.
 
-Spotlight, Raycast veya Başlat menüsü refleksiniz `Super + Space` oluyor. Bu, Omarchy menüsünü açar; uygulamaları başlatır, ayarları değiştirir, yazılım kurar, ekranı yakalar — hemen hemen her şeyi yapar. Filtrelemek için yazmaya başlayın. `Super + Alt + Space`, Launchpad'in yaptığı gibi her uygulamayı tek bir ızgarada gösterir. Bkz. [navigasyon](04-navigation.md).
+Spotlight, Raycast veya Başlat menüsü refleksiniz `Super + Space` oluyor. Bu, SigmaOS menüsünü açar; uygulamaları başlatır, ayarları değiştirir, yazılım kurar, ekranı yakalar — hemen hemen her şeyi yapar. Filtrelemek için yazmaya başlayın. `Super + Alt + Space`, Launchpad'in yaptığı gibi her uygulamayı tek bir ızgarada gösterir. Bkz. [navigasyon](04-navigation.md).
 
 ### Masaüstü simgesi yok ve dock yalnızca yüzerken görünür
 
@@ -22,20 +22,20 @@ Gerçekten yüzer bir pencereye ihtiyacınız olduğunda, `Super + T` etkin penc
 
 ### Kopyala ve yapıştır sorunsuz çalışıyor
 
-Mac'te her yerde Cmd + C vardı. Windows'ta her yerde Ctrl + C vardı — terminal hariç, orada programınızı öldürür. Omarchy size `Super + C`, `Super + X` ve `Super + V` verir ve bunlar terminal dahil her yerde çalışır. Kabuk için ayrı bir refleks öğrenmenize gerek yok.
+Mac'te her yerde Cmd + C vardı. Windows'ta her yerde Ctrl + C vardı — terminal hariç, orada programınızı öldürür. SigmaOS size `Super + C`, `Super + X` ve `Super + V` verir ve bunlar terminal dahil her yerde çalışır. Kabuk için ayrı bir refleks öğrenmenize gerek yok.
 
 Windows'tan gelenler: Win + V pano geçmişiniz `Super + Ctrl + V` üzerinde yaşıyor ve metnin yanı sıra görüntüleri de tutuyor. Bkz. [birleşik pano ve geçmiş](08-unified-clipboard-history.md).
 
 ### Çeviri tablosu
 
-| Elinizin gittiği | Omarchy'de |
+| Elinizin gittiği | SigmaOS'de |
 | ------------- | ---------- |
-| Spotlight / Raycast / Start menu | `Super + Space` — Omarchy menüsü |
+| Spotlight / Raycast / Start menu | `Super + Space` — SigmaOS menüsü |
 | AirDrop | LocalSend, `Super + Ctrl + S` ile — bkz. [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` veya `Print Screen` — bkz. [ekran görüntüleri ve kayıt](12-screenshots-recording.md) |
 | Notification Center | `Super + Shift + Alt + ,` ile bildirim geçmişi |
 | Time Machine (sistem için) | Her güncellemede otomatik [sistem anlık görüntüleri](47-system-snapshots.md) |
-| App Store / bir kurulum dosyası indirmek | Menüdeki _Install_ veya `omarchy pkg add` — bkz. [diğer paketler](29-other-packages.md) |
+| App Store / bir kurulum dosyası indirmek | Menüdeki _Install_ veya `sigmaos pkg add` — bkz. [diğer paketler](29-other-packages.md) |
 | System Settings / Control Panel | Düz yapılandırma dosyalarını düzenleyen, menüdeki _Setup_ — bkz. [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, `Super + Shift + F` ile — bkz. [GUIs](22-guis.md) |
 | Safari / Edge | `Super + Shift + Return` ile Google Chrome; _Setup > Defaults > Browser_ altında başka birini seçin — bkz. [tarayıcılar](23-browsers.md) |
@@ -46,7 +46,7 @@ Windows'tan gelenler: Win + V pano geçmişiniz `Super + Ctrl + V` üzerinde ya�
 
 Birçok ayar, tıklayarak gezdiğiniz panellerde değil, düzenlediğiniz metin dosyalarında yaşıyor. Bu, her ince ayarın görülebildiğini, bir sonraki makinenize kopyalanabildiğini ve sürüm denetimine konulabildiğini fark edene kadar ilkel geliyor. _Setup_ menüsü sizi doğrudan doğru dosyaya bırakır ve işiniz bittiğinde yeniden başlatılması gereken ne varsa yeniden başlatır.
 
-Güncellemeler tek bir komutla gelir — _Update > Omarchy_ — bu, önce bir anlık görüntü alarak Omarchy'nin kendisini ve sistemdeki her paketi günceller. Rastgele zamanlarda sizi dürten uygulama başına güncelleyiciler yok. Bkz. [güncellemeler](30-updates.md).
+Güncellemeler tek bir komutla gelir — _Update > SigmaOS_ — bu, önce bir anlık görüntü alarak SigmaOS'nin kendisini ve sistemdeki her paketi günceller. Rastgele zamanlarda sizi dürten uygulama başına güncelleyiciler yok. Bkz. [güncellemeler](30-updates.md).
 
 Yazılım, indirilen kurulum dosyalarından değil, bir paket yöneticisinden gelir.
 
@@ -54,7 +54,7 @@ Ve bir pencereyi kapattığınızda uygulama gerçekten kapanır. Programın pen
 
 ### Mac donanımında
 
-Omarchy, Intel Mac'lerde ve Omarchy for Apple Silicon ile M1, M2 ve M3 Mac'lerde iyi çalışır. Bkz. [Mac desteği](44-mac-support.md). Ve klavye size nazik davranır: Omarchy hiçbir şeyi yeniden eşlemez ve Linux, Command tuşunu Super olarak kabul eder, yani Super tam Cmd'nin her zaman olduğu yerde durur. Başparmağınız taşınmayı fark etmez bile.
+SigmaOS, Intel Mac'lerde ve SigmaOS for Apple Silicon ile M1, M2 ve M3 Mac'lerde iyi çalışır. Bkz. [Mac desteği](44-mac-support.md). Ve klavye size nazik davranır: SigmaOS hiçbir şeyi yeniden eşlemez ve Linux, Command tuşunu Super olarak kabul eder, yani Super tam Cmd'nin her zaman olduğu yerde durur. Başparmağınız taşınmayı fark etmez bile.
 
 ### İki hafta şans verin
 

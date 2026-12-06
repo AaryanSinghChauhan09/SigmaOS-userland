@@ -1,22 +1,22 @@
 #!/bin/bash
 
-# omarchy:summary=Manage persistent state files for Omarchy toggles and settings.
-# omarchy:args=<set|clear> <state-name-or-pattern>
-# omarchy:hidden=true
+# sigmaos:summary=Manage persistent state files for SigmaOS toggles and settings.
+# sigmaos:args=<set|clear> <state-name-or-pattern>
+# sigmaos:hidden=true
 
-STATE_DIR="$HOME/.local/state/omarchy"
+STATE_DIR="$HOME/.local/state/sigmaos"
 mkdir -p "$STATE_DIR"
 
 COMMAND="$1"
 STATE_NAME="$2"
 
 if [[ -z $COMMAND ]]; then
-  echo "Usage: omarchy-state <set|clear> <state-name-or-pattern>"
+  echo "Usage: sigmaos-state <set|clear> <state-name-or-pattern>"
   exit 1
 fi
 
 if [[ -z $STATE_NAME ]]; then
-  echo "Usage: omarchy-state $COMMAND <state-name>"
+  echo "Usage: sigmaos-state $COMMAND <state-name>"
   exit 1
 fi
 

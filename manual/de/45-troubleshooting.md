@@ -2,23 +2,23 @@
 
 ### Ich habe mein System mit einem Update kaputt gemacht!
 
-Versuche zuerst, [dein System zurückzusetzen](47-system-snapshots.md) auf die Version vor deinem letzten Update. Wenn das nicht funktioniert, nutze `omarchy-debug`, um dein Problem auf #omarchy-help im Discord zu teilen. Und wenn alles andere fehlschlägt, kannst du die Standard-Konfigurationen und -Pakete mit `omarchy-reinstall` neu installieren.
+Versuche zuerst, [dein System zurückzusetzen](47-system-snapshots.md) auf die Version vor deinem letzten Update. Wenn das nicht funktioniert, nutze `sigmaos-debug`, um dein Problem auf #sigmaos-help im Discord zu teilen. Und wenn alles andere fehlschlägt, kannst du die Standard-Konfigurationen und -Pakete mit `sigmaos-reinstall` neu installieren.
 
 ### Warum sind manche Apps auf meinem Display so groß?
 
-Omarchy geht von einem 2x hochauflösenden Display aus, also setzt es `GDK_SCALE` auf 2, bis du im Monitor-Panel eine Skalierung auswählst. Wenn du ein 1x-Display hast und GTK- oder X11-Apps übergroß dargestellt werden, wähle im Monitor-Panel 1x dafür aus, oder füge `hl.env("GDK_SCALE", "1")` zu `~/.config/hypr/monitors.lua` hinzu (und starte danach jede App neu, die übergroß ist). Siehe [das Handbuch zu Monitoren](33-monitors.md).
+SigmaOS geht von einem 2x hochauflösenden Display aus, also setzt es `GDK_SCALE` auf 2, bis du im Monitor-Panel eine Skalierung auswählst. Wenn du ein 1x-Display hast und GTK- oder X11-Apps übergroß dargestellt werden, wähle im Monitor-Panel 1x dafür aus, oder füge `hl.env("GDK_SCALE", "1")` zu `~/.config/hypr/monitors.lua` hinzu (und starte danach jede App neu, die übergroß ist). Siehe [das Handbuch zu Monitoren](33-monitors.md).
 
 Bei Spotify kannst du mit `Ctrl + Minus` die UI verkleinern (und mit `Ctrl + Plus` vergrößern).
 
 ### Warum funktionieren plötzlich alle meine Super-Tastenkombinationen nicht mehr?
 
-Bei manchen ASUS ROG und TUF Laptops ist `Fn + Super` eine leicht zu übersehende Tastenkombination, die eine firmware-seitige Windows-Tasten-Sperre umschaltet (gedacht fürs Gaming, damit du ein Spiel nicht versehentlich verlässt). Auf dem Bildschirm wird dir nicht angezeigt, dass das passiert ist. Solange die Sperre aktiv ist, sendet Super überhaupt nichts — also hört jede Omarchy-Tastenkombination mit Super einfach auf zu funktionieren, und es sieht so aus, als wäre Hyprland kaputt.
+Bei manchen ASUS ROG und TUF Laptops ist `Fn + Super` eine leicht zu übersehende Tastenkombination, die eine firmware-seitige Windows-Tasten-Sperre umschaltet (gedacht fürs Gaming, damit du ein Spiel nicht versehentlich verlässt). Auf dem Bildschirm wird dir nicht angezeigt, dass das passiert ist. Solange die Sperre aktiv ist, sendet Super überhaupt nichts — also hört jede SigmaOS-Tastenkombination mit Super einfach auf zu funktionieren, und es sieht so aus, als wäre Hyprland kaputt.
 
 Drücke einmal `Fn + Super`, bevor du dich durch `~/.config/hypr/` wühlst, und wenn das Super nicht zurückbringt, drücke sie erneut, damit du die Sperre nicht aktiviert lässt. Das ist nicht die Fn-Sperre, die nur ändert, was die F-Tastenreihe macht.
 
 ### Mein Wi-Fi, Bluetooth, Audio oder Trackpad funktioniert plötzlich nicht mehr
 
-Bevor du neu startest, versuche, das betroffene Subsystem für sich allein neu zu starten. _Update > Hardware_ im Omarchy-Menü enthält Wi-Fi, Bluetooth, Audio und Trackpad, und eines davon neu zu laden behebt die meisten „vor fünf Minuten ging es noch“-Situationen — ein Bluetooth-Headset, das sich nicht wieder verbinden will, ein Trackpad, das nach einem Suspend tot ist, Sound, der verschwunden ist, als du einen Monitor ausgesteckt hast.
+Bevor du neu startest, versuche, das betroffene Subsystem für sich allein neu zu starten. _Update > Hardware_ im SigmaOS-Menü enthält Wi-Fi, Bluetooth, Audio und Trackpad, und eines davon neu zu laden behebt die meisten „vor fünf Minuten ging es noch“-Situationen — ein Bluetooth-Headset, das sich nicht wieder verbinden will, ein Trackpad, das nach einem Suspend tot ist, Sound, der verschwunden ist, als du einen Monitor ausgesteckt hast.
 
 ### Warum geben meine externen Lautsprecher nichts wieder?
 
@@ -26,7 +26,7 @@ Wahrscheinlich, weil sie nicht als primäre Ausgabe eingestellt sind. Klicke auf
 
 ### Meine Laptop-Lautsprecher klingen komisch
 
-Bei manchen Laptops wendet Omarchy automatisch eine Lautsprecher-Abstimmung an, die den Frequenzgang der eingebauten Lautsprecher korrigiert. `omarchy audio tuning status` verrät dir, ob eine auf deinem Gerät aktiv ist, und `omarchy audio tuning off` schaltet sie aus, wenn du die Lautsprecher lieber pur hören willst.
+Bei manchen Laptops wendet SigmaOS automatisch eine Lautsprecher-Abstimmung an, die den Frequenzgang der eingebauten Lautsprecher korrigiert. `sigmaos audio tuning status` verrät dir, ob eine auf deinem Gerät aktiv ist, und `sigmaos audio tuning off` schaltet sie aus, wenn du die Lautsprecher lieber pur hören willst.
 
 ### Warum kann ich mich mit meinem Passwort nicht anmelden oder sudo verwenden?
 

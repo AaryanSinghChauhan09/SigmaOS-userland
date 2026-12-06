@@ -2,7 +2,7 @@
 
 Linuxon általában `Ctrl + Shift + C/V` kell a másoláshoz és beillesztéshez a terminálban, mindenhol máshol pedig `Ctrl + C/V`. Ezt bárkinek nehéz megszoknia, aki nem Linuxon született és nevelkedett! Ahogy a Super helyett a Ctrl használatára való átállást is, ha Macről érkezel.
 
-Az Omarchy mindkét problémát megoldja az egységes vágólap-gyorsbillentyűkkel, amelyek (szinte) mindenhol működnek. Ezek a következők:
+Az SigmaOS mindkét problémát megoldja az egységes vágólap-gyorsbillentyűkkel, amelyek (szinte) mindenhol működnek. Ezek a következők:
 
 | Gyorsbillentyű | Parancs |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Használd a `Super + A`, majd a `Super + C` billentyűkombinációt, ha mindent 
 
 ### Vágólap-előzmények
 
-A vágólap-előzményeket az Omarchy shell biztosítja, és szöveggel és képekkel is működik. A `Super + Ctrl + V` billentyűkombinációval hívhatod elő, majd a Return billentyűvel kiválasztod a kívánt bejegyzést, amely ezután egyenesen beillesztődik abba az alkalmazásba, amelyben éppen voltál. A `Shift + Return` kombinációval csak a vágólapra másolod, az `Alt + Return` kombinációval megnyithatod, a `Delete` billentyűvel eltávolíthatod az előzményekből, a `Shift + Delete` kombinációval pedig törölheted az összes előzményt.
+A vágólap-előzményeket az SigmaOS shell biztosítja, és szöveggel és képekkel is működik. A `Super + Ctrl + V` billentyűkombinációval hívhatod elő, majd a Return billentyűvel kiválasztod a kívánt bejegyzést, amely ezután egyenesen beillesztődik abba az alkalmazásba, amelyben éppen voltál. A `Shift + Return` kombinációval csak a vágólapra másolod, az `Alt + Return` kombinációval megnyithatod, a `Delete` billentyűvel eltávolíthatod az előzményekből, a `Shift + Delete` kombinációval pedig törölheted az összes előzményt.
 
  ![clipboard-history](images/clipboard-history.webp)
 

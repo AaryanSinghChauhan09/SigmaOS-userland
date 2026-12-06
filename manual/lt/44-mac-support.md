@@ -1,10 +1,10 @@
 # Mac palaikymas
 
-## Omarchy, skirta Apple Silicon
+## SigmaOS, skirta Apple Silicon
 
-Omarchy, skirta Apple Silicon, yra oficialus Omacom sprendimas, pirmą kartą išleistas kartu su Omarchy 4.5. Ji įdiegiama šalia macOS, o paleidžiant Mac pasirenkate vieną iš dviejų.
+SigmaOS, skirta Apple Silicon, yra oficialus Omacom sprendimas, pirmą kartą išleistas kartu su SigmaOS 4.5. Ji įdiegiama šalia macOS, o paleidžiant Mac pasirenkate vieną iš dviejų.
 
-Gavote pranešimą apie Omarchy Mac? Eikite į [Pereinantiems nuo Omarchy Mac](#coming-from-omarchy-mac).
+Gavote pranešimą apie SigmaOS Mac? Eikite į [Pereinantiems nuo SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Ji veikia šiuose Mac kompiuteriuose:
 
@@ -20,39 +20,39 @@ Ji veikia šiuose Mac kompiuteriuose:
 
 M4 ir naujesni Mac kol kas nepalaikomi. M4 palaikymas testuojamas edge kanale ir pasirodys kitas. Diegimo programa patikrina jūsų Mac prieš ką nors keisdama.
 
-Bet kuriame Apple Silicon Mac, įskaitant M4 ir naujesnius, Omarchy galite paleisti virtualioje mašinoje su [Try Omarchy](https://github.com/omacom/try-omarchy).
+Bet kuriame Apple Silicon Mac, įskaitant M4 ir naujesnius, SigmaOS galite paleisti virtualioje mašinoje su [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Ko jums reikia
 
 - macOS 15 Sequoia arba naujesnės versijos ir administratoriaus paskyros
-- Laisvos vietos diske Omarchy. Diegimo programa pasiūlo dydį ir leidžia jį pakeisti.
+- Laisvos vietos diske SigmaOS. Diegimo programa pasiūlo dydį ir leidžia jį pakeisti.
 - Mac atsarginės kopijos, maitinimo ir interneto ryšio. Diegiant atsisiunčiami keli gigabaitai.
 
 ### Diegimas
 
-Diegiate iš macOS. Įdiekite Omarchy Installer su [Homebrew](https://brew.sh):
+Diegiate iš macOS. Įdiekite SigmaOS Installer su [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Arba atsisiųskite naujausią Omarchy Installer iš jos [leidimų puslapio](https://github.com/omacom/omarchy-mac-installer/releases) ir atidarykite ją.
+Arba atsisiųskite naujausią SigmaOS Installer iš jos [leidimų puslapio](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) ir atidarykite ją.
 
-Diegimo programa patikrina jūsų Mac, parodo planą ir padaro vietos Omarchy sumažindama macOS skaidinį. macOS lieka diske ir USB atmintinės nereikia. Baigus pirmą etapą, ji padeda užbaigti sąranką macOS Recovery aplinkoje: išjunkite, laikykite nuspaudę maitinimo mygtuką, kol pasirodys „Loading startup options“, pasirinkite Omarchy ir vykdykite nurodymus.
+Diegimo programa patikrina jūsų Mac, parodo planą ir padaro vietos SigmaOS sumažindama macOS skaidinį. macOS lieka diske ir USB atmintinės nereikia. Baigus pirmą etapą, ji padeda užbaigti sąranką macOS Recovery aplinkoje: išjunkite, laikykite nuspaudę maitinimo mygtuką, kol pasirodys „Loading startup options“, pasirinkite SigmaOS ir vykdykite nurodymus.
 
-Pirmą kartą paleidus Omarchy paprašys slaptažodžio, kuriuo šifruojamas jos diskas. Atkūrimo rakto nėra: jei slaptažodį pamiršite, jūsų Omarchy failų atkurti nepavyks.
+Pirmą kartą paleidus SigmaOS paprašys slaptažodžio, kuriuo šifruojamas jos diskas. Atkūrimo rakto nėra: jei slaptažodį pamiršite, jūsų SigmaOS failų atkurti nepavyks.
 
-Norėdami vėliau perjungti tarp Omarchy ir macOS, išjunkite kompiuterį, tada laikykite nuspaudę maitinimo mygtuką, kol pasirodys paleisties parinktys, ir pasirinkite vieną iš jų.
+Norėdami vėliau perjungti tarp SigmaOS ir macOS, išjunkite kompiuterį, tada laikykite nuspaudę maitinimo mygtuką, kol pasirodys paleisties parinktys, ir pasirinkite vieną iš jų.
 
-### Pereinantiems nuo Omarchy Mac
+### Pereinantiems nuo SigmaOS Mac
 
-Omarchy Mac dabar yra Omarchy, skirtos Apple Silicon, dalis, ir palaikomas kiekvienas Mac, kuriame ji veikė. Jūsų dabartinis diegimas toliau veikia, o jo sistemos paketai vis dar atnaujinami, tačiau Omarchy atnaujinimų jis daugiau nebegaus. Nėra jokio termino ir nėra atnaujinimo vietoje: pasidarote atsarginę kopiją, pašalinate seną diegimą, įdiegiate iš naujo ir atkuriate. 2–5 veiksmai atliekami macOS, todėl prieš paleisdami iš naujo atsidarykite šį puslapį telefone.
+SigmaOS Mac dabar yra SigmaOS, skirtos Apple Silicon, dalis, ir palaikomas kiekvienas Mac, kuriame ji veikė. Jūsų dabartinis diegimas toliau veikia, o jo sistemos paketai vis dar atnaujinami, tačiau SigmaOS atnaujinimų jis daugiau nebegaus. Nėra jokio termino ir nėra atnaujinimo vietoje: pasidarote atsarginę kopiją, pašalinate seną diegimą, įdiegiate iš naujo ir atkuriate. 2–5 veiksmai atliekami macOS, todėl prieš paleisdami iš naujo atsidarykite šį puslapį telefone.
 
-1. **Pasidarykite atsarginę kopiją iš Omarchy, ne Mac kompiuteryje.** Pašalinus seną diegimą jis ištrinamas, o macOS negali nuskaityti Omarchy disko. Nukopijuokite savo namų aplanką į išorinį diską arba kitą kompiuterį, įskaitant SSH ir GPG raktus, naršyklės profilius ir neįkeltą darbą. Išsaugokite paketų sąrašą komanda `pacman -Qqe > ~/packages.txt`. Pasidarykite ir macOS atsarginę kopiją, nes tiek šalinant, tiek diegiant keičiamas jos disko dydis.
+1. **Pasidarykite atsarginę kopiją iš SigmaOS, ne Mac kompiuteryje.** Pašalinus seną diegimą jis ištrinamas, o macOS negali nuskaityti SigmaOS disko. Nukopijuokite savo namų aplanką į išorinį diską arba kitą kompiuterį, įskaitant SSH ir GPG raktus, naršyklės profilius ir neįkeltą darbą. Išsaugokite paketų sąrašą komanda `pacman -Qqe > ~/packages.txt`. Pasidarykite ir macOS atsarginę kopiją, nes tiek šalinant, tiek diegiant keičiamas jos disko dydis.
 2. **Paleiskite Mac iš macOS.** Išjunkite, laikykite nuspaudę maitinimo mygtuką, kol pasirodys paleisties parinktys, ir pasirinkite macOS.
-3. **Įdiekite Omarchy Installer** kaip parodyta skyriuje [Diegimas](#installing).
-4. **Pašalinkite seną diegimą.** Atidarykite Omarchy Installer ir pasirinkite Installation > Remove Omarchy. Ji parodo, ką ištrins, ir grąžina vietą macOS. Jei ji neatpažįsta jūsų diegimo, sustoja nekeisdama disko. Pagalbos prašykite [Discord](https://discord.gg/tXFUdasqhY), o ne trinkite skaidinius rankomis – taip galima ištrinti macOS.
-5. **Įdiekite Omarchy, skirtą Apple Silicon** su diegimo programa.
+3. **Įdiekite SigmaOS Installer** kaip parodyta skyriuje [Diegimas](#installing).
+4. **Pašalinkite seną diegimą.** Atidarykite SigmaOS Installer ir pasirinkite Installation > Remove SigmaOS. Ji parodo, ką ištrins, ir grąžina vietą macOS. Jei ji neatpažįsta jūsų diegimo, sustoja nekeisdama disko. Pagalbos prašykite [Discord](https://discord.gg/tXFUdasqhY), o ne trinkite skaidinius rankomis – taip galima ištrinti macOS.
+5. **Įdiekite SigmaOS, skirtą Apple Silicon** su diegimo programa.
 6. **Atkurkite failus.** Grąžinkite nustatymus po vieną dalį, o ne kopijuokite visą `~/.config` ant naujų numatytųjų nustatymų, nes seni nustatymai gali juos perrašyti.
 
 ### Verta žinoti
@@ -60,17 +60,17 @@ Omarchy Mac dabar yra Omarchy, skirtos Apple Silicon, dalis, ir palaikomas kiekv
 - M1 ir M2 MacBook kompiuteriuose iš miego režimo pažadinkite atidarydami dangtį arba paspausdami maitinimo mygtuką.
 - Klausimai ar problemos: klauskite mūsų [Discord](https://discord.gg/tXFUdasqhY).
 
-[Diegimo programos README](https://github.com/omacom/omarchy-mac-installer#readme) aprašomi leidimų kanalai, diegimo programos atnaujinimas ir Omarchy šalinimas.
+[Diegimo programos README](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) aprašomi leidimų kanalai, diegimo programos atnaujinimas ir SigmaOS šalinimas.
 
 ## Intel Mac
 
-Atlikę paprastą testą vien įdiegę Omarchy 2019 m. MacBook Pro pasiekėme 36% didesnį našumą.
+Atlikę paprastą testą vien įdiegę SigmaOS 2019 m. MacBook Pro pasiekėme 36% didesnį našumą.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Omarchy diegimas Mac kompiuteryje
+### SigmaOS diegimas Mac kompiuteryje
 
-Šiuo metu Omarchy palaikoma tik kaip **vienintelė** įdiegta OS. Diegiant diskas bus išvalytas, o MacOS daugiau nebebus paleidžiama.
+Šiuo metu SigmaOS palaikoma tik kaip **vienintelė** įdiegta OS. Diegiant diskas bus išvalytas, o MacOS daugiau nebebus paleidžiama.
 
 Jei norėsite, vėliau ją vis tiek galėsite atkurti per Internet Recovery.
 
@@ -99,13 +99,13 @@ Diegimo programa aptinka Mac aparatinę įrangą ir automatiškai pritaiko reiki
 
 ### Žinomi apribojimai
 
-Bendruomenės nariai nuolat ieško šių iššūkių sprendimų, tad jei jie jums kelia problemų, prisijunkite prie #omarchy-on-other mūsų [Discord](https://discord.gg/tXFUdasqhY) ir pažiūrėkite, ar nėra naujausių jų sprendimo būdų.
+Bendruomenės nariai nuolat ieško šių iššūkių sprendimų, tad jei jie jums kelia problemų, prisijunkite prie #sigmaos-on-other mūsų [Discord](https://discord.gg/tXFUdasqhY) ir pažiūrėkite, ar nėra naujausių jų sprendimo būdų.
 
 #### FaceTime HD kamera
 
 Kameros tvarkyklė pakabina kompiuterį, jei ji įkelta Mac pereinant į užmigdymo režimą, todėl pirmiausia ji iškeliama. Jos negalima iškelti, kol programa laiko atidarytą kamerą, todėl užmigdymas atšaukiamas pranešimu, kuriame įvardijama programa: uždarykite ją ir užmigdykite dar kartą. Tai galioja ir automatiškai užmigdant dėl kritiškai išsekusios baterijos, ir pristabdymui su paskesniu užmigdymu, kurio atsisakoma dar prieš pristabdant. Įprasto pristabdymo atsisako pati tvarkyklė, kol kamera atidaryta, be pranešimo.
 
-Kameros programinė aparatinė įranga atsisiunčiama iš Apple, todėl kamera veikia tik Mac pabuvus internete. Atsisiuntimas prasideda paleidžiant ir kartojamas kas 15 minučių, kol problema yra tinklas; jei Apple failas pasikeitė, jis sustoja ir laukia Omarchy atnaujinimo. Jei kamera nepasirodo, `journalctl -u facetimehd-firmware-fetcher` pasako kodėl, `sudo systemctl restart facetimehd-firmware-fetcher` bando dar kartą, o perkrovimas įkelia tvarkyklę, jei atsisiuntimas baigėsi, bet kameros vis dar nėra.
+Kameros programinė aparatinė įranga atsisiunčiama iš Apple, todėl kamera veikia tik Mac pabuvus internete. Atsisiuntimas prasideda paleidžiant ir kartojamas kas 15 minučių, kol problema yra tinklas; jei Apple failas pasikeitė, jis sustoja ir laukia SigmaOS atnaujinimo. Jei kamera nepasirodo, `journalctl -u facetimehd-firmware-fetcher` pasako kodėl, `sudo systemctl restart facetimehd-firmware-fetcher` bando dar kartą, o perkrovimas įkelia tvarkyklę, jei atsisiuntimas baigėsi, bet kameros vis dar nėra.
 
 #### Įrenginiai su T1 lustu
 
@@ -150,4 +150,4 @@ Apple T2 Security Chip pristatytas 2017 m. T2 lustas buvo nutrauktas prasidėjus
 - Ryškumo valdiklis neturi jokio poveikio
 - Miego režimas pakabina kompiuterį; jį atgaivina tik maitinimo išjungimas ir įjungimas
 
-Bendruomenės pataisymų programa šiam modeliui sutvarko ekraną, garsą ir ryškumą: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Bendruomenės pataisymų programa šiam modeliui sutvarko ekraną, garsą ir ryškumą: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

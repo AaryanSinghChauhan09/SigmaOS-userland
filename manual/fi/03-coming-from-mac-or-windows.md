@@ -1,12 +1,12 @@
 # Macista tai Windowsista siirtyminen
 
-Jos olet viettänyt vuosia macOS:n tai Windowsin parissa, sormesi osaavat sata asiaa, jotka aivosi ovat unohtaneet koskaan oppineensakaan. Tämä luku on käännöskerros: minne nuo vaistot kuuluvat Omarchyssä. Ominaisuudet itsessään käsitellään perusteellisesti muualla — tämä on vain kartta.
+Jos olet viettänyt vuosia macOS:n tai Windowsin parissa, sormesi osaavat sata asiaa, jotka aivosi ovat unohtaneet koskaan oppineensakaan. Tämä luku on käännöskerros: minne nuo vaistot kuuluvat SigmaOSssä. Ominaisuudet itsessään käsitellään perusteellisesti muualla — tämä on vain kartta.
 
 ### Super on kaiken keskipiste
 
-Kaikki Cmd:n tai Windows-näppäimen ympärille rakentunut lihasmuistisi siirtyy yhdelle näppäimelle: Super. Se on PC-näppäimistön Windows-näppäin, ja se on lähes jokaisen Omarchyn pikanäppäimen ankkuri.
+Kaikki Cmd:n tai Windows-näppäimen ympärille rakentunut lihasmuistisi siirtyy yhdelle näppäimelle: Super. Se on PC-näppäimistön Windows-näppäin, ja se on lähes jokaisen SigmaOSn pikanäppäimen ankkuri.
 
-Spotlight-, Raycast- tai Käynnistä-valikkorefleksisi muuttuu muotoon `Super + Space`. Se avaa Omarchy-valikon, joka käynnistää sovelluksia, muuttaa asetuksia, asentaa ohjelmistoja, kaappaa näytön — melkein kaiken. Ala kirjoittaa suodattaaksesi. `Super + Alt + Space` näyttää kaikki sovellukset yhdessä ruudukossa, niin kuin Launchpad tekee. Katso [navigation](04-navigation.md).
+Spotlight-, Raycast- tai Käynnistä-valikkorefleksisi muuttuu muotoon `Super + Space`. Se avaa SigmaOS-valikon, joka käynnistää sovelluksia, muuttaa asetuksia, asentaa ohjelmistoja, kaappaa näytön — melkein kaiken. Ala kirjoittaa suodattaaksesi. `Super + Alt + Space` näyttää kaikki sovellukset yhdessä ruudukossa, niin kuin Launchpad tekee. Katso [navigation](04-navigation.md).
 
 ### Ei työpöytäkuvakkeita, ja dock näkyy vain kelluessasi
 
@@ -22,20 +22,20 @@ Työtilat tuntuvat tutuilta: ne ovat macOS:n Spaces tai Windowsin virtuaalityöp
 
 ### Kopiointi ja liittäminen vain toimivat
 
-Macilla sinulla oli Cmd + C kaikkialla. Windowsilla sinulla oli Ctrl + C kaikkialla — paitsi terminaalissa, jossa se tappaa ohjelmasi. Omarchy antaa sinulle `Super + C`, `Super + X` ja `Super + V`, ja ne toimivat kaikkialla, myös terminaalissa. Ei erillistä refleksiä opeteltavaksi komentotulkille.
+Macilla sinulla oli Cmd + C kaikkialla. Windowsilla sinulla oli Ctrl + C kaikkialla — paitsi terminaalissa, jossa se tappaa ohjelmasi. SigmaOS antaa sinulle `Super + C`, `Super + X` ja `Super + V`, ja ne toimivat kaikkialla, myös terminaalissa. Ei erillistä refleksiä opeteltavaksi komentotulkille.
 
 Windows-väki: Win + V -leikepöytähistoriasi löytyy näppäimistä `Super + Ctrl + V`, ja se säilyttää kuvia sekä tekstiä. Katso [unified clipboard & history](08-unified-clipboard-history.md).
 
 ### Käännöstaulukko
 
-| Etsit | Omarchyssä |
+| Etsit | SigmaOSssä |
 | ------------- | ---------- |
-| Spotlight / Raycast / Start menu | `Super + Space` — Omarchy-valikko |
+| Spotlight / Raycast / Start menu | `Super + Space` — SigmaOS-valikko |
 | AirDrop | LocalSend, näppäimillä `Super + Ctrl + S` — katso [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` tai `Print Screen` — katso [screenshots & recording](12-screenshots-recording.md) |
 | Notification Center | Ilmoitushistoria näppäimillä `Super + Shift + Alt + ,` |
 | Time Machine (järjestelmälle) | Automaattiset [system snapshots](47-system-snapshots.md) jokaisella päivityksellä |
-| App Store / asennusohjelman lataaminen | _Install_ valikossa tai `omarchy pkg add` — katso [other packages](29-other-packages.md) |
+| App Store / asennusohjelman lataaminen | _Install_ valikossa tai `sigmaos pkg add` — katso [other packages](29-other-packages.md) |
 | System Settings / Control Panel | _Setup_ valikossa, joka muokkaa tavallisia asetustiedostoja — katso [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, näppäimillä `Super + Shift + F` — katso [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome näppäimillä `Super + Shift + Return`; valitse toinen kohdasta _Setup > Defaults > Browser_ — katso [browsers](23-browsers.md) |
@@ -46,7 +46,7 @@ Windows-väki: Win + V -leikepöytähistoriasi löytyy näppäimistä `Super + C
 
 Monet asetukset sijaitsevat muokattavissa tekstitiedostoissa, eivät läpinapsuteltavissa paneeleissa. Se kuulostaa alkeelliselta, kunnes tajuat, että se tarkoittaa, että jokainen muutos voidaan nähdä, kopioida seuraavalle koneellesi ja laittaa versionhallintaan. _Setup_-valikko pudottaa sinut suoraan oikeaan tiedostoon ja käynnistää uudelleen sen, mikä tarvitsee uudelleenkäynnistyksen, kun olet valmis.
 
-Päivitykset tulevat yhden komennon kautta — _Update > Omarchy_ — joka päivittää Omarchyn itsensä ja jokaisen järjestelmän paketin ja ottaa ensin tilannekuvan. Ei sovelluskohtaisia päivittäjiä ärsyttämässä sinua satunnaisesti. Katso [updates](30-updates.md).
+Päivitykset tulevat yhden komennon kautta — _Update > SigmaOS_ — joka päivittää SigmaOSn itsensä ja jokaisen järjestelmän paketin ja ottaa ensin tilannekuvan. Ei sovelluskohtaisia päivittäjiä ärsyttämässä sinua satunnaisesti. Katso [updates](30-updates.md).
 
 Ohjelmistot tulevat paketinhallinnasta, eivät ladatuista asennusohjelmista.
 
@@ -54,7 +54,7 @@ Ja kun suljet ikkunan, sovellus todella lopettaa. Ei ole macOS:n välitilaa, jos
 
 ### Mac-laitteistolla
 
-Omarchy toimii hyvin Intel-Maceilla ja M1-, M2- ja M3-Maceilla Omarchy for Apple Silicon -version kanssa. Katso [Mac support](44-mac-support.md). Ja näppäimistö on sinulle ystävällinen: Omarchy ei määritä mitään uudelleen, ja Linux käsittelee Command-näppäintä Superina, joten Super istuu juuri siellä, missä Cmd aina oli. Peukalosi ei huomaa siirtoa.
+SigmaOS toimii hyvin Intel-Maceilla ja M1-, M2- ja M3-Maceilla SigmaOS for Apple Silicon -version kanssa. Katso [Mac support](44-mac-support.md). Ja näppäimistö on sinulle ystävällinen: SigmaOS ei määritä mitään uudelleen, ja Linux käsittelee Command-näppäintä Superina, joten Super istuu juuri siellä, missä Cmd aina oli. Peukalosi ei huomaa siirtoa.
 
 ### Anna sille kaksi viikkoa
 

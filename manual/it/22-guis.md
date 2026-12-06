@@ -20,11 +20,11 @@ Obsidian è gratuito per tutti gli usi, inclusi uso personale, commerciale e non
 
 Obsidian offre anche un [componente aggiuntivo commerciale per la sincronizzazione](https://obsidian.md/sync) con le app mobili su iOS e Android. (https://obsidian.md/pricing).
 
-Avvii Obsidian con `Super + Shift + O`. Per usare la sincronizzazione del tema, devi selezionare il tema `Omarchy` nelle impostazioni.
+Avvii Obsidian con `Super + Shift + O`. Per usare la sincronizzazione del tema, devi selezionare il tema `SigmaOS` nelle impostazioni.
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) è l'app di scrittura Markdown semplicissima di Omarchy. Niente vault, niente plugin, solo tu e le parole.
+[Omawrite](https://github.com/omacom-io/omawrite) è l'app di scrittura Markdown semplicissima di SigmaOS. Niente vault, niente plugin, solo tu e le parole.
 
 Avvii Omawrite con `Super + Shift + W`.
 
@@ -44,18 +44,18 @@ Avvii Aether tramite il launcher delle applicazioni (`Super + Space`).
 
 [LocalSend](https://localsend.org/) ti permette di inviare file ad altri dispositivi sulla stessa rete che eseguono l'app, come AirDrop di Apple. È però multipiattaforma, quindi puoi inviare file da e verso Windows, macOS, Android, iOS e ovviamente Linux.
 
-Puoi aprire il menu Share su `Super + Ctrl + S` o in _Trigger > Share_ nel menu di Omarchy. Ti offre quattro opzioni:
+Puoi aprire il menu Share su `Super + Ctrl + S` o in _Trigger > Share_ nel menu di SigmaOS. Ti offre quattro opzioni:
 
 - **Clipboard** invia tutto ciò che hai copiato come file di testo. Ottimo per portare un link o uno snippet sul telefono senza doverti mandare un'e-mail.
 - **File** apre un selettore di file in cui puoi selezionarne diversi alla volta.
 - **Folder** invia un'intera directory.
 - **Receive** apre LocalSend vero e proprio, così un altro dispositivo può inviarti qualcosa.
 
-La stessa cosa funziona dal terminale con `omarchy share clipboard`, `omarchy share file [path]` e `omarchy share folder [path]`. Ometti il percorso e ottieni il selettore.
+La stessa cosa funziona dal terminale con `sigmaos share clipboard`, `sigmaos share file [path]` e `sigmaos share folder [path]`. Ometti il percorso e ottieni il selettore.
 
 Puoi anche inviare direttamente dal file manager: fai clic con il pulsante destro del mouse su una selezione in Files e condividila con LocalSend.
 
-Il firewall di Omarchy è chiuso per impostazione predefinita, tranne che per la porta di LocalSend, quindi funziona subito su un'installazione fresca. Vedi [sicurezza](48-security.md).
+Il firewall di SigmaOS è chiuso per impostazione predefinita, tranne che per la porta di LocalSend, quindi funziona subito su un'installazione fresca. Vedi [sicurezza](48-security.md).
 
 ## LibreOffice
 
@@ -65,25 +65,25 @@ Avvii LibreOffice tramite il launcher delle applicazioni (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) è l'app per presentazioni semplicissima di Omarchy. La tua presentazione è un singolo file Markdown con le sue immagini e i suoi video accanto: scrivi ogni diapositiva sotto un'anteprima live, trascina le diapositive nell'ordine desiderato, poi presenta a schermo intero o esporta in PDF e PowerPoint. Rileva persino il tuo tema Omarchy.
+[Hype](https://github.com/omacom/hype) è l'app per presentazioni semplicissima di SigmaOS. La tua presentazione è un singolo file Markdown con le sue immagini e i suoi video accanto: scrivi ogni diapositiva sotto un'anteprima live, trascina le diapositive nell'ordine desiderato, poi presenta a schermo intero o esporta in PDF e PowerPoint. Rileva persino il tuo tema SigmaOS.
 
 Avvii Hype tramite il launcher delle applicazioni (`Super + Space`). Premi `?` al suo interno per vedere tutte le scorciatoie.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) è il modo semplicissimo di Omarchy per firmare i PDF e compilarli. Posiziona la firma salvata, del testo e la data di oggi ovunque su una pagina, poi salva una copia firmata accanto all'originale. Vedi [Compilare i PDF](27-filling-out-pdfs.md) per sapere come fare.
+[Signed](https://github.com/omacom/signed) è il modo semplicissimo di SigmaOS per firmare i PDF e compilarli. Posiziona la firma salvata, del testo e la data di oggi ovunque su una pagina, poi salva una copia firmata accanto all'originale. Vedi [Compilare i PDF](27-filling-out-pdfs.md) per sapere come fare.
 
 Avvii Signed tramite il launcher delle applicazioni (`Super + Space`), oppure apri un PDF con esso dal file manager.
 
 ## Game Vibes
 
-Game Vibes, nel launcher delle applicazioni (`Super + Space`), è dove vivono i piccoli giochi di Omarchy: Checkmate, una partita a scacchi 3D contro un amico o l'avversario integrato; Cards, il solitario Klondike; Death Wish, un platformer di precisione al pixel composto da dieci stanze piene di spuntoni e seghe; e Neon Swarm, uno sparatutto arcade. Ognuno è una singola pagina web che segue il tuo tema. Scegline uno con le frecce e `Enter`, e torna all'elenco con `Esc` dalla schermata del titolo di un gioco o con `Q` mentre è in pausa. Si apre a schermo intero: `Super + F` lo trasforma in una finestra e `Super + W` lo chiude.
+Game Vibes, nel launcher delle applicazioni (`Super + Space`), è dove vivono i piccoli giochi di SigmaOS: Checkmate, una partita a scacchi 3D contro un amico o l'avversario integrato; Cards, il solitario Klondike; Death Wish, un platformer di precisione al pixel composto da dieci stanze piene di spuntoni e seghe; e Neon Swarm, uno sparatutto arcade. Ognuno è una singola pagina web che segue il tuo tema. Scegline uno con le frecce e `Enter`, e torna all'elenco con `Esc` dalla schermata del titolo di un gioco o con `Q` mentre è in pausa. Si apre a schermo intero: `Super + F` lo trasforma in una finestra e `Super + W` lo chiude.
 
-Anche i giochi che crei con un agent appaiono qui: scegli _Make something cool → Game_ nel pannello degli agent e descrivine uno, oppure indica un gioco già presente in Game Vibes per continuare a lavorarci. L'agent lo copia in `~/Games/vibes`, dove è tuo e puoi modificarlo, e lo apre quando ha finito. Puoi fare tu stesso quella copia con `omarchy games vibes copy <game>`. Un gioco condiviso da qualcun altro si installa come un tema: scegli _Install > Gaming > Game Vibes_ e incolla il suo indirizzo git, oppure esegui `omarchy games vibes install <git-repo-url>`. _Remove > Gaming_ ne rimuove uno, e _Update > Game Vibes Games_ ne scarica le nuove versioni. I giochi caricano three.js dal web, quindi hanno bisogno di una connessione per avviarsi.
+Anche i giochi che crei con un agent appaiono qui: scegli _Make something cool → Game_ nel pannello degli agent e descrivine uno, oppure indica un gioco già presente in Game Vibes per continuare a lavorarci. L'agent lo copia in `~/Games/vibes`, dove è tuo e puoi modificarlo, e lo apre quando ha finito. Puoi fare tu stesso quella copia con `sigmaos games vibes copy <game>`. Un gioco condiviso da qualcun altro si installa come un tema: scegli _Install > Gaming > Game Vibes_ e incolla il suo indirizzo git, oppure esegui `sigmaos games vibes install <git-repo-url>`. _Remove > Gaming_ ne rimuove uno, e _Update > Game Vibes Games_ ne scarica le nuove versioni. I giochi caricano three.js dal web, quindi hanno bisogno di una connessione per avviarsi.
 
 ## Omacalc
 
-[Omacalc](https://github.com/omacom-io/omacalc) è la calcolatrice semplicissima di Omarchy, che si apre in una finestra mobile.
+[Omacalc](https://github.com/omacom-io/omacalc) è la calcolatrice semplicissima di SigmaOS, che si apre in una finestra mobile.
 
 Avvii Omacalc con `Super + Shift + Q` (o con il tasto calcolatrice, se la tua tastiera ne ha uno).
 
@@ -91,11 +91,11 @@ Avvii Omacalc con `Super + Shift + Q` (o con il tasto calcolatrice, se la tua ta
 
 [Signal](https://signal.org/) è il pioniere della messaggistica con crittografia E2E, e un'ottima opzione di comunicazione per chiunque preferisca non passare da uno dei grandi conglomerati tecnologici.
 
-Avvii Signal con `Super + Shift + G`. Non fa parte dell'installazione di base, quindi la prima volta che premi quella combinazione, Omarchy si offrirà di installarlo per te (si trova anche in _Install > Service_ nel menu di Omarchy).
+Avvii Signal con `Super + Shift + G`. Non fa parte dell'installazione di base, quindi la prima volta che premi quella combinazione, SigmaOS si offrirà di installarlo per te (si trova anche in _Install > Service_ nel menu di SigmaOS).
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) è il visualizzatore di immagini e lettore multimediale semplicissimo di Omarchy: una finestra per foto, video e musica. Apri una foto e i tasti freccia scorrono il resto della sua cartella, `N` e `P` lo fanno per qualsiasi cosa e `Ctrl + M` mostra l'intera cartella come griglia. Mostra anche foto HEIC, AVIF e JPEG XL, e riprende da dove avevi interrotto qualsiasi contenuto lungo.
+[Omaview](https://github.com/omacom/omaview) è il visualizzatore di immagini e lettore multimediale semplicissimo di SigmaOS: una finestra per foto, video e musica. Apri una foto e i tasti freccia scorrono il resto della sua cartella, `N` e `P` lo fanno per qualsiasi cosa e `Ctrl + M` mostra l'intera cartella come griglia. Mostra anche foto HEIC, AVIF e JPEG XL, e riprende da dove avevi interrotto qualsiasi contenuto lungo.
 
 Premi `F` per lo schermo intero, `E` per modificare un'immagine in Omasnap o tagliare un video in Omacut, `Ctrl + P` per stampare un'immagine e `Delete` per spostare un file nel Cestino (`Ctrl + Z` lo riporta indietro). Premi `?` al suo interno per vedere tutte le scorciatoie.
 
@@ -103,13 +103,13 @@ Avvii Omaview come _Media Viewer_ tramite il launcher delle applicazioni (`Super
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) è il trimmer video semplicissimo di Omarchy. Quando ti serve solo tagliare l'inizio e la fine di una clip, batte l'avvio di un editor video completo.
+[Omacut](https://github.com/omacom-io/omacut) è il trimmer video semplicissimo di SigmaOS. Quando ti serve solo tagliare l'inizio e la fine di una clip, batte l'avvio di un editor video completo.
 
 Avvii Omacut tramite il launcher delle applicazioni (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) è il registratore webcam semplicissimo di Omarchy. Scegli una volta la fotocamera e il microfono, poi premi `Space` per registrare, e di nuovo per mettere in pausa e riprendere la stessa ripresa. Registra sempre alla massima risoluzione della fotocamera, con un indicatore del microfono in tempo reale così puoi controllare i livelli prima di iniziare.
+[Monologue](https://github.com/omacom/monologue) è il registratore webcam semplicissimo di SigmaOS. Scegli una volta la fotocamera e il microfono, poi premi `Space` per registrare, e di nuovo per mettere in pausa e riprendere la stessa ripresa. Registra sempre alla massima risoluzione della fotocamera, con un indicatore del microfono in tempo reale così puoi controllare i livelli prima di iniziare.
 
 Interrompi la ripresa e si apre subito in un editor integrato. Fai doppio clic su una clip per dividerla, trascina le maniglie per tagliare ogni pezzo e rimuovi le parti che non vuoi. Poi salvala come MP4. La registrazione originale viene conservata finché non la scarti, così puoi sempre tornare indietro e tagliarla in modo diverso.
 

@@ -1,8 +1,8 @@
 # Ajustes comuns
 
-Esta é uma coleção de personalizações comuns da configuração do Omarchy. Tenha em atenção que, ocasionalmente, pode ser necessário que as atualizações do sistema reponham determinadas configurações no seu estado original. Se isso acontecer, as suas alterações não se perdem, mas são colocadas num ficheiro `.bak.<timestamp>` ao lado do original.
+Esta é uma coleção de personalizações comuns da configuração do SigmaOS. Tenha em atenção que, ocasionalmente, pode ser necessário que as atualizações do sistema reponham determinadas configurações no seu estado original. Se isso acontecer, as suas alterações não se perdem, mas são colocadas num ficheiro `.bak.<timestamp>` ao lado do original.
 
-Se estragares alguma coisa, podes repor configurações individuais na sua configuração original através de _Atualizar > Configuração_ no menu do Omarchy. Se _realmente_ estragares tudo, podes repor todas as configurações com `omarchy reinstall configs`, ou reinstalar todos os pacotes e configurações predefinidos com `omarchy reinstall`.
+Se estragares alguma coisa, podes repor configurações individuais na sua configuração original através de _Atualizar > Configuração_ no menu do SigmaOS. Se _realmente_ estragares tudo, podes repor todas as configurações com `sigmaos reinstall configs`, ou reinstalar todos os pacotes e configurações predefinidos com `sigmaos reinstall`.
 
 ### Mostrar sempre todos os ícones da área de notificação
 
@@ -10,7 +10,7 @@ Por predefinição, os ícones da área de notificação, como o Dropbox, o 1pas
 
 ### Cantos das janelas arredondados
 
-O design predefinido do Omarchy tem cantos retos, mas se quiseres suavizar um pouco esse aspeto, escolhe _Aspeto > Janelas > Cantos das Janelas > Cantos Arredondados_ no menu do Omarchy, ou executa `omarchy hyprland corners rounded`. _Cantos do Tema_ volta ao que o tema utilizar. Para escolheres o teu próprio raio, mantém _Cantos do Tema_ (`omarchy hyprland corners theme`), uma vez que Arredondados e Retos são carregados depois da tua configuração e a substituem, e retira o comentário do arredondamento em `~/.config/hypr/looknfeel.lua`:
+O design predefinido do SigmaOS tem cantos retos, mas se quiseres suavizar um pouco esse aspeto, escolhe _Aspeto > Janelas > Cantos das Janelas > Cantos Arredondados_ no menu do SigmaOS, ou executa `sigmaos hyprland corners rounded`. _Cantos do Tema_ volta ao que o tema utilizar. Para escolheres o teu próprio raio, mantém _Cantos do Tema_ (`sigmaos hyprland corners theme`), uma vez que Arredondados e Retos são carregados depois da tua configuração e a substituem, e retira o comentário do arredondamento em `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

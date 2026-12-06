@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# omarchy:summary=Screenshot a web page an agent built and report its console errors
-# omarchy:args=<file.html|url> [--keys "Space ArrowLeft"] [--after ms] [--theme <name>] [--size WxH] [--out file.png]
-# omarchy:examples=omarchy agent look page index.html | omarchy agent look page game.html --keys "Space ArrowLeft" --after 5000
+# sigmaos:summary=Screenshot a web page an agent built and report its console errors
+# sigmaos:args=<file.html|url> [--keys "Space ArrowLeft"] [--after ms] [--theme <name>] [--size WxH] [--out file.png]
+# sigmaos:examples=sigmaos agent look page index.html | sigmaos agent look page game.html --keys "Space ArrowLeft" --after 5000
 
 # Renders the page in a throwaway headless Chrome driven by Playwright, so an
 # agent can see what it built and read the errors a browser console would
@@ -10,7 +10,7 @@
 # running. The page runs in real time on the GPU, so a game plays as it would
 # for a player: --keys presses each key once a page has loaded, and --after
 # waits that long before the screenshot. --theme passes a theme's palette in
-# the URL fragment, as omarchy-games-vibes-launch does, so a game from the omarchy-make-game
+# the URL fragment, as sigmaos-games-vibes-launch does, so a game from the sigmaos-make-game
 # template shows in that theme. Prints the screenshot's path and exits 1 when
 # the page logged errors.
 
@@ -18,7 +18,7 @@ set -uo pipefail
 
 target=${1:-}
 if [[ -z $target || $target == -* ]]; then
-  echo "Usage: omarchy agent look page <file.html|url> [--keys \"Space ArrowLeft\"] [--after ms] [--theme <name>] [--size WxH] [--out file.png]" >&2
+  echo "Usage: sigmaos agent look page <file.html|url> [--keys \"Space ArrowLeft\"] [--after ms] [--theme <name>] [--size WxH] [--out file.png]" >&2
   exit 2
 fi
 shift
@@ -51,7 +51,7 @@ url=$target
 file=${target%%#*}
 [[ -f $file ]] && url="file://$(realpath "$file")${target:${#file}}"
 if [[ -n $theme ]]; then
-  colors="$(omarchy-theme-dir "$theme")/colors.toml"
+  colors="$(sigmaos-theme-dir "$theme")/colors.toml"
   if [[ ! -f $colors ]]; then
     echo "No theme $theme with a colors.toml" >&2
     exit 2
@@ -59,7 +59,7 @@ if [[ -n $theme ]]; then
   # In place of a palette the address already has, which the page would read first.
   fragment=""
   [[ $url == *"#"* ]] && fragment=$(sed -E 's/(^|&)palette=[^&]*//g; s/^&//' <<<"${url#*#}")
-  url="${url%%#*}#${fragment:+$fragment&}palette=$(omarchy-theme-color --file "$colors" --all | jq -Rrn '[inputs | split("\t") | {(.[0]): .[1]}] | add | tojson | @uri')"
+  url="${url%%#*}#${fragment:+$fragment&}palette=$(sigmaos-theme-color --file "$colors" --all | jq -Rrn '[inputs | split("\t") | {(.[0]): .[1]}] | add | tojson | @uri')"
 fi
 
 # Playwright is a mise tool installed on first use, with Node before it.

@@ -1,64 +1,64 @@
-# Omarchy CLI
+# SigmaOS CLI
 
-Omarchy se obično kontrolira putem tipkovničkih prečaca i Omarchy izbornika (`Super + Space`). Ali njime možete upravljati i putem `omarchy` CLI-ja. To je posebno korisno kada s AI agentom radite na prilagodbi ili konfiguraciji.
+SigmaOS se obično kontrolira putem tipkovničkih prečaca i SigmaOS izbornika (`Super + Space`). Ali njime možete upravljati i putem `sigmaos` CLI-ja. To je posebno korisno kada s AI agentom radite na prilagodbi ili konfiguraciji.
 
-CLI ima pristup svim internim alatima koji se koriste i putem izbornika i na druge načine. Sve što je dostupno možete vidjeti pokretanjem `omarchy` u terminalu.
+CLI ima pristup svim internim alatima koji se koriste i putem izbornika i na druge načine. Sve što je dostupno možete vidjeti pokretanjem `sigmaos` u terminalu.
 
 Izgleda otprilike ovako:
 
 ```
-~ ❯ omarchy
-Omarchy command center
+~ ❯ sigmaos
+SigmaOS command center
 
 Usage:
-  omarchy <command> [args...]
-  omarchy commands [--all] [--json] [--check]
-  omarchy <group> --help
-  omarchy <group> <command> --help
+  sigmaos <command> [args...]
+  sigmaos commands [--all] [--json] [--check]
+  sigmaos <group> --help
+  sigmaos <group> <command> --help
 
 Common commands:
-  omarchy update              Update Omarchy and system packages
-  omarchy theme list          List available themes
-  omarchy theme set <name>    Apply a theme
-  omarchy font list           List available fonts
-  omarchy screenshot          Take a screenshot
-  omarchy-debug               Print debugging information
+  sigmaos update              Update SigmaOS and system packages
+  sigmaos theme list          List available themes
+  sigmaos theme set <name>    Apply a theme
+  sigmaos font list           List available fonts
+  sigmaos screenshot          Take a screenshot
+  sigmaos-debug               Print debugging information
 
 Groups:
   agent          AI coding agents, their usage, and subscription accounts
   ascii          Text drawn as ASCII art
   audio          Audio input and output controls
-  bar            Omarchy shell bar layout and settings
+  bar            SigmaOS shell bar layout and settings
   battery        Battery status helpers
   bluetooth      Bluetooth device controls
-  branch         Omarchy git branch management
+  branch         SigmaOS git branch management
   branding       About and screensaver branding
   brightness     Display and keyboard brightness
   capture        Screenshots and screen recording
-  channel        Omarchy release channel management
+  channel        SigmaOS release channel management
   clipboard      Clipboard helpers
   cmd            Command and shortcut helpers
   config         System configuration helpers
   ...
 ```
 
-Za dijagnostiku izravno pokrenite `omarchy-debug --no-sudo --print`. Ispisuje dijagnostiku i zapisuje `/tmp/omarchy-debug.log` bez traženja sudo ovlaštenja, uključujući i kod instalacija paketa kod kojih `omarchy debug` može zatajiti s porukom "Unknown Omarchy command".
+Za dijagnostiku izravno pokrenite `sigmaos-debug --no-sudo --print`. Ispisuje dijagnostiku i zapisuje `/tmp/sigmaos-debug.log` bez traženja sudo ovlaštenja, uključujući i kod instalacija paketa kod kojih `sigmaos debug` može zatajiti s porukom "Unknown SigmaOS command".
 
 A možete i dublje zaroniti u svaku skupinu:
 
 ```
-~ ❯ omarchy capture
+~ ❯ sigmaos capture
 Capture commands — Screenshots and screen recording:
-  omarchy capture qr                                                                                                                                                                                                       Decode a QR code from a screenshot region
-  omarchy capture screenrecording [--fullscreen] [--with-desktop-audio] [--with-microphone-audio] [--with-webcam] [--webcam-device=<device>] [--webcam-size=<small|medium|large>] [--resolution=<size>] [--stop-recording] [--status]  Start or stop screen recording
-  omarchy capture screenrecording with webcam                                                                                                                                                                              Pick a webcam and start a screen recording with it
-  omarchy capture screenshot [smart|region|windows|fullscreen|scroll] [copy|save]                                                                                                                                          Take a screenshot
-  omarchy capture text                                                                                                                                                                                                     Extract text from a screenshot region with OCR
-  omarchy capture webcam resize <smaller|larger|reset|small|medium|large>                                                                                                                                                  Resize the active webcam recording overlay
+  sigmaos capture qr                                                                                                                                                                                                       Decode a QR code from a screenshot region
+  sigmaos capture screenrecording [--fullscreen] [--with-desktop-audio] [--with-microphone-audio] [--with-webcam] [--webcam-device=<device>] [--webcam-size=<small|medium|large>] [--resolution=<size>] [--stop-recording] [--status]  Start or stop screen recording
+  sigmaos capture screenrecording with webcam                                                                                                                                                                              Pick a webcam and start a screen recording with it
+  sigmaos capture screenshot [smart|region|windows|fullscreen|scroll] [copy|save]                                                                                                                                          Take a screenshot
+  sigmaos capture text                                                                                                                                                                                                     Extract text from a screenshot region with OCR
+  sigmaos capture webcam resize <smaller|larger|reset|small|medium|large>                                                                                                                                                  Resize the active webcam recording overlay
 ```
 
-Svaka naredba također prihvaća `--help`, bilo da pitate cijelu skupinu (`omarchy capture --help`) ili jednu naredbu (`omarchy capture screenshot --help`).
+Svaka naredba također prihvaća `--help`, bilo da pitate cijelu skupinu (`sigmaos capture --help`) ili jednu naredbu (`sigmaos capture screenshot --help`).
 
 ### Otvaranje izbornika iz terminala
 
-Omarchy izbornik moguće je i skriptirati, što je zgodno za vaše vlastite tipkovničke prečace. `omarchy menu` otvara ga u korijenu, a možete i skočiti izravno na bilo koju točku u stablu navođenjem njezina naziva: `omarchy menu summon appearance.theme` ide izravno na birač tema, `omarchy menu toggle system` otvara izbornik sustava i ponovno ga zatvara ako je već otvoren, a `omarchy menu close` ga sklanja.
+SigmaOS izbornik moguće je i skriptirati, što je zgodno za vaše vlastite tipkovničke prečace. `sigmaos menu` otvara ga u korijenu, a možete i skočiti izravno na bilo koju točku u stablu navođenjem njezina naziva: `sigmaos menu summon appearance.theme` ide izravno na birač tema, `sigmaos menu toggle system` otvara izbornik sustava i ponovno ga zatvara ako je već otvoren, a `sigmaos menu close` ga sklanja.

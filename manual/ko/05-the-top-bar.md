@@ -1,14 +1,14 @@
 # 상단 바
 
-화면 상단을 따라 길게 놓인 띠가 Omarchy 바이다. 이는 볼트로 고정해 붙인 상태 표시줄이 아니라, 메뉴, 알림, OSD 팝업, 잠금 화면까지 함께 그리는 단 하나의 오래 실행되는 Quickshell 프로세스인 Omarchy 셸의 일부이다. 그래서 다른 모든 것과 완벽하게 어울리는 테마를 유지하고, 패널도 새 앱을 실행할 필요 없이 즉시 열린다.
+화면 상단을 따라 길게 놓인 띠가 SigmaOS 바이다. 이는 볼트로 고정해 붙인 상태 표시줄이 아니라, 메뉴, 알림, OSD 팝업, 잠금 화면까지 함께 그리는 단 하나의 오래 실행되는 Quickshell 프로세스인 SigmaOS 셸의 일부이다. 그래서 다른 모든 것과 완벽하게 어울리는 테마를 유지하고, 패널도 새 앱을 실행할 필요 없이 즉시 열린다.
 
 또한 데스크톱에서 항상 화면에 떠 있는 유일한 요소이기도 하므로, 그 작은 글리프들이 각각 무슨 일을 하는지 알아둘 가치가 있다.
 
 ## 기본적으로 무엇이 올라가 있나
 
-바는 세 개의 섹션으로 이루어져 있다. 왼쪽에는 Omarchy 로고(메뉴 실행기)와 워크스페이스 표시기가 있다. 가운데에는 상태 표시기, 시계, Elsewhen(세계 시계), 날씨, 그리고 Omarchy 업데이트 배지가 있다. 오른쪽에는 시스템 트레이, 키보드 레이아웃(레이아웃이나 입력 방식을 둘 이상 구성했을 때), 에이전트, bluetooth, 네트워크, 오디오, 디스플레이, 전원이 있다.
+바는 세 개의 섹션으로 이루어져 있다. 왼쪽에는 SigmaOS 로고(메뉴 실행기)와 워크스페이스 표시기가 있다. 가운데에는 상태 표시기, 시계, Elsewhen(세계 시계), 날씨, 그리고 SigmaOS 업데이트 배지가 있다. 오른쪽에는 시스템 트레이, 키보드 레이아웃(레이아웃이나 입력 방식을 둘 이상 구성했을 때), 에이전트, bluetooth, 네트워크, 오디오, 디스플레이, 전원이 있다.
 
-이 중 몇 가지는 말할 것이 있을 때만 나타난다. 키보드 레이아웃은 레이아웃이나 입력 방식을 둘 이상 구성했을 때만 나타나고, 업데이트 배지는 기다리고 있는 Omarchy 업데이트가 있을 때만 나타난다.
+이 중 몇 가지는 말할 것이 있을 때만 나타난다. 키보드 레이아웃은 레이아웃이나 입력 방식을 둘 이상 구성했을 때만 나타나고, 업데이트 배지는 기다리고 있는 SigmaOS 업데이트가 있을 때만 나타난다.
 
 ## 여기저기 클릭하기
 
@@ -16,7 +16,7 @@
 
 | 위젯 | 왼쪽 | 오른쪽 | 가운데 / 스크롤 |
 | --- | --- | --- | --- |
-| 메뉴 | Omarchy 메뉴 | 새 터미널 | — |
+| 메뉴 | SigmaOS 메뉴 | 새 터미널 | — |
 | 워크스페이스 | 이 모니터에서 해당 워크스페이스로 포커스 | — | 스크롤: 다음/이전 워크스페이스 |
 | 시계 | 캘린더 팝업 | 레이블 형식 순환 | 가운데: 시간대 선택기 |
 | 세계 시계 | 세계 시계 패널 | 새로고침 | 가운데: 새로고침 |
@@ -30,7 +30,7 @@
 | 미디어 | 재생/일시 정지 | 커버 아트 팝업 | 가운데: 다음 · 스크롤: 이전/다음 |
 | 에이전트 | 에이전트 패널 | 에이전트 실행 | 가운데: 사용량 새로고침 |
 | 트레이 | 마우스를 올리면 서랍 표시 | 셰브론에서 오른쪽 클릭해 관리 | — |
-| Omarchy 업데이트 | 업데이트 실행 | — | — |
+| SigmaOS 업데이트 | 업데이트 실행 | — | — |
 
 그 표에 있는 모든 것이 처음부터 바에 올라가 있는 것은 아니다. 미디어 위젯(MPRIS 현재 재생 중, 스크롤되는 곡과 아티스트 표시)과 마이크 위젯은 둘 다 내장되어 있지만 기본적으로 꺼져 있다 — 원한다면 아래 설명대로 추가하면 된다.
 
@@ -68,7 +68,7 @@
 
 **Install → Service**에서 해당 서비스를 설치한 뒤에야 바에 나타나는 위젯이 두 개 더 있는데, 둘 다 상태 보고 이상의 일을 하므로 알아둘 가치가 있다.
 
-**Tailscale** 패널은 tailnet을 연결하고 연결을 끊고, 계정을 전환하고, 종료 노드를 고른다(내 컴퓨터와 Mullvad 지역이 모두 그 목록에 나타난다). 또한 내 컴퓨터들을 탐색할 수도 있다 — 그중 하나를 선택한 상태에서 `s`를 누르면 Taildrop으로 파일을 보내는데, 이는 파일을 휴대폰이나 다른 노트북으로 옮기는 가장 빠른 방법이다. `c`는 그 컴퓨터의 IP를 복사하고, `n`은 이름, `d`는 전체 DNS 이름을 복사한다. 각 컴퓨터 줄마다 보내기 버튼도 있으니 클릭하는 쪽이 더 좋다면 그렇게 하면 된다. 터미널에서 같은 일을 하는 것은 `omarchy tailscale send <machine> [file...]`이다.
+**Tailscale** 패널은 tailnet을 연결하고 연결을 끊고, 계정을 전환하고, 종료 노드를 고른다(내 컴퓨터와 Mullvad 지역이 모두 그 목록에 나타난다). 또한 내 컴퓨터들을 탐색할 수도 있다 — 그중 하나를 선택한 상태에서 `s`를 누르면 Taildrop으로 파일을 보내는데, 이는 파일을 휴대폰이나 다른 노트북으로 옮기는 가장 빠른 방법이다. `c`는 그 컴퓨터의 IP를 복사하고, `n`은 이름, `d`는 전체 DNS 이름을 복사한다. 각 컴퓨터 줄마다 보내기 버튼도 있으니 클릭하는 쪽이 더 좋다면 그렇게 하면 된다. 터미널에서 같은 일을 하는 것은 `sigmaos tailscale send <machine> [file...]`이다.
 
 **Dropbox** 패널은 로그인을 처리하고, 저장 공간을 얼마나 사용했는지 보여주고, 최근에 동기화된 파일을 나열한다.
 
@@ -95,19 +95,19 @@
 같은 것들에 명령도 있는데, 이는 [dotfiles](31-dotfiles.md) 설정을 원할 때 필요한 것이다:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-위젯을 완전히 추가하거나 제거하려면, 플러그인 명령을 사용하라. `omarchy plugin list`는 셀이 알고 있는 모든 위젯을 그 id와 함께 출력하고, 그 다음은:
+위젯을 완전히 추가하거나 제거하려면, 플러그인 명령을 사용하라. `sigmaos plugin list`는 셀이 알고 있는 모든 위젯을 그 id와 함께 출력하고, 그 다음은:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## 바 숨기기
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## 구성 파일
 
-모든 것은 `~/.config/omarchy/shell.json`에, `bar` 키 아래에 저장된다. 다음은 다듬어진 버전이다:
+모든 것은 `~/.config/sigmaos/shell.json`에, `bar` 키 아래에 저장된다. 다음은 다듬어진 버전이다:
 
 ```json
 {
@@ -125,20 +125,20 @@ omarchy plugin disable omarchy.weather
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-모든 위젯은 다섯 개의 레이아웃 배열 중 하나에 있는 하나의 항목이며, 그 설정은 그 항목에 인라인으로 들어간다 — 별도의 설정 파일도 없고 `config` 하위 객체도 없다. 시계의 `format`, `formatAlt`(오른쪽 클릭으로 순환되는 대상), `verticalFormat`이 모두 바로 그 `{ "id": "omarchy.clock" }`에 산다.
+모든 위젯은 다섯 개의 레이아웃 배열 중 하나에 있는 하나의 항목이며, 그 설정은 그 항목에 인라인으로 들어간다 — 별도의 설정 파일도 없고 `config` 하위 객체도 없다. 시계의 `format`, `formatAlt`(오른쪽 클릭으로 순환되는 대상), `verticalFormat`이 모두 바로 그 `{ "id": "sigmaos.clock" }`에 산다.
 
 `center`는 바 가운데에 있는 상자이다: 그 안에 있는 모든 것이 화면에 한 그룹으로 가운데 정렬된다. `centerBegin`과 `centerEnd`는 상자의 양쪽에 매달리는데, 날씨와 업데이트 배지가 오고 가도 시계가 정확히 가운데에 유지되는 방식이 바로 이것이다. `center`에 위젯을 둘 이상 넣으면 그것들이 함께 가운데 정렬되고; 비워두면 `centerBegin`과 `centerEnd`가 바 가운데에서 만난다.
 
-내면화해둘 가치가 있는 규칙 하나: **자신만의 `shell.json`을 갖게 된 순간부터, 그것이 정본이다**. 어떤 것도 맞춤 설정하기 전까지는 셸이 Omarchy의 기본 파일을 읽는다. 위젯을 끌거나, `omarchy bar`를 실행하거나, 파일을 직접 편집하는 순간부터는 그 파일이 당신의 것이 된다 — 깊은 병합은 없으므로, 미래의 Omarchy 릴리스에 들어갈 새 기본 위젯이 바에 자동으로 나타나지는 않는다. 깨끗한 상태로 시작하고 싶을 때는 언제든 `omarchy bar defaults`가 출고 시 레이아웃을 되돌려준다.
+내면화해둘 가치가 있는 규칙 하나: **자신만의 `shell.json`을 갖게 된 순간부터, 그것이 정본이다**. 어떤 것도 맞춤 설정하기 전까지는 셸이 SigmaOS의 기본 파일을 읽는다. 위젯을 끌거나, `sigmaos bar`를 실행하거나, 파일을 직접 편집하는 순간부터는 그 파일이 당신의 것이 된다 — 깊은 병합은 없으므로, 미래의 SigmaOS 릴리스에 들어갈 새 기본 위젯이 바에 자동으로 나타나지는 않는다. 깨끗한 상태로 시작하고 싶을 때는 언제든 `sigmaos bar defaults`가 출고 시 레이아웃을 되돌려준다.
 
 같은 파일은 `bar` 키 바깥의 최상위 수준에 유휴 타이밍도 담고 있다: `idle.screensaver`와 `idle.lock`이며, 둘 다 유휴 상태가 된 뒤의 초 단위 시간이다. 그래서 기본 화면 보호기는 150초에, 잠금은 300초에 작동한다.

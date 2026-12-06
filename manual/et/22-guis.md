@@ -20,11 +20,11 @@ Obsidian on tasuta igaks otstarbeks, sealhulgas isiklikuks, äriliseks ja mittet
 
 Obsidian pakub ka [ärilist lisandmoodulit sünkroonimiseks](https://obsidian.md/sync) iOS-i ja Androidi mobiilirakendustega. (https://obsidian.md/pricing).
 
-Obsidiani käivitad klahvikombinatsiooniga `Super + Shift + O`. Teema sünkroonimise kasutamiseks pead seadete all valima teema `Omarchy`.
+Obsidiani käivitad klahvikombinatsiooniga `Super + Shift + O`. Teema sünkroonimise kasutamiseks pead seadete all valima teema `SigmaOS`.
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) on Omarchy enda ülilihtne Markdownis kirjutamise rakendus. Ei mingeid hoidlaid, ei mingeid pistikprogramme, ainult sina ja sõnad.
+[Omawrite](https://github.com/omacom-io/omawrite) on SigmaOS enda ülilihtne Markdownis kirjutamise rakendus. Ei mingeid hoidlaid, ei mingeid pistikprogramme, ainult sina ja sõnad.
 
 Omawrite käivitad klahvikombinatsiooniga `Super + Shift + W`.
 
@@ -44,18 +44,18 @@ Aether käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`).
 
 [LocalSend](https://localsend.org/) võimaldab sul saata faile teistesse samas võrgus olevatesse seadmetesse, kus rakendus töötab, nagu Apple'i AirDrop. See on aga platvormiülene, nii et saad faile saata Windowsi, macOS-i, Androidi, iOS-i ja muidugi Linuxiga ning neist kõigist.
 
-Share menüü saad avada klahvikombinatsiooniga `Super + Ctrl + S` või Omarchy menüüs _Trigger > Share_ alt. See annab sulle neli valikut:
+Share menüü saad avada klahvikombinatsiooniga `Super + Ctrl + S` või SigmaOS menüüs _Trigger > Share_ alt. See annab sulle neli valikut:
 
 - **Clipboard** saadab kõik, mis sa kopeerinud oled, tekstifailina. Suurepärane võimalus link või koodijupp telefoni saada, ilma endale e-kirja saatmata.
 - **File** avab failivalija, kus saad korraga mitu faili valida.
 - **Folder** saadab terve kataloogi.
 - **Receive** avab päris LocalSend rakenduse, et teine seade saaks sulle midagi saata.
 
-Sama asi töötab terminalist käskudega `omarchy share clipboard`, `omarchy share file [path]` ja `omarchy share folder [path]`. Jäta tee ära ja saad failivalija.
+Sama asi töötab terminalist käskudega `sigmaos share clipboard`, `sigmaos share file [path]` ja `sigmaos share folder [path]`. Jäta tee ära ja saad failivalija.
 
 Saada saad ka otse failihaldurist: tee Files rakenduses mis tahes valikul paremklõps ja jaga seda LocalSend abil.
 
-Omarchy tulemüür on vaikimisi suletud, välja arvatud LocalSend pordi jaoks, nii et see töötab värskel paigaldusel kohe karbist välja võttes. Vaata [turvalisust](48-security.md).
+SigmaOS tulemüür on vaikimisi suletud, välja arvatud LocalSend pordi jaoks, nii et see töötab värskel paigaldusel kohe karbist välja võttes. Vaata [turvalisust](48-security.md).
 
 ## LibreOffice
 
@@ -65,25 +65,25 @@ LibreOffice käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) on Omarchy enda ülilihtne esitlusrakendus. Sinu esitlus on üks Markdowni fail koos selle kõrval olevate piltide ja videotega: kirjuta iga slaid reaalajas eelvaate alla, lohista slaidid õigesse järjekorda, seejärel esitle täisekraanil või ekspordi PDF-i ja PowerPointi. See võtab isegi sinu Omarchy teema üle.
+[Hype](https://github.com/omacom/hype) on SigmaOS enda ülilihtne esitlusrakendus. Sinu esitlus on üks Markdowni fail koos selle kõrval olevate piltide ja videotega: kirjuta iga slaid reaalajas eelvaate alla, lohista slaidid õigesse järjekorda, seejärel esitle täisekraanil või ekspordi PDF-i ja PowerPointi. See võtab isegi sinu SigmaOS teema üle.
 
 Hype käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`). Kõigi kiirklahvide nägemiseks vajuta selle sees `?`.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) on Omarchy enda ülilihtne viis PDF-ide allkirjastamiseks ja täitmiseks. Pane oma salvestatud allkiri, tekst ja tänane kuupäev lehel suvalisse kohta, seejärel salvesta allkirjastatud koopia originaali kõrvale. Kuidas seda teha, vaata jaotisest [PDF-ide täitmine](27-filling-out-pdfs.md).
+[Signed](https://github.com/omacom/signed) on SigmaOS enda ülilihtne viis PDF-ide allkirjastamiseks ja täitmiseks. Pane oma salvestatud allkiri, tekst ja tänane kuupäev lehel suvalisse kohta, seejärel salvesta allkirjastatud koopia originaali kõrvale. Kuidas seda teha, vaata jaotisest [PDF-ide täitmine](27-filling-out-pdfs.md).
 
 Signed käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`) või ava sellega PDF failihaldurist.
 
 ## Game Vibes
 
-Game Vibes rakenduste käivitusprogrammis (`Super + Space`) on koht, kus elavad Omarchy väikesed mängud: Checkmate, 3D-malemäng sõbra või sisseehitatud vastase vastu; Cards, Klondike pasjanss; Death Wish, pikslitäpne platvormimäng kümne toa, ogade ja saagidega; ning Neon Swarm, arkaaditulistamismäng. Igaüks neist on üks veebileht, mis järgib sinu teemat. Vali üks noolte ja `Enter` klahviga ning tule loendisse tagasi mängu tiitliekraanilt `Esc` klahviga või pausi ajal `Q` klahviga. See avaneb täisekraanil: `Super + F` teeb sellest akna ja `Super + W` sulgeb selle.
+Game Vibes rakenduste käivitusprogrammis (`Super + Space`) on koht, kus elavad SigmaOS väikesed mängud: Checkmate, 3D-malemäng sõbra või sisseehitatud vastase vastu; Cards, Klondike pasjanss; Death Wish, pikslitäpne platvormimäng kümne toa, ogade ja saagidega; ning Neon Swarm, arkaaditulistamismäng. Igaüks neist on üks veebileht, mis järgib sinu teemat. Vali üks noolte ja `Enter` klahviga ning tule loendisse tagasi mängu tiitliekraanilt `Esc` klahviga või pausi ajal `Q` klahviga. See avaneb täisekraanil: `Super + F` teeb sellest akna ja `Super + W` sulgeb selle.
 
-Siin ilmuvad ka mängud, mille sa agendiga teed: vali agentide paneelil _Make something cool → Game_ ja kirjelda üht mängu, või nimeta mõni Game Vibes mäng, et selle kallal edasi töötada. Agent kopeerib selle kausta `~/Games/vibes`, kus see on sinu oma ja saad seda muuta, ning avab selle, kui valmis saab. Selle koopia saad ise teha käsuga `omarchy games vibes copy <game>`. Teise jagatud mäng paigaldatakse nagu teema: vali _Install > Gaming > Game Vibes_ ja kleebi selle git-aadress, või käivita `omarchy games vibes install <git-repo-url>`. _Remove > Gaming_ eemaldab mängu taas ja _Update > Game Vibes Games_ toob uued versioonid. Mängud laadivad three.js veebist, nii et käivitumiseks vajavad nad ühendust.
+Siin ilmuvad ka mängud, mille sa agendiga teed: vali agentide paneelil _Make something cool → Game_ ja kirjelda üht mängu, või nimeta mõni Game Vibes mäng, et selle kallal edasi töötada. Agent kopeerib selle kausta `~/Games/vibes`, kus see on sinu oma ja saad seda muuta, ning avab selle, kui valmis saab. Selle koopia saad ise teha käsuga `sigmaos games vibes copy <game>`. Teise jagatud mäng paigaldatakse nagu teema: vali _Install > Gaming > Game Vibes_ ja kleebi selle git-aadress, või käivita `sigmaos games vibes install <git-repo-url>`. _Remove > Gaming_ eemaldab mängu taas ja _Update > Game Vibes Games_ toob uued versioonid. Mängud laadivad three.js veebist, nii et käivitumiseks vajavad nad ühendust.
 
 ## Omacalc
 
-[Omacalc](https://github.com/omacom-io/omacalc) on Omarchy enda ülilihtne kalkulaator, mis avaneb hõljuvas aknas.
+[Omacalc](https://github.com/omacom-io/omacalc) on SigmaOS enda ülilihtne kalkulaator, mis avaneb hõljuvas aknas.
 
 Omacalc käivitad klahvikombinatsiooniga `Super + Shift + Q` (või kalkulaatoriklahviga, kui sinu klaviatuuril selline on).
 
@@ -91,11 +91,11 @@ Omacalc käivitad klahvikombinatsiooniga `Super + Shift + Q` (või kalkulaatorik
 
 [Signal](https://signal.org/) on E2E-krüpteeritud sõnumside teerajaja ja suurepärane suhtlusvõimalus kõigile, kes eelistavad mitte käia läbi mõne suure tehnoloogiakontserni.
 
-Signal käivitad klahvikombinatsiooniga `Super + Shift + G`. See ei kuulu põhipaigaldusse, nii et esimesel korral, kui seda vajutad, pakub Omarchy selle sulle paigaldada (see on ka Omarchy menüüs _Install > Service_ all).
+Signal käivitad klahvikombinatsiooniga `Super + Shift + G`. See ei kuulu põhipaigaldusse, nii et esimesel korral, kui seda vajutad, pakub SigmaOS selle sulle paigaldada (see on ka SigmaOS menüüs _Install > Service_ all).
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) on Omarchy enda ülilihtne pildivaataja ja meediamängija: üks aken sinu fotode, videote ja muusika jaoks. Ava foto ja nooleklahvid liiguvad läbi ülejäänud kausta, `N` ja `P` teevad seda kõige puhul ning `Ctrl + M` näitab tervet kausta ruudustikuna. See näitab ka HEIC, AVIF ja JPEG XL fotosid ning jätkab kõiges pikemas sealt, kus pooleli jäid.
+[Omaview](https://github.com/omacom/omaview) on SigmaOS enda ülilihtne pildivaataja ja meediamängija: üks aken sinu fotode, videote ja muusika jaoks. Ava foto ja nooleklahvid liiguvad läbi ülejäänud kausta, `N` ja `P` teevad seda kõige puhul ning `Ctrl + M` näitab tervet kausta ruudustikuna. See näitab ka HEIC, AVIF ja JPEG XL fotosid ning jätkab kõiges pikemas sealt, kus pooleli jäid.
 
 Vajuta `F` täisekraani jaoks, `E` pildi muutmiseks Omasnap rakenduses või video lõikamiseks Omacut rakenduses, `Ctrl + P` pildi printimiseks ja `Delete` faili prügikasti teisaldamiseks (`Ctrl + Z` toob selle tagasi). Kõigi kiirklahvide nägemiseks vajuta selle sees `?`.
 
@@ -103,13 +103,13 @@ Omaview käivitad rakenduste käivitusprogrammi kaudu nimega _Media Viewer_ (`Su
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) on Omarchy enda ülilihtne videolõikur. Kui sul on vaja ainult klipi algus ja lõpp ära lõigata, on see parem, kui täiemahulise videoredaktori käivitamine.
+[Omacut](https://github.com/omacom-io/omacut) on SigmaOS enda ülilihtne videolõikur. Kui sul on vaja ainult klipi algus ja lõpp ära lõigata, on see parem, kui täiemahulise videoredaktori käivitamine.
 
 Omacut käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) on Omarchy enda ülilihtne veebikaamera salvestaja. Vali üks kord oma kaamera ja mikrofon, seejärel vajuta salvestamiseks `Space` ja sama võtte peatamiseks ja jätkamiseks vajuta seda uuesti. See salvestab alati sinu kaamera kõrgeima eraldusvõimega, koos reaalajas mikrofoni mõõturiga, et saaksid enne alustamist oma tasemeid kontrollida.
+[Monologue](https://github.com/omacom/monologue) on SigmaOS enda ülilihtne veebikaamera salvestaja. Vali üks kord oma kaamera ja mikrofon, seejärel vajuta salvestamiseks `Space` ja sama võtte peatamiseks ja jätkamiseks vajuta seda uuesti. See salvestab alati sinu kaamera kõrgeima eraldusvõimega, koos reaalajas mikrofoni mõõturiga, et saaksid enne alustamist oma tasemeid kontrollida.
 
 Peata võte ja see avaneb kohe sisseehitatud redaktoris. Tee klipil selle poolitamiseks topeltklõps, lohista käepidemeid iga tüki lõikamiseks ja eemalda osad, mida sa ei taha. Seejärel salvesta see MP4-na. Sinu algne salvestus säilitatakse, kuni sa selle ära viskad, nii et saad alati tagasi tulla ja seda teisiti lõigata.
 

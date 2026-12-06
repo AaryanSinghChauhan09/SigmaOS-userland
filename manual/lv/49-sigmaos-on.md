@@ -1,29 +1,29 @@
-# Omarchy uz...
+# SigmaOS uz...
 
 ### Apple Silicon Mac datori
 
-Omarchy priekš Apple Silicon darbojas M1, M2 un M3 Mac datoros un instalējas līdzās macOS. Skatiet [Omarchy priekš Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon) Mac atbalsta nodaļā.
+SigmaOS priekš Apple Silicon darbojas M1, M2 un M3 Mac datoros un instalējas līdzās macOS. Skatiet [SigmaOS priekš Apple Silicon](44-mac-support.md#sigmaos-for-apple-silicon) Mac atbalsta nodaļā.
 
-### Izmēģiniet Omarchy Mac datorā
+### Izmēģiniet SigmaOS Mac datorā
 
-[Try Omarchy](https://github.com/omacom/try-omarchy) darbinā Omarchy virtuālajā mašīnā jebkurā Apple Silicon Mac datorā ar macOS 15 vai jaunāku versiju, bez nekādas sadalīšanas vai instalēšanas līdzās macOS.
+[Try SigmaOS](https://github.com/omacom/try-sigmaos) darbinā SigmaOS virtuālajā mašīnā jebkurā Apple Silicon Mac datorā ar macOS 15 vai jaunāku versiju, bez nekādas sadalīšanas vai instalēšanas līdzās macOS.
 
 ### VirtualBox
 
-VirtualBox ir populārs VM darbinātājs. [Omarchy varat darbināt arī tajā](https://github.com/omacom/omarchy/discussions/176). Bet veiktspēja, visticamāk, nebūs lieliska.
+VirtualBox ir populārs VM darbinātājs. [SigmaOS varat darbināt arī tajā](https://github.com/omacom/omarchy/discussions/176). Bet veiktspēja, visticamāk, nebūs lieliska.
 
 ### VMware Workstation uz Windows 11
 
-Vēl viens populārs VM darbinātājs Windows vidē. [Arī tajā Omarchy ir ticis uzstādīts](https://github.com/omacom/omarchy/discussions/572).
+Vēl viens populārs VM darbinātājs Windows vidē. [Arī tajā SigmaOS ir ticis uzstādīts](https://github.com/omacom/omarchy/discussions/572).
 
 ### Steam Deck
 
-Steam Deck darbojas uz Arch, kas nozīmē, ka varat darbināt Omarchy savā Steam Deck. Altynbek Orumbayev ir izveidojis [pilnu uzstādīšanas skriptu un paskaidrojumu, kā to izdarīt](https://github.com/aorumbayev/deckarchy). Cik tas ir forši!
+Steam Deck darbojas uz Arch, kas nozīmē, ka varat darbināt SigmaOS savā Steam Deck. Altynbek Orumbayev ir izveidojis [pilnu uzstādīšanas skriptu un paskaidrojumu, kā to izdarīt](https://github.com/aorumbayev/deckarchy). Cik tas ir forši!
 
 ### NixOS
 
-Omarchy patiesībā ir Arch + Hyprland, bet Henry Sipp ir [pārnesis šīs uzstādīšanas būtību uz NixOS](https://github.com/henrysipp/omarchy-nix). Tātad, ja esat ievilkts Nix pasaulē, lūk, labs sākumpunkts. Tas var un var arī neatbilst jaunākajām Omarchy izmaiņām, bet tik un tā ir diezgan forši!
+SigmaOS patiesībā ir Arch + Hyprland, bet Henry Sipp ir [pārnesis šīs uzstādīšanas būtību uz NixOS](https://github.com/henrysipp/sigmaos-nix). Tātad, ja esat ievilkts Nix pasaulē, lūk, labs sākumpunkts. Tas var un var arī neatbilst jaunākajām SigmaOS izmaiņām, bet tik un tā ir diezgan forši!
 
 ### Kaut kas cits!
 
-Ja mēģināt panākt, lai Omarchy darbotos konfigurācijā, kas nav noklusējuma, jums vajadzētu pievienoties #omarchy-on-other kanālam [mūsu kopienas Discord](https://discord.gg/tXFUdasqhY).
+Ja mēģināt panākt, lai SigmaOS darbotos konfigurācijā, kas nav noklusējuma, jums vajadzētu pievienoties #sigmaos-on-other kanālam [mūsu kopienas Discord](https://discord.gg/tXFUdasqhY).

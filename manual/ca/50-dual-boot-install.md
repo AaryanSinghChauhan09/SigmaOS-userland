@@ -1,6 +1,6 @@
 # Instal·lació amb arrencada dual
 
-Pots instal·lar Omarchy en una sola partició juntament amb Windows o altres instal·lacions.
+Pots instal·lar SigmaOS en una sola partició juntament amb Windows o altres instal·lacions.
 
 Aquest mètode d'instal·lació continua incloent per defecte el xifratge LUKS per a la partició, de manera que a la pràctica no és diferent de la instal·lació en tot el disc i simplement requereix que hi hagi espai lliure disponible al disc.
 
@@ -14,17 +14,17 @@ Troba la partició adequada, fes-hi clic amb el botó dret i tria **Redueix el v
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Introdueix la quantitat en què vols reduir el volum. Tingues en compte que aquesta serà la mida de la teva futura instal·lació d'Omarchy, inclosa la partició d'arrencada.
+ Introdueix la quantitat en què vols reduir el volum. Tingues en compte que aquesta serà la mida de la teva futura instal·lació d'SigmaOS, inclosa la partició d'arrencada.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Quan hagis acabat, hauries de veure una cosa com aquesta, on la secció de 50GB és on instal·larem Omarchy en aquest exemple.
+Quan hagis acabat, hauries de veure una cosa com aquesta, on la secció de 50GB és on instal·larem SigmaOS en aquest exemple.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Instal·lació d'Omarchy
+## Instal·lació d'SigmaOS
 
-El procés d'instal·lació d'Omarchy és a la pràctica el mateix que el normal. Després de seleccionar el disc, tindràs l'opció **Instal·lació en espai lliure**. Selecciona aquesta opció per evitar esborrar tot el disc.
+El procés d'instal·lació d'SigmaOS és a la pràctica el mateix que el normal. Després de seleccionar el disc, tindràs l'opció **Instal·lació en espai lliure**. Selecciona aquesta opció per evitar esborrar tot el disc.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Confirma que tot es veu bé i espera que la instal·lació acabi com de costum. 
 
 ## Com afegir altres instal·lacions al carregador d'arrencada
 
-Quan acabis la instal·lació d'Omarchy, notaràs que el carregador d'arrencada Limine és ara el predeterminat. Amb això, també pots afegir opcions a Limine per a les teves altres instal·lacions, com ara Windows.
+Quan acabis la instal·lació d'SigmaOS, notaràs que el carregador d'arrencada Limine és ara el predeterminat. Amb això, també pots afegir opcions a Limine per a les teves altres instal·lacions, com ara Windows.
 
-Per afegir altres sistemes operatius, executa `limine-scan` i segueix les indicacions per afegir les entrades que vulguis a la teva configuració de Limine. El menú d'arrencada es manté ocult per defecte i inicia Omarchy al cap d'un segon. Per triar Windows o una altra entrada, prem qualsevol tecla tan bon punt s'iniciï Limine; quan aparegui el menú, utilitza les tecles de fletxa per seleccionar una entrada i prem Enter. Si Omarchy s'inicia abans que premis una tecla, reinicia i torna-ho a provar.
+Per afegir altres sistemes operatius, executa `limine-scan` i segueix les indicacions per afegir les entrades que vulguis a la teva configuració de Limine. El menú d'arrencada es manté ocult per defecte i inicia SigmaOS al cap d'un segon. Per triar Windows o una altra entrada, prem qualsevol tecla tan bon punt s'iniciï Limine; quan aparegui el menú, utilitza les tecles de fletxa per seleccionar una entrada i prem Enter. Si SigmaOS s'inicia abans que premis una tecla, reinicia i torna-ho a provar.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ Per afegir altres sistemes operatius, executa `limine-scan` i segueix les indica
 
 ## Reinstal·lació de Windows
 
-Si aquest ordinador venia amb Windows, la seva clau de producte està emmagatzemada al firmware. Executa `omarchy windows key` per imprimir-la, perquè puguis tornar a activar Windows si mai el reinstal·les en aquesta màquina.
+Si aquest ordinador venia amb Windows, la seva clau de producte està emmagatzemada al firmware. Executa `sigmaos windows key` per imprimir-la, perquè puguis tornar a activar Windows si mai el reinstal·les en aquesta màquina.

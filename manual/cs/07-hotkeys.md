@@ -8,7 +8,7 @@ Každá klávesová zkratka leží v jedné rovině dané jejími modifikátory 
 
 | Rovina | Co tam patří | Příklady |
 | --- | --- | --- |
-| `Super + key` | Systém: okna, pracovní plochy, rozložení a základní nabídky | `Super + Space` nabídka Omarchy, `Super + W` zavřít okno, `Super + F` celá obrazovka |
+| `Super + key` | Systém: okna, pracovní plochy, rozložení a základní nabídky | `Super + Space` nabídka SigmaOS, `Super + W` zavřít okno, `Super + F` celá obrazovka |
 | `Super + Shift + key` | Aplikace | `Super + Shift + B` prohlížeč, `Super + Shift + E` e-mail, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Panely a systémové nabídky | `Super + Ctrl + A` zvuk, `Super + Ctrl + N` síť, `Super + Ctrl + C` nabídka zachytávání |
 | `Super + Ctrl + Alt + key` | Rychlé akce a oznámení | `Super + Ctrl + Alt + T` zobrazit čas, `Super + Ctrl + Alt + B` baterie, `Super + Ctrl + Alt + C` snímek obrazovky |
@@ -34,7 +34,7 @@ Pokud vám výchozí nastavení nevyhovuje (řekněme chcete `Super + Shift + S`
 
 | Klávesová zkratka                  | Funkce              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Nabídka Omarchy (aplikace a všechno ostatní)    |
+| `Super + Space`           | Nabídka SigmaOS (aplikace a všechno ostatní)    |
 | `Super + Alt + Space` | Mřížka aplikací |
 | `Super + Escape` | Systémová nabídka (uspání, restart atd.)  |
 | `Super + Ctrl + L` | Zamknout počítač |
@@ -123,7 +123,7 @@ Zkratky pro změnu velikosti používají fyzické klávesy `code:20` a `code:21
 | `Super + Ctrl + .` | Překódovat média |
 | `Super + Shift + Ctrl + A` | Spustit vašeho výchozího agenta |
 | `Power` key | Systémová nabídka |
-| `Super + Shift + Copilot` key | Nabídka Omarchy |
+| `Super + Shift + Copilot` key | Nabídka SigmaOS |
 
 ## Úpravy
 
@@ -189,7 +189,7 @@ Změňte/přidejte vazby v `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Vložit    |
 | `Super + Ctrl + V`           | Správce schránky    |
 
-Obvykle v Linuxu potřebujete `Ctrl + Shift + C/V` ke kopírování a vkládání v terminálu a `Ctrl + C/V` všude jinde. Tyto sjednocené klávesové zkratky schránky v Omarchy fungují všude.
+Obvykle v Linuxu potřebujete `Ctrl + Shift + C/V` ke kopírování a vkládání v terminálu a `Ctrl + C/V` všude jinde. Tyto sjednocené klávesové zkratky schránky v SigmaOS fungují všude.
 
 ## Zachytávání
 
@@ -211,7 +211,7 @@ Obvykle v Linuxu potřebujete `Ctrl + Shift + C/V` ke kopírování a vkládán�
 
 U nahrávání obrazovky se zkratka nejprve zeptá, jaký zvuk chcete, pak začne nahrávat. Opětovným stisknutím nahrávání zastavíte. Podrobnosti najdete v části [snímky obrazovky a nahrávání](12-screenshots-recording.md).
 
-Všechny možnosti zachytávání jsou dostupné i pod _Spouštěč > Zachytávání_ v nabídce Omarchy (`Super + Space`).
+Všechny možnosti zachytávání jsou dostupné i pod _Spouštěč > Zachytávání_ v nabídce SigmaOS (`Super + Space`).
 
 ## Oznámení
 
@@ -233,9 +233,9 @@ Všechny možnosti zachytávání jsou dostupné i pod _Spouštěč > Zachytáv�
 | `Super + Backspace` | Přepnout průhlednost okna |
 | `Super + Ctrl + Backspace` | Přepnout čtvercový poměr stran jednoho okna |
 
-Další obrázky pozadí najdete v `~/.config/omarchy/backgrounds/<theme name>`. Dostupné i přes _Instalace > Styl > Pozadí_ v nabídce Omarchy.
+Další obrázky pozadí najdete v `~/.config/sigmaos/backgrounds/<theme name>`. Dostupné i přes _Instalace > Styl > Pozadí_ v nabídce SigmaOS.
 
-Všechny možnosti stylu jsou dostupné i pod _Vzhled_ v nabídce Omarchy (`Super + Space`).
+Všechny možnosti stylu jsou dostupné i pod _Vzhled_ v nabídce SigmaOS (`Super + Space`).
 
 ## Přepínače
 
@@ -336,7 +336,7 @@ Tyto funkce musíte spouštět uvnitř relace Tmux.
 
 ## Terminál Ghostty
 
-Terminál Ghostty se instaluje pomocí _Instalace > Terminál_ přes nabídku Omarchy.
+Terminál Ghostty se instaluje pomocí _Instalace > Terminál_ přes nabídku SigmaOS.
 
 | Klávesová zkratka                  | Funkce              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Pomocí `Super + Ctrl + E` zobrazíte kompletní výběr emoji, který výběr v
 | `Shift + CapsLock Space N` | Vaše jméno (jak jste zadali při nastavení)  |
 | `Shift + CapsLock Space E` | Váš e-mail (jak jste zadali při nastavení)  |
 
-Další vlastní můžete přidat úpravou `~/.XCompose`, pak spuštěním `omarchy restart xcompose` v terminálu, aby se změny načetly.
+Další vlastní můžete přidat úpravou `~/.XCompose`, pak spuštěním `sigmaos restart xcompose` v terminálu, aby se změny načetly.

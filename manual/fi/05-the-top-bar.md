@@ -1,14 +1,14 @@
 # Yläpalkki
 
-Näytön yläreunassa kulkeva kaistale on Omarchy-palkki. Se ei ole päälle liimattu tilapalkki, vaan osa Omarchy-kuorta, sitä yhtä pitkään käynnissä olevaa Quickshell-prosessia, joka piirtää myös valikon, ilmoitukset, OSD-ponnahdusikkunat ja lukitusnäytön. Siksi sen teema sopii täydellisesti kaikkeen muuhun ja siksi paneeli avautuu heti sen sijaan, että käynnistäisi uuden sovelluksen.
+Näytön yläreunassa kulkeva kaistale on SigmaOS-palkki. Se ei ole päälle liimattu tilapalkki, vaan osa SigmaOS-kuorta, sitä yhtä pitkään käynnissä olevaa Quickshell-prosessia, joka piirtää myös valikon, ilmoitukset, OSD-ponnahdusikkunat ja lukitusnäytön. Siksi sen teema sopii täydellisesti kaikkeen muuhun ja siksi paneeli avautuu heti sen sijaan, että käynnistäisi uuden sovelluksen.
 
 Se on myös ainoa työpöydän osa, joka on aina näytöllä, joten kannattaa tietää, mitä kaikki ne pienet kuvakkeet tekevät.
 
 ## Mitä siinä on oletuksena
 
-Palkissa on kolme osiota. Vasemmalla ovat Omarchy-logo (valikon käynnistin) ja työtilojen ilmaisimet. Keskellä ovat tilailmaisimet, kello, Elsewhen (maailmankello), sää ja Omarchy-päivitysmerkki. Oikealla: ilmaisinalue, näppäimistöasettelu (kun käytössä on useampi kuin yksi asettelu tai syöttötapa), agentit, bluetooth, verkko, ääni, näyttö ja virta.
+Palkissa on kolme osiota. Vasemmalla ovat SigmaOS-logo (valikon käynnistin) ja työtilojen ilmaisimet. Keskellä ovat tilailmaisimet, kello, Elsewhen (maailmankello), sää ja SigmaOS-päivitysmerkki. Oikealla: ilmaisinalue, näppäimistöasettelu (kun käytössä on useampi kuin yksi asettelu tai syöttötapa), agentit, bluetooth, verkko, ääni, näyttö ja virta.
 
-Muutama niistä näkyy vain, kun niillä on jotain sanottavaa. Näppäimistöasettelu näkyy vain, jos olet määrittänyt useamman kuin yhden asettelun tai syöttötavan. Päivitysmerkki näkyy vain, kun Omarchy-päivitys odottaa.
+Muutama niistä näkyy vain, kun niillä on jotain sanottavaa. Näppäimistöasettelu näkyy vain, jos olet määrittänyt useamman kuin yhden asettelun tai syöttötavan. Päivitysmerkki näkyy vain, kun SigmaOS-päivitys odottaa.
 
 ## Klikkailu ympäriinsä
 
@@ -16,7 +16,7 @@ Lähes jokainen pienoissovellus tekee jotain vasemmalla, oikealla ja keskimmäis
 
 | Pienoissovellus | Vasen | Oikea | Keskipainike / vieritys |
 | --- | --- | --- | --- |
-| Valikko | Omarchy-valikko | Uusi pääte | — |
+| Valikko | SigmaOS-valikko | Uusi pääte | — |
 | Työtilat | Keskitä kyseinen työtila tälle näytölle | — | Vieritä: seuraava/edellinen työtila |
 | Kello | Kalenterin ponnahdusikkuna | Vaihda tunnisteen muotoa | Keskipainike: aikavyöhykkeen valitsin |
 | Maailmankello | Maailmankellon paneeli | Päivitä | Keskipainike: päivitä |
@@ -30,7 +30,7 @@ Lähes jokainen pienoissovellus tekee jotain vasemmalla, oikealla ja keskimmäis
 | Media | Toista/keskeytä | Kansikuvan ponnahdusikkuna | Keskipainike: seuraava · vieritä: edellinen/seuraava |
 | Agentit | Agenttipaneeli | Käynnistä agenttisi | Keskipainike: päivitä käyttö |
 | Ilmaisinalue | Vie osoitin päälle paljastaaksesi laatikon | Napsauta nuolta hiiren oikealla hallitaksesi | — |
-| Omarchy-päivitys | Suorita päivitys | — | — |
+| SigmaOS-päivitys | Suorita päivitys | — | — |
 
 Kaikki tuossa taulukossa oleva ei ole palkissasi heti käytössä. Median pienoissovellus (MPRIS nyt soi, vierivällä kappaleella ja artistilla) ja mikrofonin pienoissovellus ovat molemmat sisäänrakennettuja mutta oletuksena pois päältä — lisää ne, jos haluat ne, kuten alla kuvataan.
 
@@ -68,7 +68,7 @@ Jokainen paneeli tottelee näppäimistöä sekä hiirtä: nuolet liikkuvat, Retu
 
 Kaksi muuta pienoissovellusta ilmestyy palkkiin vasta, kun asennat vastaavan palvelun kohdasta **Install → Service**, ja molemmat kannattaa tuntea, koska ne tekevät muutakin kuin raportoivat tilaa.
 
-**Tailscale**-paneeli yhdistää ja katkaisee tailnetin, vaihtaa tilien välillä ja valitsee poistumissolmun (omat koneesi ja Mullvandin alueet näkyvät molemmat siinä luettelossa). Se selaa myös koneitasi — ja yhden valittuna `s` lähettää siihen tiedostoja Taildropin kautta, mikä on nopein tapa siirtää tiedosto puhelimeesi tai toiselle kannettavalle. `c` kopioi koneen IP:n, `n` sen nimen ja `d` sen täyden DNS-nimen. Jokaisella konerivillä on myös lähetyspainike, jos mieluummin napsautat. Sama asia päätteestä on `omarchy tailscale send <machine> [file...]`.
+**Tailscale**-paneeli yhdistää ja katkaisee tailnetin, vaihtaa tilien välillä ja valitsee poistumissolmun (omat koneesi ja Mullvandin alueet näkyvät molemmat siinä luettelossa). Se selaa myös koneitasi — ja yhden valittuna `s` lähettää siihen tiedostoja Taildropin kautta, mikä on nopein tapa siirtää tiedosto puhelimeesi tai toiselle kannettavalle. `c` kopioi koneen IP:n, `n` sen nimen ja `d` sen täyden DNS-nimen. Jokaisella konerivillä on myös lähetyspainike, jos mieluummin napsautat. Sama asia päätteestä on `sigmaos tailscale send <machine> [file...]`.
 
 **Dropbox**-paneeli hoitaa kirjautumisen, näyttää, kuinka paljon tallennustilaa olet käyttänyt, ja luettelee äskettäin synkronoidut tiedostot.
 
@@ -95,19 +95,19 @@ Jos mieluummin valitset valikosta, **Appearance → Menu Bar** sisältää sijai
 Samoilla asioilla on komennot, mikä on se, mitä haluat [dotfiles](31-dotfiles.md)-asennusta varten:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Pienoissovelluksen lisäämiseen tai poistamiseen kokonaan käytä lisäosakomentoja. `omarchy plugin list` tulostaa jokaisen pienoissovelluksen, jonka kuori tuntee, sen tunnisteen kanssa, ja sitten:
+Pienoissovelluksen lisäämiseen tai poistamiseen kokonaan käytä lisäosakomentoja. `sigmaos plugin list` tulostaa jokaisen pienoissovelluksen, jonka kuori tuntee, sen tunnisteen kanssa, ja sitten:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Palkin piilottaminen
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Määritystiedosto
 
-Kaikki se on tallennettu tiedostoon `~/.config/omarchy/shell.json`, avaimen `bar` alle. Tässä on karsittu versio:
+Kaikki se on tallennettu tiedostoon `~/.config/sigmaos/shell.json`, avaimen `bar` alle. Tässä on karsittu versio:
 
 ```json
 {
@@ -125,20 +125,20 @@ Kaikki se on tallennettu tiedostoon `~/.config/omarchy/shell.json`, avaimen `bar
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Jokainen pienoissovellus on yksi merkintä yhdessä viidestä asettelutaulukosta, ja sen asetukset ovat suoraan kyseisessä merkinnässä — erillistä asetustiedostoa ei ole eikä `config`-aliobjektia. Kellon `format`, `formatAlt` (mihin oikean napsautuksen vaihto vaihtaa) ja `verticalFormat` elävät kaikki juuri siinä kohdassa `{ "id": "omarchy.clock" }`.
+Jokainen pienoissovellus on yksi merkintä yhdessä viidestä asettelutaulukosta, ja sen asetukset ovat suoraan kyseisessä merkinnässä — erillistä asetustiedostoa ei ole eikä `config`-aliobjektia. Kellon `format`, `formatAlt` (mihin oikean napsautuksen vaihto vaihtaa) ja `verticalFormat` elävät kaikki juuri siinä kohdassa `{ "id": "sigmaos.clock" }`.
 
 `center` on laatikko palkin keskellä: kaikki siinä on keskitetty näytölle yhtenä ryhmänä. `centerBegin` ja `centerEnd` roikkuvat laatikon kummallakin puolella, mikä on se, miten kello pysyy tasan keskellä, vaikka sää ja päivitysmerkki tulevat ja menevät. Laita useampi kuin yksi pienoissovellus kohtaan `center` ja ne keskitetään yhdessä; jätä se tyhjäksi ja `centerBegin` ja `centerEnd` kohtaavat palkin keskellä.
 
-Yksi sääntö kannattaa sisäistää: **kun sinulla on oma `shell.json`, se on kanoninen**. Kunnes mukautat mitään, kuori lukee Omarchyn oletustiedoston. Heti kun vedät pienoissovellusta, suoritat `omarchy bar` tai muokkaat tiedostoa itse, omistat sen — syvää yhdistämistä ei ole, joten tulevien Omarchy-julkaisujen uudet oletuspienoissovellukset eivät ilmesty palkillesi automaattisesti. `omarchy bar defaults` palauttaa toimitetun asettelun aina, kun haluat puhtaan pöydän.
+Yksi sääntö kannattaa sisäistää: **kun sinulla on oma `shell.json`, se on kanoninen**. Kunnes mukautat mitään, kuori lukee SigmaOSn oletustiedoston. Heti kun vedät pienoissovellusta, suoritat `sigmaos bar` tai muokkaat tiedostoa itse, omistat sen — syvää yhdistämistä ei ole, joten tulevien SigmaOS-julkaisujen uudet oletuspienoissovellukset eivät ilmesty palkillesi automaattisesti. `sigmaos bar defaults` palauttaa toimitetun asettelun aina, kun haluat puhtaan pöydän.
 
 Sama tiedosto sisältää myös joutoajan ajoituksesi ylätasolla, `bar`-avaimen ulkopuolella: `idle.screensaver` ja `idle.lock`, molemmat sekunteina siitä, kun siirryit joutotilaan. Oletusnäytönsäästäjä käynnistyy siis 150 sekunnissa ja lukko 300 sekunnissa.

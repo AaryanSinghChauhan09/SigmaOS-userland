@@ -1,12 +1,12 @@
 # Si vienes de Mac o Windows
 
-Si llevas años en macOS o Windows, tus dedos saben cien cosas que tu cerebro olvidó que aprendió alguna vez. Este capítulo es la capa de traducción: a dónde van esos instintos en Omarchy. Las funciones en sí se tratan a fondo en otras partes — esto es solo el mapa.
+Si llevas años en macOS o Windows, tus dedos saben cien cosas que tu cerebro olvidó que aprendió alguna vez. Este capítulo es la capa de traducción: a dónde van esos instintos en SigmaOS. Las funciones en sí se tratan a fondo en otras partes — esto es solo el mapa.
 
 ### Super es el centro de todo
 
-Toda la memoria muscular que construiste alrededor de Cmd o de la tecla de Windows se transfiere a una sola tecla: Super. Es la tecla de Windows en un teclado de PC, y es el ancla de casi todos los atajos de teclado en Omarchy.
+Toda la memoria muscular que construiste alrededor de Cmd o de la tecla de Windows se transfiere a una sola tecla: Super. Es la tecla de Windows en un teclado de PC, y es el ancla de casi todos los atajos de teclado en SigmaOS.
 
-Tu reflejo de Spotlight, Raycast o el menú Inicio se convierte en `Super + Space`. Eso abre el menú de Omarchy, que inicia aplicaciones, cambia ajustes, instala software, captura la pantalla — prácticamente todo. Empieza a escribir para filtrar. `Super + Alt + Space` muestra todas las aplicaciones en una sola cuadrícula, como lo hace Launchpad. Consulta [navegación](04-navigation.md).
+Tu reflejo de Spotlight, Raycast o el menú Inicio se convierte en `Super + Space`. Eso abre el menú de SigmaOS, que inicia aplicaciones, cambia ajustes, instala software, captura la pantalla — prácticamente todo. Empieza a escribir para filtrar. `Super + Alt + Space` muestra todas las aplicaciones en una sola cuadrícula, como lo hace Launchpad. Consulta [navegación](04-navigation.md).
 
 ### Sin iconos en el escritorio, y el dock solo aparece cuando flotas
 
@@ -22,20 +22,20 @@ Los espacios de trabajo te van a resultar familiares: son los Spaces de macOS o 
 
 ### Copiar y pegar simplemente funcionan
 
-En Mac tenías Cmd + C en todas partes. En Windows tenías Ctrl + C en todas partes — excepto en la terminal, donde mata tu programa. Omarchy te da `Super + C`, `Super + X` y `Super + V`, y funcionan en todas partes, incluida la terminal. No hay un reflejo aparte que aprender para la shell.
+En Mac tenías Cmd + C en todas partes. En Windows tenías Ctrl + C en todas partes — excepto en la terminal, donde mata tu programa. SigmaOS te da `Super + C`, `Super + X` y `Super + V`, y funcionan en todas partes, incluida la terminal. No hay un reflejo aparte que aprender para la shell.
 
 Para quienes vienen de Windows: su historial del portapapeles de Win + V vive en `Super + Ctrl + V`, y guarda imágenes además de texto. Consulta [portapapeles unificado e historial](08-unified-clipboard-history.md).
 
 ### La tabla de traducción
 
-| Lo que buscas | En Omarchy |
+| Lo que buscas | En SigmaOS |
 | ------------- | ---------- |
-| Spotlight / Raycast / menú Inicio | `Super + Space` — el menú de Omarchy |
+| Spotlight / Raycast / menú Inicio | `Super + Space` — el menú de SigmaOS |
 | AirDrop | LocalSend, mediante `Super + Ctrl + S` — consulta [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` o `Print Screen` — consulta [capturas de pantalla y grabación](12-screenshots-recording.md) |
 | Notification Center | Historial de notificaciones en `Super + Shift + Alt + ,` |
 | Time Machine (para el sistema) | [Instantáneas del sistema](47-system-snapshots.md) automáticas en cada actualización |
-| App Store / descargar un instalador | _Install_ en el menú, o `omarchy pkg add` — consulta [otros paquetes](29-other-packages.md) |
+| App Store / descargar un instalador | _Install_ en el menú, o `sigmaos pkg add` — consulta [otros paquetes](29-other-packages.md) |
 | System Settings / Control Panel | _Setup_ en el menú, que edita archivos de configuración en texto plano — consulta [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, en `Super + Shift + F` — consulta [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome en `Super + Shift + Return`; elige otro en _Setup > Defaults > Browser_ — consulta [navegadores](23-browsers.md) |
@@ -46,7 +46,7 @@ Para quienes vienen de Windows: su historial del portapapeles de Win + V vive en
 
 Muchos ajustes viven en archivos de texto que editas, no en paneles donde haces clic. Suena primitivo hasta que te das cuenta de que eso significa que cada ajuste se puede ver, copiar a tu siguiente computadora y guardar en control de versiones. El menú _Setup_ te lleva directo al archivo correcto y reinicia lo que haya que reiniciar cuando terminas.
 
-Las actualizaciones llegan con un solo comando — _Update > Omarchy_ — que actualiza Omarchy en sí y todos los paquetes del sistema, creando primero una instantánea. Nada de actualizadores por aplicación molestándote en momentos aleatorios. Consulta [actualizaciones](30-updates.md).
+Las actualizaciones llegan con un solo comando — _Update > SigmaOS_ — que actualiza SigmaOS en sí y todos los paquetes del sistema, creando primero una instantánea. Nada de actualizadores por aplicación molestándote en momentos aleatorios. Consulta [actualizaciones](30-updates.md).
 
 El software viene de un gestor de paquetes, no de instaladores descargados.
 
@@ -54,7 +54,7 @@ Y cuando cierras una ventana, la aplicación se cierra de verdad. No hay ese lim
 
 ### En hardware Mac
 
-Omarchy funciona bien en Macs con Intel, y en Macs M1, M2 y M3 con Omarchy for Apple Silicon. Consulta [compatibilidad con Mac](44-mac-support.md). Y el teclado te trata bien: Omarchy no remapea nada, y Linux trata la tecla Command como Super, así que Super queda justo donde siempre estuvo Cmd. Tu pulgar ni va a notar el cambio.
+SigmaOS funciona bien en Macs con Intel, y en Macs M1, M2 y M3 con SigmaOS for Apple Silicon. Consulta [compatibilidad con Mac](44-mac-support.md). Y el teclado te trata bien: SigmaOS no remapea nada, y Linux trata la tecla Command como Super, así que Super queda justo donde siempre estuvo Cmd. Tu pulgar ni va a notar el cambio.
 
 ### Dale dos semanas
 

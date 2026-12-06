@@ -6,7 +6,7 @@
 
 如今，Neovim 基本上擁有無限的自訂空間。如果你真的想玩到極致，你可以從零開始打造自己的 Neovim 設定。Typecraft 有一門很棒的課程，講解 [如何從零開始設定 Neovim](https://www.youtube.com/watch?v=zHTeCSVAFNY)。而 [ThePrimeagen 也有一門](https://www.youtube.com/watch?v=w7i4amO_zaE)。
 
-但 Omarchy 附帶了一套完整的 Neovim 設定——`omarchy-nvim` 套件——經過精心調整，開箱即可展現最佳的使用體驗。你不需要寫任何一行設定！它建立在 [LazyVim](https://www.lazyvim.org/) 之上，這是一套 Neovim 外掛與設定的發行版。它非常出色。
+但 SigmaOS 附帶了一套完整的 Neovim 設定——`sigmaos-nvim` 套件——經過精心調整，開箱即可展現最佳的使用體驗。你不需要寫任何一行設定！它建立在 [LazyVim](https://www.lazyvim.org/) 之上，這是一套 Neovim 外掛與設定的發行版。它非常出色。
 
 ## LazyVim 基礎
 

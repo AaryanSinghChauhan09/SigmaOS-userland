@@ -1,14 +1,14 @@
 # Efri stikan
 
-Ræman efst á skjánum þínum er Omarchy-stikan. Hún er ekki ábætt stöðustika heldur hluti af Omarchy-skelinni, eina langlífa Quickshell-ferlinu sem teiknar líka valmyndina, tilkynningarnar, OSD-gluggana og læsiskjáinn. Þess vegna fellur hún fullkomlega að öllu öðru og þess vegna opnast spjald samstundis í stað þess að ræsa nýtt forrit.
+Ræman efst á skjánum þínum er SigmaOS-stikan. Hún er ekki ábætt stöðustika heldur hluti af SigmaOS-skelinni, eina langlífa Quickshell-ferlinu sem teiknar líka valmyndina, tilkynningarnar, OSD-gluggana og læsiskjáinn. Þess vegna fellur hún fullkomlega að öllu öðru og þess vegna opnast spjald samstundis í stað þess að ræsa nýtt forrit.
 
 Hún er líka eini hluti skjáborðsins sem er alltaf á skjánum, svo það borgar sig að vita hvað öll þessi litlu tákn gera.
 
 ## Hvað er á henni sjálfgefið
 
-Stikan hefur þrjá hluta. Til vinstri situr Omarchy-merkið (ræsir valmyndina) og vinnusvæðavísarnir. Í miðjunni færðu stöðuvísana, klukkuna, Elsewhen (heimsklukku), veðrið og Omarchy-uppfærslumerki. Til hægri: kerfisbakki, lyklaborðsuppsetning (þegar fleiri en ein uppsetning eða innsláttaraðferð er stillt), umboð, bluetooth, net, hljóð, skjár og orka.
+Stikan hefur þrjá hluta. Til vinstri situr SigmaOS-merkið (ræsir valmyndina) og vinnusvæðavísarnir. Í miðjunni færðu stöðuvísana, klukkuna, Elsewhen (heimsklukku), veðrið og SigmaOS-uppfærslumerki. Til hægri: kerfisbakki, lyklaborðsuppsetning (þegar fleiri en ein uppsetning eða innsláttaraðferð er stillt), umboð, bluetooth, net, hljóð, skjár og orka.
 
-Nokkur þeirra birtast aðeins þegar þau hafa eitthvað að segja. Lyklaborðsuppsetningin birtist aðeins ef þú hefur stillt fleiri en eina uppsetningu eða innsláttaraðferð. Uppfærslumerkið birtist aðeins þegar Omarchy-uppfærsla bíður.
+Nokkur þeirra birtast aðeins þegar þau hafa eitthvað að segja. Lyklaborðsuppsetningin birtist aðeins ef þú hefur stillt fleiri en eina uppsetningu eða innsláttaraðferð. Uppfærslumerkið birtist aðeins þegar SigmaOS-uppfærsla bíður.
 
 ## Að smella um
 
@@ -16,7 +16,7 @@ Næstum sérhver græja gerir eitthvað við vinstri, hægri og miðjusmell, og 
 
 | Græja | Vinstri | Hægri | Miðja / skrun |
 | --- | --- | --- | --- |
-| Valmynd | Omarchy-valmynd | Ný útstöð | — |
+| Valmynd | SigmaOS-valmynd | Ný útstöð | — |
 | Vinnusvæði | Beina fókus að því vinnusvæði á þessum skjá | — | Skrun: næsta/fyrra vinnusvæði |
 | Klukka | Dagatal birtist | Skipta um snið merkisins | Miðja: tímabeltisval |
 | Heimsklukka | Heimsklukkuspanel | Endurhlaða | Miðja: endurhlaða |
@@ -30,7 +30,7 @@ Næstum sérhver græja gerir eitthvað við vinstri, hægri og miðjusmell, og 
 | Margmiðlun | Spila/gera hlé | Kápumynd birtist | Miðja: næsta · skrun: fyrra/næsta |
 | Umboð | Umboðaspjald | Ræsa umboðið þitt | Miðja: endurhlaða notkun |
 | Bakki | Sveima til að birta skúffuna | Hægri á örina til að stjórna | — |
-| Omarchy-uppfærsla | Keyra uppfærsluna | — | — |
+| SigmaOS-uppfærsla | Keyra uppfærsluna | — | — |
 
 Ekki er allt í þeirri töflu á stíkunni þinni úr kassanum. Margmiðlunargræjan (MPRIS sem spilar núna, með skrunandi lagi og listamanni) og hljóðnemagræjan eru báðar innbyggðar en slökktar sjálfgefið — bættu þeim við ef þú vilt þær, eins og lýst er hér að neðan.
 
@@ -68,7 +68,7 @@ Sérhvert spjald tekur lyklaborðið jafnt sem músina: örvar færast, Return v
 
 Tvær græjur í viðbót birtast á stíkunni aðeins þegar þú setur upp samsvarandi þjónustu úr **Setja upp → Þjónusta**, og báðar er vert að vita um því þær gera meira en að tilkynna stöðu.
 
-**Tailscale**-spjaldið tengir og aftengir tailnetið, skiptir á milli reikninga og velur útgönguhnút (þínar eigin vélar og Mullvad-svæði birtast bæði í þeim lista). Það vafrar líka um vélarnar þínar — og með eina valda sendir `s` skrár til hennar yfir Taildrop, sem er fljótlegasta leiðin til að færa skrá í símann þinn eða aðra fartölvu. `c` afritar IP-tölu vélarinnar, `n` nafn hennar og `d` fullt DNS-nafn hennar. Það er líka sendihnappur á hverri vélaröð, ef þú vilt frekar smella. Sama hluturinn úr útstöðinni er `omarchy tailscale send <machine> [file...]`.
+**Tailscale**-spjaldið tengir og aftengir tailnetið, skiptir á milli reikninga og velur útgönguhnút (þínar eigin vélar og Mullvad-svæði birtast bæði í þeim lista). Það vafrar líka um vélarnar þínar — og með eina valda sendir `s` skrár til hennar yfir Taildrop, sem er fljótlegasta leiðin til að færa skrá í símann þinn eða aðra fartölvu. `c` afritar IP-tölu vélarinnar, `n` nafn hennar og `d` fullt DNS-nafn hennar. Það er líka sendihnappur á hverri vélaröð, ef þú vilt frekar smella. Sama hluturinn úr útstöðinni er `sigmaos tailscale send <machine> [file...]`.
 
 **Dropbox**-spjaldið sér um innskráningu, sýnir hversu mikið geymslupláss þú hefur notað og listar nýlega samstilltar skrár.
 
@@ -95,19 +95,19 @@ Ef þú vilt frekar velja úr valmynd hefur **Útlit → Valmyndarstika** staðs
 Sömu hlutirnir hafa skipanir, sem er það sem þú vilt fyrir [dotfiles](31-dotfiles.md) uppsetningu:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Til að bæta við eða fjarlægja græju alfarið, notaðu viðbótarskipanirnar. `omarchy plugin list` prentar sérhverja græju sem skelin þekkir með auðkenni hennar, og síðan:
+Til að bæta við eða fjarlægja græju alfarið, notaðu viðbótarskipanirnar. `sigmaos plugin list` prentar sérhverja græju sem skelin þekkir með auðkenni hennar, og síðan:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Að fela stikuna
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Stillingaskráin
 
-Allt þetta er geymt í `~/.config/omarchy/shell.json`, undir `bar` lyklinum. Hér er stytt útgáfa:
+Allt þetta er geymt í `~/.config/sigmaos/shell.json`, undir `bar` lyklinum. Hér er stytt útgáfa:
 
 ```json
 {
@@ -125,20 +125,20 @@ Allt þetta er geymt í `~/.config/omarchy/shell.json`, undir `bar` lyklinum. H�
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Sérhver græja er ein færsla í einum af fimm skipulagsfylkjunum, og stillingar hennar sitja innfelldar á þeirri færslu — það er engin sérstök stillingaskrá og ekkert `config` undirhlut. `format`, `formatAlt` (það sem hægrismellur skiptir yfir í) og `verticalFormat` klukkunnar búa öll rétt þar á `{ "id": "omarchy.clock" }`.
+Sérhver græja er ein færsla í einum af fimm skipulagsfylkjunum, og stillingar hennar sitja innfelldar á þeirri færslu — það er engin sérstök stillingaskrá og ekkert `config` undirhlut. `format`, `formatAlt` (það sem hægrismellur skiptir yfir í) og `verticalFormat` klukkunnar búa öll rétt þar á `{ "id": "sigmaos.clock" }`.
 
 `center` er kassinn í miðju stíkunnar: allt í honum er miðjað á skjánum sem einn hópur. `centerBegin` og `centerEnd` hanga af hvorri hlið kassans, sem er hvernig klukkan helst dauðmiðjuð jafnvel þegar veðrið og uppfærslumerkið koma og fara. Settu fleiri en eina græju í `center` og þær eru miðjaðar saman; skildu hann eftir tóman og `centerBegin` og `centerEnd` mætast í miðju stíkunnar.
 
-Ein regla sem vert er að tileinka sér: **þegar þú átt þína eigin `shell.json` er hún kanónísk**. Þangað til þú aðlagar eitthvað les skelin sjálfgefna skrá Omarchy. Um leið og þú dregur græju, keyrir `omarchy bar` eða breytir skránni sjálf/ur átt þú hana — það er engin djúp samruni, svo nýjar sjálfgefnar græjur í framtíðarútgáfum Omarchy munu ekki birtast á stíkunni þinni sjálfkrafa. `omarchy bar defaults` setur meðfylgjandi skipulag til baka hvenær sem þú vilt hreint borð.
+Ein regla sem vert er að tileinka sér: **þegar þú átt þína eigin `shell.json` er hún kanónísk**. Þangað til þú aðlagar eitthvað les skelin sjálfgefna skrá SigmaOS. Um leið og þú dregur græju, keyrir `sigmaos bar` eða breytir skránni sjálf/ur átt þú hana — það er engin djúp samruni, svo nýjar sjálfgefnar græjur í framtíðarútgáfum SigmaOS munu ekki birtast á stíkunni þinni sjálfkrafa. `sigmaos bar defaults` setur meðfylgjandi skipulag til baka hvenær sem þú vilt hreint borð.
 
 Sama skrá heldur líka aðgerðaleysistímum þínum á efsta stigi, utan `bar` lykilsins: `idle.screensaver` og `idle.lock`, bæði í sekúndum síðan þú varðst aðgerðalaus. Svo sjálfgefni skjávörðurinn fer í gang við 150 sekúndur og læsingin við 300.

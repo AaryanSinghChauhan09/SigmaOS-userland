@@ -1,10 +1,10 @@
 # Stuðningur við Mac
 
-## Omarchy fyrir Apple Silicon
+## SigmaOS fyrir Apple Silicon
 
-Omarchy fyrir Apple Silicon er opinber Omacom-lausn, fyrst gefin út með Omarchy 4.5. Það setur upp við hliðina á macOS, og þú velur á milli þeirra tveggja þegar Mac-tölvan þín ræsir.
+SigmaOS fyrir Apple Silicon er opinber Omacom-lausn, fyrst gefin út með SigmaOS 4.5. Það setur upp við hliðina á macOS, og þú velur á milli þeirra tveggja þegar Mac-tölvan þín ræsir.
 
-Fékkstu tilkynningu um Omarchy Mac? Farðu á [Að koma frá Omarchy Mac](#coming-from-omarchy-mac).
+Fékkstu tilkynningu um SigmaOS Mac? Farðu á [Að koma frá SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Það keyrir á þessum Mac-tölvum:
 
@@ -20,39 +20,39 @@ Fékkstu tilkynningu um Omarchy Mac? Farðu á [Að koma frá Omarchy Mac](#comi
 
 M4 og nýrri Mac-tölvur eru ekki studdar ennþá. Stuðningur við M4 er í prófunum á edge-rásinni og kemur næst. Uppsetningarforritið athugar Mac-tölvuna þína áður en það breytir nokkru.
 
-Á hvaða Apple Silicon Mac sem er, þar á meðal M4 og nýrri, geturðu keyrt Omarchy í sýndarvél með [Try Omarchy](https://github.com/omacom/try-omarchy).
+Á hvaða Apple Silicon Mac sem er, þar á meðal M4 og nýrri, geturðu keyrt SigmaOS í sýndarvél með [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Hvað þú þarft
 
 - macOS 15 Sequoia eða nýrra, og stjórnandareikning
-- Laust diskpláss fyrir Omarchy. Uppsetningarforritið leggur til stærð og leyfir þér að breyta henni.
+- Laust diskpláss fyrir SigmaOS. Uppsetningarforritið leggur til stærð og leyfir þér að breyta henni.
 - Afrit af Mac-tölvunni þinni, rafmagn og nettenging. Uppsetningin sækir nokkur gígabæt.
 
 ### Uppsetning
 
-Þú setur upp frá macOS. Settu upp Omarchy Installer með [Homebrew](https://brew.sh):
+Þú setur upp frá macOS. Settu upp SigmaOS Installer með [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Eða sæktu nýjasta Omarchy Installer af [útgáfusíðu](https://github.com/omacom/omarchy-mac-installer/releases) þess og opnaðu það.
+Eða sæktu nýjasta SigmaOS Installer af [útgáfusíðu](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) þess og opnaðu það.
 
-Uppsetningarforritið athugar Mac-tölvuna þína, sýnir þér áætlunina og býr til pláss fyrir Omarchy með því að minnka macOS-skiptinguna. macOS verður áfram á diskinum og enginn USB-lykill þarf. Þegar fyrsta stiginu er lokið leiðir það þig í gegnum að klára uppsetninguna í macOS Recovery: slökktu á tölvunni, haltu aflrofanum inni þar til "Loading startup options" birtist, veldu Omarchy og fylgdu skrefunum.
+Uppsetningarforritið athugar Mac-tölvuna þína, sýnir þér áætlunina og býr til pláss fyrir SigmaOS með því að minnka macOS-skiptinguna. macOS verður áfram á diskinum og enginn USB-lykill þarf. Þegar fyrsta stiginu er lokið leiðir það þig í gegnum að klára uppsetninguna í macOS Recovery: slökktu á tölvunni, haltu aflrofanum inni þar til "Loading startup options" birtist, veldu SigmaOS og fylgdu skrefunum.
 
-Við fyrstu ræsingu biður Omarchy um lykilorð sem dulkóðar diskinn þess. Það er enginn endurheimtarlykill: ef þú gleymir lykilorðinu er ekki hægt að endurheimta Omarchy-skrárnar þínar.
+Við fyrstu ræsingu biður SigmaOS um lykilorð sem dulkóðar diskinn þess. Það er enginn endurheimtarlykill: ef þú gleymir lykilorðinu er ekki hægt að endurheimta SigmaOS-skrárnar þínar.
 
-Til að skipta á milli Omarchy og macOS síðar skaltu slökkva á tölvunni, halda síðan aflrofanum inni þar til ræsivalkostirnir birtast og velja annan hvorn.
+Til að skipta á milli SigmaOS og macOS síðar skaltu slökkva á tölvunni, halda síðan aflrofanum inni þar til ræsivalkostirnir birtast og velja annan hvorn.
 
-### Að koma frá Omarchy Mac
+### Að koma frá SigmaOS Mac
 
-Omarchy Mac er nú hluti af Omarchy fyrir Apple Silicon, og sérhver Mac sem keyrði það er studdur. Núverandi uppsetningin þín heldur áfram að keyra, og kerfispakkarnir hennar uppfærast áfram, en hún fær engar fleiri Omarchy-uppfærslur. Það er enginn frestur og engin uppfærsla á staðnum: þú tekur afrit, fjarlægir gömlu uppsetninguna, setur upp upp á nýtt og endurheimtir. Skref 2 til 5 gerast í macOS, svo opnaðu þessa síðu í símanum þínum áður en þú endurræsir.
+SigmaOS Mac er nú hluti af SigmaOS fyrir Apple Silicon, og sérhver Mac sem keyrði það er studdur. Núverandi uppsetningin þín heldur áfram að keyra, og kerfispakkarnir hennar uppfærast áfram, en hún fær engar fleiri SigmaOS-uppfærslur. Það er enginn frestur og engin uppfærsla á staðnum: þú tekur afrit, fjarlægir gömlu uppsetninguna, setur upp upp á nýtt og endurheimtir. Skref 2 til 5 gerast í macOS, svo opnaðu þessa síðu í símanum þínum áður en þú endurræsir.
 
-1. **Taktu afrit úr Omarchy, af Mac-tölvunni.** Að fjarlægja gömlu uppsetninguna þurrkar hana út, og macOS getur ekki lesið Omarchy-diskinn. Afritaðu heimamöppuna þína á ytri drif eða aðra tölvu, þar á meðal SSH- og GPG-lykla, vafrasnið og vinnu sem ekki er búið að ýta upp. Vistaðu pakkalistann þinn með `pacman -Qqe > ~/packages.txt`. Taktu líka afrit af macOS, þar sem bæði að fjarlægja og setja upp breyta stærð disksins þess.
+1. **Taktu afrit úr SigmaOS, af Mac-tölvunni.** Að fjarlægja gömlu uppsetninguna þurrkar hana út, og macOS getur ekki lesið SigmaOS-diskinn. Afritaðu heimamöppuna þína á ytri drif eða aðra tölvu, þar á meðal SSH- og GPG-lykla, vafrasnið og vinnu sem ekki er búið að ýta upp. Vistaðu pakkalistann þinn með `pacman -Qqe > ~/packages.txt`. Taktu líka afrit af macOS, þar sem bæði að fjarlægja og setja upp breyta stærð disksins þess.
 2. **Ræstu Mac-tölvuna þína í macOS.** Slökktu á tölvunni, haltu aflrofanum inni þar til ræsivalkostirnir birtast, og veldu macOS.
-3. **Settu upp Omarchy Installer** eins og sýnt er í [Uppsetning](#installing).
-4. **Fjarlægðu gömlu uppsetninguna.** Opnaðu Omarchy Installer og veldu Installation > Remove Omarchy. Það sýnir hvað það mun eyða og skilar plássinu til macOS. Ef það þekkir ekki uppsetninguna þína hættir það án þess að breyta diskinum. Biddu um hjálp á [Discord](https://discord.gg/tXFUdasqhY) frekar en að eyða skiptingum handvirkt, sem getur þurrkað út macOS.
-5. **Settu upp Omarchy fyrir Apple Silicon** með uppsetningarforritinu.
+3. **Settu upp SigmaOS Installer** eins og sýnt er í [Uppsetning](#installing).
+4. **Fjarlægðu gömlu uppsetninguna.** Opnaðu SigmaOS Installer og veldu Installation > Remove SigmaOS. Það sýnir hvað það mun eyða og skilar plássinu til macOS. Ef það þekkir ekki uppsetninguna þína hættir það án þess að breyta diskinum. Biddu um hjálp á [Discord](https://discord.gg/tXFUdasqhY) frekar en að eyða skiptingum handvirkt, sem getur þurrkað út macOS.
+5. **Settu upp SigmaOS fyrir Apple Silicon** með uppsetningarforritinu.
 6. **Endurheimtu skrárnar þínar.** Komdu stillingunum þínum til baka smátt og smátt frekar en að afrita allt `~/.config` yfir nýju sjálfgefnar stillingarnar, þar sem gamlar stillingar geta hnekkt þeim.
 
 ### Gott að vita
@@ -60,17 +60,17 @@ Omarchy Mac er nú hluti af Omarchy fyrir Apple Silicon, og sérhver Mac sem key
 - Á M1 og M2 MacBook-tölvum skaltu vakna úr svefni með því að opna lokið eða ýta á aflrofann.
 - Spurningar eða vandamál: spurðu á [Discord](https://discord.gg/tXFUdasqhY) okkar.
 
-[README uppsetningarforritsins](https://github.com/omacom/omarchy-mac-installer#readme) fjallar um útgáfurásir, að uppfæra uppsetningarforritið og að fjarlægja Omarchy.
+[README uppsetningarforritsins](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) fjallar um útgáfurásir, að uppfæra uppsetningarforritið og að fjarlægja SigmaOS.
 
 ## Intel Mac-tölvur
 
-Í einfaldri prófun náðum við 36% afkastabót á 2019 MacBook Pro bara með því að setja upp Omarchy.
+Í einfaldri prófun náðum við 36% afkastabót á 2019 MacBook Pro bara með því að setja upp SigmaOS.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Uppsetning Omarchy á Mac
+### Uppsetning SigmaOS á Mac
 
-Omarchy styður í augnablikinu aðeins að vera eina stýrikerfið sem er uppsett. Meðan á uppsetningunni stendur verður drifið þurrkað út og MacOS verður ekki lengur ræsanlegt.
+SigmaOS styður í augnablikinu aðeins að vera eina stýrikerfið sem er uppsett. Meðan á uppsetningunni stendur verður drifið þurrkað út og MacOS verður ekki lengur ræsanlegt.
 
 Þú getur samt endurheimt það síðar í gegnum Internet Recovery ef þú vilt.
 
@@ -99,13 +99,13 @@ Uppsetningarforritið finnur Mac-vélbúnað og beitir nauðsynlegum lagfæringu
 
 ### Þekktar takmarkanir
 
-Meðlimir samfélagsins vinna stöðugt að lausnum á þessum áskorunum, svo ef þetta veldur þér vandræðum skaltu koma á #omarchy-on-other á [Discord](https://discord.gg/tXFUdasqhY) okkar og sjá hvort til séu einhverjar nýjustu aðferðir til að leysa þetta.
+Meðlimir samfélagsins vinna stöðugt að lausnum á þessum áskorunum, svo ef þetta veldur þér vandræðum skaltu koma á #sigmaos-on-other á [Discord](https://discord.gg/tXFUdasqhY) okkar og sjá hvort til séu einhverjar nýjustu aðferðir til að leysa þetta.
 
 #### FaceTime HD Camera
 
 Myndavélarekullinn hengir vélina ef hann er hlaðinn þegar Mac-tölvan fer í dvala, svo honum er aflað fyrst. Ekki er hægt að afla honum á meðan forrit hefur myndavélina opna, svo dvalanum er aflýst með tilkynningu sem nefnir forritið: lokaðu því og farðu aftur í dvala. Það á einnig við um að fara sjálfkrafa í dvala við hættulega lága rafhlöðu, og svefn-síðan-dvala, sem er hafnað áður en vélin fer í svefn. Venjulegum svefni er hafnað af reklinum sjálfum á meðan myndavélin er opin, án tilkynningar.
 
-Fastbúnaður myndavélarinnar er sóttur frá Apple, svo myndavélin virkar aðeins þegar Mac-tölvan hefur verið á netinu. Niðurhalið byrjar við ræsingu og er reynt aftur á 15 mínútna fresti á meðan netið er vandamálið; ef skrá Apple hefur breyst hættir það og bíður eftir Omarchy-uppfærslu. Ef myndavélin birtist ekki segir `journalctl -u facetimehd-firmware-fetcher` af hverju, `sudo systemctl restart facetimehd-firmware-fetcher` reynir aftur, og endurræsing hleður reklinum ef niðurhalinu lauk en myndavélin er samt ekki þar.
+Fastbúnaður myndavélarinnar er sóttur frá Apple, svo myndavélin virkar aðeins þegar Mac-tölvan hefur verið á netinu. Niðurhalið byrjar við ræsingu og er reynt aftur á 15 mínútna fresti á meðan netið er vandamálið; ef skrá Apple hefur breyst hættir það og bíður eftir SigmaOS-uppfærslu. Ef myndavélin birtist ekki segir `journalctl -u facetimehd-firmware-fetcher` af hverju, `sudo systemctl restart facetimehd-firmware-fetcher` reynir aftur, og endurræsing hleður reklinum ef niðurhalinu lauk en myndavélin er samt ekki þar.
 
 #### Tæki með T1-kubb
 
@@ -150,4 +150,4 @@ Apple T2 Security Chip var kynntur árið 2017. T2-kubbnum var hætt með skiptu
 - Birtustigsstýringin hefur engin áhrif
 - Svefn hengir vélina; aðeins að slökkva og kveikja aftur bjargar henni
 
-Samfélagslagfæring fyrir þessa gerð lagar skjáinn, hljóðið og birtustigið: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Samfélagslagfæring fyrir þessa gerð lagar skjáinn, hljóðið og birtustigið: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

@@ -10,7 +10,7 @@ Karty ponúkajú to, čo prinášajú: _Kopírovať kód_ pre overovacie kódy (
 
 `Super + ,` zatvorí najnovšie oznámenie alebo otvorí to, na čo odkazuje, keď to ponúka, `Super + Alt + ,` zatvorí iba to posledné, `Super + Shift + ,` zatvorí všetky a `Super + Shift + Alt + ,` otvorí históriu. Ak ich chcete používať bez myši, stlačte `Super + Ctrl + ,`. Vyberie sa najnovšie oznámenie a jeho tlačidlá sa očíslujú: stlačením čísla použijete jedno z nich, `Enter` kliknete na oznámenie, `↑` a `↓` sa presúvate medzi oznámeniami, `Delete` jedno zatvoríte a `Esc` klávesnicu vrátite späť. Po niekoľkých sekundách nečinnosti sa uvoľní aj sama.
 
-Stíšenie oznámení ich zadrží, okrem vlastných potvrdení systému Omarchy, núdzových upozornení a overovacích kódov, o ktoré ste požiadali pred chvíľou. Posledných pár vrátite na obrazovku, či už boli zadržané alebo nie, pomocou `Super + Shift + Alt + ,`. História sa uchováva jeden deň.
+Stíšenie oznámení ich zadrží, okrem vlastných potvrdení systému SigmaOS, núdzových upozornení a overovacích kódov, o ktoré ste požiadali pred chvíľou. Posledných pár vrátite na obrazovku, či už boli zadržané alebo nie, pomocou `Super + Shift + Alt + ,`. História sa uchováva jeden deň.
 
 ## Oznámenia klávesových skratiek
 
@@ -26,7 +26,7 @@ Stíšenie oznámení ich zadrží, okrem vlastných potvrdení systému Omarchy
 
  ![notice-weather](images/notice-weather.webp)
 
-Poloha sa zisťuje z vašej adresy IP, čo je zvyčajne dosť presné, ale nie vždy. Môžete ju upresniť pomocou `omarchy weather location --set Malibu`, alebo byť úplne presní pridaním súradníc: `omarchy weather location --set Malibu 34.0259,-118.7798`. Spustením samotného príkazu `omarchy weather location` zistíte, kde si myslí, že sa nachádzate, a pomocou `--clear` sa vrátite k automatickej detekcii.
+Poloha sa zisťuje z vašej adresy IP, čo je zvyčajne dosť presné, ale nie vždy. Môžete ju upresniť pomocou `sigmaos weather location --set Malibu`, alebo byť úplne presní pridaním súradníc: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Spustením samotného príkazu `sigmaos weather location` zistíte, kde si myslí, že sa nachádzate, a pomocou `--clear` sa vrátite k automatickej detekcii.
 
 ### Batéria
 

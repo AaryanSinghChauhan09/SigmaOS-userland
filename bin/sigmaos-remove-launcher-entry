@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Remove or uninstall the selected launcher entry
-# omarchy:args=<desktop-id> <name>
-# omarchy:hidden=true
-# omarchy:requires-sudo=true
+# sigmaos:summary=Remove or uninstall the selected launcher entry
+# sigmaos:args=<desktop-id> <name>
+# sigmaos:hidden=true
+# sigmaos:requires-sudo=true
 
 set -e
 
@@ -11,7 +11,7 @@ desktop_id="${1-}"
 entry_name="${2-}"
 
 if [[ -z $desktop_id ]]; then
-  echo "Usage: omarchy-remove-launcher-entry <desktop-id> <name>" >&2
+  echo "Usage: sigmaos-remove-launcher-entry <desktop-id> <name>" >&2
   exit 1
 fi
 
@@ -43,7 +43,7 @@ fi
 # running on its own rather than as a child the shell would take down with it.
 uninstall_in_terminal() {
   echo "terminal"
-  omarchy-launch-floating-terminal-with-presentation "$1" &>/dev/null &
+  sigmaos-launch-floating-terminal-with-presentation "$1" &>/dev/null &
 }
 
 desktop_file=""
@@ -75,13 +75,13 @@ desktop_name="${desktop_file##*/}"
 desktop_name="${desktop_name%.desktop}"
 exec_line="$(sed -n 's/^Exec=//p' "$desktop_file" | head -1)"
 
-if [[ $exec_line =~ omarchy-launch-webapp|omarchy-webapp-handler ]]; then
-  OMARCHY_REMOVE_NOTIFY=false omarchy-webapp-remove "$desktop_name"
+if [[ $exec_line =~ sigmaos-launch-webapp|sigmaos-webapp-handler ]]; then
+  SIGMAOS_REMOVE_NOTIFY=false sigmaos-webapp-remove "$desktop_name"
   exit 0
 fi
 
 if [[ $exec_line =~ (^|[[:space:]])(\$TERMINAL|xdg-terminal-exec)[[:space:]].*-e([[:space:]]|$) ]]; then
-  OMARCHY_REMOVE_NOTIFY=false omarchy-tui-remove "$desktop_name"
+  SIGMAOS_REMOVE_NOTIFY=false sigmaos-tui-remove "$desktop_name"
   exit 0
 fi
 
@@ -100,7 +100,7 @@ if package_name="$(pacman -Qqo "$desktop_file" 2>/dev/null | head -1)" && [[ -n 
   exit 0
 fi
 
-if omarchy-cmd-present flatpak && flatpak info "${desktop_file_name%.desktop}" >/dev/null 2>&1; then
+if sigmaos-cmd-present flatpak && flatpak info "${desktop_file_name%.desktop}" >/dev/null 2>&1; then
   flatpak_id="${desktop_file_name%.desktop}"
   quoted_flatpak="$(printf '%q' "$flatpak_id")"
   uninstall_in_terminal "flatpak uninstall $quoted_flatpak"

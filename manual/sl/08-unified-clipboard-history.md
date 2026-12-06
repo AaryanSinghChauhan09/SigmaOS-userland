@@ -2,7 +2,7 @@
 
 Običajno v Linuxu potrebujete `Ctrl + Shift + C/V` za kopiranje in lepljenje v terminalu ter `Ctrl + C/V`, da to storite povsod drugje. Na to se težko navadi vsak, ki se ni rodil in odrasel z Linuxom! Enako velja za prehod s super na ctrl, če prihajate z Maca.
 
-Omarchy rešuje obe težavi s poenotenimi bližnjicami za odložišče, ki delujejo (skoraj) povsod. To so:
+SigmaOS rešuje obe težavi s poenotenimi bližnjicami za odložišče, ki delujejo (skoraj) povsod. To so:
 
 | Bližnjica | Ukaz |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Uporabite `Super + A` in nato `Super + C`, da kopirate vse v osredotočenem bese
 
 ### Zgodovina odložišča
 
-Zgodovino odložišča zagotavlja lupina Omarchy in deluje tako za besedilo kot za slike. Sprožite jo s `Super + Ctrl + V` in z return izberete vnos, ki ga prilepi naravnost v aplikacijo, v kateri ste bili. Uporabite `Shift + Return`, da ga samo kopirate v odložišče, `Alt + Return`, da ga odprete, `Delete`, da ga odstranite iz zgodovine, in `Shift + Delete`, da počistite celotno zgodovino.
+Zgodovino odložišča zagotavlja lupina SigmaOS in deluje tako za besedilo kot za slike. Sprožite jo s `Super + Ctrl + V` in z return izberete vnos, ki ga prilepi naravnost v aplikacijo, v kateri ste bili. Uporabite `Shift + Return`, da ga samo kopirate v odložišče, `Alt + Return`, da ga odprete, `Delete`, da ga odstranite iz zgodovine, in `Shift + Delete`, da počistite celotno zgodovino.
 
  ![clipboard-history](images/clipboard-history.webp)
 

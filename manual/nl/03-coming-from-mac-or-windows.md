@@ -1,12 +1,12 @@
 # Kom je van Mac of Windows
 
-Als je jaren op macOS of Windows hebt doorgebracht, weten je vingers honderd dingen waarvan je brein is vergeten dat het ze ooit heeft geleerd. Dit hoofdstuk is de vertaallaag: waar die instincten in Omarchy terechtkomen. De functies zelf worden elders uitgebreid behandeld — dit is alleen de kaart.
+Als je jaren op macOS of Windows hebt doorgebracht, weten je vingers honderd dingen waarvan je brein is vergeten dat het ze ooit heeft geleerd. Dit hoofdstuk is de vertaallaag: waar die instincten in SigmaOS terechtkomen. De functies zelf worden elders uitgebreid behandeld — dit is alleen de kaart.
 
 ### Super is het middelpunt van alles
 
-Al het spiergeheugen dat je rond Cmd of de Windows-toets hebt opgebouwd, gaat over op één toets: Super. Dat is de Windows-toets op een pc-toetsenbord, en het anker voor bijna elke sneltoets in Omarchy.
+Al het spiergeheugen dat je rond Cmd of de Windows-toets hebt opgebouwd, gaat over op één toets: Super. Dat is de Windows-toets op een pc-toetsenbord, en het anker voor bijna elke sneltoets in SigmaOS.
 
-Je Spotlight-, Raycast- of startmenu-reflex wordt `Super + Space`. Daarmee open je het Omarchy-menu, dat apps start, instellingen wijzigt, software installeert, het scherm vastlegt — zo'n beetje alles. Begin te typen om te filteren. `Super + Alt + Space` toont elke app in één raster, zoals Launchpad dat doet. Zie [navigatie](04-navigation.md).
+Je Spotlight-, Raycast- of startmenu-reflex wordt `Super + Space`. Daarmee open je het SigmaOS-menu, dat apps start, instellingen wijzigt, software installeert, het scherm vastlegt — zo'n beetje alles. Begin te typen om te filteren. `Super + Alt + Space` toont elke app in één raster, zoals Launchpad dat doet. Zie [navigatie](04-navigation.md).
 
 ### Geen bureaubladpictogrammen, en het dock verschijnt alleen wanneer je zweeft
 
@@ -22,20 +22,20 @@ Werkruimtes voelen vertrouwd aan: het zijn macOS Spaces of virtuele bureaubladen
 
 ### Kopiëren en plakken werken gewoon
 
-Op de Mac had je overal Cmd + C. Op Windows had je overal Ctrl + C — behalve in de terminal, waar het je programma beëindigt. Omarchy geeft je `Super + C`, `Super + X` en `Super + V`, en ze werken overal, ook in de terminal. Geen aparte reflex om voor de shell te leren.
+Op de Mac had je overal Cmd + C. Op Windows had je overal Ctrl + C — behalve in de terminal, waar het je programma beëindigt. SigmaOS geeft je `Super + C`, `Super + X` en `Super + V`, en ze werken overal, ook in de terminal. Geen aparte reflex om voor de shell te leren.
 
 Windows-gebruikers: je Win + V-klembordgeschiedenis zit op `Super + Ctrl + V`, en die bevat zowel afbeeldingen als tekst. Zie [uniform klembord & geschiedenis](08-unified-clipboard-history.md).
 
 ### De vertaaltabel
 
-| Waar je naar grijpt | In Omarchy |
+| Waar je naar grijpt | In SigmaOS |
 | ------------- | ---------- |
-| Spotlight / Raycast / startmenu | `Super + Space` — het Omarchy-menu |
+| Spotlight / Raycast / startmenu | `Super + Space` — het SigmaOS-menu |
 | AirDrop | LocalSend, via `Super + Ctrl + S` — zie [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` of `Print Screen` — zie [schermafbeeldingen & opname](12-screenshots-recording.md) |
 | Notification Center | Meldingsgeschiedenis op `Super + Shift + Alt + ,` |
 | Time Machine (voor het systeem) | Automatische [systeemsnapshots](47-system-snapshots.md) bij elke update |
-| App Store / een installatieprogramma downloaden | _Install_ in het menu, of `omarchy pkg add` — zie [andere pakketten](29-other-packages.md) |
+| App Store / een installatieprogramma downloaden | _Install_ in het menu, of `sigmaos pkg add` — zie [andere pakketten](29-other-packages.md) |
 | System Settings / Control Panel | _Setup_ in het menu, dat gewone configuratiebestanden bewerkt — zie [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, op `Super + Shift + F` — zie [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome op `Super + Shift + Return`; kies een andere onder _Setup > Defaults > Browser_ — zie [browsers](23-browsers.md) |
@@ -46,7 +46,7 @@ Windows-gebruikers: je Win + V-klembordgeschiedenis zit op `Super + Ctrl + V`, e
 
 Veel instellingen staan in tekstbestanden die je bewerkt, niet in panelen waar je doorheen klikt. Dat klinkt primitief totdat je beseft dat het betekent dat elke aanpassing kan worden gezien, naar je volgende machine kan worden gekopieerd en in versiebeheer kan worden gezet. Het menu _Setup_ zet je direct in het juiste bestand en herstart wat herstart moet worden wanneer je klaar bent.
 
-Updates komen via één commando — _Update > Omarchy_ — dat Omarchy zelf en elk pakket op het systeem bijwerkt, en eerst een snapshot maakt. Geen afzonderlijke app-updaters die je op willekeurige momenten lastigvallen. Zie [updates](30-updates.md).
+Updates komen via één commando — _Update > SigmaOS_ — dat SigmaOS zelf en elk pakket op het systeem bijwerkt, en eerst een snapshot maakt. Geen afzonderlijke app-updaters die je op willekeurige momenten lastigvallen. Zie [updates](30-updates.md).
 
 Software komt van een pakketbeheerder, niet van gedownloade installatieprogramma's.
 
@@ -54,7 +54,7 @@ En wanneer je een venster sluit, stopt de app ook echt. Er is geen macOS-limbo w
 
 ### Op Mac-hardware
 
-Omarchy draait goed op Intel Macs, en op M1-, M2- en M3-Macs met Omarchy for Apple Silicon. Zie [Mac-ondersteuning](44-mac-support.md). En het toetsenbord is vriendelijk voor je: Omarchy wijst niets opnieuw toe, en Linux behandelt de Command-toets als Super, dus Super zit precies waar Cmd altijd zat. Je duim merkt de overstap niet.
+SigmaOS draait goed op Intel Macs, en op M1-, M2- en M3-Macs met SigmaOS for Apple Silicon. Zie [Mac-ondersteuning](44-mac-support.md). En het toetsenbord is vriendelijk voor je: SigmaOS wijst niets opnieuw toe, en Linux behandelt de Command-toets als Super, dus Super zit precies waar Cmd altijd zat. Je duim merkt de overstap niet.
 
 ### Geef het twee weken
 

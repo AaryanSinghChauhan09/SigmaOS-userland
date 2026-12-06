@@ -10,7 +10,7 @@ Kortit tarjoavat sen, mitä ne kantavat: _Kopioi koodi_ vahvistuskoodeille (ne p
 
 `Super + ,` hylkää uusimman ilmoituksen tai avaa sen kohteen, jos ilmoitus tarjoaa sellaisen, `Super + Alt + ,` hylkää vain viimeisimmän, `Super + Shift + ,` hylkää ne kaikki ja `Super + Shift + Alt + ,` avaa historian. Käytä niitä ilman hiirtä painamalla `Super + Ctrl + ,`. Uusin ilmoitus valitaan ja sen painikkeet numeroidaan: käytä painiketta painamalla sen numeroa, napsauta ilmoitusta painamalla `Enter`, siirry ilmoitusten välillä painamalla `↑` ja `↓`, hylkää ilmoitus painamalla `Delete` ja palauta näppäimistö painamalla `Esc`. Se päästää myös irti itsestään muutaman käyttämättömän sekunnin jälkeen.
 
-Ilmoitusten vaimentaminen pidättää niitä, lukuun ottamatta Omarchyn omia vahvistuksia, hätähälytyksiä ja vahvistuskoodeja, joita pyysit hetki sitten. Tuo muutama viimeisin takaisin näytölle, pidätettyinä tai ei, näppäimillä `Super + Shift + Alt + ,`. Historia säilytetään vuorokauden ajan.
+Ilmoitusten vaimentaminen pidättää niitä, lukuun ottamatta SigmaOSn omia vahvistuksia, hätähälytyksiä ja vahvistuskoodeja, joita pyysit hetki sitten. Tuo muutama viimeisin takaisin näytölle, pidätettyinä tai ei, näppäimillä `Super + Shift + Alt + ,`. Historia säilytetään vuorokauden ajan.
 
 ## Pikanäppäinilmoitukset
 
@@ -26,7 +26,7 @@ Ilmoitusten vaimentaminen pidättää niitä, lukuun ottamatta Omarchyn omia vah
 
  ![notice-weather](images/notice-weather.webp)
 
-Sijainti tunnistetaan IP-osoitteesi perusteella, mikä on yleensä tarpeeksi lähellä, mutta ei aina. Voit tarkentaa sen komennolla `omarchy weather location --set Malibu` tai määrittää sen täsmällisesti lisäämällä koordinaatit: `omarchy weather location --set Malibu 34.0259,-118.7798`. Suorita `omarchy weather location` sellaisenaan nähdäksesi, missä se luulee sinun olevan, ja palaa automaattiseen tunnistukseen valinnalla `--clear`.
+Sijainti tunnistetaan IP-osoitteesi perusteella, mikä on yleensä tarpeeksi lähellä, mutta ei aina. Voit tarkentaa sen komennolla `sigmaos weather location --set Malibu` tai määrittää sen täsmällisesti lisäämällä koordinaatit: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Suorita `sigmaos weather location` sellaisenaan nähdäksesi, missä se luulee sinun olevan, ja palaa automaattiseen tunnistukseen valinnalla `--clear`.
 
 ### Akku
 

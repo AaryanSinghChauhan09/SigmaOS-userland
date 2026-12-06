@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Baren viser automatisk dit aktuelle tastaturlayout, når du har konfigureret fle
 Højreklik på uret i baren for at bladre gennem de almindelige formater, herunder 12-timers formaterne. Du kan også indstille formatet direkte:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Dette vil vise Søndag 10:55 AM.
 
 ### Hvordan ændrer jeg min tidszone?
 
-Kør _Setup > Region > Timezone_ i Omarchy-menuen og vælg fra listen. Hvis tidszonen er rigtig, men selve uret er drevet, genstarter _Update > Time_ tidssynkroniseringen for dig.
+Kør _Setup > Region > Timezone_ i SigmaOS-menuen og vælg fra listen. Hvis tidszonen er rigtig, men selve uret er drevet, genstarter _Update > Time_ tidssynkroniseringen for dig.
 
 ### Hvordan ændrer jeg min DNS, deler min Wi-Fi eller tjekker min forbindelseshastighed?
 
@@ -36,7 +36,7 @@ Det hele bor i [netværk](35-networking.md).
 
 ### Hvordan tjekker jeg, hvor hurtig min disk er?
 
-_Trigger > Speed Test > Disk Speed Test_ måler live læse- og skrivehastighed på dit drev, eller `omarchy disk speedtest` fra terminalen.
+_Trigger > Speed Test > Disk Speed Test_ måler live læse- og skrivehastighed på dit drev, eller `sigmaos disk speedtest` fra terminalen.
 
 ### Hvordan tilføjer jeg en printer?
 
@@ -56,15 +56,15 @@ Gemte screenshots går som standard til `~/Pictures/Screenshots`. For at bruge e
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Du kan gøre det samme for skærmoptagelser ved at bruge `OMARCHY_SCREENRECORD_DIR`.
+Du kan gøre det samme for skærmoptagelser ved at bruge `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap opretter automatisk sin screenshot-mappe. Opret selv mappen til skærmoptagelser, og genstart derefter Omarchy, for at begge miljøændringer kan træde i kraft.
+Omasnap opretter automatisk sin screenshot-mappe. Opret selv mappen til skærmoptagelser, og genstart derefter SigmaOS, for at begge miljøændringer kan træde i kraft.
 
 ### Hvordan får jeg højttalerne + webkameraet til at fungere på min Apple Studio Display?
 
 Man skulle tro, at det hele bare ville fungere ved at tilslutte USB C, men det er desværre ikke tilfældet. Den løsning, jeg har fundet til at få det til at fungere pålideligt, er at bruge [WJESOG DisplayPort + USB-A => USB-C-kablet](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Så fungerer højttalere og webkamera som en drøm.
 
-Husk, at du har indbygget lysstyrkestyring i Omarchy til Apple-skærmene (både Studio og XDR) ved hjælp af de almindelige tastaturknapper til lysstyrke.
+Husk, at du har indbygget lysstyrkestyring i SigmaOS til Apple-skærmene (både Studio og XDR) ved hjælp af de almindelige tastaturknapper til lysstyrke.
 
 ### Hvordan slipper jeg af med al det ekstra software?
 
@@ -72,7 +72,7 @@ Hvis du ikke vil have programmer som Obsidian eller LibreOffice eller noget af d
 
 Kør _Remove > Package_ for at se hver pakke, der er installeret. Derefter kan du vælge enhver pakke, du vil fjerne, med tab og begynde at fjerne alt det, du har valgt, med return.
 
-Og du kan bruge _Remove > Web App_ fra Omarchy-menuen til at fjerne alle de forudinstallerede webapps, du ikke vil have.
+Og du kan bruge _Remove > Web App_ fra SigmaOS-menuen til at fjerne alle de forudinstallerede webapps, du ikke vil have.
 
 Eller kør _Remove > Preinstalls_ for at feje alle de forudinstallerede ekstrating ud — webapps, TUI'er og valgfrie applikationer — på én gang. Genvejstasterne, der startede dem, forsvinder sammen med dem, så du står tilbage med en ren tavle af bindinger, som du kan fylde med dine egne i `~/.config/hypr/bindings.lua`.
 

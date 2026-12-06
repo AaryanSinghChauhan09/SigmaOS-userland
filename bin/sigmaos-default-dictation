@@ -1,16 +1,16 @@
 #!/bin/bash
 
-# omarchy:summary=Get or set the default dictation backend
-# omarchy:args=[backend]
-# omarchy:examples=omarchy default dictation | omarchy default dictation superwhisper
+# sigmaos:summary=Get or set the default dictation backend
+# sigmaos:args=[backend]
+# sigmaos:examples=sigmaos default dictation | sigmaos default dictation superwhisper
 
 if (($# > 1)); then
-  echo "Usage: omarchy default dictation [backend]" >&2
+  echo "Usage: sigmaos default dictation [backend]" >&2
   exit 1
 fi
 
 if (($# == 0)); then
-  config="${XDG_CONFIG_HOME:-$HOME/.config}/omarchy/defaults/dictation"
+  config="${XDG_CONFIG_HOME:-$HOME/.config}/sigmaos/defaults/dictation"
   if [[ ! -s $config ]]; then
     echo "No dictation backend configured. Select one in Setup > Defaults > Dictation." >&2
     exit 1
@@ -28,10 +28,10 @@ fi
 if (($# == 0)); then
   echo "$backend"
 else
-  installer="omarchy-install-dictation-$backend"
-  if omarchy-cmd-missing "$installer"; then
+  installer="sigmaos-install-dictation-$backend"
+  if sigmaos-cmd-missing "$installer"; then
     echo "No installer available for dictation backend: $backend" >&2
     exit 1
   fi
-  omarchy-launch-floating-terminal-with-presentation "$installer"
+  sigmaos-launch-floating-terminal-with-presentation "$installer"
 fi

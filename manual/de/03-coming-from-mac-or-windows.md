@@ -1,12 +1,12 @@
 # Von Mac oder Windows kommend
 
-Wenn du Jahre mit macOS oder Windows verbracht hast, kennen deine Finger hundert Dinge, von denen dein Gehirn vergessen hat, dass es sie je gelernt hat. Dieses Kapitel ist die Übersetzungsschicht: wohin diese Instinkte in Omarchy gehören. Die Funktionen selbst werden anderswo ausführlich behandelt — das hier ist nur die Landkarte.
+Wenn du Jahre mit macOS oder Windows verbracht hast, kennen deine Finger hundert Dinge, von denen dein Gehirn vergessen hat, dass es sie je gelernt hat. Dieses Kapitel ist die Übersetzungsschicht: wohin diese Instinkte in SigmaOS gehören. Die Funktionen selbst werden anderswo ausführlich behandelt — das hier ist nur die Landkarte.
 
 ### Super ist das Zentrum von allem
 
-Das gesamte Muskelgedächtnis, das du rund um Cmd oder die Windows-Taste aufgebaut hast, überträgt sich auf eine einzige Taste: Super. Das ist die Windows-Taste auf einer PC-Tastatur, und sie ist der Anker für fast jeden Hotkey in Omarchy.
+Das gesamte Muskelgedächtnis, das du rund um Cmd oder die Windows-Taste aufgebaut hast, überträgt sich auf eine einzige Taste: Super. Das ist die Windows-Taste auf einer PC-Tastatur, und sie ist der Anker für fast jeden Hotkey in SigmaOS.
 
-Dein Reflex zu Spotlight oder Raycast oder zum Startmenü wird zu `Super + Space`. Das öffnet das Omarchy-Menü, das Apps startet, Einstellungen ändert, Software installiert, den Bildschirm aufnimmt — so ziemlich alles. Fang einfach an zu tippen, um zu filtern. `Super + Alt + Space` zeigt jede App in einem einzigen Raster, so wie Launchpad es tut. Siehe [Navigation](04-navigation.md).
+Dein Reflex zu Spotlight oder Raycast oder zum Startmenü wird zu `Super + Space`. Das öffnet das SigmaOS-Menü, das Apps startet, Einstellungen ändert, Software installiert, den Bildschirm aufnimmt — so ziemlich alles. Fang einfach an zu tippen, um zu filtern. `Super + Alt + Space` zeigt jede App in einem einzigen Raster, so wie Launchpad es tut. Siehe [Navigation](04-navigation.md).
 
 ### Keine Desktop-Icons, und das Dock erscheint nur, wenn du floatest
 
@@ -22,20 +22,20 @@ Workspaces werden sich vertraut anfühlen: Sie sind macOS Spaces oder virtuelle 
 
 ### Kopieren und Einfügen funktionieren einfach
 
-Auf dem Mac hattest du überall Cmd + C. Unter Windows hattest du überall Ctrl + C — außer im Terminal, wo es dein Programm beendet. Omarchy gibt dir `Super + C`, `Super + X` und `Super + V`, und sie funktionieren überall, auch im Terminal. Kein separater Reflex, den du für die Shell lernen musst.
+Auf dem Mac hattest du überall Cmd + C. Unter Windows hattest du überall Ctrl + C — außer im Terminal, wo es dein Programm beendet. SigmaOS gibt dir `Super + C`, `Super + X` und `Super + V`, und sie funktionieren überall, auch im Terminal. Kein separater Reflex, den du für die Shell lernen musst.
 
 Windows-Leute: Euer Verlauf der Zwischenablage mit Win + V liegt auf `Super + Ctrl + V`, und er speichert Bilder ebenso wie Text. Siehe [einheitliche Zwischenablage & Verlauf](08-unified-clipboard-history.md).
 
 ### Die Übersetzungstabelle
 
-| Wonach du greifst | In Omarchy |
+| Wonach du greifst | In SigmaOS |
 | ------------- | ---------- |
-| Spotlight / Raycast / Startmenü | `Super + Space` — das Omarchy-Menü |
+| Spotlight / Raycast / Startmenü | `Super + Space` — das SigmaOS-Menü |
 | AirDrop | LocalSend, über `Super + Ctrl + S` — siehe [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` oder `Print Screen` — siehe [Screenshots & Aufnahme](12-screenshots-recording.md) |
 | Notification Center | Benachrichtigungsverlauf auf `Super + Shift + Alt + ,` |
 | Time Machine (für das System) | Automatische [System-Snapshots](47-system-snapshots.md) bei jedem Update |
-| App Store / einen Installer herunterladen | _Install_ im Menü, oder `omarchy pkg add` — siehe [andere Pakete](29-other-packages.md) |
+| App Store / einen Installer herunterladen | _Install_ im Menü, oder `sigmaos pkg add` — siehe [andere Pakete](29-other-packages.md) |
 | Systemeinstellungen / Systemsteuerung | _Setup_ im Menü, das schlichte Konfigurationsdateien bearbeitet — siehe [Dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, auf `Super + Shift + F` — siehe [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome auf `Super + Shift + Return`; einen anderen wählst du unter _Setup > Defaults > Browser_ — siehe [Browser](23-browsers.md) |
@@ -46,7 +46,7 @@ Windows-Leute: Euer Verlauf der Zwischenablage mit Win + V liegt auf `Super + Ct
 
 Viele Einstellungen leben in Textdateien, die du bearbeitest, nicht in Panels, durch die du dich klickst. Das klingt primitiv, bis dir klar wird, dass es bedeutet, dass jede Anpassung gesehen, auf deinen nächsten Rechner kopiert und unter Versionskontrolle gestellt werden kann. Das _Setup_-Menü setzt dich direkt in die richtige Datei und startet neu, was neu gestartet werden muss, wenn du fertig bist.
 
-Updates kommen über einen einzigen Befehl — _Update > Omarchy_ — der Omarchy selbst und jedes Paket auf dem System aktualisiert und vorher einen Snapshot erstellt. Keine Updater pro App, die dich zu zufälligen Zeiten nerven. Siehe [Updates](30-updates.md).
+Updates kommen über einen einzigen Befehl — _Update > SigmaOS_ — der SigmaOS selbst und jedes Paket auf dem System aktualisiert und vorher einen Snapshot erstellt. Keine Updater pro App, die dich zu zufälligen Zeiten nerven. Siehe [Updates](30-updates.md).
 
 Software kommt aus einem Paketmanager, nicht aus heruntergeladenen Installern.
 
@@ -54,7 +54,7 @@ Und wenn du ein Fenster schließt, beendet sich die App tatsächlich. Es gibt ke
 
 ### Auf Mac-Hardware
 
-Omarchy läuft gut auf Intel Macs und auf M1, M2 und M3 Macs mit Omarchy for Apple Silicon. Siehe [Mac-Support](44-mac-support.md). Und die Tastatur meint es gut mit dir: Omarchy belegt nichts neu, und Linux behandelt die Command-Taste als Super, also sitzt Super genau dort, wo Cmd immer war. Dein Daumen wird den Umzug nicht bemerken.
+SigmaOS läuft gut auf Intel Macs und auf M1, M2 und M3 Macs mit SigmaOS for Apple Silicon. Siehe [Mac-Support](44-mac-support.md). Und die Tastatur meint es gut mit dir: SigmaOS belegt nichts neu, und Linux behandelt die Command-Taste als Super, also sitzt Super genau dort, wo Cmd immer war. Dein Daumen wird den Umzug nicht bemerken.
 
 ### Gib ihm zwei Wochen
 

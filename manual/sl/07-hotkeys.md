@@ -8,7 +8,7 @@ Vsaka bližnjica je na ravnini, ki jo določajo njeni modifikatorji, in vsaka ra
 
 | Ravnina | Kaj živi tam | Primeri |
 | --- | --- | --- |
-| `Super + key` | Sistem: okna, delovni prostori, postavitve in glavni meniji | `Super + Space` meni Omarchy, `Super + W` zapri okno, `Super + F` celozaslonsko |
+| `Super + key` | Sistem: okna, delovni prostori, postavitve in glavni meniji | `Super + Space` meni SigmaOS, `Super + W` zapri okno, `Super + F` celozaslonsko |
 | `Super + Shift + key` | Aplikacije | `Super + Shift + B` brskalnik, `Super + Shift + E` e-pošta, `Super + Shift + N` urejevalnik |
 | `Super + Ctrl + key` | Plošče in sistemski meniji | `Super + Ctrl + A` zvok, `Super + Ctrl + N` omrežje, `Super + Ctrl + C` meni zajema |
 | `Super + Ctrl + Alt + key` | Hitra dejanja in obvestila | `Super + Ctrl + Alt + T` prikaži čas, `Super + Ctrl + Alt + B` baterija, `Super + Ctrl + Alt + C` posnetek zaslona |
@@ -34,7 +34,7 @@ Nekaj bližnjic krši ta pravila, ker so priročne. `Shift` s puščico ali `Tab
 
 | Bližnjica | Funkcija |
 | ----------------------- | --------------------- |
-| `Super + Space` | Meni Omarchy (aplikacije in vse ostalo) |
+| `Super + Space` | Meni SigmaOS (aplikacije in vse ostalo) |
 | `Super + Alt + Space` | Mreža aplikacij |
 | `Super + Escape` | Sistemski meni (zaustavitev v mirovanje, ponovni zagon itd.) |
 | `Super + Ctrl + L` | Zakleni računalnik |
@@ -123,7 +123,7 @@ Bližnjice za spreminjanje velikosti uporabljajo fizični tipki `code:20` in `co
 | `Super + Ctrl + .` | Prekodiraj medije |
 | `Super + Shift + Ctrl + A` | Zaženi privzetega agenta |
 | `Power` key | Sistemski meni |
-| `Super + Shift + Copilot` key | Meni Omarchy |
+| `Super + Shift + Copilot` key | Meni SigmaOS |
 
 ## Prilagoditve
 
@@ -189,7 +189,7 @@ Spremenite/dodajte vezave v `~/.config/hypr/bindings.lua`.
 | `Super + V` | Prilepi |
 | `Super + Ctrl + V` | Upravitelj odložišča |
 
-Običajno v Linuxu potrebujete `Ctrl + Shift + C/V` za kopiranje in lepljenje v terminalu in `Ctrl + C/V`, da to storite povsod drugje. Te poenotene bližnjice odložišča Omarchy delujejo povsod.
+Običajno v Linuxu potrebujete `Ctrl + Shift + C/V` za kopiranje in lepljenje v terminalu in `Ctrl + C/V`, da to storite povsod drugje. Te poenotene bližnjice odložišča SigmaOS delujejo povsod.
 
 ## Zajem
 
@@ -211,7 +211,7 @@ Običajno v Linuxu potrebujete `Ctrl + Shift + C/V` za kopiranje in lepljenje v 
 
 Pri snemanju zaslona bližnjica najprej vpraša, kateri zvok želite, nato začne snemati. Pritisnite jo znova za zaustavitev. Za podrobnosti glejte [posnetke zaslona in snemanje](12-screenshots-recording.md).
 
-Vse možnosti zajema so na voljo tudi pod _Sprožilec > Zajem_ v meniju Omarchy (`Super + Space`).
+Vse možnosti zajema so na voljo tudi pod _Sprožilec > Zajem_ v meniju SigmaOS (`Super + Space`).
 
 ## Obvestila
 
@@ -233,9 +233,9 @@ Vse možnosti zajema so na voljo tudi pod _Sprožilec > Zajem_ v meniju Omarchy 
 | `Super + Backspace` | Preklopi prosojnost okna |
 | `Super + Ctrl + Backspace` | Preklopi kvadratno razmerje stranic enega okna |
 
-Dodatne slike ozadja so v `~/.config/omarchy/backgrounds/<theme name>`. Na voljo tudi prek _Namestitev > Slog > Ozadje_ v meniju Omarchy.
+Dodatne slike ozadja so v `~/.config/sigmaos/backgrounds/<theme name>`. Na voljo tudi prek _Namestitev > Slog > Ozadje_ v meniju SigmaOS.
 
-Vse možnosti sloga so na voljo tudi pod _Videz_ v meniju Omarchy (`Super + Space`).
+Vse možnosti sloga so na voljo tudi pod _Videz_ v meniju SigmaOS (`Super + Space`).
 
 ## Preklopi
 
@@ -336,7 +336,7 @@ Te funkcije je treba zagnati znotraj seje Tmux.
 
 ## Terminal Ghostty
 
-Terminal Ghostty namestite prek _Namestitev > Terminal_ v meniju Omarchy.
+Terminal Ghostty namestite prek _Namestitev > Terminal_ v meniju SigmaOS.
 
 | Bližnjica | Funkcija |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Z `Super + Ctrl + E` lahko prikažete celoten izbirnik emodžijev, ki bo izbiro 
 | `Shift + CapsLock Space N` | Vaše ime (kot ste ga vnesli ob namestitvi) |
 | `Shift + CapsLock Space E` | Vaša e-pošta (kot ste jo vnesli ob namestitvi) |
 
-Dodate lahko svoje z urejanjem `~/.XCompose`, nato pa v terminalu zaženete `omarchy restart xcompose`, da se spremembe uveljavijo.
+Dodate lahko svoje z urejanjem `~/.XCompose`, nato pa v terminalu zaženete `sigmaos restart xcompose`, da se spremembe uveljavijo.

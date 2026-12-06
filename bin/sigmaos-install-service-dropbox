@@ -1,13 +1,13 @@
 #!/bin/bash
 
-# omarchy:summary=Install and start the Dropbox service. Must then be authenticated via the web.
-# omarchy:requires-sudo=true
+# sigmaos:summary=Install and start the Dropbox service. Must then be authenticated via the web.
+# sigmaos:requires-sudo=true
 
 echo "Installing all dependencies..."
-omarchy-pkg-add dropbox dropbox-cli libappindicator python-gpgme
+sigmaos-pkg-add dropbox dropbox-cli libappindicator python-gpgme
 
 echo "Adding Dropbox to the bar..."
-omarchy-plugin-enable omarchy.dropbox
+sigmaos-plugin-enable sigmaos.dropbox
 
 echo "Starting Dropbox..."
 uwsm-app -- dropbox-cli start &>/dev/null &

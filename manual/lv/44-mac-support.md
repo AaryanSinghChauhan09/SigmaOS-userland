@@ -1,10 +1,10 @@
 # Mac atbalsts
 
-## Omarchy Apple Silicon ierīcēm
+## SigmaOS Apple Silicon ierīcēm
 
-Omarchy Apple Silicon ierīcēm ir oficiāls Omacom risinājums, kas pirmo reizi tika izlaists kopā ar Omarchy 4.5. Tas tiek instalēts līdzās macOS, un jūs izvēlaties starp abiem, kad jūsu Mac startējas.
+SigmaOS Apple Silicon ierīcēm ir oficiāls Omacom risinājums, kas pirmo reizi tika izlaists kopā ar SigmaOS 4.5. Tas tiek instalēts līdzās macOS, un jūs izvēlaties starp abiem, kad jūsu Mac startējas.
 
-Saņēmāt paziņojumu par Omarchy Mac? Dodieties uz [Pārnākšana no Omarchy Mac](#coming-from-omarchy-mac).
+Saņēmāt paziņojumu par SigmaOS Mac? Dodieties uz [Pārnākšana no SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Tas darbojas šajos Mac datoros:
 
@@ -20,39 +20,39 @@ Tas darbojas šajos Mac datoros:
 
 M4 un jaunāki Mac datori vēl netiek atbalstīti. M4 atbalsts tiek testēts edge kanālā un būs nākamais. Instalētājs pārbauda jūsu Mac, pirms tas kaut ko maina.
 
-Jebkurā Apple Silicon Mac datorā, tostarp M4 un jaunākos, jūs varat palaist Omarchy virtuālajā mašīnā ar [Try Omarchy](https://github.com/omacom/try-omarchy).
+Jebkurā Apple Silicon Mac datorā, tostarp M4 un jaunākos, jūs varat palaist SigmaOS virtuālajā mašīnā ar [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Kas jums nepieciešams
 
 - macOS 15 Sequoia vai jaunāka versija un administratora konts
-- Brīva vieta diskā Omarchy vajadzībām. Instalētājs iesaka izmēru un ļauj jums to mainīt.
+- Brīva vieta diskā SigmaOS vajadzībām. Instalētājs iesaka izmēru un ļauj jums to mainīt.
 - Jūsu Mac dublējums, barošana un interneta savienojums. Instalēšana lejupielādē vairākus gigabaitus.
 
 ### Instalēšana
 
-Jūs instalējat no macOS. Instalējiet Omarchy Installer ar [Homebrew](https://brew.sh):
+Jūs instalējat no macOS. Instalējiet SigmaOS Installer ar [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Vai lejupielādējiet jaunāko Omarchy Installer no tā [izlaidumu lapas](https://github.com/omacom/omarchy-mac-installer/releases) un atveriet to.
+Vai lejupielādējiet jaunāko SigmaOS Installer no tā [izlaidumu lapas](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) un atveriet to.
 
-Instalētājs pārbauda jūsu Mac, parāda jums plānu un atbrīvo vietu Omarchy, samazinot macOS nodalījumu. macOS paliek diskā, un USB disks nav nepieciešams. Kad pirmais posms ir paveikts, tas soli pa solim palīdz jums pabeigt iestatīšanu macOS Recovery režīmā: izslēdziet datoru, turiet nospiestu barošanas pogu, līdz parādās "Loading startup options", izvēlieties Omarchy un izpildiet darbības.
+Instalētājs pārbauda jūsu Mac, parāda jums plānu un atbrīvo vietu SigmaOS, samazinot macOS nodalījumu. macOS paliek diskā, un USB disks nav nepieciešams. Kad pirmais posms ir paveikts, tas soli pa solim palīdz jums pabeigt iestatīšanu macOS Recovery režīmā: izslēdziet datoru, turiet nospiestu barošanas pogu, līdz parādās "Loading startup options", izvēlieties SigmaOS un izpildiet darbības.
 
-Pirmajā startēšanas reizē Omarchy prasa paroli, kas šifrē tā disku. Atkopšanas atslēgas nav: ja aizmirsīsiet paroli, jūsu Omarchy failus nevarēs atgūt.
+Pirmajā startēšanas reizē SigmaOS prasa paroli, kas šifrē tā disku. Atkopšanas atslēgas nav: ja aizmirsīsiet paroli, jūsu SigmaOS failus nevarēs atgūt.
 
-Lai vēlāk pārslēgtos starp Omarchy un macOS, izslēdziet datoru, pēc tam turiet nospiestu barošanas pogu, līdz parādās startēšanas opcijas, un izvēlieties vienu no tām.
+Lai vēlāk pārslēgtos starp SigmaOS un macOS, izslēdziet datoru, pēc tam turiet nospiestu barošanas pogu, līdz parādās startēšanas opcijas, un izvēlieties vienu no tām.
 
-### Pārnākšana no Omarchy Mac
+### Pārnākšana no SigmaOS Mac
 
-Omarchy Mac tagad ir daļa no Omarchy Apple Silicon ierīcēm, un tiek atbalstīts katrs Mac, kurā tas darbojās. Jūsu pašreizējā instalācija turpina darboties, un tās sistēmas pakotnes joprojām tiek atjauninātas, bet tā vairs nesaņem Omarchy atjauninājumus. Termiņa nav un jauninājuma uz vietas nav: jūs izveidojat dublējumu, noņemat veco instalāciju, instalējat no jauna un atjaunojat. 2.–5. darbība notiek macOS, tāpēc atveriet šo lapu savā tālrunī, pirms restartējat datoru.
+SigmaOS Mac tagad ir daļa no SigmaOS Apple Silicon ierīcēm, un tiek atbalstīts katrs Mac, kurā tas darbojās. Jūsu pašreizējā instalācija turpina darboties, un tās sistēmas pakotnes joprojām tiek atjauninātas, bet tā vairs nesaņem SigmaOS atjauninājumus. Termiņa nav un jauninājuma uz vietas nav: jūs izveidojat dublējumu, noņemat veco instalāciju, instalējat no jauna un atjaunojat. 2.–5. darbība notiek macOS, tāpēc atveriet šo lapu savā tālrunī, pirms restartējat datoru.
 
-1. **Izveidojiet dublējumu no Omarchy ārpus Mac.** Vecās instalācijas noņemšana to dzēš, un macOS nevar nolasīt Omarchy disku. Kopējiet savu mājas mapi uz ārēju disku vai citu datoru, tostarp SSH un GPG atslēgas, pārlūkprogrammu profilus un neiesūtīto darbu. Saglabājiet savu pakotņu sarakstu ar `pacman -Qqe > ~/packages.txt`. Dublējiet arī macOS, jo gan noņemšana, gan instalēšana maina tā diska izmēru.
+1. **Izveidojiet dublējumu no SigmaOS ārpus Mac.** Vecās instalācijas noņemšana to dzēš, un macOS nevar nolasīt SigmaOS disku. Kopējiet savu mājas mapi uz ārēju disku vai citu datoru, tostarp SSH un GPG atslēgas, pārlūkprogrammu profilus un neiesūtīto darbu. Saglabājiet savu pakotņu sarakstu ar `pacman -Qqe > ~/packages.txt`. Dublējiet arī macOS, jo gan noņemšana, gan instalēšana maina tā diska izmēru.
 2. **Startējiet savu Mac macOS režīmā.** Izslēdziet datoru, turiet nospiestu barošanas pogu, līdz parādās startēšanas opcijas, un izvēlieties macOS.
-3. **Instalējiet Omarchy Installer**, kā parādīts sadaļā [Instalēšana](#installing).
-4. **Noņemiet veco instalāciju.** Atveriet Omarchy Installer un izvēlieties Installation > Remove Omarchy. Tas parāda, ko tas dzēsīs, un atgriež vietu macOS. Ja tas neatpazīst jūsu instalāciju, tas apstājas, nemainot disku. Lūdziet palīdzību [Discord](https://discord.gg/tXFUdasqhY), nevis dzēsiet nodalījumus manuāli, kas var izdzēst macOS.
-5. **Instalējiet Omarchy Apple Silicon ierīcēm** ar instalētāju.
+3. **Instalējiet SigmaOS Installer**, kā parādīts sadaļā [Instalēšana](#installing).
+4. **Noņemiet veco instalāciju.** Atveriet SigmaOS Installer un izvēlieties Installation > Remove SigmaOS. Tas parāda, ko tas dzēsīs, un atgriež vietu macOS. Ja tas neatpazīst jūsu instalāciju, tas apstājas, nemainot disku. Lūdziet palīdzību [Discord](https://discord.gg/tXFUdasqhY), nevis dzēsiet nodalījumus manuāli, kas var izdzēst macOS.
+5. **Instalējiet SigmaOS Apple Silicon ierīcēm** ar instalētāju.
 6. **Atjaunojiet savus failus.** Atjaunojiet savus iestatījumus pa daļai, nevis kopējiet visu `~/.config` pāri jaunajiem noklusējumiem, jo vecie iestatījumi var tos pārrakstīt.
 
 ### Noderīgi zināt
@@ -60,17 +60,17 @@ Omarchy Mac tagad ir daļa no Omarchy Apple Silicon ierīcēm, un tiek atbalstī
 - M1 un M2 MacBook datoros pamodiniet datoru no miega režīma, atverot vāku vai nospiežot barošanas pogu.
 - Jautājumi vai problēmas: jautājiet mūsu [Discord](https://discord.gg/tXFUdasqhY).
 
-[Instalētāja README](https://github.com/omacom/omarchy-mac-installer#readme) aptver izlaidumu kanālus, instalētāja atjaunināšanu un Omarchy noņemšanu.
+[Instalētāja README](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) aptver izlaidumu kanālus, instalētāja atjaunināšanu un SigmaOS noņemšanu.
 
 ## Intel Mac datori
 
-Vienkāršā testā mums izdevās panākt 36% veiktspējas pieaugumu 2019. gada MacBook Pro, tikai instalējot Omarchy.
+Vienkāršā testā mums izdevās panākt 36% veiktspējas pieaugumu 2019. gada MacBook Pro, tikai instalējot SigmaOS.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Omarchy instalēšana Mac datorā
+### SigmaOS instalēšana Mac datorā
 
-Omarchy pašlaik atbalsta tikai to, ka tā ir **vienīgā** instalētā OS. Instalēšanas laikā disks tiks notīrīts un MacOS vairs nebūs startējama.
+SigmaOS pašlaik atbalsta tikai to, ka tā ir **vienīgā** instalētā OS. Instalēšanas laikā disks tiks notīrīts un MacOS vairs nebūs startējama.
 
 Ja vēlaties, vēlāk to joprojām varat atjaunot, izmantojot Internet Recovery.
 
@@ -99,13 +99,13 @@ Instalētājs nosaka Mac aparatūru un automātiski piemēro nepieciešamos labo
 
 ### Zināmie ierobežojumi
 
-Kopienas dalībnieki pastāvīgi strādā pie šo problēmu risinājumiem, tāpēc, ja tās jums sagādā problēmas, pievienojieties #omarchy-on-other mūsu [Discord](https://discord.gg/tXFUdasqhY) un noskaidrojiet, vai ir kādas aktuālas metodes to novēršanai.
+Kopienas dalībnieki pastāvīgi strādā pie šo problēmu risinājumiem, tāpēc, ja tās jums sagādā problēmas, pievienojieties #sigmaos-on-other mūsu [Discord](https://discord.gg/tXFUdasqhY) un noskaidrojiet, vai ir kādas aktuālas metodes to novēršanai.
 
 #### FaceTime HD kamera
 
 Kameras draiveris uzkar ierīci, ja tas ir ielādēts, kad Mac pārziemo, tāpēc tas vispirms tiek atielādēts. To nevar atielādēt, kamēr lietotnei ir atvērta kamera, tāpēc pārziemošana tiek atcelta ar paziņojumu, kurā nosaukta lietotne: aizveriet to un pārziemojiet vēlreiz. Tas ietver automātisku pārziemošanu kritiska akumulatora līmeņa gadījumā un apturēšanu un pēc tam pārziemošanu, kas tiek atteikta, pirms tā aptur darbību. Parastu apturēšanu pats draiveris atsaka, kamēr kamera ir atvērta, bez paziņojuma.
 
-Kameras programmaparatūra tiek lejupielādēta no Apple, tāpēc kamera darbojas tikai tad, kad Mac ir bijis tiešsaistē. Lejupielāde sākas startēšanas laikā un tiek mēģināta vēlreiz ik pēc 15 minūtēm, kamēr problēma ir tīkls; ja Apple fails ir mainījies, tā apstājas un gaida Omarchy atjauninājumu. Ja kamera neparādās, `journalctl -u facetimehd-firmware-fetcher` norāda, kāpēc, `sudo systemctl restart facetimehd-firmware-fetcher` mēģina vēlreiz, un pārstartēšana ielādē draiveri, ja lejupielāde ir pabeigta, bet kameras joprojām nav.
+Kameras programmaparatūra tiek lejupielādēta no Apple, tāpēc kamera darbojas tikai tad, kad Mac ir bijis tiešsaistē. Lejupielāde sākas startēšanas laikā un tiek mēģināta vēlreiz ik pēc 15 minūtēm, kamēr problēma ir tīkls; ja Apple fails ir mainījies, tā apstājas un gaida SigmaOS atjauninājumu. Ja kamera neparādās, `journalctl -u facetimehd-firmware-fetcher` norāda, kāpēc, `sudo systemctl restart facetimehd-firmware-fetcher` mēģina vēlreiz, un pārstartēšana ielādē draiveri, ja lejupielāde ir pabeigta, bet kameras joprojām nav.
 
 #### Ierīces ar T1 mikroshēmu
 
@@ -150,4 +150,4 @@ Apple T2 Security Chip tika ieviesta 2017. gadā. T2 mikroshēmas ražošana tik
 - Spilgtuma vadībai nav efekta
 - Miega režīms uzkar ierīci; to var atgūt tikai ar barošanas ciklu
 
-Kopienas ielāpotājs šim modelim novērš displeja, skaņas un spilgtuma problēmas: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Kopienas ielāpotājs šim modelim novērš displeja, skaņas un spilgtuma problēmas: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

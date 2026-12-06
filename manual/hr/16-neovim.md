@@ -6,7 +6,7 @@ Ako ste potpuno novi u uređivanju u stilu vima, preporučujem da pogledate [The
 
 Neovim je u biti beskonačno prilagodljiv. Ako baš želite pretjerati, možete izraditi vlastitu konfiguraciju Neovima od nule. Postoji sjajan tečaj autora [Typecraft o postavljanju Neovima od nule](https://www.youtube.com/watch?v=zHTeCSVAFNY). A [ThePrimeagen ima jedan također](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Ali Omarchy dolazi s cjelovitom postavkom Neovima — paketom `omarchy-nvim` — koja je s ljubavlju ugođena kako bi odmah po instalaciji pokazala najbolje što je moguće. A da ne morate napisati ni jedan jedini redak konfiguracije! Temelji se na [LazyVimu](https://www.lazyvim.org/), distribuciji dodataka i konfiguracija za Neovim. Odličan je.
+Ali SigmaOS dolazi s cjelovitom postavkom Neovima — paketom `sigmaos-nvim` — koja je s ljubavlju ugođena kako bi odmah po instalaciji pokazala najbolje što je moguće. A da ne morate napisati ni jedan jedini redak konfiguracije! Temelji se na [LazyVimu](https://www.lazyvim.org/), distribuciji dodataka i konfiguracija za Neovim. Odličan je.
 
 ## Osnove LazyVima
 

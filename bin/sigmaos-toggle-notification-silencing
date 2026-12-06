@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# omarchy:summary=Toggle notification do-not-disturb mode
+# sigmaos:summary=Toggle notification do-not-disturb mode
 
-state=$(omarchy-shell notifications toggleDnd 2>/dev/null || echo "")
-omarchy-shell -q omarchy.indicators refresh
+state=$(sigmaos-shell notifications toggleDnd 2>/dev/null || echo "")
+sigmaos-shell -q sigmaos.indicators refresh

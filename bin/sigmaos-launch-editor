@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Launch the default editor selected via Omarchy defaults.
-# omarchy:args=[--inline] <path>
+# sigmaos:summary=Launch the default editor selected via SigmaOS defaults.
+# sigmaos:args=[--inline] <path>
 
-default_editor="$HOME/.local/state/omarchy/defaults/editor"
+default_editor="$HOME/.local/state/sigmaos/defaults/editor"
 
 if [[ ${1:-} == "--inline" ]]; then
   inline=true
@@ -21,7 +21,7 @@ fi
 # sublime-text-4 ships `subl` on PATH, not `sublime_text`.
 [[ $editor == sublime_text ]] && editor=subl
 
-omarchy-cmd-present "$editor" || editor="nvim"
+sigmaos-cmd-present "$editor" || editor="nvim"
 
 # Plain is a window, so a session without a display (SSH, a TTY) edits in vi
 # instead, which every install has.
@@ -41,7 +41,7 @@ nvim | vim | vi | nano | micro | hx | helix | fresh)
   if [[ $inline == "true" ]]; then
     exec "$editor" -- "$@"
   else
-    exec omarchy-launch-tui "$editor" -- "$@"
+    exec sigmaos-launch-tui "$editor" -- "$@"
   fi
   ;;
 *)

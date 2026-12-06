@@ -2,7 +2,7 @@
 
 ## Alternatif Editörler
 
-Omarchy, yeni kurulumlarda varsayılan editör olarak Plain ile gelir ve [Neovim](https://neovim.io/) önceden kuruludur, ama biraz daha yaygın ve tanıdık bir şey isterseniz Omarchy Menu'yü (`Super + Space`) çalıştırıp _Install > Editor_ altındaki seçeneklere bakabilirsiniz. Orada VSCode, Cursor, Zed, Sublime Text, Helix, Vim ve Emacs listelenmiştir. Aradığınızı bulamazsanız _Install > Package_ bölümüne bakın ve bir Arch paketinde olup olmadığını görün (ve yoksa, AUR'u kontrol etmek için _Install > AUR_ seçeneğini deneyin).
+SigmaOS, yeni kurulumlarda varsayılan editör olarak Plain ile gelir ve [Neovim](https://neovim.io/) önceden kuruludur, ama biraz daha yaygın ve tanıdık bir şey isterseniz SigmaOS Menu'yü (`Super + Space`) çalıştırıp _Install > Editor_ altındaki seçeneklere bakabilirsiniz. Orada VSCode, Cursor, Zed, Sublime Text, Helix, Vim ve Emacs listelenmiştir. Aradığınızı bulamazsanız _Install > Package_ bölümüne bakın ve bir Arch paketinde olup olmadığını görün (ve yoksa, AUR'u kontrol etmek için _Install > AUR_ seçeneğini deneyin).
 
 Orijinal `vi` editörü de kutudan çıktığı gibi kullanılabilir. Terminalde bir dosyayı düzenlemek için `vi filename` çalıştırın.
 
@@ -12,7 +12,7 @@ Sistem genelindeki varsayılan editörü `Setup > Defaults > Editor` altında ay
 
 ## Ortam
 
-Omarchy, Omarchy Menu (`Super + Space`) içindeki _Install > Development_ bölümü üzerinden bir sürü geliştirme ortamı kurmayı destekler. Elbette _Ruby on Rails_ bulacaksınız, ama aynı zamanda JavaScript için üç büyük çalışma zamanının tamamını (Node.js, Bun, Deno) ve Laravel ve Symfony gibi popüler PHP framework'lerini de bulacaksınız. Ha, bir de Go, Rust, Python, Java, Elixir (Phoenix ile birlikte), .NET, OCaml, Zig, Clojure ve Scala var. Çok geniş bir seçki!
+SigmaOS, SigmaOS Menu (`Super + Space`) içindeki _Install > Development_ bölümü üzerinden bir sürü geliştirme ortamı kurmayı destekler. Elbette _Ruby on Rails_ bulacaksınız, ama aynı zamanda JavaScript için üç büyük çalışma zamanının tamamını (Node.js, Bun, Deno) ve Laravel ve Symfony gibi popüler PHP framework'lerini de bulacaksınız. Ha, bir de Go, Rust, Python, Java, Elixir (Phoenix ile birlikte), .NET, OCaml, Zig, Clojure ve Scala var. Çok geniş bir seçki!
 
 Bunların çoğu [Mise](https://mise.jdx.dev/) tarafından yönetilir. Aynı makinede bir programlama dilinin birden çok sürümünü kurup çalıştırmanızı sağlayan bir araçtır. Ruby için rbenv ya da rvm, Python için virtualenv gibidir, ama bir sürü farklı ortam için çalışır.
 
@@ -20,7 +20,7 @@ Diyelim ki Ruby kurmak için `mise use -g ruby` çalıştırırsınız; bu hem R
 
 ## Önceden kurulmuş CLI araçları
 
-Omarchy, `gh`, `uv` gibi araçları ve [kodlama ajanlarının](17-ai.md) çoğunu [mise'ın tembel kurulumu](https://mise.jdx.dev/dev-tools/shims.html#lazy-tools) üzerinden kullanılabilir hale getirir. Bunlardan birini ilk kez çalıştırdığınızda mise onu kurar. Kodlama ajanları daha sonra çalışmadan önce, en fazla dört saatte bir, güncelleme olup olmadığını kontrol eder; `gh` ve `uv` gibi diğer araçlar ise siz güncelleyene kadar kurulu sürümü kullanmaya devam eder.
+SigmaOS, `gh`, `uv` gibi araçları ve [kodlama ajanlarının](17-ai.md) çoğunu [mise'ın tembel kurulumu](https://mise.jdx.dev/dev-tools/shims.html#lazy-tools) üzerinden kullanılabilir hale getirir. Bunlardan birini ilk kez çalıştırdığınızda mise onu kurar. Kodlama ajanları daha sonra çalışmadan önce, en fazla dört saatte bir, güncelleme olup olmadığını kontrol eder; `gh` ve `uv` gibi diğer araçlar ise siz güncelleyene kadar kurulu sürümü kullanmaya devam eder.
 
 Varsayılanları inceleyebilir ya da önceden kurabilirsiniz:
 
@@ -30,7 +30,7 @@ mise install gh               # Install one tool now
 mise install --include-lazy    # Install all configured tools, including lazy tools
 ```
 
-Kurulu araçları Omarchy'nin geri kalanıyla birlikte güncellemek için `omarchy update` çalıştırın. `mup` takma adı yalnızca mise tarafından yönetilen araçları günceller. Kendi yapılandırmanıza başka bir araç eklemek için `mise use -g <tool>` kullanın.
+Kurulu araçları SigmaOS'nin geri kalanıyla birlikte güncellemek için `sigmaos update` çalıştırın. `mup` takma adı yalnızca mise tarafından yönetilen araçları günceller. Kendi yapılandırmanıza başka bir araç eklemek için `mise use -g <tool>` kullanın.
 
 Python kurulumu ayrıca mise üzerinden `uv` kurar. Python geliştirme ortamını kaldırmak, `uv` aracını bağımsız bir araç olarak kullanılabilir durumda bırakır.
 
@@ -47,15 +47,15 @@ Zaten bir `[settings]` tablonuz varsa girdiyi oraya ekleyin; mevcut bir `disable
 
 ### Varsayılanları kaldırma ve geri getirme
 
-_Remove > Preinstalls_, Omarchy'nin önceden kurulmuş web uygulamalarını, TUI'lerini ve uygulamalarını kaldırır ve bunları `~/.config/mise/miserc.toml` içindeki `ignored_config_paths` listesine ekleyerek mise'ın kullanıcınız için Omarchy'nin araç bildirimlerini atlamasını sağlar. _Install > Preinstalls_ bunları geri getirir ve o satırı tekrar kaldırır. Kendi yapılandırmanızda ya da bir projenin `mise.toml` dosyasında kendiniz bildirdiğiniz araçlar her iki durumda da çalışmaya devam eder. Ön kurulumları kaldırdıktan sonra varsayılan bir ajan seçerseniz ya da Python kurarsanız, o araç kendi yapılandırmanıza eklenir. mise ayarı yalnızca sizin kullanıcınız için geçerlidir ve diğer kullanıcılar kendi seçimlerini korur; ancak uygulamalar paket olduğu için, onları kaldırmak ya da geri getirmek makinedeki herkes için değiştirir.
+_Remove > Preinstalls_, SigmaOS'nin önceden kurulmuş web uygulamalarını, TUI'lerini ve uygulamalarını kaldırır ve bunları `~/.config/mise/miserc.toml` içindeki `ignored_config_paths` listesine ekleyerek mise'ın kullanıcınız için SigmaOS'nin araç bildirimlerini atlamasını sağlar. _Install > Preinstalls_ bunları geri getirir ve o satırı tekrar kaldırır. Kendi yapılandırmanızda ya da bir projenin `mise.toml` dosyasında kendiniz bildirdiğiniz araçlar her iki durumda da çalışmaya devam eder. Ön kurulumları kaldırdıktan sonra varsayılan bir ajan seçerseniz ya da Python kurarsanız, o araç kendi yapılandırmanıza eklenir. mise ayarı yalnızca sizin kullanıcınız için geçerlidir ve diğer kullanıcılar kendi seçimlerini korur; ancak uygulamalar paket olduğu için, onları kaldırmak ya da geri getirmek makinedeki herkes için değiştirir.
 
 ## Docker
 
-[Docker](https://www.docker.com/) tanıtmaya pek gerek duymaz. Yalıtılmış konteynerler çalıştırmanızı sağlar ve Omarchy, Docker'ın kendisi ve [Docker Compose](https://docs.docker.com/compose/) dahil, onu iyi çalıştırmak için gereken her şeyi kurar.
+[Docker](https://www.docker.com/) tanıtmaya pek gerek duymaz. Yalıtılmış konteynerler çalıştırmanızı sağlar ve SigmaOS, Docker'ın kendisi ve [Docker Compose](https://docs.docker.com/compose/) dahil, onu iyi çalıştırmak için gereken her şeyi kurar.
 
-Varsayılan olarak kullanıcınız `docker` grubunda *değildir*. O grup fiilen parolasız root demektir — içindeki her şey `docker run -v /:/host` çalıştırıp makineyi ele geçirebilir — yani sizin adınıza çalışan tek bir kötü niyetli betik ya da bağımlılık, aksi halde root'a bir komut uzakta olurdu. Bu yüzden komut satırında Docker'ı `sudo` ile çalıştırırsınız (`sudo docker ps`, `sudo docker compose up`) ve daemon ile konuşan grafik araçlar — Windows VM'i — gerektiğinde sizden yetki ister. Grupsuz kurulumun rahatlığını geri istiyorsanız ve ödün verdiğiniz şeyin farkındaysanız, bunu **Setup > Security > Sudoless Docker** üzerinden etkinleştirin (ya da `omarchy-setup-security-sudoless-docker` çalıştırın); bu, bir uyarının ardından sizi `docker` grubuna ekler; o zaman düz `docker` ve `d` takma adı tekrar `sudo` olmadan çalışır.
+Varsayılan olarak kullanıcınız `docker` grubunda *değildir*. O grup fiilen parolasız root demektir — içindeki her şey `docker run -v /:/host` çalıştırıp makineyi ele geçirebilir — yani sizin adınıza çalışan tek bir kötü niyetli betik ya da bağımlılık, aksi halde root'a bir komut uzakta olurdu. Bu yüzden komut satırında Docker'ı `sudo` ile çalıştırırsınız (`sudo docker ps`, `sudo docker compose up`) ve daemon ile konuşan grafik araçlar — Windows VM'i — gerektiğinde sizden yetki ister. Grupsuz kurulumun rahatlığını geri istiyorsanız ve ödün verdiğiniz şeyin farkındaysanız, bunu **Setup > Security > Sudoless Docker** üzerinden etkinleştirin (ya da `sigmaos-setup-security-sudoless-docker` çalıştırın); bu, bir uyarının ardından sizi `docker` grubuna ekler; o zaman düz `docker` ve `d` takma adı tekrar `sudo` olmadan çalışır.
 
-Yerel geliştirme için yaygın veritabanlarını Omarchy menüsündeki _Install > Development > Docker DB_ ile Docker'da kurabilirsiniz.
+Yerel geliştirme için yaygın veritabanlarını SigmaOS menüsündeki _Install > Development > Docker DB_ ile Docker'da kurabilirsiniz.
 
 ## GitHub CLI
 

@@ -2,23 +2,23 @@
 
 ### J'ai cassé mon système avec une mise à jour !
 
-Essayez d'abord de [restaurer votre système](47-system-snapshots.md) à la version précédant votre récente mise à jour. Si cela ne fonctionne pas, utilisez `omarchy-debug` pour partager votre problème sur #omarchy-help dans le Discord. Et si tout cela échoue, vous pouvez réinstaller les configurations et paquets par défaut à l'aide de `omarchy-reinstall`.
+Essayez d'abord de [restaurer votre système](47-system-snapshots.md) à la version précédant votre récente mise à jour. Si cela ne fonctionne pas, utilisez `sigmaos-debug` pour partager votre problème sur #sigmaos-help dans le Discord. Et si tout cela échoue, vous pouvez réinstaller les configurations et paquets par défaut à l'aide de `sigmaos-reinstall`.
 
 ### Pourquoi certaines applications sont-elles si grandes sur mon écran ?
 
-Omarchy suppose que vous avez un écran haute résolution en 2x, donc il définit `GDK_SCALE` à 2 jusqu'à ce que vous choisissiez une échelle dans le panneau des moniteurs. Si vous êtes sur un écran en 1x et que les applications GTK ou X11 s'affichent en surdimensionné, choisissez 1x pour celui-ci dans le panneau des moniteurs, ou ajoutez `hl.env("GDK_SCALE", "1")` à `~/.config/hypr/monitors.lua` (puis redémarrez toute application qui est surdimensionnée). Voir [le manuel sur les moniteurs](33-monitors.md).
+SigmaOS suppose que vous avez un écran haute résolution en 2x, donc il définit `GDK_SCALE` à 2 jusqu'à ce que vous choisissiez une échelle dans le panneau des moniteurs. Si vous êtes sur un écran en 1x et que les applications GTK ou X11 s'affichent en surdimensionné, choisissez 1x pour celui-ci dans le panneau des moniteurs, ou ajoutez `hl.env("GDK_SCALE", "1")` à `~/.config/hypr/monitors.lua` (puis redémarrez toute application qui est surdimensionnée). Voir [le manuel sur les moniteurs](33-monitors.md).
 
 Pour Spotify, vous pouvez utiliser `Ctrl + Minus` pour réduire l'interface (et `Ctrl + Plus` pour l'agrandir).
 
 ### Pourquoi tous mes raccourcis avec la touche Super ont-ils cessé de fonctionner ?
 
-Sur certains portables ASUS ROG et TUF, `Fn + Super` est un raccourci facile à manquer qui active/désactive un verrouillage firmware de la touche Windows (pensé pour le gaming afin de ne pas quitter un jeu par accident). Rien à l'écran ne vous indique que c'est arrivé. Tant que le verrouillage est actif, Super n'émet absolument rien — donc tous les raccourcis Omarchy qui utilisent Super s'arrêtent simplement, et on dirait que Hyprland est cassé.
+Sur certains portables ASUS ROG et TUF, `Fn + Super` est un raccourci facile à manquer qui active/désactive un verrouillage firmware de la touche Windows (pensé pour le gaming afin de ne pas quitter un jeu par accident). Rien à l'écran ne vous indique que c'est arrivé. Tant que le verrouillage est actif, Super n'émet absolument rien — donc tous les raccourcis SigmaOS qui utilisent Super s'arrêtent simplement, et on dirait que Hyprland est cassé.
 
 Appuyez une fois sur `Fn + Super` avant de fouiller dans `~/.config/hypr/`, et si cela ne ramène pas Super, appuyez à nouveau dessus pour ne pas laisser le verrouillage actif. Ce n'est pas le Fn-lock, qui ne change que le comportement de la rangée de touches F.
 
 ### Mon Wi-Fi, Bluetooth, audio ou pavé tactile vient de cesser de fonctionner
 
-Avant de redémarrer, essayez de redémarrer le sous-système fautif tout seul. _Mise à jour > Matériel_ dans le menu Omarchy propose Wi-Fi, Bluetooth, Audio et Pavé tactile, et recharger l'un d'eux résout la majorité des situations du type « ça marchait il y a cinq minutes » — un casque Bluetooth qui refuse de se reconnecter, un pavé tactile devenu inerte après une mise en veille, un son disparu quand vous avez débranché un moniteur.
+Avant de redémarrer, essayez de redémarrer le sous-système fautif tout seul. _Mise à jour > Matériel_ dans le menu SigmaOS propose Wi-Fi, Bluetooth, Audio et Pavé tactile, et recharger l'un d'eux résout la majorité des situations du type « ça marchait il y a cinq minutes » — un casque Bluetooth qui refuse de se reconnecter, un pavé tactile devenu inerte après une mise en veille, un son disparu quand vous avez débranché un moniteur.
 
 ### Pourquoi mes enceintes externes ne produisent-elles aucun son ?
 
@@ -26,7 +26,7 @@ Probablement parce qu'elles ne sont pas définies comme sortie principale. Cliqu
 
 ### Le son des haut-parleurs de mon portable semble bizarre
 
-Sur certains portables, Omarchy applique automatiquement un réglage de haut-parleurs qui corrige la réponse en fréquence des haut-parleurs intégrés. `omarchy audio tuning status` vous indique si un tel réglage est actif sur votre machine, et `omarchy audio tuning off` le désactive si vous préférez entendre les haut-parleurs bruts.
+Sur certains portables, SigmaOS applique automatiquement un réglage de haut-parleurs qui corrige la réponse en fréquence des haut-parleurs intégrés. `sigmaos audio tuning status` vous indique si un tel réglage est actif sur votre machine, et `sigmaos audio tuning off` le désactive si vous préférez entendre les haut-parleurs bruts.
 
 ### Pourquoi ne puis-je pas me connecter ou utiliser sudo avec mon mot de passe ?
 

@@ -8,7 +8,7 @@
 
 | තලය | එහි ඇති දේ | උදාහරණ |
 | --- | --- | --- |
-| `Super + key` | පද්ධතිය: කවුළු, workspaces, සැකැස්ම, සහ මූලික මෙනු | `Super + Space` Omarchy මෙනුව, `Super + W` කවුළුව වසන්න, `Super + F` සම්පූර්ණ තිරය |
+| `Super + key` | පද්ධතිය: කවුළු, workspaces, සැකැස්ම, සහ මූලික මෙනු | `Super + Space` SigmaOS මෙනුව, `Super + W` කවුළුව වසන්න, `Super + F` සම්පූර්ණ තිරය |
 | `Super + Shift + key` | යෙදුම් | `Super + Shift + B` බ්‍රවුසරය, `Super + Shift + E` විද්‍යුත් තැපෑල, `Super + Shift + N` සංස්කාරකය |
 | `Super + Ctrl + key` | පැනල සහ පද්ධති මෙනු | `Super + Ctrl + A` ශ්‍රව්‍ය, `Super + Ctrl + N` ජාලය, `Super + Ctrl + C` ග්‍රහණ මෙනුව |
 | `Super + Ctrl + Alt + key` | ඉක්මන් ක්‍රියා සහ නිවේදන | `Super + Ctrl + Alt + T` වේලාව පෙන්වන්න, `Super + Ctrl + Alt + B` බැටරිය, `Super + Ctrl + Alt + C` තිර දසුන |
@@ -34,7 +34,7 @@
 
 | හොට්කිය | කාර්යය |
 | ----------------------- | --------------------- |
-| `Super + Space` | Omarchy මෙනුව (යෙදුම් සහ අනෙක් සියල්ල) |
+| `Super + Space` | SigmaOS මෙනුව (යෙදුම් සහ අනෙක් සියල්ල) |
 | `Super + Alt + Space` | යෙදුම් ජාලකය |
 | `Super + Escape` | පද්ධති මෙනුව (අත්හිටුවීම, නැවත ආරම්භ කිරීම, ආදිය) |
 | `Super + Ctrl + L` | පරිගණකය අගුළු දමන්න |
@@ -123,7 +123,7 @@ touchpad එකක, ඇඟිලි තුනේ සහ ඇඟිලි හත�
 | `Super + Ctrl + .` | මාධ්‍ය transcode කරන්න |
 | `Super + Shift + Ctrl + A` | ඔබේ පෙරනිමි agent ආරම්භ කරන්න |
 | `Power` යතුර | පද්ධති මෙනුව |
-| `Super + Shift + Copilot` යතුර | Omarchy මෙනුව |
+| `Super + Shift + Copilot` යතුර | SigmaOS මෙනුව |
 
 ## ගැලපීම්
 
@@ -189,7 +189,7 @@ touchpad එකක, ඇඟිලි තුනේ සහ ඇඟිලි හත�
 | `Super + V` | අලවන්න |
 | `Super + Ctrl + V` | Clipboard කළමනාකරු |
 
-සාමාන්‍යයෙන් Linux හි, terminal තුළ පිටපත් කර ඇලවීමට ඔබට `Ctrl + Shift + C/V` අවශ්‍ය වන අතර අනෙක් සෑම තැනකම එය කිරීමට `Ctrl + C/V` අවශ්‍ය වේ. මෙම Omarchy ඒකාබද්ධ clipboard හොට්කී සෑම තැනකම ක්‍රියා කරයි.
+සාමාන්‍යයෙන් Linux හි, terminal තුළ පිටපත් කර ඇලවීමට ඔබට `Ctrl + Shift + C/V` අවශ්‍ය වන අතර අනෙක් සෑම තැනකම එය කිරීමට `Ctrl + C/V` අවශ්‍ය වේ. මෙම SigmaOS ඒකාබද්ධ clipboard හොට්කී සෑම තැනකම ක්‍රියා කරයි.
 
 ## ග්‍රහණය
 
@@ -211,7 +211,7 @@ touchpad එකක, ඇඟිලි තුනේ සහ ඇඟිලි හත�
 
 තිර පටිගත කිරීම් සමඟ, හොට්කිය පළමුව ඔබට අවශ්‍ය ශ්‍රව්‍ය කුමක්දැයි අසයි, පසුව පටිගත කිරීම ආරම්භ කරයි. නැවැත්වීමට එය නැවත ඔබන්න. විස්තර සඳහා [තිර දසුන් සහ පටිගත කිරීම](12-screenshots-recording.md) බලන්න.
 
-සියලුම ග්‍රහණ විකල්ප Omarchy මෙනුවේ (`Super + Space`) _Trigger > Capture_ යටතේ ද ප්‍රවේශ විය හැකිය.
+සියලුම ග්‍රහණ විකල්ප SigmaOS මෙනුවේ (`Super + Space`) _Trigger > Capture_ යටතේ ද ප්‍රවේශ විය හැකිය.
 
 ## දැනුම්දීම්
 
@@ -233,9 +233,9 @@ touchpad එකක, ඇඟිලි තුනේ සහ ඇඟිලි හත�
 | `Super + Backspace` | කවුළුවක පාරදෘශ්‍යතාව මාරු කරන්න |
 | `Super + Ctrl + Backspace` | තනි-කවුළු චතුරස්‍ර අනුපාතය මාරු කරන්න |
 
-අමතර පසුබිම් රූප `~/.config/omarchy/backgrounds/<theme name>` තුළ ඇත. Omarchy මෙනුවේ _Install > Style > Background_ හරහා ද ලබා ගත හැකිය.
+අමතර පසුබිම් රූප `~/.config/sigmaos/backgrounds/<theme name>` තුළ ඇත. SigmaOS මෙනුවේ _Install > Style > Background_ හරහා ද ලබා ගත හැකිය.
 
-සියලුම විලාස විකල්ප Omarchy මෙනුවේ (`Super + Space`) _Appearance_ යටතේ ද ප්‍රවේශ විය හැකිය.
+සියලුම විලාස විකල්ප SigmaOS මෙනුවේ (`Super + Space`) _Appearance_ යටතේ ද ප්‍රවේශ විය හැකිය.
 
 ## මාරු කිරීම්
 
@@ -336,7 +336,7 @@ prefix යතුර `Ctrl + Space` ය (`Ctrl + B` ද ක්‍රියා ක
 
 ## Ghostty Terminal
 
-Ghostty terminal එක Omarchy මෙනුව හරහා _Install > Terminal_ භාවිතයෙන් ස්ථාපනය කෙරේ.
+Ghostty terminal එක SigmaOS මෙනුව හරහා _Install > Terminal_ භාවිතයෙන් ස්ථාපනය කෙරේ.
 
 | හොට්කිය | කාර්යය |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Ghostty terminal එක Omarchy මෙනුව හරහා _Install > Terminal
 | `Shift + CapsLock Space N` | ඔබේ නම (සැකසීමේදී ඇතුළත් කළ පරිදි) |
 | `Shift + CapsLock Space E` | ඔබේ විද්‍යුත් තැපෑල (සැකසීමේදී ඇතුළත් කළ පරිදි) |
 
-ඔබට `~/.XCompose` සංස්කරණය කිරීමෙන් ඔබේම තවත් එකතු කළ හැකිය, පසුව වෙනස්කම් ලබා ගැනීමට terminal එකේ `omarchy restart xcompose` ධාවනය කරන්න.
+ඔබට `~/.XCompose` සංස්කරණය කිරීමෙන් ඔබේම තවත් එකතු කළ හැකිය, පසුව වෙනස්කම් ලබා ගැනීමට terminal එකේ `sigmaos restart xcompose` ධාවනය කරන්න.

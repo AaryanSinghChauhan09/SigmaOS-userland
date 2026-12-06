@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# omarchy:summary=Launch the Omarchy screensaver on every display.
-# omarchy:args=[force] [options]
+# sigmaos:summary=Launch the SigmaOS screensaver on every display.
+# sigmaos:args=[force] [options]
 
-exec /usr/lib/omarchy-screensaver/omarchy-screensaver "$@"
+exec /usr/lib/sigmaos-screensaver/sigmaos-screensaver "$@"

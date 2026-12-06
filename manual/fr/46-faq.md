@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ La barre affichera automatiquement votre disposition de clavier actuelle dès qu
 Cliquez avec le bouton droit sur l'horloge dans la barre pour faire défiler les formats courants, y compris ceux en 12 heures. Vous pouvez aussi définir le format directement :
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Cela affichera dimanche 10:55 AM.
 
 ### Comment changer de fuseau horaire ?
 
-Lancez _Setup > Region > Timezone_ dans le menu Omarchy et choisissez dans la liste. Si le fuseau horaire est correct mais que l'horloge elle-même a dérivé, _Update > Time_ redémarre la synchronisation de l'heure pour vous.
+Lancez _Setup > Region > Timezone_ dans le menu SigmaOS et choisissez dans la liste. Si le fuseau horaire est correct mais que l'horloge elle-même a dérivé, _Update > Time_ redémarre la synchronisation de l'heure pour vous.
 
 ### Comment changer mon DNS, partager mon Wi-Fi ou vérifier la vitesse de ma connexion ?
 
@@ -36,7 +36,7 @@ Tout cela se trouve dans [réseau](35-networking.md).
 
 ### Comment vérifier la vitesse de mon disque ?
 
-_Trigger > Speed Test > Disk Speed Test_ mesure la vitesse de lecture et d'écriture en temps réel sur votre disque, ou `omarchy disk speedtest` depuis le terminal.
+_Trigger > Speed Test > Disk Speed Test_ mesure la vitesse de lecture et d'écriture en temps réel sur votre disque, ou `sigmaos disk speedtest` depuis le terminal.
 
 ### Comment ajouter une imprimante ?
 
@@ -56,15 +56,15 @@ Les captures d'écran enregistrées vont dans `~/Pictures/Screenshots` par défa
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Vous pouvez faire de même pour les enregistrements d'écran en utilisant `OMARCHY_SCREENRECORD_DIR`.
+Vous pouvez faire de même pour les enregistrements d'écran en utilisant `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap crée automatiquement son répertoire de captures d'écran. Créez vous-même le répertoire des enregistrements d'écran, puis redémarrez Omarchy pour que l'un ou l'autre changement d'environnement prenne effet.
+Omasnap crée automatiquement son répertoire de captures d'écran. Créez vous-même le répertoire des enregistrements d'écran, puis redémarrez SigmaOS pour que l'un ou l'autre changement d'environnement prenne effet.
 
 ### Comment faire fonctionner les haut-parleurs + la webcam sur mon Apple Studio Display ?
 
 On pourrait croire qu'il suffit de brancher l'USB C pour que tout fonctionne, mais ce n'est malheureusement pas le cas. La solution que j'ai trouvée pour que cela fonctionne de manière fiable est d'utiliser [le câble WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Ensuite, les haut-parleurs et la webcam fonctionnent à merveille.
 
-N'oubliez pas que vous disposez d'une commande de luminosité intégrée dans Omarchy pour les écrans Apple (Studio et XDR) à l'aide des touches de luminosité habituelles du clavier.
+N'oubliez pas que vous disposez d'une commande de luminosité intégrée dans SigmaOS pour les écrans Apple (Studio et XDR) à l'aide des touches de luminosité habituelles du clavier.
 
 ### Comment me débarrasser de tous les logiciels superflus ?
 
@@ -72,7 +72,7 @@ Si vous ne voulez pas de programmes comme Obsidian ou LibreOffice ou de toutes l
 
 Lancez _Remove > Package_ pour voir tous les paquets installés. Vous pouvez ensuite sélectionner n'importe quel paquet que vous souhaitez supprimer avec tab, et commencer à supprimer tout ce que vous avez sélectionné avec return.
 
-Et vous pouvez utiliser _Remove > Web App_ depuis le menu Omarchy pour supprimer n'importe laquelle des applications web préinstallées que vous ne voulez pas.
+Et vous pouvez utiliser _Remove > Web App_ depuis le menu SigmaOS pour supprimer n'importe laquelle des applications web préinstallées que vous ne voulez pas.
 
 Ou lancez _Remove > Preinstalls_ pour balayer tous les extras préinstallés — applications web, TUI et applications optionnelles — en une seule fois. Les raccourcis clavier qui les lançaient disparaissent avec elles, vous vous retrouvez donc avec une ardoise vierge de raccourcis à remplir avec les vôtres dans `~/.config/hypr/bindings.lua`.
 

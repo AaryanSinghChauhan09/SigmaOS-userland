@@ -1,14 +1,14 @@
 # Üst Bar
 
-Ekranınızın üstündeki şerit Omarchy barıdır. Üzerine sonradan eklenmiş bir durum çubuğu değil, Omarchy shell'inin bir parçasıdır; menüyü, bildirimleri, OSD açılır pencerelerini ve kilit ekranını da çizen, uzun ömürlü tek Quickshell sürecidir. Bu yüzden her şeyle mükemmel uyumlu tema alır ve bir panel, yeni bir uygulama başlatmak yerine anında açılır.
+Ekranınızın üstündeki şerit SigmaOS barıdır. Üzerine sonradan eklenmiş bir durum çubuğu değil, SigmaOS shell'inin bir parçasıdır; menüyü, bildirimleri, OSD açılır pencerelerini ve kilit ekranını da çizen, uzun ömürlü tek Quickshell sürecidir. Bu yüzden her şeyle mükemmel uyumlu tema alır ve bir panel, yeni bir uygulama başlatmak yerine anında açılır.
 
 Aynı zamanda masaüstünün her zaman ekranda olan tek parçasıdır, bu yüzden o küçük gliflerin ne işe yaradığını bilmeye değer.
 
 ## Varsayılan olarak üzerinde neler var
 
-Barın üç bölümü vardır. Solunda Omarchy logosu (menü başlatıcı) ve çalışma alanı göstergeleri bulunur. Merkezde durum göstergelerini, saati, Elsewhen'u (bir dünya saati), hava durumunu ve bir Omarchy güncelleme rozetini alırsınız. Sağda: sistem tepsisi, klavye düzeni (birden fazla düzen veya giriş yöntemi yapılandırıldığında), agents, bluetooth, ağ, ses, ekran ve güç.
+Barın üç bölümü vardır. Solunda SigmaOS logosu (menü başlatıcı) ve çalışma alanı göstergeleri bulunur. Merkezde durum göstergelerini, saati, Elsewhen'u (bir dünya saati), hava durumunu ve bir SigmaOS güncelleme rozetini alırsınız. Sağda: sistem tepsisi, klavye düzeni (birden fazla düzen veya giriş yöntemi yapılandırıldığında), agents, bluetooth, ağ, ses, ekran ve güç.
 
-Bunlardan birkaçı yalnızca söyleyecek bir şeyleri olduğunda görünür. Klavye düzeni yalnızca birden fazla düzen veya giriş yöntemi yapılandırdıysanız görünür. Güncelleme rozeti yalnızca bekleyen bir Omarchy güncellemesi olduğunda görünür.
+Bunlardan birkaçı yalnızca söyleyecek bir şeyleri olduğunda görünür. Klavye düzeni yalnızca birden fazla düzen veya giriş yöntemi yapılandırdıysanız görünür. Güncelleme rozeti yalnızca bekleyen bir SigmaOS güncellemesi olduğunda görünür.
 
 ## Etrafta tıklamak
 
@@ -16,7 +16,7 @@ Neredeyse her widget sol, sağ ve orta tıklamada bir şey yapar ve birçoğu ka
 
 | Widget | Sol | Sağ | Orta / kaydırma |
 | --- | --- | --- | --- |
-| Menü | Omarchy menüsü | Yeni terminal | — |
+| Menü | SigmaOS menüsü | Yeni terminal | — |
 | Çalışma Alanları | Bu monitörde o çalışma alanına odaklan | — | Kaydırma: sonraki/önceki çalışma alanı |
 | Saat | Takvim açılır penceresi | Etiket biçimini döngüsel olarak değiştir | Orta: saat dilimi seçici |
 | Dünya saati | Dünya saati paneli | Yenile | Orta: yenile |
@@ -30,7 +30,7 @@ Neredeyse her widget sol, sağ ve orta tıklamada bir şey yapar ve birçoğu ka
 | Medya | Oynat/duraklat | Kapak resmi açılır penceresi | Orta: sonraki · kaydırma: önceki/sonraki |
 | Agents | Agents paneli | Agent'ınızı başlatın | Orta: kullanımı yenile |
 | Tepsi | Çekmeceyi göstermek için üzerine gelin | Yönetmek için chevron'a sağ tıklayın | — |
-| Omarchy güncellemesi | Güncellemeyi çalıştır | — | — |
+| SigmaOS güncellemesi | Güncellemeyi çalıştır | — | — |
 
 Bu tablodaki her şey kutudan çıktığı haliyle barınızda değildir. Medya widget'ı (MPRIS şimdi çalıyor, kayan bir parça ve sanatçı bilgisiyle) ve mikrofon widget'ı, ikisi de yerleşik olarak gelir ancak varsayılan olarak kapalıdır — isterseniz aşağıda anlatıldığı gibi ekleyin.
 
@@ -68,7 +68,7 @@ Her panel fare kadar klavyeyi de kabul eder: ok tuşları hareket eder, Return e
 
 **Install → Service** üzerinden eşleşen hizmeti kurduğunuzda barda iki widget daha görünür ve ikisini de bilmeye değer çünkü durum bildirmekten fazlasını yaparlar.
 
-**Tailscale** paneli tailnet'e bağlanır ve bağlantıyı keser, hesaplar arasında geçiş yapar ve bir çıkış düğümü seçer (kendi makineleriniz ve Mullvad bölgeleri de o listede görünür). Ayrıca makinelerinize göz atar — ve biri seçiliyken, `s` ona Taildrop üzerinden dosya gönderir, bu da bir dosyayı telefonunuza veya başka bir dizüstü bilgisayara taşımanın en hızlı yoludur. `c` makinenin IP adresini, `n` adını ve `d` tam DNS adını kopyalar. İsterseniz tıklamak için her makine satırında bir gönder düğmesi de vardır. Aynı şey terminalden `omarchy tailscale send <machine> [file...]` şeklindedir.
+**Tailscale** paneli tailnet'e bağlanır ve bağlantıyı keser, hesaplar arasında geçiş yapar ve bir çıkış düğümü seçer (kendi makineleriniz ve Mullvad bölgeleri de o listede görünür). Ayrıca makinelerinize göz atar — ve biri seçiliyken, `s` ona Taildrop üzerinden dosya gönderir, bu da bir dosyayı telefonunuza veya başka bir dizüstü bilgisayara taşımanın en hızlı yoludur. `c` makinenin IP adresini, `n` adını ve `d` tam DNS adını kopyalar. İsterseniz tıklamak için her makine satırında bir gönder düğmesi de vardır. Aynı şey terminalden `sigmaos tailscale send <machine> [file...]` şeklindedir.
 
 **Dropbox** paneli girişi yönetir, ne kadar depolama kullandığınızı gösterir ve yakın zamanda senkronize edilen dosyaları listeler.
 
@@ -95,19 +95,19 @@ Bir menüden seçmeyi tercih ederseniz, **Appearance → Menu Bar** konum seçen
 Aynı şeylerin komutları da vardır, ki bu bir [dotfiles](31-dotfiles.md) kurulumu için istediğiniz şeydir:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Bir widget'ı tamamen eklemek veya kaldırmak için plugin komutlarını kullanın. `omarchy plugin list`, shell'in bildiği her widget'ı kimliğiyle birlikte yazdırır ve ardından:
+Bir widget'ı tamamen eklemek veya kaldırmak için plugin komutlarını kullanın. `sigmaos plugin list`, shell'in bildiği her widget'ı kimliğiyle birlikte yazdırır ve ardından:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Barı gizleme
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Yapılandırma dosyası
 
-Hepsi `~/.config/omarchy/shell.json` içinde, `bar` anahtarı altında saklanır. İşte kırpılmış bir sürümü:
+Hepsi `~/.config/sigmaos/shell.json` içinde, `bar` anahtarı altında saklanır. İşte kırpılmış bir sürümü:
 
 ```json
 {
@@ -125,20 +125,20 @@ Hepsi `~/.config/omarchy/shell.json` içinde, `bar` anahtarı altında saklanır
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Her widget, beş düzen dizisinden birindeki bir girdidir ve ayarları o girdinin üzerinde satır içi olarak bulunur — ayrı bir ayar dosyası ve `config` alt nesnesi yoktur. Saatin `format`, `formatAlt` (sağ tıklamanın döngüsel olarak geçtiği şey) ve `verticalFormat` değerlerinin hepsi tam orada, `{ "id": "omarchy.clock" }` üzerinde yaşar.
+Her widget, beş düzen dizisinden birindeki bir girdidir ve ayarları o girdinin üzerinde satır içi olarak bulunur — ayrı bir ayar dosyası ve `config` alt nesnesi yoktur. Saatin `format`, `formatAlt` (sağ tıklamanın döngüsel olarak geçtiği şey) ve `verticalFormat` değerlerinin hepsi tam orada, `{ "id": "sigmaos.clock" }` üzerinde yaşar.
 
 `center`, barın ortasındaki kutudur: içindeki her şey ekranda tek bir grup olarak ortalanır. `centerBegin` ve `centerEnd`, kutunun iki yanına asılır, bu da hava durumu ve güncelleme rozeti gelip giderken bile saatin tam ortada kalmasını sağlar. `center` içine birden fazla widget koyarsanız birlikte ortalanırlar; boş bırakırsanız `centerBegin` ve `centerEnd` barın ortasında buluşur.
 
-İçselleştirmeye değer bir kural: **kendi `shell.json` dosyanıza sahip olduğunuzda, o kanoniktir**. Bir şeyi özelleştirene kadar shell, Omarchy'nin varsayılan dosyasını okur. Bir widget'ı sürüklediğiniz, `omarchy bar` çalıştırdığınız veya dosyayı kendiniz düzenlediğiniz anda, o artık sizindir — derin birleştirme yoktur, bu yüzden gelecekteki Omarchy sürümlerindeki yeni varsayılan widget'lar barınızda otomatik olarak görünmez. Temiz bir sayfa istediğinizde `omarchy bar defaults`, gelen düzeni geri koyar.
+İçselleştirmeye değer bir kural: **kendi `shell.json` dosyanıza sahip olduğunuzda, o kanoniktir**. Bir şeyi özelleştirene kadar shell, SigmaOS'nin varsayılan dosyasını okur. Bir widget'ı sürüklediğiniz, `sigmaos bar` çalıştırdığınız veya dosyayı kendiniz düzenlediğiniz anda, o artık sizindir — derin birleştirme yoktur, bu yüzden gelecekteki SigmaOS sürümlerindeki yeni varsayılan widget'lar barınızda otomatik olarak görünmez. Temiz bir sayfa istediğinizde `sigmaos bar defaults`, gelen düzeni geri koyar.
 
 Aynı dosya, boşta kalma sürelerinizi de üst seviyede, `bar` anahtarının dışında tutar: `idle.screensaver` ve `idle.lock`, ikisi de boşta kaldığınızdan bu yana geçen saniye cinsindendir. Böylece varsayılan ekran koruyucu 150 saniyede devreye girer ve kilit 300 saniyede.

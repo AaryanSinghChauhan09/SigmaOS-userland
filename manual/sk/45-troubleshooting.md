@@ -2,23 +2,23 @@
 
 ### Pokazil som si systém aktualizáciou!
 
-Najprv skúste [vrátiť systém](47-system-snapshots.md) na verziu pred vašou nedávnou aktualizáciou. Ak to nepomôže, použite `omarchy-debug` a podeľte sa o svoj problém na #omarchy-help na Discorde. A ak zlyhá aj to, môžete preinštalovať predvolené konfigurácie a balíčky pomocou `omarchy-reinstall`.
+Najprv skúste [vrátiť systém](47-system-snapshots.md) na verziu pred vašou nedávnou aktualizáciou. Ak to nepomôže, použite `sigmaos-debug` a podeľte sa o svoj problém na #sigmaos-help na Discorde. A ak zlyhá aj to, môžete preinštalovať predvolené konfigurácie a balíčky pomocou `sigmaos-reinstall`.
 
 ### Prečo sú niektoré aplikácie na mojej obrazovke také veľké?
 
-Omarchy predpokladá 2x displej s vysokým rozlíšením, takže nastavuje `GDK_SCALE` na 2, kým si v paneli monitorov nevyberiete mierku. Ak máte 1x displej a aplikácie GTK alebo X11 vyzerajú nadrozmerné, vyberte preň 1x v paneli monitorov alebo pridajte `hl.env("GDK_SCALE", "1")` do `~/.config/hypr/monitors.lua` (a potom reštartujte každú aplikáciu, ktorá je nadrozmerná). Pozrite si [manuál o monitoroch](33-monitors.md).
+SigmaOS predpokladá 2x displej s vysokým rozlíšením, takže nastavuje `GDK_SCALE` na 2, kým si v paneli monitorov nevyberiete mierku. Ak máte 1x displej a aplikácie GTK alebo X11 vyzerajú nadrozmerné, vyberte preň 1x v paneli monitorov alebo pridajte `hl.env("GDK_SCALE", "1")` do `~/.config/hypr/monitors.lua` (a potom reštartujte každú aplikáciu, ktorá je nadrozmerná). Pozrite si [manuál o monitoroch](33-monitors.md).
 
 V Spotify môžete použiť `Ctrl + Minus` na zmenšenie používateľského rozhrania (a `Ctrl + Plus` na jeho zväčšenie).
 
 ### Prečo mi prestali fungovať všetky klávesové skratky s klávesom Super?
 
-Na niektorých laptopoch ASUS ROG a TUF je `Fn + Super` ľahko prehliadnuteľná kombinácia, ktorá prepína firmvérový zámok klávesu Windows (určený na hranie, aby ste omylom neodišli z hry). Na obrazovke sa nič neukáže, že sa to stalo. Kým je zámok zapnutý, Super nevysiela vôbec nič — takže každá skratka v Omarchy, ktorá používa Super, jednoducho prestane fungovať a vyzerá to, akoby sa pokazil Hyprland.
+Na niektorých laptopoch ASUS ROG a TUF je `Fn + Super` ľahko prehliadnuteľná kombinácia, ktorá prepína firmvérový zámok klávesu Windows (určený na hranie, aby ste omylom neodišli z hry). Na obrazovke sa nič neukáže, že sa to stalo. Kým je zámok zapnutý, Super nevysiela vôbec nič — takže každá skratka v SigmaOS, ktorá používa Super, jednoducho prestane fungovať a vyzerá to, akoby sa pokazil Hyprland.
 
 Stlačte `Fn + Super` raz, skôr než sa začnete hrabať v `~/.config/hypr/`, a ak to Super nevráti späť, stlačte to znova, aby ste nenechali zámok zapnutý. Toto nie je Fn-lock, ktorý mení len to, čo robí rad F-klávesov.
 
 ### Moje Wi-Fi, Bluetooth, audio alebo trackpad práve prestali fungovať
 
-Skôr než reštartujete počítač, skúste reštartovať len problematický podsystém samostatne. _Update > Hardware_ v menu Omarchy obsahuje Wi-Fi, Bluetooth, Audio a Trackpad a opätovné načítanie jedného z nich vyrieši väčšinu situácií typu „pred piatimi minútami to fungovalo“ — headset Bluetooth, ktorý sa nechce znova pripojiť, trackpad, ktorý po uspaní prestal reagovať, zvuk, ktorý zmizol, keď ste odpojili monitor.
+Skôr než reštartujete počítač, skúste reštartovať len problematický podsystém samostatne. _Update > Hardware_ v menu SigmaOS obsahuje Wi-Fi, Bluetooth, Audio a Trackpad a opätovné načítanie jedného z nich vyrieši väčšinu situácií typu „pred piatimi minútami to fungovalo“ — headset Bluetooth, ktorý sa nechce znova pripojiť, trackpad, ktorý po uspaní prestal reagovať, zvuk, ktorý zmizol, keď ste odpojili monitor.
 
 ### Prečo moje externé reproduktory nehrajú?
 
@@ -26,7 +26,7 @@ Pravdepodobne preto, že nie sú nastavené ako primárny výstup. Kliknite na i
 
 ### Reproduktory môjho laptopu znejú divne
 
-Na niektorých laptopoch Omarchy automaticky použije ladenie reproduktorov, ktoré koriguje frekvenčnú odozvu vstavaných reproduktorov. `omarchy audio tuning status` vám povie, či je nejaké na vašom počítači aktívne, a `omarchy audio tuning off` ho vypne, ak chcete radšej počuť reproduktory bez úprav.
+Na niektorých laptopoch SigmaOS automaticky použije ladenie reproduktorov, ktoré koriguje frekvenčnú odozvu vstavaných reproduktorov. `sigmaos audio tuning status` vám povie, či je nejaké na vašom počítači aktívne, a `sigmaos audio tuning off` ho vypne, ak chcete radšej počuť reproduktory bez úprav.
 
 ### Prečo sa nemôžem prihlásiť ani použiť sudo so svojím heslom?
 

@@ -6,7 +6,7 @@ vim 스타일 편집이 완전히 처음이라면 YouTube에서 [ThePrimeagen의
 
 Neovim은 기본적으로 무한히 설정할 수 있습니다. 정말 제대로 파고들고 싶다면 Neovim 설정을 처음부터 직접 만들 수도 있습니다. [Typecraft의 Neovim을 처음부터 설정하는 훌륭한 강좌](https://www.youtube.com/watch?v=zHTeCSVAFNY)가 있습니다. 그리고 [ThePrimeagen의 강좌도 있습니다](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-하지만 Omarchy에는 완성된 Neovim 설정 — `omarchy-nvim` 패키지 — 가 함께 제공되며, 설정 한 줄 작성하지 않고도 기본 상태에서 가능한 최고의 모습을 보여 주도록 정성껏 다듬어졌습니다! Neovim 플러그인과 설정의 배포판인 [LazyVim](https://www.lazyvim.org/)을 기반으로 만들어졌습니다. 정말 훌륭합니다.
+하지만 SigmaOS에는 완성된 Neovim 설정 — `sigmaos-nvim` 패키지 — 가 함께 제공되며, 설정 한 줄 작성하지 않고도 기본 상태에서 가능한 최고의 모습을 보여 주도록 정성껏 다듬어졌습니다! Neovim 플러그인과 설정의 배포판인 [LazyVim](https://www.lazyvim.org/)을 기반으로 만들어졌습니다. 정말 훌륭합니다.
 
 ## LazyVim 기본 사항
 

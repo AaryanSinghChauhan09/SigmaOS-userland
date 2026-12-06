@@ -2,11 +2,11 @@
 Operation = Install
 Operation = Upgrade
 Type = Package
-Target = omarchy-settings
-Target = omarchy-settings-dev
+Target = sigmaos-settings
+Target = sigmaos-settings-dev
 
 [Action]
-Description = Reloading Hyprland after Omarchy settings update...
+Description = Reloading Hyprland after SigmaOS settings update...
 When = PostTransaction
-Depends = omarchy
-Exec = /usr/bin/omarchy-hyprland-reload-guard resume
+Depends = sigmaos
+Exec = /usr/bin/sigmaos-hyprland-reload-guard resume

@@ -2,7 +2,7 @@
 
 I vanliga fall på Linux behöver du `Ctrl + Shift + C/V` för att kopiera och klistra in i terminalen och `Ctrl + C/V` för att göra det överallt annars. Det är svårt att vänja sig vid för alla som inte är födda och uppvuxna med Linux! Det är också bytet från super till ctrl, om du kommer från Mac.
 
-Omarchy löser båda problemen med enhetliga snabbtangenter för urklippet som fungerar (nästan) överallt. De är:
+SigmaOS löser båda problemen med enhetliga snabbtangenter för urklippet som fungerar (nästan) överallt. De är:
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Använd `Super + A` och sedan `Super + C` för att kopiera allt i ett fokuserat 
 
 ### Urklippshistorik
 
-Urklippshistoriken tillhandahålls av Omarchy-skalet och fungerar för både text och bilder. Du öppnar den med `Super + Ctrl + V` och väljer din post med retur, vilket klistrar in den direkt i appen du var i. Använd `Shift + Return` för att bara kopiera den till urklippet, `Alt + Return` för att öppna den, `Delete` för att ta bort den från historiken och `Shift + Delete` för att rensa hela historiken.
+Urklippshistoriken tillhandahålls av SigmaOS-skalet och fungerar för både text och bilder. Du öppnar den med `Super + Ctrl + V` och väljer din post med retur, vilket klistrar in den direkt i appen du var i. Använd `Shift + Return` för att bara kopiera den till urklippet, `Alt + Return` för att öppna den, `Delete` för att ta bort den från historiken och `Shift + Delete` för att rensa hela historiken.
 
  ![clipboard-history](images/clipboard-history.webp)
 

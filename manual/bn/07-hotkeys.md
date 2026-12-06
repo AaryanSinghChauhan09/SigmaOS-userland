@@ -8,7 +8,7 @@
 
 | প্লেন | সেখানে যা থাকে | উদাহরণ |
 | --- | --- | --- |
-| `Super + key` | সিস্টেম: উইন্ডো, ওয়ার্কস্পেস, লেআউট এবং মূল মেনু | `Super + Space` Omarchy মেনু, `Super + W` উইন্ডো বন্ধ করুন, `Super + F` ফুল স্ক্রিন |
+| `Super + key` | সিস্টেম: উইন্ডো, ওয়ার্কস্পেস, লেআউট এবং মূল মেনু | `Super + Space` SigmaOS মেনু, `Super + W` উইন্ডো বন্ধ করুন, `Super + F` ফুল স্ক্রিন |
 | `Super + Shift + key` | অ্যাপ | `Super + Shift + B` ব্রাউজার, `Super + Shift + E` ইমেল, `Super + Shift + N` এডিটর |
 | `Super + Ctrl + key` | প্যানেল এবং সিস্টেম মেনু | `Super + Ctrl + A` অডিও, `Super + Ctrl + N` নেটওয়ার্ক, `Super + Ctrl + C` ক্যাপচার মেনু |
 | `Super + Ctrl + Alt + key` | দ্রুত কাজ এবং নোটিশ | `Super + Ctrl + Alt + T` সময় দেখান, `Super + Ctrl + Alt + B` ব্যাটারি, `Super + Ctrl + Alt + C` স্ক্রিনশট |
@@ -34,7 +34,7 @@
 
 | হটকি | কাজ |
 | ----------------------- | --------------------- |
-| `Super + Space` | Omarchy মেনু (অ্যাপ এবং অন্য সবকিছু) |
+| `Super + Space` | SigmaOS মেনু (অ্যাপ এবং অন্য সবকিছু) |
 | `Super + Alt + Space` | অ্যাপ গ্রিড |
 | `Super + Escape` | সিস্টেম মেনু (সাসপেন্ড, রিস্টার্ট, ইত্যাদি) |
 | `Super + Ctrl + L` | কম্পিউটার লক করুন |
@@ -123,7 +123,7 @@
 | `Super + Ctrl + .` | মিডিয়া ট্রান্সকোড করুন |
 | `Super + Shift + Ctrl + A` | আপনার ডিফল্ট এজেন্ট শুরু করুন |
 | `Power` key | সিস্টেম মেনু |
-| `Super + Shift + Copilot` key | Omarchy মেনু |
+| `Super + Shift + Copilot` key | SigmaOS মেনু |
 
 ## সমন্বয়
 
@@ -189,7 +189,7 @@
 | `Super + V` | পেস্ট |
 | `Super + Ctrl + V` | ক্লিপবোর্ড ম্যানেজার |
 
-সাধারণত Linux-এ, টার্মিনালে কপি ও পেস্ট করতে আপনার `Ctrl + Shift + C/V` লাগে এবং অন্য সব জায়গায় করতে `Ctrl + C/V` লাগে। এই Omarchy একীভূত ক্লিপবোর্ড হটকিগুলো সব জায়গায় কাজ করে।
+সাধারণত Linux-এ, টার্মিনালে কপি ও পেস্ট করতে আপনার `Ctrl + Shift + C/V` লাগে এবং অন্য সব জায়গায় করতে `Ctrl + C/V` লাগে। এই SigmaOS একীভূত ক্লিপবোর্ড হটকিগুলো সব জায়গায় কাজ করে।
 
 ## ক্যাপচার
 
@@ -211,7 +211,7 @@
 
 স্ক্রিনরেকর্ডিংয়ের ক্ষেত্রে, হটকিটি প্রথমে জিজ্ঞেস করে আপনি কোন অডিও চান, তারপর রেকর্ডিং শুরু করে। থামাতে আবার চাপুন। বিস্তারিত জানতে [স্ক্রিনশট এবং রেকর্ডিং](12-screenshots-recording.md) দেখুন।
 
-সব ক্যাপচার বিকল্প Omarchy মেনুতে (`Super + Space`) _Trigger > Capture_-এর অধীনেও পাওয়া যায়।
+সব ক্যাপচার বিকল্প SigmaOS মেনুতে (`Super + Space`) _Trigger > Capture_-এর অধীনেও পাওয়া যায়।
 
 ## নোটিফিকেশন
 
@@ -233,9 +233,9 @@
 | `Super + Backspace` | একটি উইন্ডোতে স্বচ্ছতা টগল করুন |
 | `Super + Ctrl + Backspace` | একক-উইন্ডো বর্গাকার অনুপাত টগল করুন |
 
-অতিরিক্ত ব্যাকগ্রাউন্ড ছবি `~/.config/omarchy/backgrounds/<theme name>`-এ থাকে। Omarchy মেনুতে _Install > Style > Background_ দিয়েও পাওয়া যায়।
+অতিরিক্ত ব্যাকগ্রাউন্ড ছবি `~/.config/sigmaos/backgrounds/<theme name>`-এ থাকে। SigmaOS মেনুতে _Install > Style > Background_ দিয়েও পাওয়া যায়।
 
-সব স্টাইল বিকল্প Omarchy মেনুতে (`Super + Space`) _Appearance_-এর অধীনেও পাওয়া যায়।
+সব স্টাইল বিকল্প SigmaOS মেনুতে (`Super + Space`) _Appearance_-এর অধীনেও পাওয়া যায়।
 
 ## টগল
 
@@ -336,7 +336,7 @@
 
 ## Ghostty টার্মিনাল
 
-Ghostty টার্মিনাল Omarchy মেনু দিয়ে _Install > Terminal_ ব্যবহার করে ইনস্টল করা হয়।
+Ghostty টার্মিনাল SigmaOS মেনু দিয়ে _Install > Terminal_ ব্যবহার করে ইনস্টল করা হয়।
 
 | হটকি | কাজ |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Ghostty টার্মিনাল Omarchy মেনু দিয়ে _Instal
 | `Shift + CapsLock Space N` | আপনার নাম (সেটআপে যেমন লিখেছিলেন) |
 | `Shift + CapsLock Space E` | আপনার ইমেল (সেটআপে যেমন লিখেছিলেন) |
 
-আপনি `~/.XCompose` সম্পাদনা করে নিজের আরো যোগ করতে পারেন, তারপর পরিবর্তনগুলো কার্যকর করতে টার্মিনালে `omarchy restart xcompose` চালান।
+আপনি `~/.XCompose` সম্পাদনা করে নিজের আরো যোগ করতে পারেন, তারপর পরিবর্তনগুলো কার্যকর করতে টার্মিনালে `sigmaos restart xcompose` চালান।

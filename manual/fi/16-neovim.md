@@ -6,7 +6,7 @@ Jos vim-tyylinen muokkaaminen on sinulle täysin uutta, suosittelen tutustumaan 
 
 Neovim on käytännössä loputtomasti muokattavissa. Jos haluat oikeasti mennä äärimmäisyyksiin, voit luoda oman Neovim-kokoonpanosi alusta asti. Typecraftilta löytyy loistava kurssi [Neovimin käyttöönotosta alusta asti](https://www.youtube.com/watch?v=zHTeCSVAFNY). Ja [ThePrimeagenilla on myös sellainen](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Mutta Omarchyn mukana tulee täydellinen Neovim-kokoonpano — `omarchy-nvim`-paketti — joka on hiottu rakkaudella näyttämään parhaat puolet siitä, mikä on mahdollista suoraan käyttövalmiina. Ilman että sinun tarvitsee kirjoittaa riviäkään konfiguraatiota! Se on rakennettu [LazyVimin](https://www.lazyvim.org/) päälle, joka on Neovim-lisäosien ja -kokoonpanojen jakelu. Se on mahtava.
+Mutta SigmaOSn mukana tulee täydellinen Neovim-kokoonpano — `sigmaos-nvim`-paketti — joka on hiottu rakkaudella näyttämään parhaat puolet siitä, mikä on mahdollista suoraan käyttövalmiina. Ilman että sinun tarvitsee kirjoittaa riviäkään konfiguraatiota! Se on rakennettu [LazyVimin](https://www.lazyvim.org/) päälle, joka on Neovim-lisäosien ja -kokoonpanojen jakelu. Se on mahtava.
 
 ## LazyVimin perusteet
 

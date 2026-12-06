@@ -8,7 +8,7 @@
 
 | プレーン | そこにあるもの | 例 |
 | --- | --- | --- |
-| `Super + key` | システム：ウィンドウ、ワークスペース、レイアウト、コアメニュー | `Super + Space` Omarchy メニュー、`Super + W` ウィンドウを閉じる、`Super + F` 全画面 |
+| `Super + key` | システム：ウィンドウ、ワークスペース、レイアウト、コアメニュー | `Super + Space` SigmaOS メニュー、`Super + W` ウィンドウを閉じる、`Super + F` 全画面 |
 | `Super + Shift + key` | アプリ | `Super + Shift + B` ブラウザ、`Super + Shift + E` メール、`Super + Shift + N` エディター |
 | `Super + Ctrl + key` | パネルとシステムメニュー | `Super + Ctrl + A` オーディオ、`Super + Ctrl + N` ネットワーク、`Super + Ctrl + C` キャプチャメニュー |
 | `Super + Ctrl + Alt + key` | クイックアクションと通知 | `Super + Ctrl + Alt + T` 時刻を表示、`Super + Ctrl + Alt + B` バッテリー、`Super + Ctrl + Alt + C` スクリーンショット |
@@ -34,7 +34,7 @@
 
 | ホットキー                  | 機能              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy メニュー（アプリとその他すべて）    |
+| `Super + Space`           | SigmaOS メニュー（アプリとその他すべて）    |
 | `Super + Alt + Space` | アプリグリッド |
 | `Super + Escape` | システムメニュー（サスペンド、再起動など）  |
 | `Super + Ctrl + L` | コンピュータをロック |
@@ -123,7 +123,7 @@
 | `Super + Ctrl + .` | メディアをトランスコード |
 | `Super + Shift + Ctrl + A` | デフォルトのエージェントを起動 |
 | `Power` key | システムメニュー |
-| `Super + Shift + Copilot` key | Omarchy メニュー |
+| `Super + Shift + Copilot` key | SigmaOS メニュー |
 
 ## 調整
 
@@ -189,7 +189,7 @@
 | `Super + V`           | 貼り付け    |
 | `Super + Ctrl + V`           | クリップボードマネージャー    |
 
-Linux では通常、ターミナルでコピー＆ペーストするには `Ctrl + Shift + C/V` が必要で、それ以外では `Ctrl + C/V` が必要だ。これらの Omarchy のユニバーサルクリップボードのホットキーは、どこでも機能する。
+Linux では通常、ターミナルでコピー＆ペーストするには `Ctrl + Shift + C/V` が必要で、それ以外では `Ctrl + C/V` が必要だ。これらの SigmaOS のユニバーサルクリップボードのホットキーは、どこでも機能する。
 
 ## キャプチャ
 
@@ -211,7 +211,7 @@ Linux では通常、ターミナルでコピー＆ペーストするには `Ctr
 
 画面録画では、このホットキーを押すとまずどの音声を使うか尋ねられ、次に録画が始まる。もう一度押すと停止する。詳細は[スクリーンショットと録画](12-screenshots-recording.md)を参照。
 
-すべてのキャプチャオプションは、Omarchy メニュー（`Super + Space`）の _Trigger > Capture_ からも利用できる。
+すべてのキャプチャオプションは、SigmaOS メニュー（`Super + Space`）の _Trigger > Capture_ からも利用できる。
 
 ## 通知
 
@@ -233,9 +233,9 @@ Linux では通常、ターミナルでコピー＆ペーストするには `Ctr
 | `Super + Backspace` | ウィンドウの透明度を切り替え |
 | `Super + Ctrl + Backspace` | 単一ウィンドウの正方形アスペクトを切り替え |
 
-追加の背景画像は `~/.config/omarchy/backgrounds/<theme name>` にある。Omarchy メニューの _Install > Style > Background_ からも利用できる。
+追加の背景画像は `~/.config/sigmaos/backgrounds/<theme name>` にある。SigmaOS メニューの _Install > Style > Background_ からも利用できる。
 
-すべてのスタイルオプションは、Omarchy メニュー（`Super + Space`）の _Appearance_ からも利用できる。
+すべてのスタイルオプションは、SigmaOS メニュー（`Super + Space`）の _Appearance_ からも利用できる。
 
 ## 切り替え
 
@@ -336,7 +336,7 @@ Linux では通常、ターミナルでコピー＆ペーストするには `Ctr
 
 ## Ghostty ターミナル
 
-Ghostty ターミナルは、Omarchy メニューの _Install > Terminal_ を使ってインストールする。
+Ghostty ターミナルは、SigmaOS メニューの _Install > Terminal_ を使ってインストールする。
 
 | ホットキー                  | 機能              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Ghostty ターミナルは、Omarchy メニューの _Install > Terminal_ を使
 | `Shift + CapsLock Space N` | あなたの名前（セットアップ時に入力したもの）  |
 | `Shift + CapsLock Space E` | あなたのメールアドレス（セットアップ時に入力したもの）  |
 
-`~/.XCompose` を編集してさらに自分のものを追加でき、その後ターミナルで `omarchy restart xcompose` を実行すると変更が反映される。
+`~/.XCompose` を編集してさらに自分のものを追加でき、その後ターミナルで `sigmaos restart xcompose` を実行すると変更が反映される。

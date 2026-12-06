@@ -10,7 +10,7 @@
  *
  * Uses JSON mode to capture structured output from subagents.
  *
- * Adapted from pi's examples/extensions/subagent for Omarchy: it ships its
+ * Adapted from pi's examples/extensions/subagent for SigmaOS: it ships its
  * own agents (see agents.ts), tells the model which agents there are and when
  * to delegate, adds what the subagents spent to the session's usage, and
  * doesn't offer itself inside a subagent, so delegation stays one level deep.
@@ -39,7 +39,7 @@ import { Type } from "typebox";
 import { type AgentConfig, type AgentScope, type AgentSource, discoverAgents } from "./agents.ts";
 
 // Set on every subagent process, so a subagent gets no subagent tool of its own.
-const SUBAGENT_ENV = "OMARCHY_PI_SUBAGENT";
+const SUBAGENT_ENV = "SIGMAOS_PI_SUBAGENT";
 
 const MAX_PARALLEL_TASKS = 8;
 const MAX_CONCURRENCY = 4;

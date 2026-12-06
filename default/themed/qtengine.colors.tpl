@@ -9,8 +9,8 @@
 # not.
 
 [General]
-ColorScheme=Omarchy
-Name=Omarchy
+ColorScheme=SigmaOS
+Name=SigmaOS
 
 [KDE]
 contrast=0

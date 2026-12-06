@@ -2,7 +2,7 @@
 
 De obicei pe Linux, ai nevoie de `Ctrl + Shift + C/V` ca să dai copy'n'paste în terminal și de `Ctrl + C/V` ca să faci asta peste tot în rest. E greu să te obișnuiești cu asta dacă nu te-ai născut și nu ai crescut pe Linux! La fel și trecerea de la super la ctrl, dacă vii de pe Mac.
 
-Omarchy rezolvă ambele probleme cu scurtături unificate pentru clipboard care funcționează (aproape) peste tot. Acestea sunt:
+SigmaOS rezolvă ambele probleme cu scurtături unificate pentru clipboard care funcționează (aproape) peste tot. Acestea sunt:
 
 | Scurtătură | Comandă |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Folosește `Super + A`, apoi `Super + C` ca să copiezi tot dintr-un câmp de te
 
 ### Istoricul clipboardului
 
-Istoricul clipboardului este oferit de shell-ul Omarchy și funcționează atât pentru text, cât și pentru imagini. Îl declanșezi cu `Super + Ctrl + V` și îți selectezi intrarea cu return, care o lipește direct în aplicația în care erai. Folosește `Shift + Return` doar ca să o copiezi în clipboard, `Alt + Return` ca să o deschizi, `Delete` ca să o elimini din istoric și `Shift + Delete` ca să ștergi tot istoricul.
+Istoricul clipboardului este oferit de shell-ul SigmaOS și funcționează atât pentru text, cât și pentru imagini. Îl declanșezi cu `Super + Ctrl + V` și îți selectezi intrarea cu return, care o lipește direct în aplicația în care erai. Folosește `Shift + Return` doar ca să o copiezi în clipboard, `Alt + Return` ca să o deschizi, `Delete` ca să o elimini din istoric și `Shift + Delete` ca să ștergi tot istoricul.
 
  ![clipboard-history](images/clipboard-history.webp)
 

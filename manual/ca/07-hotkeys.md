@@ -8,7 +8,7 @@ Cada drecera de teclat es troba en un pla, definit pels seus modificadors, i cad
 
 | Pla | Què hi ha | Exemples |
 | --- | --- | --- |
-| `Super + key` | El sistema: finestres, espais de treball, disposicions i menús principals | `Super + Space` menú d'Omarchy, `Super + W` tanca la finestra, `Super + F` pantalla completa |
+| `Super + key` | El sistema: finestres, espais de treball, disposicions i menús principals | `Super + Space` menú d'SigmaOS, `Super + W` tanca la finestra, `Super + F` pantalla completa |
 | `Super + Shift + key` | Aplicacions | `Super + Shift + B` navegador, `Super + Shift + E` correu electrònic, `Super + Shift + N` editor |
 | `Super + Ctrl + key` | Panells i menús del sistema | `Super + Ctrl + A` àudio, `Super + Ctrl + N` xarxa, `Super + Ctrl + C` menú de captura |
 | `Super + Ctrl + Alt + key` | Accions ràpides i avisos | `Super + Ctrl + Alt + T` mostra l'hora, `Super + Ctrl + Alt + B` bateria, `Super + Ctrl + Alt + C` captura de pantalla |
@@ -34,7 +34,7 @@ Si una drecera per defecte no t'escau (per exemple, vols `Super + Shift + S` per
 
 | Drecera                  | Funció              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Menú d'Omarchy (aplicacions i tota la resta)    |
+| `Super + Space`           | Menú d'SigmaOS (aplicacions i tota la resta)    |
 | `Super + Alt + Space` | Graella d'aplicacions |
 | `Super + Escape` | Menú del sistema (suspèn, reinicia, etc.)  |
 | `Super + Ctrl + L` | Bloqueja l'ordinador |
@@ -123,7 +123,7 @@ Les dreceres de redimensionament fan servir les tecles físiques `code:20` i `co
 | `Super + Ctrl + .` | Transcodifica contingut multimèdia |
 | `Super + Shift + Ctrl + A` | Inicia el teu agent per defecte |
 | `Power` tecla | Menú del sistema |
-| `Super + Shift + Copilot` tecla | Menú d'Omarchy |
+| `Super + Shift + Copilot` tecla | Menú d'SigmaOS |
 
 ## Ajustos
 
@@ -189,7 +189,7 @@ Canvia/afegeix combinacions a `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Enganxa    |
 | `Super + Ctrl + V`           | Gestor del porta-retalls    |
 
-Normalment a Linux, necessites `Ctrl + Shift + C/V` per copiar i enganxar al terminal i `Ctrl + C/V` per fer-ho a tot arreu. Aquestes dreceres unificades de porta-retalls d'Omarchy funcionen a tot arreu.
+Normalment a Linux, necessites `Ctrl + Shift + C/V` per copiar i enganxar al terminal i `Ctrl + C/V` per fer-ho a tot arreu. Aquestes dreceres unificades de porta-retalls d'SigmaOS funcionen a tot arreu.
 
 ## Captura
 
@@ -211,7 +211,7 @@ Normalment a Linux, necessites `Ctrl + Shift + C/V` per copiar i enganxar al ter
 
 Amb les gravacions de pantalla, la drecera primer pregunta quin àudio vols i després comença a gravar. Prem-la de nou per aturar-la. Consulta [captures de pantalla i gravació](12-screenshots-recording.md) per als detalls.
 
-Totes les opcions de captura també són accessibles a _Trigger > Capture_ al menú d'Omarchy (`Super + Space`).
+Totes les opcions de captura també són accessibles a _Trigger > Capture_ al menú d'SigmaOS (`Super + Space`).
 
 ## Notificacions
 
@@ -233,9 +233,9 @@ Totes les opcions de captura també són accessibles a _Trigger > Capture_ al me
 | `Super + Backspace` | Alterna la transparència en una finestra |
 | `Super + Ctrl + Backspace` | Alterna l'aspecte quadrat d'una sola finestra |
 
-Les imatges de fons addicionals es troben a `~/.config/omarchy/backgrounds/<theme name>`. També disponible via _Install > Style > Background_ al menú d'Omarchy.
+Les imatges de fons addicionals es troben a `~/.config/sigmaos/backgrounds/<theme name>`. També disponible via _Install > Style > Background_ al menú d'SigmaOS.
 
-Totes les opcions d'estil també són accessibles a _Appearance_ al menú d'Omarchy (`Super + Space`).
+Totes les opcions d'estil també són accessibles a _Appearance_ al menú d'SigmaOS (`Super + Space`).
 
 ## Commutadors
 
@@ -336,7 +336,7 @@ Aquestes funcions s'han d'executar dins d'una sessió de Tmux.
 
 ## Terminal Ghostty
 
-El terminal Ghostty s'instal·la amb _Install > Terminal_ mitjançant el menú d'Omarchy.
+El terminal Ghostty s'instal·la amb _Install > Terminal_ mitjançant el menú d'SigmaOS.
 
 | Drecera                  | Funció              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Pots fer servir `Super + Ctrl + E` per mostrar un selector d'emojis complet que 
 | `Shift + CapsLock Space N` | El teu nom (tal com el vas introduir durant la configuració)  |
 | `Shift + CapsLock Space E` | El teu correu electrònic (tal com el vas introduir durant la configuració)  |
 
-Pots afegir-ne més de teus editant `~/.XCompose` i després executant `omarchy restart xcompose` al terminal perquè els canvis siguin detectats.
+Pots afegir-ne més de teus editant `~/.XCompose` i després executant `sigmaos restart xcompose` al terminal perquè els canvis siguin detectats.

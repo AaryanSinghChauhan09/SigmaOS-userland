@@ -1,15 +1,15 @@
 #!/bin/bash
 
-# omarchy:summary=Restore channel and regional pacman defaults in an installed target
-# omarchy:args=<stable|rc|edge> [target-root] | --render <stable|rc|edge> <output-dir> [target-root]
-# omarchy:requires-sudo=true
-# omarchy:hidden=true
+# sigmaos:summary=Restore channel and regional pacman defaults in an installed target
+# sigmaos:args=<stable|rc|edge> [target-root] | --render <stable|rc|edge> <output-dir> [target-root]
+# sigmaos:requires-sudo=true
+# sigmaos:hidden=true
 
 set -euo pipefail
 
 usage() {
-  echo "Usage: omarchy-apply-pacman <stable|rc|edge> [target-root]" >&2
-  echo "       omarchy-apply-pacman --render <stable|rc|edge> <output-dir> [target-root]" >&2
+  echo "Usage: sigmaos-apply-pacman <stable|rc|edge> [target-root]" >&2
+  echo "       sigmaos-apply-pacman --render <stable|rc|edge> <output-dir> [target-root]" >&2
   exit 1
 }
 
@@ -36,8 +36,8 @@ esac
 # The ISO writes this plain-text marker before target finalization. Missing
 # markers keep existing installations global; never source it as shell code.
 region=global
-if [[ -e $etc/omarchy/region ]]; then
-  region=$(<"$etc/omarchy/region")
+if [[ -e $etc/sigmaos/region ]]; then
+  region=$(<"$etc/sigmaos/region")
 fi
 case "$region" in
   global|cn) ;;
@@ -45,11 +45,11 @@ case "$region" in
 esac
 
 # Each platform has its own channel templates (install/helpers/pacman.sh).
-source "$OMARCHY_PATH/install/helpers/pacman.sh"
-platform=$(omarchy-hw-platform)
-templates=$(omarchy_pacman_templates "$platform")
+source "$SIGMAOS_PATH/install/helpers/pacman.sh"
+platform=$(sigmaos-hw-platform)
+templates=$(sigmaos_pacman_templates "$platform")
 if [[ ! -f $templates/pacman-$channel.conf || ! -f $templates/mirrorlist-$channel ]]; then
-  echo "Omarchy has no $channel channel for $platform." >&2
+  echo "SigmaOS has no $channel channel for $platform." >&2
   exit 1
 fi
 
@@ -67,18 +67,18 @@ if [[ $region == "global" || $platform != "x86" ]]; then
   cp "$templates/pacman-$channel.conf" "$staging/pacman.conf"
   cp "$templates/mirrorlist-$channel" "$staging/mirrorlist"
 else
-  profile="$OMARCHY_PATH/default/regions/$region/pacman"
-  for fragment in "omarchy-$channel.prepend" "mirrorlist-$channel.prepend"; do
+  profile="$SIGMAOS_PATH/default/regions/$region/pacman"
+  for fragment in "sigmaos-$channel.prepend" "mirrorlist-$channel.prepend"; do
     [[ -r $profile/$fragment ]] || { echo "Region $region lacks $profile/$fragment" >&2; exit 1; }
   done
   # pacman tries servers in order, so each regional mirror leads and the
-  # channel's own server stays as the fallback, for [omarchy] and for Arch.
-  awk -v fragment="$profile/omarchy-$channel.prepend" '
+  # channel's own server stays as the fallback, for [sigmaos] and for Arch.
+  awk -v fragment="$profile/sigmaos-$channel.prepend" '
     { print }
-    $0 == "[omarchy]" { while ((getline line < fragment) > 0) print line; found++ }
+    $0 == "[sigmaos]" { while ((getline line < fragment) > 0) print line; found++ }
     END { exit found == 1 ? 0 : 1 }
   ' "$templates/pacman-$channel.conf" > "$staging/pacman.conf" ||
-    { echo "pacman-$channel.conf has no single [omarchy] section" >&2; exit 1; }
+    { echo "pacman-$channel.conf has no single [sigmaos] section" >&2; exit 1; }
   cat "$profile/mirrorlist-$channel.prepend" "$templates/mirrorlist-$channel" > "$staging/mirrorlist"
 fi
 

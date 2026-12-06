@@ -1,8 +1,8 @@
 # Mga karaniwang pag-aayos
 
-Ito ay isang koleksyon ng mga karaniwang pag-aangkop sa setup ng Omarchy. Alamin na paminsan-minsan ay maaaring kailanganin ng mga update ng system na ibalik ang ilang config sa orihinal nilang kalagayan. Kung mangyari ito, hindi mawawala ang mga pagbabago mo, ngunit ilalagay ang mga ito sa isang `.bak.<timestamp>` file katabi ng orihinal.
+Ito ay isang koleksyon ng mga karaniwang pag-aangkop sa setup ng SigmaOS. Alamin na paminsan-minsan ay maaaring kailanganin ng mga update ng system na ibalik ang ilang config sa orihinal nilang kalagayan. Kung mangyari ito, hindi mawawala ang mga pagbabago mo, ngunit ilalagay ang mga ito sa isang `.bak.<timestamp>` file katabi ng orihinal.
 
-Kung may masira ka, maaari mong ibalik ang mga indibidwal na config sa orihinal nilang setup sa pamamagitan ng _Update > Config_ sa menu ng Omarchy. Kung _talaga_ mong nasira ang lahat, maaari mong i-reset ang lahat ng config sa pamamagitan ng `omarchy reinstall configs`, o muling i-install ang bawat default na package at config gamit ang `omarchy reinstall`.
+Kung may masira ka, maaari mong ibalik ang mga indibidwal na config sa orihinal nilang setup sa pamamagitan ng _Update > Config_ sa menu ng SigmaOS. Kung _talaga_ mong nasira ang lahat, maaari mong i-reset ang lahat ng config sa pamamagitan ng `sigmaos reinstall configs`, o muling i-install ang bawat default na package at config gamit ang `sigmaos reinstall`.
 
 ### Ipakita ang lahat ng tray icon sa lahat ng oras
 
@@ -10,7 +10,7 @@ Bilang default, ang mga tray icon, tulad ng Dropbox, 1password, o Steam, ay naka
 
 ### Mga bilugang sulok ng window
 
-Ang default na disenyo ng Omarchy ay may mga parisukat na sulok, ngunit kung gusto mong palambutin iyon nang kaunti, piliin ang _Appearance > Windows > Window Corners > Rounded Corners_ sa menu ng Omarchy, o patakbuhin ang `omarchy hyprland corners rounded`. Ibinabalik ka ng _Theme Corners_ sa anumang ginagamit ng theme. Upang pumili ng sarili mong radius, manatili sa _Theme Corners_ (`omarchy hyprland corners theme`), dahil naglo-load ang Rounded at Sharp pagkatapos ng config mo at ino-override ito, at alisin ang comment sa rounding sa `~/.config/hypr/looknfeel.lua`:
+Ang default na disenyo ng SigmaOS ay may mga parisukat na sulok, ngunit kung gusto mong palambutin iyon nang kaunti, piliin ang _Appearance > Windows > Window Corners > Rounded Corners_ sa menu ng SigmaOS, o patakbuhin ang `sigmaos hyprland corners rounded`. Ibinabalik ka ng _Theme Corners_ sa anumang ginagamit ng theme. Upang pumili ng sarili mong radius, manatili sa _Theme Corners_ (`sigmaos hyprland corners theme`), dahil naglo-load ang Rounded at Sharp pagkatapos ng config mo at ino-override ito, at alisin ang comment sa rounding sa `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

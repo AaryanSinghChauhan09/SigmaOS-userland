@@ -1,8 +1,8 @@
 # Temas
 
-Omarchy viene con veintitrés temas bonitos. Puedes elegir entre ellos en _Apariencia > Tema_ en el Menú de Omarchy (`Super + Space`) o ir directo al selector de temas con `Super + Ctrl + T`.
+SigmaOS viene con veintitrés temas bonitos. Puedes elegir entre ellos en _Apariencia > Tema_ en el Menú de SigmaOS (`Super + Space`) o ir directo al selector de temas con `Super + Ctrl + T`.
 
-Cada tema le da estilo al escritorio, la terminal, neovim, la pantalla de actividad (btop), tu navegador (Chrome, Chromium, Edge o Brave) y a todo el shell de Omarchy: la barra superior, el menú, las notificaciones, el OSD y la pantalla de bloqueo. (En Obsidian, debes seleccionar manualmente el tema de Omarchy en _Apariencia > Temas_ dentro de la aplicación).
+Cada tema le da estilo al escritorio, la terminal, neovim, la pantalla de actividad (btop), tu navegador (Chrome, Chromium, Edge o Brave) y a todo el shell de SigmaOS: la barra superior, el menú, las notificaciones, el OSD y la pantalla de bloqueo. (En Obsidian, debes seleccionar manualmente el tema de SigmaOS en _Apariencia > Temas_ dentro de la aplicación).
 
 Los temas tienen un conjunto de imágenes de fondo entre las que puedes elegir con `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Los iconos del lanzador de aplicaciones y del dock se dibujan con los colores de
 - _Arcade_ dibuja las mismas aplicaciones como arte de píxeles de 8 bits, como lo haría una consola de videojuegos vieja.
 - _Original_ muestra cada aplicación con el icono que le dio su creador.
 
-Puedes instalar un conjunto de iconos que haya hecho otra persona con _Instalar > Estilo > Iconos_ (o `omarchy icons install <git url>`), y quitarlo de nuevo en _Quitar > Iconos_. _Actualizar > Iconos adicionales_ descarga la versión más reciente de los conjuntos que tienes instalados.
+Puedes instalar un conjunto de iconos que haya hecho otra persona con _Instalar > Estilo > Iconos_ (o `sigmaos icons install <git url>`), y quitarlo de nuevo en _Quitar > Iconos_. _Actualizar > Iconos adicionales_ descarga la versión más reciente de los conjuntos que tienes instalados.
 
-Para crear el tuyo, pon tus iconos en `~/.config/omarchy/icons/<name>/`, un archivo por aplicación, con el nombre de la línea `Icon=` del archivo `.desktop` de la aplicación. Un archivo que termina en `.svg` se muestra tal cual. Un archivo que termina en `.svg.tpl` se dibuja con los colores del tema: escribe `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` o `{{ icon_shadow }}` donde va un color. El conjunto predeterminado en `/usr/share/omarchy/icons/papercraft/` es un buen punto de partida. Agrega un `preview.png` para mostrar tu conjunto en el selector; si no lo tiene, Omarchy dibuja una vista previa a partir de tus iconos. Para cambiar un solo icono del conjunto predeterminado, pon tu versión en `~/.config/omarchy/icons/papercraft/`.
+Para crear el tuyo, pon tus iconos en `~/.config/sigmaos/icons/<name>/`, un archivo por aplicación, con el nombre de la línea `Icon=` del archivo `.desktop` de la aplicación. Un archivo que termina en `.svg` se muestra tal cual. Un archivo que termina en `.svg.tpl` se dibuja con los colores del tema: escribe `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` o `{{ icon_shadow }}` donde va un color. El conjunto predeterminado en `/usr/share/sigmaos/icons/papercraft/` es un buen punto de partida. Agrega un `preview.png` para mostrar tu conjunto en el selector; si no lo tiene, SigmaOS dibuja una vista previa a partir de tus iconos. Para cambiar un solo icono del conjunto predeterminado, pon tu versión en `~/.config/sigmaos/icons/papercraft/`.
 
 ### Desbloqueos
 

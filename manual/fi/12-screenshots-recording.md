@@ -22,7 +22,7 @@ Merkintäeditorilla voit piirtää nuolia, viivoja, muotoja, korostuksia, numero
 
 Tallennetut kuvakaappaukset päätyvät oletuksena kansioon `~/Pictures/Screenshots` nimellä, kuten `screenshot-2026-08-13_14-22-05-firefox.png`. Aseta `OMASNAP_SCREENSHOT_DIR` käyttääksesi toista kansiota — katso [UKK](46-faq.md), niin näet, minne istunnon ympäristömuuttujat laitetaan. Omasnap luo kansion tallentaessaan ensimmäisen kuvan. Aseta `~/.config/omasnap/omasnap.conf`-tiedostoon `[output] autosave = false` poistaaksesi automaattisen tallennuksen käytöstä; kaappaukset vain kopioidaan silloin, ja ne näytetään 7 sekuntia esikatselussa, jonka voit pitää ruudulla sen kiinnityspainikkeella tai näppäimillä `Ctrl + P`.
 
-Päätteestä `omarchy screenshot` avaa saman peittokuvan, ja voit valita sen aloitustilan: `omarchy capture screenshot region`, `windows`, `fullscreen` tai `scroll`. Toinen argumentti `copy` tai `save` lähettää kuvan suoraan kyseiseen kohteeseen. Jos haluat muokata ennen tulostusta, käytä koko ruudun editoriin komentoa `omarchy screenshot --editor=overlay` tai erilliseen ikkunaan komentoa `omarchy screenshot --editor=window`.
+Päätteestä `sigmaos screenshot` avaa saman peittokuvan, ja voit valita sen aloitustilan: `sigmaos capture screenshot region`, `windows`, `fullscreen` tai `scroll`. Toinen argumentti `copy` tai `save` lähettää kuvan suoraan kyseiseen kohteeseen. Jos haluat muokata ennen tulostusta, käytä koko ruudun editoriin komentoa `sigmaos screenshot --editor=overlay` tai erilliseen ikkunaan komentoa `sigmaos screenshot --editor=window`.
 
 ### Valitsimen käyttäminen näppäimistöllä
 
@@ -41,9 +41,9 @@ Nämä sidonnat ovat olemassa vain, kun Omasnap on auki, joten ne eivät voi tö
 
 ## Näytön tallennus
 
-`Alt + Print Screen` avaa _Trigger > Capture > Screenrecord_, joka kysyy, mitä haluat ääniraidalle: ei ääntä, työpöydän äänen, työpöydän ja mikrofonin tai työpöydän, mikrofonin ja verkkokameran. Viimeinen vaihtoehto näkyy vain, jos sinulla on oikeasti kamera kytkettynä. Valitse yksi, niin Omarchyn tallennusvalitsin antaa sinun vetää alueen tai napsauttaa ikkunaa tai näyttöä.
+`Alt + Print Screen` avaa _Trigger > Capture > Screenrecord_, joka kysyy, mitä haluat ääniraidalle: ei ääntä, työpöydän äänen, työpöydän ja mikrofonin tai työpöydän, mikrofonin ja verkkokameran. Viimeinen vaihtoehto näkyy vain, jos sinulla on oikeasti kamera kytkettynä. Valitse yksi, niin SigmaOSn tallennusvalitsin antaa sinun vetää alueen tai napsauttaa ikkunaa tai näyttöä.
 
-Tallennus käyttää gpu-screen-recorderia, joka koodaa GPU:lla 60fps:n nopeudella ja turvautuu CPU:hun, jos on pakko; GPU:illa, joita se ei tue, kuten Apple Siliconilla, Omarchy tallentaa sen sijaan wf-recorderilla. Tuloksena on MP4-tiedosto kansiossa `~/Videos` nimellä `screenrecording-2026-08-13_14-22-05.mp4`. Muuta sitä asettamalla `OMARCHY_SCREENRECORD_DIR` — mutta huomaa, että toisin kuin kuvakaappauskansio, tämän kansion on oltava jo olemassa, tai tallennus kieltäytyy käynnistymästä.
+Tallennus käyttää gpu-screen-recorderia, joka koodaa GPU:lla 60fps:n nopeudella ja turvautuu CPU:hun, jos on pakko; GPU:illa, joita se ei tue, kuten Apple Siliconilla, SigmaOS tallentaa sen sijaan wf-recorderilla. Tuloksena on MP4-tiedosto kansiossa `~/Videos` nimellä `screenrecording-2026-08-13_14-22-05.mp4`. Muuta sitä asettamalla `SIGMAOS_SCREENRECORD_DIR` — mutta huomaa, että toisin kuin kuvakaappauskansio, tämän kansion on oltava jo olemassa, tai tallennus kieltäytyy käynnistymästä.
 
 Tallennuksen aikana palkkiin ilmestyy pieni ilmaisin. Pysäytä napsauttamalla sitä. Voit pysäyttää myös painamalla uudelleen `Alt + Print Screen` tai valitsemalla kohdan _Stop Screenrecording_ kohdasta _Trigger > Capture > Screenrecord_, joka näkyy vain, kun jotain todella tallennetaan.
 
@@ -60,7 +60,7 @@ Kun tallennat verkkokameran kanssa, kamera ilmestyy kiinnitettynä, rajattuna mu
 
 Kokoja on kolme — pieni, keskikokoinen ja suuri — ja pikanäppäimet siirtyvät niiden välillä. Keskikokoinen on oletus. Ne ovat suhteessa tallenteeseen, joten kamera vie saman osuuden ruudusta, tallensitpa sitten 1080p-näyttöä tai 6K-näyttöä. Ja jos tallensit alueen koko näytön sijaan, peittokuva ankkuroituu kyseisen alueen kulmaan näytön kulman sijaan, joten se pysyy kuvan sisällä.
 
-Voit kutsua sitä myös suoraan komennolla `omarchy-capture-webcam-resize small` tai palata keskikokoiseen komennolla `reset`.
+Voit kutsua sitä myös suoraan komennolla `sigmaos-capture-webcam-resize small` tai palata keskikokoiseen komennolla `reset`.
 
 ## Teksti, QR-koodit ja värit
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ tekee saman tempun QR-koodeille. Valitse alue, jos
 
 Kuvat menevät jpg- tai png-muotoon korkealla, keskitasoisella tai matalalla asetuksella, jotka rajoittavat leveyden 3160, 2160 ja 1080 pikseliin. Videot menevät mp4-muotoon tai animoiduksi gif-kuvaksi tarkkuudella 4k, 1080p tai 720p. Muunnettu tiedosto kirjoitetaan alkuperäisen viereen niin, että tarkkuus on nimessä — `demo-1080p.mp4` — ja polku kopioidaan leikepöydälle tiedoston URI:na, joten voit liittää sen suoraan sovellukseen, joka ottaa vastaan tiedostojen pudotuksia.
 
-Se toimii myös päätteestä, jos tiedät jo, mitä haluat: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. On olemassa myös `omarchy transcode ascii`, joka muuttaa kuvan ASCII-taiteeksi — se on lähinnä [brändäystä](41-branding.md) varten.
+Se toimii myös päätteestä, jos tiedät jo, mitä haluat: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. On olemassa myös `sigmaos transcode ascii`, joka muuttaa kuvan ASCII-taiteeksi — se on lähinnä [brändäystä](41-branding.md) varten.
 
 ## Lähettäminen jonnekin
 

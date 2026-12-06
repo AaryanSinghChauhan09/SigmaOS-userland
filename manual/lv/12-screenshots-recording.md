@@ -22,7 +22,7 @@ Anotāciju redaktors var zīmēt bultiņas, līnijas, figūras, izcēlumus, numu
 
 Saglabātie ekrānuzņēmumi pēc noklusējuma nonāk `~/Pictures/Screenshots` ar nosaukumu, piemēram, `screenshot-2026-08-13_14-22-05-firefox.png`. Iestatiet `OMASNAP_SCREENSHOT_DIR`, lai izmantotu citu direktoriju — skatiet [BUJ](46-faq.md), kur likt sesijas vides mainīgos. Omasnap izveido direktoriju, kad saglabā pirmo kadru. Iestatiet `[output] autosave = false` failā `~/.config/omasnap/omasnap.conf`, lai atspējotu automātisko saglabāšanu; uzņemtie tad tiek tikai kopēti un parādīti priekšskatījumā uz 7 sekundēm, ko varat paturēt ekrānā ar tā piespraušanas pogu vai `Ctrl + P`.
 
-No termināļa `omarchy screenshot` atver to pašu pārklājumu, un varat izvēlēties tā sākuma režīmu: `omarchy capture screenshot region`, `windows`, `fullscreen` vai `scroll`. Otrais arguments `copy` vai `save` nosūta kadru tieši uz to galamērķi. Lai rediģētu pirms izvades, izmantojiet `omarchy screenshot --editor=overlay` pilnekrāna redaktoram vai `omarchy screenshot --editor=window` atsevišķam logam.
+No termināļa `sigmaos screenshot` atver to pašu pārklājumu, un varat izvēlēties tā sākuma režīmu: `sigmaos capture screenshot region`, `windows`, `fullscreen` vai `scroll`. Otrais arguments `copy` vai `save` nosūta kadru tieši uz to galamērķi. Lai rediģētu pirms izvades, izmantojiet `sigmaos screenshot --editor=overlay` pilnekrāna redaktoram vai `sigmaos screenshot --editor=window` atsevišķam logam.
 
 ### Atlasītāja vadīšana no tastatūras
 
@@ -41,9 +41,9 @@ Kamēr atlase ir atvērta, pele jums vispār nav jāizmanto:
 
 ## Ekrāna ierakstīšana
 
-`Alt + Print Screen` atver _Trigger > Capture > Screenrecord_, kas jautā, ko vēlaties skaņu celiņā: bez audio, darbvirsmas audio, darbvirsmas plus mikrofons vai darbvirsmas plus mikrofons plus tīmekļa kamera. Pēdējais parādās tikai tad, ja jums tiešām ir pievienota kamera. Izvēlieties vienu, un Omarchy ierakstīšanas atlasītājs ļauj vilkt reģionu vai noklikšķināt uz loga vai monitora.
+`Alt + Print Screen` atver _Trigger > Capture > Screenrecord_, kas jautā, ko vēlaties skaņu celiņā: bez audio, darbvirsmas audio, darbvirsmas plus mikrofons vai darbvirsmas plus mikrofons plus tīmekļa kamera. Pēdējais parādās tikai tad, ja jums tiešām ir pievienota kamera. Izvēlieties vienu, un SigmaOS ierakstīšanas atlasītājs ļauj vilkt reģionu vai noklikšķināt uz loga vai monitora.
 
-Ierakstīšana darbojas ar gpu-screen-recorder, kas kodē ar GPU pie 60fps un, ja nepieciešams, atgriežas pie CPU; GPU, ko tas neatbalsta, piemēram, Apple Silicon, Omarchy tā vietā ieraksta ar wf-recorder. Rezultāts ir MP4 failā `~/Videos` ar nosaukumu `screenrecording-2026-08-13_14-22-05.mp4`. Iestatiet `OMARCHY_SCREENRECORD_DIR`, lai to mainītu — bet ņemiet vērā, ka atšķirībā no ekrānuzņēmumu direktorija šim jau ir jāpastāv, citādi ierakstīšana atsakās sākties.
+Ierakstīšana darbojas ar gpu-screen-recorder, kas kodē ar GPU pie 60fps un, ja nepieciešams, atgriežas pie CPU; GPU, ko tas neatbalsta, piemēram, Apple Silicon, SigmaOS tā vietā ieraksta ar wf-recorder. Rezultāts ir MP4 failā `~/Videos` ar nosaukumu `screenrecording-2026-08-13_14-22-05.mp4`. Iestatiet `SIGMAOS_SCREENRECORD_DIR`, lai to mainītu — bet ņemiet vērā, ka atšķirībā no ekrānuzņēmumu direktorija šim jau ir jāpastāv, citādi ierakstīšana atsakās sākties.
 
 Kamēr ierakstāt, joslā parādās mazs indikators. Noklikšķiniet uz tā, lai apturētu. Varat apturēt arī ar `Alt + Print Screen` vēlreiz vai ar ierakstu _Stop Screenrecording_ sadaļā _Trigger > Capture > Screenrecord_, kas parādās tikai tad, kamēr kaut kas tiešām tiek ierakstīts.
 
@@ -60,7 +60,7 @@ Kad ierakstāt ar tīmekļa kameru, kamera parādās kā piesprausts, apgriezts 
 
 Ir trīs izmēri — mazs, vidējs un liels — un saīsnes pārslēdzas starp tiem. Vidējs ir noklusējums. Tie ir proporcionāli ierakstam, tāpēc kamera aizņem vienādu kadra daļu neatkarīgi no tā, vai ierakstāt 1080p monitoru vai 6K monitoru. Un, ja ierakstījāt reģionu, nevis visu displeju, pārklājums noenkurojas pie tā reģiona stūra, nevis monitora stūra, tāpēc tas paliek kadra iekšienē.
 
-Varat to izsaukt arī tieši ar `omarchy-capture-webcam-resize small` vai `reset`, lai atgrieztos pie vidējā.
+Varat to izsaukt arī tieši ar `sigmaos-capture-webcam-resize small` vai `reset`, lai atgrieztos pie vidējā.
 
 ## Teksts, QR kodi un krāsas
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ dara to pašu triku QR kodiem. Atlasiet reģionu a
 
 Attēli tiek pārveidoti par jpg vai png augstā, vidējā vai zemā kvalitātē, kas ierobežo platumu līdz 3160, 2160 un 1080 pikseļiem. Video tiek pārveidoti par mp4 vai animētu gif ar 4k, 1080p vai 720p. Pārveidotais fails tiek ierakstīts blakus oriģinālam ar izšķirtspēju nosaukumā — `demo-1080p.mp4` — un ceļš tiek kopēts starpliktuvē kā faila URI, tāpēc varat to ielīmēt tieši lietotnē, kas pieņem failu nomešanu.
 
-Tas darbojas arī no termināļa, ja jau zināt, ko vēlaties: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Ir arī `omarchy transcode ascii`, kas pārvērš attēlu ASCII mākslā — tas galvenokārt paredzēts [zīmola veidošanai](41-branding.md).
+Tas darbojas arī no termināļa, ja jau zināt, ko vēlaties: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Ir arī `sigmaos transcode ascii`, kas pārvērš attēlu ASCII mākslā — tas galvenokārt paredzēts [zīmola veidošanai](41-branding.md).
 
 ## Nosūtīšana kaut kur
 

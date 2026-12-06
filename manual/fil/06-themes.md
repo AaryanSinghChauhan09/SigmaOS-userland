@@ -1,8 +1,8 @@
 # Mga Tema
 
-May dalawampu't tatlong magagandang tema ang Omarchy. Mapipili mo ang mga ito sa pamamagitan ng _Hitsura > Tema_ sa Omarchy Menu (`Super + Space`) o dumiretso sa tagapili ng tema gamit ang `Super + Ctrl + T`.
+May dalawampu't tatlong magagandang tema ang SigmaOS. Mapipili mo ang mga ito sa pamamagitan ng _Hitsura > Tema_ sa SigmaOS Menu (`Super + Space`) o dumiretso sa tagapili ng tema gamit ang `Super + Ctrl + T`.
 
-Ang bawat tema ay nagbibigay ng estilo sa desktop, terminal, neovim, screen ng aktibidad (btop), browser mo (Chrome, Chromium, Edge o Brave), at buong Omarchy shell: bar sa itaas, menu, mga notification, OSD, at lock screen. (Para sa Obsidian, kailangan mong manu-manong piliin ang temang Omarchy sa pamamagitan ng _Hitsura > Mga Tema_ sa loob ng app).
+Ang bawat tema ay nagbibigay ng estilo sa desktop, terminal, neovim, screen ng aktibidad (btop), browser mo (Chrome, Chromium, Edge o Brave), at buong SigmaOS shell: bar sa itaas, menu, mga notification, OSD, at lock screen. (Para sa Obsidian, kailangan mong manu-manong piliin ang temang SigmaOS sa pamamagitan ng _Hitsura > Mga Tema_ sa loob ng app).
 
 May hanay ng mga background image ang mga tema na mapagpipilian mo gamit ang `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Ang mga icon sa app launcher at dock ay iginuguhit sa mga kulay ng tema mo, kaya
 - Iginuguhit ng _Arcade_ ang parehong mga app bilang 8-bit pixel art, tulad ng gagawin ng isang lumang game console.
 - Ipinapakita ng _Original_ ang bawat app gamit ang icon na ibinigay dito ng gumawa nito.
 
-Maaari kang mag-install ng icon set na ginawa ng iba gamit ang _Mag-install > Estilo > Mga Icon_ (o `omarchy icons install <git url>`), at alisin itong muli sa ilalim ng _Mag-alis > Mga Icon_. Kinukuha ng _Mag-update > Mga Karagdagang Icon_ ang pinakabagong bersyon ng mga set na na-install mo.
+Maaari kang mag-install ng icon set na ginawa ng iba gamit ang _Mag-install > Estilo > Mga Icon_ (o `sigmaos icons install <git url>`), at alisin itong muli sa ilalim ng _Mag-alis > Mga Icon_. Kinukuha ng _Mag-update > Mga Karagdagang Icon_ ang pinakabagong bersyon ng mga set na na-install mo.
 
-Para gumawa ng sarili mo, ilagay ang mga icon mo sa `~/.config/omarchy/icons/<name>/`, isang file bawat app, na pinangalanan ayon sa linyang `Icon=` ng `.desktop` file ng app. Ang file na nagtatapos sa `.svg` ay ipinapakita kung ano ito. Ang file na nagtatapos sa `.svg.tpl` ay iginuguhit sa mga kulay ng tema: isulat ang `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` o `{{ icon_shadow }}` kung saan ilalagay ang isang kulay. Ang default na set sa `/usr/share/omarchy/icons/papercraft/` ay isang magandang lugar para magsimula. Magdagdag ng `preview.png` para ipakita ang set mo sa tagapili; kung wala nito, gagawa ang Omarchy ng preview mula sa mga icon mo. Para palitan ang isang icon lang ng default na set, ilagay ang bersyon mo sa `~/.config/omarchy/icons/papercraft/`.
+Para gumawa ng sarili mo, ilagay ang mga icon mo sa `~/.config/sigmaos/icons/<name>/`, isang file bawat app, na pinangalanan ayon sa linyang `Icon=` ng `.desktop` file ng app. Ang file na nagtatapos sa `.svg` ay ipinapakita kung ano ito. Ang file na nagtatapos sa `.svg.tpl` ay iginuguhit sa mga kulay ng tema: isulat ang `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` o `{{ icon_shadow }}` kung saan ilalagay ang isang kulay. Ang default na set sa `/usr/share/sigmaos/icons/papercraft/` ay isang magandang lugar para magsimula. Magdagdag ng `preview.png` para ipakita ang set mo sa tagapili; kung wala nito, gagawa ang SigmaOS ng preview mula sa mga icon mo. Para palitan ang isang icon lang ng default na set, ilagay ang bersyon mo sa `~/.config/sigmaos/icons/papercraft/`.
 
 ### Mga disenyo ng pag-unlock
 

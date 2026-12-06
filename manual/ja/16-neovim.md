@@ -6,7 +6,7 @@ vim流の編集が完全に初めてなら、YouTubeの [ThePrimeagenのVim As Y
 
 さて、Neovimは基本的に無限にカスタマイズできる。本気でやり込みたいなら、自分のNeovim設定をゼロから作ることもできる。[TypecraftによるNeovimをゼロからセットアップする素晴らしいコース](https://www.youtube.com/watch?v=zHTeCSVAFNY) がある。そして [ThePrimeagenにも同じようなコースがある](https://www.youtube.com/watch?v=w7i4amO_zaE)。
 
-でもOmarchyには、完全なNeovimセットアップ — `omarchy-nvim` パッケージ — が同梱されていて、箱から出してすぐに何ができるのか、その最良の姿を見せられるよう愛情を込めて調整されている。設定を一行も書く必要なしに！ これはNeovimプラグインと設定のディストリビューションである [LazyVim](https://www.lazyvim.org/) の上に構築されている。最高だ。
+でもSigmaOSには、完全なNeovimセットアップ — `sigmaos-nvim` パッケージ — が同梱されていて、箱から出してすぐに何ができるのか、その最良の姿を見せられるよう愛情を込めて調整されている。設定を一行も書く必要なしに！ これはNeovimプラグインと設定のディストリビューションである [LazyVim](https://www.lazyvim.org/) の上に構築されている。最高だ。
 
 ## LazyVimの基本
 

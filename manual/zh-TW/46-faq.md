@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ hl.config({
 在狀態列的時鐘上按一下右鍵，即可循環切換常見格式，包括 12 小時制格式。你也可以直接設定格式：
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 這會顯示為星期日 10:55 AM。
 
 ### 我要如何變更我的時區？
 
-在 Omarchy 選單中執行 _Setup > Region > Timezone_，然後從清單中選取。如果時區正確，但時鐘本身已經偏移，_Update > Time_ 會為你重新啟動時間同步。
+在 SigmaOS 選單中執行 _Setup > Region > Timezone_，然後從清單中選取。如果時區正確，但時鐘本身已經偏移，_Update > Time_ 會為你重新啟動時間同步。
 
 ### 我要如何變更我的 DNS、分享我的 Wi-Fi，或檢查我的連線速度？
 
@@ -36,7 +36,7 @@ omarchy bar set omarchy.clock format "dddd h:mm AP"
 
 ### 我要如何檢查我的硬碟速度有多快？
 
-_Trigger > Speed Test > Disk Speed Test_ 會測量你硬碟的即時讀取和寫入速度，或從終端機執行 `omarchy disk speedtest`。
+_Trigger > Speed Test > Disk Speed Test_ 會測量你硬碟的即時讀取和寫入速度，或從終端機執行 `sigmaos disk speedtest`。
 
 ### 我要如何新增印表機？
 
@@ -56,15 +56,15 @@ _Trigger > Speed Test > Disk Speed Test_ 會測量你硬碟的即時讀取和寫
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-你也可以使用 `OMARCHY_SCREENRECORD_DIR` 對螢幕錄影做相同的設定。
+你也可以使用 `SIGMAOS_SCREENRECORD_DIR` 對螢幕錄影做相同的設定。
 
-Omasnap 會自動建立其截圖目錄。請自己建立螢幕錄影目錄，然後重新啟動 Omarchy，讓任一環境變更生效。
+Omasnap 會自動建立其截圖目錄。請自己建立螢幕錄影目錄，然後重新啟動 SigmaOS，讓任一環境變更生效。
 
 ### 我要如何讓我的 Apple Studio Display 的喇叭 + 網路攝影機正常運作？
 
 你可能會以為只要插上 USB C 就應該全部能運作，但很遺憾，事實並非如此。我找到能讓它可靠運作的解決方案是使用 [WJESOG DisplayPort + USB-A => USB-C 連接線](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/)。之後喇叭和網路攝影機就能完美運作。
 
-請記住，Omarchy 為 Apple 顯示器（Studio 和 XDR 兩者）內建了亮度控制，使用一般的鍵盤亮度按鈕即可。
+請記住，SigmaOS 為 Apple 顯示器（Studio 和 XDR 兩者）內建了亮度控制，使用一般的鍵盤亮度按鈕即可。
 
 ### 我要如何移除所有額外的軟體？
 
@@ -72,7 +72,7 @@ Omasnap 會自動建立其截圖目錄。請自己建立螢幕錄影目錄，然
 
 執行 _Remove > Package_ 來查看每個已安裝的套件。然後你可以用 tab 選取任何你想移除的套件，並用 return 開始移除你已選取的所有套件。
 
-而且你可以使用 Omarchy 選單中的 _Remove > Web App_ 來移除任何你不想要的預先安裝網頁應用程式。
+而且你可以使用 SigmaOS 選單中的 _Remove > Web App_ 來移除任何你不想要的預先安裝網頁應用程式。
 
 或執行 _Remove > Preinstalls_，一次清掉所有預先安裝的額外內容——網頁應用程式、TUIs 和選用的應用程式。用來啟動它們的快速鍵也會隨之消失，所以你會留下一組乾淨的按鍵綁定，可以在 `~/.config/hypr/bindings.lua` 中填入你自己的設定。
 

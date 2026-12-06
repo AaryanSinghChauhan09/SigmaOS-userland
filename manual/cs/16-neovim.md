@@ -6,7 +6,7 @@ Pokud jste ve stylu úprav vim úplnými nováčky, doporučuji vám podívat se
 
 Neovim je teď v podstatě nekonečně konfigurovatelný. Pokud se do toho chcete opravdu pustit naplno, můžete si vytvořit vlastní konfiguraci Neovimu úplně od nuly. Existuje skvělý kurz od [Typecraft o nastavení Neovimu od nuly](https://www.youtube.com/watch?v=zHTeCSVAFNY). A [ThePrimeagen má jeden taky](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Omarchy ale dodává kompletní nastavení Neovimu — balíček `omarchy-nvim` — které bylo s láskou vyladěno tak, aby hned po instalaci ukázalo to nejlepší z toho, co je možné. Aniž byste museli napsat jediný řádek konfigurace! Je postavené na [LazyVim](https://www.lazyvim.org/), distribuci pluginů a konfigurací pro Neovim. Je to skvělé.
+SigmaOS ale dodává kompletní nastavení Neovimu — balíček `sigmaos-nvim` — které bylo s láskou vyladěno tak, aby hned po instalaci ukázalo to nejlepší z toho, co je možné. Aniž byste museli napsat jediný řádek konfigurace! Je postavené na [LazyVim](https://www.lazyvim.org/), distribuci pluginů a konfigurací pro Neovim. Je to skvělé.
 
 ## Základy LazyVim
 

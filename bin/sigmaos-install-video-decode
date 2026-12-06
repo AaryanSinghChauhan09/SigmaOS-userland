@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# omarchy:summary=Let Chromium decode video on the video chip of Snapdragon laptops
+# sigmaos:summary=Let Chromium decode video on the video chip of Snapdragon laptops
 
 set -euo pipefail
 
@@ -34,10 +34,10 @@ setup_chromium() {
     fi
   done
 
-  omarchy-chromium-add-feature AcceleratedVideoDecoder || status=$?
+  sigmaos-chromium-add-feature AcceleratedVideoDecoder || status=$?
   return "$status"
 }
 
-if omarchy-hw-aarch64-qualcomm; then
+if sigmaos-hw-aarch64-qualcomm; then
   setup_chromium
 fi

@@ -1,8 +1,8 @@
 # Ajustements courants
 
-Voici une collection d'ajustements courants de la configuration d'Omarchy. Sachez qu'il peut parfois être nécessaire, lors de mises à jour du système, de restaurer certaines configurations dans leur état d'origine. Si cela se produit, vos modifications ne seront pas perdues, mais placées dans un fichier `.bak.<timestamp>` à côté de l'original.
+Voici une collection d'ajustements courants de la configuration d'SigmaOS. Sachez qu'il peut parfois être nécessaire, lors de mises à jour du système, de restaurer certaines configurations dans leur état d'origine. Si cela se produit, vos modifications ne seront pas perdues, mais placées dans un fichier `.bak.<timestamp>` à côté de l'original.
 
-Si vous cassez quelque chose, vous pouvez restaurer les configurations individuelles dans leur configuration d'origine via _Update > Config_ dans le menu Omarchy. Si vous cassez *vraiment* tout, vous pouvez réinitialiser toutes les configurations via `omarchy reinstall configs`, ou réinstaller tous les paquets et toutes les configurations par défaut avec `omarchy reinstall`.
+Si vous cassez quelque chose, vous pouvez restaurer les configurations individuelles dans leur configuration d'origine via _Update > Config_ dans le menu SigmaOS. Si vous cassez *vraiment* tout, vous pouvez réinitialiser toutes les configurations via `sigmaos reinstall configs`, ou réinstaller tous les paquets et toutes les configurations par défaut avec `sigmaos reinstall`.
 
 ### Afficher toutes les icônes de la zone de notification en permanence
 
@@ -10,7 +10,7 @@ Par défaut, les icônes de la zone de notification, comme Dropbox, 1password ou
 
 ### Coins de fenêtre arrondis
 
-Le design par défaut d'Omarchy repose sur des coins carrés, mais si vous aimez adoucir un peu tout ça, choisissez _Appearance > Windows > Window Corners > Rounded Corners_ dans le menu Omarchy, ou exécutez `omarchy hyprland corners rounded`. _Theme Corners_ revient à ce que le thème utilise. Pour choisir votre propre rayon, restez sur _Theme Corners_ (`omarchy hyprland corners theme`), puisque Rounded et Sharp se chargent après votre configuration et la remplacent, et décommentez l'arrondi dans `~/.config/hypr/looknfeel.lua` :
+Le design par défaut d'SigmaOS repose sur des coins carrés, mais si vous aimez adoucir un peu tout ça, choisissez _Appearance > Windows > Window Corners > Rounded Corners_ dans le menu SigmaOS, ou exécutez `sigmaos hyprland corners rounded`. _Theme Corners_ revient à ce que le thème utilise. Pour choisir votre propre rayon, restez sur _Theme Corners_ (`sigmaos hyprland corners theme`), puisque Rounded et Sharp se chargent après votre configuration et la remplacent, et décommentez l'arrondi dans `~/.config/hypr/looknfeel.lua` :
 
 ```
 hl.config({

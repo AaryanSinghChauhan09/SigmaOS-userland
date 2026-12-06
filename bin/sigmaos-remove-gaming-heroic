@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# omarchy:summary=Remove Heroic Games Launcher and its game libraries, configs, and caches.
-# omarchy:requires-sudo=true
+# sigmaos:summary=Remove Heroic Games Launcher and its game libraries, configs, and caches.
+# sigmaos:requires-sudo=true
 
 set -e
 
-omarchy-pkg-drop heroic-games-launcher-bin
+sigmaos-pkg-drop heroic-games-launcher-bin
 
 rm -rf \
   "$HOME/.config/heroic" \

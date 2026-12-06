@@ -2,7 +2,7 @@
 
 Normalment, al Linux, necessites `Ctrl + Shift + C/V` per copiar i enganxar al terminal i `Ctrl + C/V` per fer-ho a tot arreu. Això costa d'habituar-s'hi a qui no ha nascut i crescut amb Linux! I també costa el canvi de super a ctrl, si vens del Mac.
 
-Omarchy resol tots dos problemes amb dreceres de portaretalls unificades que funcionen (gairebé) a tot arreu. Són:
+SigmaOS resol tots dos problemes amb dreceres de portaretalls unificades que funcionen (gairebé) a tot arreu. Són:
 
 | Drecera | Acció |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Fes servir `Super + A` i després `Super + C` per copiar-ho tot en un camp de te
 
 ### Historial del portaretalls
 
-L'historial del portaretalls el proporciona la shell d'Omarchy i funciona tant per a text com per a imatges. L'actives amb `Super + Ctrl + V` i selecciones l'entrada amb la tecla de retorn, que l'enganxa directament a l'aplicació on eres. Fes servir `Shift + Return` per copiar-lo només al portaretalls, `Alt + Return` per obrir-lo, `Delete` per eliminar-lo de l'historial i `Shift + Delete` per esborrar tot l'historial.
+L'historial del portaretalls el proporciona la shell d'SigmaOS i funciona tant per a text com per a imatges. L'actives amb `Super + Ctrl + V` i selecciones l'entrada amb la tecla de retorn, que l'enganxa directament a l'aplicació on eres. Fes servir `Shift + Return` per copiar-lo només al portaretalls, `Alt + Return` per obrir-lo, `Delete` per eliminar-lo de l'historial i `Shift + Delete` per esborrar tot l'historial.
 
  ![clipboard-history](images/clipboard-history.webp)
 

@@ -2,23 +2,23 @@
 
 ### Jeg ødela systemet mitt med en oppdatering!
 
-Prøv først å [rulle tilbake systemet ditt](47-system-snapshots.md) til versjonen før den siste oppdateringen din. Hvis det ikke virker, bruk `omarchy-debug` for å dele problemet ditt på #omarchy-help i Discord. Og hvis alt det feiler, kan du installere standardkonfigurasjonene og -pakkene på nytt med `omarchy-reinstall`.
+Prøv først å [rulle tilbake systemet ditt](47-system-snapshots.md) til versjonen før den siste oppdateringen din. Hvis det ikke virker, bruk `sigmaos-debug` for å dele problemet ditt på #sigmaos-help i Discord. Og hvis alt det feiler, kan du installere standardkonfigurasjonene og -pakkene på nytt med `sigmaos-reinstall`.
 
 ### Hvorfor er noen apper så store på skjermen min?
 
-Omarchy forutsetter en høyoppløselig skjerm med 2x, så den setter `GDK_SCALE` til 2 til du velger en skalering i skjermpanelet. Hvis du bruker en 1x-skjerm og GTK- eller X11-apper blir for store, velg 1x for den i skjermpanelet, eller legg til `hl.env("GDK_SCALE", "1")` i `~/.config/hypr/monitors.lua` (og start deretter alle apper som er for store, på nytt). Se [håndboken om skjermer](33-monitors.md).
+SigmaOS forutsetter en høyoppløselig skjerm med 2x, så den setter `GDK_SCALE` til 2 til du velger en skalering i skjermpanelet. Hvis du bruker en 1x-skjerm og GTK- eller X11-apper blir for store, velg 1x for den i skjermpanelet, eller legg til `hl.env("GDK_SCALE", "1")` i `~/.config/hypr/monitors.lua` (og start deretter alle apper som er for store, på nytt). Se [håndboken om skjermer](33-monitors.md).
 
 For Spotify kan du bruke `Ctrl + Minus` for å krympe grensesnittet (og `Ctrl + Plus` for å gjøre det større).
 
 ### Hvorfor sluttet alle Super-tastebindingene mine å virke?
 
-På noen bærbare datamaskiner fra ASUS ROG og TUF er `Fn + Super` en akkord som er lett å overse, og som slår av og på en fastvarebasert Windows-tastlås (ment for gaming, så du ikke forlater et spill ved et uhell). Ingenting på skjermen forteller deg at det har skjedd. Mens låsen er på, sender Super ingenting i det hele tatt — så alle Omarchy-bindinger som bruker Super, slutter bare å virke, og det ser ut som om Hyprland er ødelagt.
+På noen bærbare datamaskiner fra ASUS ROG og TUF er `Fn + Super` en akkord som er lett å overse, og som slår av og på en fastvarebasert Windows-tastlås (ment for gaming, så du ikke forlater et spill ved et uhell). Ingenting på skjermen forteller deg at det har skjedd. Mens låsen er på, sender Super ingenting i det hele tatt — så alle SigmaOS-bindinger som bruker Super, slutter bare å virke, og det ser ut som om Hyprland er ødelagt.
 
 Trykk på `Fn + Super` én gang før du graver i `~/.config/hypr/`, og hvis det ikke får Super tilbake, trykk en gang til så du ikke lar låsen stå på. Dette er ikke Fn-lås, som bare endrer hva F-tasteraden gjør.
 
 ### Wi-Fi, Bluetooth, lyd eller styreflaten min sluttet bare å virke
 
-Før du starter på nytt, prøv å starte det trøblete undersystemet på nytt for seg selv. _Update > Hardware_ i Omarchy-menyen har Wi-Fi, Bluetooth, Audio og Trackpad, og å laste inn en av dem på nytt rydder opp i de fleste «det virket for fem minutter siden»-situasjoner — et Bluetooth-hodesett som ikke vil koble til igjen, en styreflate som sluttet å virke etter hvilemodus, lyd som forsvant da du koblet fra en skjerm.
+Før du starter på nytt, prøv å starte det trøblete undersystemet på nytt for seg selv. _Update > Hardware_ i SigmaOS-menyen har Wi-Fi, Bluetooth, Audio og Trackpad, og å laste inn en av dem på nytt rydder opp i de fleste «det virket for fem minutter siden»-situasjoner — et Bluetooth-hodesett som ikke vil koble til igjen, en styreflate som sluttet å virke etter hvilemodus, lyd som forsvant da du koblet fra en skjerm.
 
 ### Hvorfor spiller ikke de eksterne høyttalerne mine?
 
@@ -26,7 +26,7 @@ Sannsynligvis fordi de ikke er satt som primærutgang. Klikk på høyttalerikone
 
 ### Høyttalerne på den bærbare datamaskinen min høres feil ut
 
-På noen bærbare datamaskiner bruker Omarchy automatisk en høyttalerjustering som korrigerer frekvensresponsen til de innebygde høyttalerne. `omarchy audio tuning status` forteller deg om en justering er aktiv på maskinen din, og `omarchy audio tuning off` slår den av hvis du heller vil høre høyttalerne rått.
+På noen bærbare datamaskiner bruker SigmaOS automatisk en høyttalerjustering som korrigerer frekvensresponsen til de innebygde høyttalerne. `sigmaos audio tuning status` forteller deg om en justering er aktiv på maskinen din, og `sigmaos audio tuning off` slår den av hvis du heller vil høre høyttalerne rått.
 
 ### Hvorfor kan jeg ikke logge inn eller bruke sudo med passordet mitt?
 

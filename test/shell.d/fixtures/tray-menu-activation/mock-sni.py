@@ -35,7 +35,7 @@ class StatusNotifierItem(dbus.service.Object):
       return {}
 
     # Set to act as an app that stopped answering.
-    if os.environ.get("OMARCHY_TRAY_MOCK_SILENT"):
+    if os.environ.get("SIGMAOS_TRAY_MOCK_SILENT"):
       time.sleep(5)
 
     props = {
@@ -44,8 +44,8 @@ class StatusNotifierItem(dbus.service.Object):
       "Title": self.item_id,
       "Status": "Active",
       "WindowId": dbus.Int32(0),
-      "IconName": os.environ.get("OMARCHY_TRAY_ICON_NAME", "dialog-information"),
-      "IconThemePath": os.environ.get("OMARCHY_TRAY_ICON_THEME_PATH", ""),
+      "IconName": os.environ.get("SIGMAOS_TRAY_ICON_NAME", "dialog-information"),
+      "IconThemePath": os.environ.get("SIGMAOS_TRAY_ICON_THEME_PATH", ""),
       "Menu": dbus.ObjectPath(MENU_PATH),
       "ItemIsMenu": dbus.Boolean(False),
       "ToolTip": dbus.Struct((
@@ -169,20 +169,20 @@ def main():
 
 
 def run():
-  ready_path = os.environ["OMARCHY_TRAY_MENU_READY"]
+  ready_path = os.environ["SIGMAOS_TRAY_MENU_READY"]
   # Set to act as a Wine item: no D-Bus menu, only the ContextMenu method.
-  context_menu_path = os.environ.get("OMARCHY_TRAY_CONTEXT_MENU_RESULT", "")
+  context_menu_path = os.environ.get("SIGMAOS_TRAY_CONTEXT_MENU_RESULT", "")
 
   DBusGMainLoop(set_as_default=True)
   bus = dbus.SessionBus()
 
   if context_menu_path:
     # Wine names its items wine-<window>-<icon>.
-    StatusNotifierItem(bus, "wine-omarchy-test-0", context_menu_path)
+    StatusNotifierItem(bus, "wine-sigmaos-test-0", context_menu_path)
   else:
-    dbus.service.BusName("org.omarchy.TestStatusNotifier", bus)
-    StatusNotifierItem(bus, "omarchy-test-tray")
-    DBusMenu(bus, os.environ["OMARCHY_TRAY_MENU_EVENT_RESULT"])
+    dbus.service.BusName("org.sigmaos.TestStatusNotifier", bus)
+    StatusNotifierItem(bus, "sigmaos-test-tray")
+    DBusMenu(bus, os.environ["SIGMAOS_TRAY_MENU_EVENT_RESULT"])
 
   for _ in range(50):
     try:

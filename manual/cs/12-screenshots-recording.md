@@ -22,7 +22,7 @@ Editor poznámek umí kreslit šipky, čáry, tvary, zvýraznění, číslované
 
 Uložené snímky obrazovky končí ve výchozím nastavení v `~/Pictures/Screenshots` pod názvem jako `screenshot-2026-08-13_14-22-05-firefox.png`. Nastavte `OMASNAP_SCREENSHOT_DIR`, chcete-li použít jiný adresář — viz [časté dotazy](46-faq.md), kam patří proměnné prostředí relace. Omasnap adresář vytvoří, když ukládá první snímek. Nastavte `[output] autosave = false` v `~/.config/omasnap/omasnap.conf`, chcete-li automatické ukládání vypnout; snímky se pak pouze kopírují a zobrazují v náhledu po dobu 7 sekund, který můžete nechat na obrazovce pomocí jeho tlačítka připnutí nebo `Ctrl + P`.
 
-Z terminálu `omarchy screenshot` otevře stejnou překryvnou vrstvu a můžete si zvolit její počáteční režim: `omarchy capture screenshot region`, `windows`, `fullscreen` nebo `scroll`. Druhý argument `copy` nebo `save` odešle snímek rovnou do daného cíle. Chcete-li před výstupem upravovat, použijte `omarchy screenshot --editor=overlay` pro editor přes celou obrazovku nebo `omarchy screenshot --editor=window` pro samostatné okno.
+Z terminálu `sigmaos screenshot` otevře stejnou překryvnou vrstvu a můžete si zvolit její počáteční režim: `sigmaos capture screenshot region`, `windows`, `fullscreen` nebo `scroll`. Druhý argument `copy` nebo `save` odešle snímek rovnou do daného cíle. Chcete-li před výstupem upravovat, použijte `sigmaos screenshot --editor=overlay` pro editor přes celou obrazovku nebo `sigmaos screenshot --editor=window` pro samostatné okno.
 
 ### Ovládání výběru z klávesnice
 
@@ -41,9 +41,9 @@ Tyto vazby existují pouze, dokud je Omasnap otevřený, takže nemohou kolidova
 
 ## Nahrávání obrazovky
 
-`Alt + Print Screen` otevře _Trigger > Capture > Screenrecord_, které se zeptá, co chcete na zvukové stopě: žádný zvuk, zvuk plochy, plochu plus mikrofon, nebo plochu plus mikrofon plus webkameru. Ta poslední možnost se zobrazí pouze tehdy, pokud máte skutečně připojenou kameru. Vyberte jednu a výběr nahrávání v Omarchy vám umožní přetáhnout oblast nebo kliknout na okno či monitor.
+`Alt + Print Screen` otevře _Trigger > Capture > Screenrecord_, které se zeptá, co chcete na zvukové stopě: žádný zvuk, zvuk plochy, plochu plus mikrofon, nebo plochu plus mikrofon plus webkameru. Ta poslední možnost se zobrazí pouze tehdy, pokud máte skutečně připojenou kameru. Vyberte jednu a výběr nahrávání v SigmaOS vám umožní přetáhnout oblast nebo kliknout na okno či monitor.
 
-Nahrávání běží na gpu-screen-recorder, který kóduje na GPU při 60fps a v případě potřeby se vrátí k CPU; na GPU, které nepodporuje, například Apple Silicon, Omarchy místo toho nahrává pomocí wf-recorder. Výsledkem je MP4 v `~/Videos` s názvem `screenrecording-2026-08-13_14-22-05.mp4`. Nastavte `OMARCHY_SCREENRECORD_DIR`, chcete-li to změnit — ale všimněte si, že na rozdíl od adresáře pro snímky obrazovky musí tento již existovat, jinak nahrávání odmítne začít.
+Nahrávání běží na gpu-screen-recorder, který kóduje na GPU při 60fps a v případě potřeby se vrátí k CPU; na GPU, které nepodporuje, například Apple Silicon, SigmaOS místo toho nahrává pomocí wf-recorder. Výsledkem je MP4 v `~/Videos` s názvem `screenrecording-2026-08-13_14-22-05.mp4`. Nastavte `SIGMAOS_SCREENRECORD_DIR`, chcete-li to změnit — ale všimněte si, že na rozdíl od adresáře pro snímky obrazovky musí tento již existovat, jinak nahrávání odmítne začít.
 
 Během nahrávání se v liště objeví malý indikátor. Kliknutím ho zastavíte. Zastavit můžete také znovu pomocí `Alt + Print Screen` nebo pomocí položky _Stop Screenrecording_ pod _Trigger > Capture > Screenrecord_, která se zobrazí pouze, dokud se skutečně něco nahrává.
 
@@ -60,7 +60,7 @@ Když nahráváte s webkamerou, kamera se objeví jako připnuté, oříznuté o
 
 Existují tři velikosti — malá, střední a velká — a klávesové zkratky mezi nimi krokuje. Střední je výchozí. Jsou úměrné nahrávce, takže kamera zabírá stejný podíl záběru, ať nahráváte 1080p monitor nebo 6K monitor. A pokud jste nahrávali oblast, a ne celou obrazovku, překryvná vrstva se ukotví k rohu dané oblasti, a ne monitoru, takže zůstane uvnitř záběru.
 
-Můžete ji také volat přímo pomocí `omarchy-capture-webcam-resize small`, nebo `reset` pro návrat ke střední.
+Můžete ji také volat přímo pomocí `sigmaos-capture-webcam-resize small`, nebo `reset` pro návrat ke střední.
 
 ## Text, QR kódy a barvy
 
@@ -76,7 +76,7 @@ Nahrávka obrazovky v 4K nebo surový HEIC z telefonu je často příliš velký
 
 Obrázky jdou do jpg nebo png ve vysoké, střední nebo nízké úrovni, které omezují šířku na 3160, 2160 a 1080 pixelů. Videa jdou do mp4 nebo animovaného gif v 4k, 1080p nebo 720p. Převedený soubor se zapíše vedle originálu s rozlišením v názvu — `demo-1080p.mp4` — a cesta se zkopíruje do schránky jako URI souboru, takže ho můžete vložit přímo do aplikace, která přijímá přetažení souborů.
 
-Funguje to i z terminálu, pokud už víte, co chcete: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Existuje také `omarchy transcode ascii`, které promění obrázek v ASCII art — to je většinou pro [branding](41-branding.md).
+Funguje to i z terminálu, pokud už víte, co chcete: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Existuje také `sigmaos transcode ascii`, které promění obrázek v ASCII art — to je většinou pro [branding](41-branding.md).
 
 ## Odeslání jinam
 

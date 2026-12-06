@@ -1,8 +1,8 @@
 # Témák
 
-Az Omarchy huszonhárom gyönyörű témával érkezik. Választani közülük az Omarchy Menu _Megjelenés > Téma_ pontjában tudsz (`Super + Space`), vagy közvetlenül a témaválasztóhoz ugorhatsz a `Super + Ctrl + T` kombinációval.
+Az SigmaOS huszonhárom gyönyörű témával érkezik. Választani közülük az SigmaOS Menu _Megjelenés > Téma_ pontjában tudsz (`Super + Space`), vagy közvetlenül a témaválasztóhoz ugorhatsz a `Super + Ctrl + T` kombinációval.
 
-Mindegyik téma formálja az asztal, a terminál, a neovim, a tevékenységképernyő (btop), a böngésződ (Chrome, Chromium, Edge vagy Brave) és az egész Omarchy shell megjelenését: a felső sávot, a menüt, az értesítéseket, az OSD-t és a zárolási képernyőt. (Az Obsidian esetében az Omarchy témát az alkalmazáson belül, a _Megjelenés > Témák_ pontban kell kézzel kiválasztanod).
+Mindegyik téma formálja az asztal, a terminál, a neovim, a tevékenységképernyő (btop), a böngésződ (Chrome, Chromium, Edge vagy Brave) és az egész SigmaOS shell megjelenését: a felső sávot, a menüt, az értesítéseket, az OSD-t és a zárolási képernyőt. (Az Obsidian esetében az SigmaOS témát az alkalmazáson belül, a _Megjelenés > Témák_ pontban kell kézzel kiválasztanod).
 
 Minden témához tartozik egy sor háttérkép, amelyek közül a `Super + Ctrl + W` kombinációval választhatsz.
 
@@ -85,9 +85,9 @@ Az alkalmazásindítóban és a dokkban az ikonok a témád színeivel rajzolód
 - Az _Arcade_ ugyanezeket az alkalmazásokat 8 bites pixelgrafikaként rajzolja meg, ahogy egy régi játékkonzol tenné.
 - Az _Original_ minden alkalmazást azzal az ikonnal mutat, amelyet a készítője adott neki.
 
-Telepítheted mások által készített ikonkészletet a _Telepítés > Stílus > Ikonok_ pontban (vagy az `omarchy icons install <git url>` paranccsal), és az _Eltávolítás > Ikonok_ pontban tudod ismét eltávolítani. A _Frissítés > Extra ikonok_ letölti a telepített készleteid legújabb verzióját.
+Telepítheted mások által készített ikonkészletet a _Telepítés > Stílus > Ikonok_ pontban (vagy az `sigmaos icons install <git url>` paranccsal), és az _Eltávolítás > Ikonok_ pontban tudod ismét eltávolítani. A _Frissítés > Extra ikonok_ letölti a telepített készleteid legújabb verzióját.
 
-Saját készítéséhez tedd az ikonjaidat a `~/.config/omarchy/icons/<name>/` mappába, alkalmazásonként egy fájlt, az alkalmazás `.desktop` fájljának `Icon=` sora után elnevezve. A `.svg` végződésű fájl úgy jelenik meg, ahogy van. A `.svg.tpl` végződésű fájl a téma színeivel rajzolódik: írd be a `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` vagy `{{ icon_shadow }}` egyikét oda, ahová szín kerül. Az alapértelmezett készlet a `/usr/share/omarchy/icons/papercraft/` mappában jó kiindulópont. Adj hozzá egy `preview.png` fájlt, hogy a készleted megjelenjen a választóban; ha nincs ilyen, az Omarchy az ikonjaidból rajzol előnézetet. Az alapértelmezett készlet egyetlen ikonjának lecseréléséhez tedd a saját változatodat a `~/.config/omarchy/icons/papercraft/` mappába.
+Saját készítéséhez tedd az ikonjaidat a `~/.config/sigmaos/icons/<name>/` mappába, alkalmazásonként egy fájlt, az alkalmazás `.desktop` fájljának `Icon=` sora után elnevezve. A `.svg` végződésű fájl úgy jelenik meg, ahogy van. A `.svg.tpl` végződésű fájl a téma színeivel rajzolódik: írd be a `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` vagy `{{ icon_shadow }}` egyikét oda, ahová szín kerül. Az alapértelmezett készlet a `/usr/share/sigmaos/icons/papercraft/` mappában jó kiindulópont. Adj hozzá egy `preview.png` fájlt, hogy a készleted megjelenjen a választóban; ha nincs ilyen, az SigmaOS az ikonjaidból rajzol előnézetet. Az alapértelmezett készlet egyetlen ikonjának lecseréléséhez tedd a saját változatodat a `~/.config/sigmaos/icons/papercraft/` mappába.
 
 ### Feloldások
 

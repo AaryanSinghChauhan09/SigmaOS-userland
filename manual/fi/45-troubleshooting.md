@@ -2,23 +2,23 @@
 
 ### Rikoin järjestelmäni päivityksellä!
 
-Yritä ensin [palauttaa järjestelmäsi](47-system-snapshots.md) versioon ennen viimeisintä päivitystäsi. Jos se ei toimi, käytä `omarchy-debug`-komentoa ja jaa ongelmasi #omarchy-help-kanavalla Discordissa. Ja jos kaikki muu epäonnistuu, voit asentaa oletusasetukset ja -paketit uudelleen komennolla `omarchy-reinstall`.
+Yritä ensin [palauttaa järjestelmäsi](47-system-snapshots.md) versioon ennen viimeisintä päivitystäsi. Jos se ei toimi, käytä `sigmaos-debug`-komentoa ja jaa ongelmasi #sigmaos-help-kanavalla Discordissa. Ja jos kaikki muu epäonnistuu, voit asentaa oletusasetukset ja -paketit uudelleen komennolla `sigmaos-reinstall`.
 
 ### Miksi jotkut sovellukset ovat niin suuria näytölläni?
 
-Omarchy olettaa, että käytössä on 2x korkean resoluution näyttö, joten se asettaa `GDK_SCALE`-arvoksi 2, kunnes valitset skaalauksen näyttöpaneelissa. Jos käytät 1x-näyttöä ja GTK- tai X11-sovellukset näkyvät ylisuurina, valitse sille 1x näyttöpaneelissa tai lisää `hl.env("GDK_SCALE", "1")` tiedostoon `~/.config/hypr/monitors.lua` (ja käynnistä sitten uudelleen kaikki ylisuurina näkyvät sovellukset). Katso [näyttöjä käsittelevä opas](33-monitors.md).
+SigmaOS olettaa, että käytössä on 2x korkean resoluution näyttö, joten se asettaa `GDK_SCALE`-arvoksi 2, kunnes valitset skaalauksen näyttöpaneelissa. Jos käytät 1x-näyttöä ja GTK- tai X11-sovellukset näkyvät ylisuurina, valitse sille 1x näyttöpaneelissa tai lisää `hl.env("GDK_SCALE", "1")` tiedostoon `~/.config/hypr/monitors.lua` (ja käynnistä sitten uudelleen kaikki ylisuurina näkyvät sovellukset). Katso [näyttöjä käsittelevä opas](33-monitors.md).
 
 Spotifyssa voit pienentää käyttöliittymää näppäinyhdistelmällä `Ctrl + Minus` (ja suurentaa sitä näppäinyhdistelmällä `Ctrl + Plus`).
 
 ### Miksi kaikki Super-näppäinsidontani lakkasivat toimimasta?
 
-Joissakin ASUS ROG- ja TUF-kannettavissa `Fn + Super` on helposti huomaamatta jäävä näppäinyhdistelmä, joka kytkee päälle tai pois laiteohjelmiston Windows-näppäimen lukituksen (tarkoitettu pelaamiseen, jotta et poistu pelistä vahingossa). Mikään näytöllä ei kerro, että näin tapahtui. Kun lukitus on päällä, Super ei lähetä yhtään mitään — joten jokainen Superia käyttävä Omarchy-sidonta vain lakkaa toimimasta, ja näyttää siltä, että Hyprland meni rikki.
+Joissakin ASUS ROG- ja TUF-kannettavissa `Fn + Super` on helposti huomaamatta jäävä näppäinyhdistelmä, joka kytkee päälle tai pois laiteohjelmiston Windows-näppäimen lukituksen (tarkoitettu pelaamiseen, jotta et poistu pelistä vahingossa). Mikään näytöllä ei kerro, että näin tapahtui. Kun lukitus on päällä, Super ei lähetä yhtään mitään — joten jokainen Superia käyttävä SigmaOS-sidonta vain lakkaa toimimasta, ja näyttää siltä, että Hyprland meni rikki.
 
 Paina `Fn + Super` kerran, ennen kuin alat kaivella `~/.config/hypr/`-kansiota, ja jos se ei palauta Superia, paina sitä uudelleen, jotta et jätä lukitusta päälle. Tämä ei ole Fn-lock, joka muuttaa vain sitä, mitä F-näppäinrivi tekee.
 
 ### Wi-Fi, Bluetooth, ääni tai kosketuslevy lakkasi juuri toimimasta
 
-Ennen kuin käynnistät koneen uudelleen, yritä käynnistää ongelman aiheuttava alijärjestelmä uudelleen erikseen. Omarchy-valikon _Update > Hardware_ -kohdassa on Wi-Fi, Bluetooth, Audio ja Trackpad, ja yhden niistä uudelleenlataaminen selvittää suurimman osan "se toimi viisi minuuttia sitten" -tilanteista — Bluetooth-kuulokkeet, jotka eivät yhdistä uudelleen, kosketuslevy, joka pimeni lepotilan jälkeen, ääni, joka katosi, kun irrotit näytön.
+Ennen kuin käynnistät koneen uudelleen, yritä käynnistää ongelman aiheuttava alijärjestelmä uudelleen erikseen. SigmaOS-valikon _Update > Hardware_ -kohdassa on Wi-Fi, Bluetooth, Audio ja Trackpad, ja yhden niistä uudelleenlataaminen selvittää suurimman osan "se toimi viisi minuuttia sitten" -tilanteista — Bluetooth-kuulokkeet, jotka eivät yhdistä uudelleen, kosketuslevy, joka pimeni lepotilan jälkeen, ääni, joka katosi, kun irrotit näytön.
 
 ### Miksi ulkoiset kaiuttimeni eivät soi?
 
@@ -26,7 +26,7 @@ Todennäköisesti siksi, että niitä ei ole asetettu ensisijaiseksi ulostuloksi
 
 ### Kannettavani kaiuttimet kuulostavat oudolta
 
-Joissakin kannettavissa Omarchy ottaa automaattisesti käyttöön kaiuttimien säädön, joka korjaa sisäänrakennettujen kaiuttimien taajuusvasteen. `omarchy audio tuning status` kertoo, onko sellainen käytössä koneellasi, ja `omarchy audio tuning off` kytkee sen pois, jos haluat mieluummin kuulla kaiuttimet raakana.
+Joissakin kannettavissa SigmaOS ottaa automaattisesti käyttöön kaiuttimien säädön, joka korjaa sisäänrakennettujen kaiuttimien taajuusvasteen. `sigmaos audio tuning status` kertoo, onko sellainen käytössä koneellasi, ja `sigmaos audio tuning off` kytkee sen pois, jos haluat mieluummin kuulla kaiuttimet raakana.
 
 ### Miksi en voi kirjautua sisään tai käyttää sudoa salasanallani?
 

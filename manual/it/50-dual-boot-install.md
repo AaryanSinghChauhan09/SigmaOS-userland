@@ -1,6 +1,6 @@
 # Installazione in dual boot
 
-Puoi installare Omarchy su una singola partizione accanto a Windows o ad altre installazioni.
+Puoi installare SigmaOS su una singola partizione accanto a Windows o ad altre installazioni.
 
 Questo metodo di installazione prevede comunque la cifratura LUKS per la partizione per impostazione predefinita, quindi in pratica non è diverso dall'installazione sull'intero disco e richiede semplicemente spazio libero disponibile sul disco.
 
@@ -14,17 +14,17 @@ Trova la partizione appropriata, fai clic con il pulsante destro del mouse e sce
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Inserisci la quantità di cui vuoi ridurre il volume. Tieni presente che questa sarà la dimensione della tua futura installazione di Omarchy, inclusa la partizione di avvio.
+ Inserisci la quantità di cui vuoi ridurre il volume. Tieni presente che questa sarà la dimensione della tua futura installazione di SigmaOS, inclusa la partizione di avvio.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Quando hai finito, dovresti vedere qualcosa del genere, dove la sezione da 50GB è quella in cui installeremo Omarchy in questo esempio.
+Quando hai finito, dovresti vedere qualcosa del genere, dove la sezione da 50GB è quella in cui installeremo SigmaOS in questo esempio.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Installazione di Omarchy
+## Installazione di SigmaOS
 
-Il processo di installazione di Omarchy è in pratica lo stesso del normale. Dopo aver selezionato il disco, ti verrà data l'opzione **Free space install**. Seleziona quell'opzione per evitare di cancellare l'intero disco.
+Il processo di installazione di SigmaOS è in pratica lo stesso del normale. Dopo aver selezionato il disco, ti verrà data l'opzione **Free space install**. Seleziona quell'opzione per evitare di cancellare l'intero disco.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Conferma che tutto sembri a posto e attendi che l'installazione finisca come al 
 
 ## Aggiungere altre installazioni al bootloader
 
-Quando finisci l'installazione di Omarchy, noterai che ora il bootloader predefinito è Limine. Con questo, puoi anche aggiungere a Limine opzioni per le tue altre installazioni, come Windows.
+Quando finisci l'installazione di SigmaOS, noterai che ora il bootloader predefinito è Limine. Con questo, puoi anche aggiungere a Limine opzioni per le tue altre installazioni, come Windows.
 
-Per aggiungere altri sistemi operativi, esegui `limine-scan` e segui le istruzioni per aggiungere le voci che desideri alla configurazione di Limine. Il menu di avvio resta nascosto per impostazione predefinita e avvia Omarchy dopo un secondo. Per scegliere Windows o un'altra voce, premi un tasto qualsiasi non appena Limine si avvia; quando compare il menu, usa i tasti freccia per selezionare una voce e premi Enter. Se Omarchy si avvia prima che tu prema un tasto, riavvia e riprova.
+Per aggiungere altri sistemi operativi, esegui `limine-scan` e segui le istruzioni per aggiungere le voci che desideri alla configurazione di Limine. Il menu di avvio resta nascosto per impostazione predefinita e avvia SigmaOS dopo un secondo. Per scegliere Windows o un'altra voce, premi un tasto qualsiasi non appena Limine si avvia; quando compare il menu, usa i tasti freccia per selezionare una voce e premi Enter. Se SigmaOS si avvia prima che tu prema un tasto, riavvia e riprova.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ Per aggiungere altri sistemi operativi, esegui `limine-scan` e segui le istruzio
 
 ## Reinstallare Windows
 
-Se questo computer è stato fornito con Windows, la sua chiave di prodotto è memorizzata nel firmware. Esegui `omarchy windows key` per stamparla, così potrai attivare di nuovo Windows se mai lo reinstallassi su questa macchina.
+Se questo computer è stato fornito con Windows, la sua chiave di prodotto è memorizzata nel firmware. Esegui `sigmaos windows key` per stamparla, così potrai attivare di nuovo Windows se mai lo reinstallassi su questa macchina.

@@ -6,7 +6,7 @@ Kung talagang bago ka sa vim-style na pag-edit, inirerekomenda kong tingnan mo a
 
 Ngayon, halos walang hanggan ang maaaring i-configure sa Neovim. Kung talagang gusto mong magpakalabis, maaari kang gumawa ng sarili mong configuration ng Neovim mula sa simula. May mahusay na kurso mula sa [Typecraft tungkol sa pag-set up ng Neovim mula sa simula](https://www.youtube.com/watch?v=zHTeCSVAFNY). At [mayroon din ang ThePrimeagen](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Pero kasama ng Omarchy ang isang kumpletong setup ng Neovim — ang `omarchy-nvim` package — na maingat na inayos upang ipakita ang pinakamahusay na posible agad-agad. Nang hindi mo kailangang magsulat ng kahit isang linya ng configuration! Nakabatay ito sa [LazyVim](https://www.lazyvim.org/), isang distribution ng mga plugin at configuration ng Neovim. Napakahusay nito.
+Pero kasama ng SigmaOS ang isang kumpletong setup ng Neovim — ang `sigmaos-nvim` package — na maingat na inayos upang ipakita ang pinakamahusay na posible agad-agad. Nang hindi mo kailangang magsulat ng kahit isang linya ng configuration! Nakabatay ito sa [LazyVim](https://www.lazyvim.org/), isang distribution ng mga plugin at configuration ng Neovim. Napakahusay nito.
 
 ## Mga Pangunahin sa LazyVim
 

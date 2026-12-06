@@ -1,29 +1,29 @@
 #!/bin/bash
 
-# omarchy:summary=Apply Omarchy system setup in the installed target
-# omarchy:group=apply
-# omarchy:requires-sudo=true
-# omarchy:examples=omarchy apply system --install-user dhh --first-install
-# omarchy:hidden=true
+# sigmaos:summary=Apply SigmaOS system setup in the installed target
+# sigmaos:group=apply
+# sigmaos:requires-sudo=true
+# sigmaos:examples=sigmaos apply system --install-user dhh --first-install
+# sigmaos:hidden=true
 
 set -euo pipefail
 
 usage() {
   cat <<USAGE
-Usage: omarchy apply system --install-user USER [--first-install|--upgrade]
-       omarchy apply system --defer-provisioning --first-install
+Usage: sigmaos apply system --install-user USER [--first-install|--upgrade]
+       sigmaos apply system --defer-provisioning --first-install
 
-Runs root-owned Omarchy system setup. The ISO calls this in the target chroot
+Runs root-owned SigmaOS system setup. The ISO calls this in the target chroot
 after packages are installed and the target user exists. It also calls
-omarchy-apply-hardware, so hardware setup cannot be accidentally skipped.
+sigmaos-apply-hardware, so hardware setup cannot be accidentally skipped.
 
 --defer-provisioning runs without an install user: deferred-provisioning installs create the user at
 first boot, so scripts that grant group memberships record them in
-/var/lib/omarchy/provisioning/groups instead of calling usermod.
+/var/lib/sigmaos/provisioning/groups instead of calling usermod.
 USAGE
 }
 
-install_user="${SIGMAOS_INSTALL_USER:-${OMARCHY_INSTALL_USER:-}}"
+install_user="${SIGMAOS_INSTALL_USER:-${SIGMAOS_INSTALL_USER:-}}"
 first_install=0
 upgrade=0
 defer_provisioning=0
@@ -59,7 +59,7 @@ while (($#)); do
 done
 
 if (( EUID != 0 )); then
-  echo "Error: omarchy-apply-system must run as root" >&2
+  echo "Error: sigmaos-apply-system must run as root" >&2
   exit 1
 fi
 
@@ -77,32 +77,32 @@ else
   fi
 fi
 
-export OMARCHY_INSTALL_USER="$install_user"
 export SIGMAOS_INSTALL_USER="$install_user"
-export OMARCHY_FIRST_INSTALL="$first_install"
+export SIGMAOS_INSTALL_USER="$install_user"
 export SIGMAOS_FIRST_INSTALL="$first_install"
-export OMARCHY_UPGRADE="$upgrade"
+export SIGMAOS_FIRST_INSTALL="$first_install"
 export SIGMAOS_UPGRADE="$upgrade"
-export OMARCHY_PATH="${OMARCHY_PATH:-/usr/share/omarchy}"
-export SIGMAOS_PATH="${SIGMAOS_PATH:-$OMARCHY_PATH}"
-export OMARCHY_INSTALL="${OMARCHY_INSTALL:-$OMARCHY_PATH/install}"
-export SIGMAOS_INSTALL="${SIGMAOS_INSTALL:-$OMARCHY_INSTALL}"
-export OMARCHY_INSTALL_LOG_FILE="${OMARCHY_INSTALL_LOG_FILE:-/var/log/omarchy-install.log}"
-export SIGMAOS_INSTALL_LOG_FILE="${SIGMAOS_INSTALL_LOG_FILE:-$OMARCHY_INSTALL_LOG_FILE}"
-export PATH="$OMARCHY_PATH/bin:$PATH"
+export SIGMAOS_UPGRADE="$upgrade"
+export SIGMAOS_PATH="${SIGMAOS_PATH:-/usr/share/sigmaos}"
+export SIGMAOS_PATH="${SIGMAOS_PATH:-$SIGMAOS_PATH}"
+export SIGMAOS_INSTALL="${SIGMAOS_INSTALL:-$SIGMAOS_PATH/install}"
+export SIGMAOS_INSTALL="${SIGMAOS_INSTALL:-$SIGMAOS_INSTALL}"
+export SIGMAOS_INSTALL_LOG_FILE="${SIGMAOS_INSTALL_LOG_FILE:-/var/log/sigmaos-install.log}"
+export SIGMAOS_INSTALL_LOG_FILE="${SIGMAOS_INSTALL_LOG_FILE:-$SIGMAOS_INSTALL_LOG_FILE}"
+export PATH="$SIGMAOS_PATH/bin:$PATH"
 
-source "$OMARCHY_INSTALL/helpers/logging.sh"
+source "$SIGMAOS_INSTALL/helpers/logging.sh"
 start_install_log
 
-source "$OMARCHY_INSTALL/config/all.sh"
+source "$SIGMAOS_INSTALL/config/all.sh"
 
 if (( defer_provisioning )); then
-  omarchy-apply-hardware --defer-provisioning
+  sigmaos-apply-hardware --defer-provisioning
 else
-  omarchy-apply-hardware --install-user "$install_user"
+  sigmaos-apply-hardware --install-user "$install_user"
 fi
 
-source "$OMARCHY_INSTALL/login/all.sh"
-source "$OMARCHY_INSTALL/post-install/all.sh"
+source "$SIGMAOS_INSTALL/login/all.sh"
+source "$SIGMAOS_INSTALL/post-install/all.sh"
 
 stop_install_log

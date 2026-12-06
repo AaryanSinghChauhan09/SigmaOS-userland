@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# omarchy:summary=Compatibility wrapper for omarchy-migrate-notify.
-# omarchy:hidden=true
+# sigmaos:summary=Compatibility wrapper for sigmaos-migrate-notify.
+# sigmaos:hidden=true
 
-exec omarchy-migrate-notify "$@"
+exec sigmaos-migrate-notify "$@"

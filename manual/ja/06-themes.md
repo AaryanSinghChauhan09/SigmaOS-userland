@@ -1,8 +1,8 @@
 # テーマ
 
-Omarchyには、23種類の美しいテーマが用意されています。Omarchy Menu (`Super + Space`) の _外観 > テーマ_ から選択できますし、`Super + Ctrl + T` でテーマセレクターへ直接移動することもできます。
+SigmaOSには、23種類の美しいテーマが用意されています。SigmaOS Menu (`Super + Space`) の _外観 > テーマ_ から選択できますし、`Super + Ctrl + T` でテーマセレクターへ直接移動することもできます。
 
-各テーマは、デスクトップ、ターミナル、neovim、アクティビティ画面 (btop)、ブラウザー (Chrome、Chromium、Edge、Brave)、そしてトップバー、メニュー、通知、OSD、ロック画面を含むOmarchyシェル全体のスタイルを決めます。(Obsidianについては、アプリ内の _外観 > テーマ_ からOmarchyテーマを手動で選択する必要があります)。
+各テーマは、デスクトップ、ターミナル、neovim、アクティビティ画面 (btop)、ブラウザー (Chrome、Chromium、Edge、Brave)、そしてトップバー、メニュー、通知、OSD、ロック画面を含むSigmaOSシェル全体のスタイルを決めます。(Obsidianについては、アプリ内の _外観 > テーマ_ からSigmaOSテーマを手動で選択する必要があります)。
 
 テーマには背景画像のセットがあり、`Super + Ctrl + W` で切り替えることができます。
 
@@ -85,9 +85,9 @@ _Starship_
 - _Arcade_ は、同じアプリを昔のゲーム機のような8ビットのピクセルアートで描きます。
 - _Original_ は、すべてのアプリを制作者が用意したアイコンで表示します。
 
-誰かが作ったアイコンセットは _インストール > スタイル > アイコン_ (または `omarchy icons install <git url>`) でインストールでき、_削除 > アイコン_ で再び削除できます。_アップデート > 追加アイコン_ は、インストールしたセットの最新版を取得します。
+誰かが作ったアイコンセットは _インストール > スタイル > アイコン_ (または `sigmaos icons install <git url>`) でインストールでき、_削除 > アイコン_ で再び削除できます。_アップデート > 追加アイコン_ は、インストールしたセットの最新版を取得します。
 
-自分で作るには、アイコンを `~/.config/omarchy/icons/<name>/` に置き、アプリごとに1ファイルとし、アプリの `.desktop` ファイルの `Icon=` 行にちなんで名前を付けます。`.svg` で終わるファイルはそのまま表示されます。`.svg.tpl` で終わるファイルはテーマの色で描かれます: 色が入る場所に `{{ icon_main }}`、`{{ icon_mark }}`、`{{ icon_paper }}`、`{{ icon_body }}`、`{{ icon_edge }}`、`{{ icon_ink }}`、または `{{ icon_shadow }}` のいずれかを書きます。`/usr/share/omarchy/icons/papercraft/` にあるデフォルトセットが出発点として最適です。自分のセットをピッカーに表示するには `preview.png` を追加します。ない場合は、Omarchyがアイコンからプレビューを描きます。デフォルトセットのアイコンを1つだけ変更するには、自分のバージョンを `~/.config/omarchy/icons/papercraft/` に置きます。
+自分で作るには、アイコンを `~/.config/sigmaos/icons/<name>/` に置き、アプリごとに1ファイルとし、アプリの `.desktop` ファイルの `Icon=` 行にちなんで名前を付けます。`.svg` で終わるファイルはそのまま表示されます。`.svg.tpl` で終わるファイルはテーマの色で描かれます: 色が入る場所に `{{ icon_main }}`、`{{ icon_mark }}`、`{{ icon_paper }}`、`{{ icon_body }}`、`{{ icon_edge }}`、`{{ icon_ink }}`、または `{{ icon_shadow }}` のいずれかを書きます。`/usr/share/sigmaos/icons/papercraft/` にあるデフォルトセットが出発点として最適です。自分のセットをピッカーに表示するには `preview.png` を追加します。ない場合は、SigmaOSがアイコンからプレビューを描きます。デフォルトセットのアイコンを1つだけ変更するには、自分のバージョンを `~/.config/sigmaos/icons/papercraft/` に置きます。
 
 ### ロック解除
 

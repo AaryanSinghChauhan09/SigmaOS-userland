@@ -1,8 +1,8 @@
 # Vanlige justeringer
 
-Dette er en samling vanlige tilpasninger av Omarchy-oppsettet. Vær klar over at det av og til kan være nødvendig for systemoppdateringer å tilbakestille visse konfigurasjoner til original tilstand. Hvis dette skjer, går ikke endringene dine tapt, men legges i en `.bak.<timestamp>`-fil ved siden av originalen.
+Dette er en samling vanlige tilpasninger av SigmaOS-oppsettet. Vær klar over at det av og til kan være nødvendig for systemoppdateringer å tilbakestille visse konfigurasjoner til original tilstand. Hvis dette skjer, går ikke endringene dine tapt, men legges i en `.bak.<timestamp>`-fil ved siden av originalen.
 
-Hvis du roter det til, kan du tilbakestille enkeltkonfigurasjoner til originaloppsettet via _Update > Config_ i Omarchy-menyen. Hvis du _virkelig_ roter alt til, kan du tilbakestille alle konfigurasjoner via `omarchy reinstall configs`, eller installere alle standardpakker og -konfigurasjoner på nytt med `omarchy reinstall`.
+Hvis du roter det til, kan du tilbakestille enkeltkonfigurasjoner til originaloppsettet via _Update > Config_ i SigmaOS-menyen. Hvis du _virkelig_ roter alt til, kan du tilbakestille alle konfigurasjoner via `sigmaos reinstall configs`, eller installere alle standardpakker og -konfigurasjoner på nytt med `sigmaos reinstall`.
 
 ### Vis alle ikoner i systemstatusfeltet hele tiden
 
@@ -10,7 +10,7 @@ Som standard er ikoner i systemstatusfeltet, som Dropbox, 1password eller Steam,
 
 ### Avrundede vindushjørner
 
-Omarchys standarddesign har firkantede hjørner, men hvis du vil myke det opp litt, velger du _Appearance > Windows > Window Corners > Rounded Corners_ i Omarchy-menyen, eller kjører `omarchy hyprland corners rounded`. _Theme Corners_ går tilbake til det temaet bruker. For å velge din egen radius blir du på _Theme Corners_ (`omarchy hyprland corners theme`), siden Rounded og Sharp lastes etter konfigurasjonen din og overstyrer den, og fjerner kommentartegnet for rounding i `~/.config/hypr/looknfeel.lua`:
+SigmaOSs standarddesign har firkantede hjørner, men hvis du vil myke det opp litt, velger du _Appearance > Windows > Window Corners > Rounded Corners_ i SigmaOS-menyen, eller kjører `sigmaos hyprland corners rounded`. _Theme Corners_ går tilbake til det temaet bruker. For å velge din egen radius blir du på _Theme Corners_ (`sigmaos hyprland corners theme`), siden Rounded og Sharp lastes etter konfigurasjonen din og overstyrer den, og fjerner kommentartegnet for rounding i `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

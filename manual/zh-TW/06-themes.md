@@ -1,8 +1,8 @@
 # 主題
 
-Omarchy 內建二十三套漂亮的主題。你可以透過 Omarchy Menu（`Super + Space`）中的 _Appearance > Theme_ 在它們之間選擇，或使用 `Super + Ctrl + T` 直接跳到主題選擇器。
+SigmaOS 內建二十三套漂亮的主題。你可以透過 SigmaOS Menu（`Super + Space`）中的 _Appearance > Theme_ 在它們之間選擇，或使用 `Super + Ctrl + T` 直接跳到主題選擇器。
 
-每套主題都會為桌面、終端機、neovim、活動畫面 (btop)、你的瀏覽器 (Chrome, Chromium, Edge 或 Brave)，以及整個 Omarchy shell 設定樣式：頂部列、選單、通知、OSD 和鎖定畫面。（對於 Obsidian，你必須在應用程式內透過 _Appearance > Themes_ 手動選擇 Omarchy 主題）。
+每套主題都會為桌面、終端機、neovim、活動畫面 (btop)、你的瀏覽器 (Chrome, Chromium, Edge 或 Brave)，以及整個 SigmaOS shell 設定樣式：頂部列、選單、通知、OSD 和鎖定畫面。（對於 Obsidian，你必須在應用程式內透過 _Appearance > Themes_ 手動選擇 SigmaOS 主題）。
 
 主題有一組背景圖片，你可以使用 `Super + Ctrl + W` 在它們之間挑選。
 
@@ -85,9 +85,9 @@ _Starship_
 - _Arcade_ 會把相同的應用程式繪製成 8-bit 像素藝術，就像舊式遊戲主機會做的那樣。
 - _Original_ 會以製作者提供的圖示顯示每個應用程式。
 
-你可以使用 _Install > Style > Icons_（或 `omarchy icons install <git url>`）安裝別人製作的圖示集，並在 _Remove > Icons_ 底下再次將它移除。_Update > Extra Icons_ 會取得你已安裝的圖示集的最新版本。
+你可以使用 _Install > Style > Icons_（或 `sigmaos icons install <git url>`）安裝別人製作的圖示集，並在 _Remove > Icons_ 底下再次將它移除。_Update > Extra Icons_ 會取得你已安裝的圖示集的最新版本。
 
-若要製作你自己的圖示集，請把圖示放在 `~/.config/omarchy/icons/<name>/`，每個應用程式一個檔案，並以該應用程式 `.desktop` 檔案的 `Icon=` 行來命名。以 `.svg` 結尾的檔案會原樣顯示。以 `.svg.tpl` 結尾的檔案會以主題的色彩繪製：在要放色彩的位置寫入 `{{ icon_main }}`、`{{ icon_mark }}`、`{{ icon_paper }}`、`{{ icon_body }}`、`{{ icon_edge }}`、`{{ icon_ink }}` 或 `{{ icon_shadow }}`。`/usr/share/omarchy/icons/papercraft/` 中的預設圖示集是很好的出發點。加入一個 `preview.png`，就能在選擇器中顯示你的圖示集；如果沒有，Omarchy 會從你的圖示繪製預覽。若要變更預設圖示集中的單一圖示，請把你的版本放在 `~/.config/omarchy/icons/papercraft/`。
+若要製作你自己的圖示集，請把圖示放在 `~/.config/sigmaos/icons/<name>/`，每個應用程式一個檔案，並以該應用程式 `.desktop` 檔案的 `Icon=` 行來命名。以 `.svg` 結尾的檔案會原樣顯示。以 `.svg.tpl` 結尾的檔案會以主題的色彩繪製：在要放色彩的位置寫入 `{{ icon_main }}`、`{{ icon_mark }}`、`{{ icon_paper }}`、`{{ icon_body }}`、`{{ icon_edge }}`、`{{ icon_ink }}` 或 `{{ icon_shadow }}`。`/usr/share/sigmaos/icons/papercraft/` 中的預設圖示集是很好的出發點。加入一個 `preview.png`，就能在選擇器中顯示你的圖示集；如果沒有，SigmaOS 會從你的圖示繪製預覽。若要變更預設圖示集中的單一圖示，請把你的版本放在 `~/.config/sigmaos/icons/papercraft/`。
 
 ### 解鎖畫面
 

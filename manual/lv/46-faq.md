@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Josla automātiski rādīs jūsu pašreizējo tastatūras izkārtojumu, tiklīdz
 Ar labo pogu noklikšķiniet uz pulksteņa joslā, lai pārslēgtos starp izplatītākajiem formātiem, tostarp 12 stundu formātiem. Formātu varat iestatīt arī tieši:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Tiks rādīts Svētdiena 10:55 AM.
 
 ### Kā mainīt laika joslu?
 
-Palaidiet _Setup > Region > Timezone_ Omarchy izvēlnē un izvēlieties no saraksta. Ja laika josla ir pareiza, bet pats pulkstenis ir novirzījies, _Update > Time_ jūsu vietā restartēs laika sinhronizāciju.
+Palaidiet _Setup > Region > Timezone_ SigmaOS izvēlnē un izvēlieties no saraksta. Ja laika josla ir pareiza, bet pats pulkstenis ir novirzījies, _Update > Time_ jūsu vietā restartēs laika sinhronizāciju.
 
 ### Kā mainīt DNS, kopīgot Wi-Fi vai pārbaudīt savienojuma ātrumu?
 
@@ -36,7 +36,7 @@ Tie visi atrodas sadaļā [tīklošana](35-networking.md).
 
 ### Kā pārbaudīt, cik ātrs ir mans disks?
 
-_Trigger > Speed Test > Disk Speed Test_ mēra jūsu diska reāllaika lasīšanas un rakstīšanas ātrumu, vai arī `omarchy disk speedtest` no termināļa.
+_Trigger > Speed Test > Disk Speed Test_ mēra jūsu diska reāllaika lasīšanas un rakstīšanas ātrumu, vai arī `sigmaos disk speedtest` no termināļa.
 
 ### Kā pievienot printeri?
 
@@ -56,15 +56,15 @@ Saglabātie ekrānuzņēmumi pēc noklusējuma nonāk `~/Pictures/Screenshots`. 
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-To pašu varat izdarīt ekrāna ierakstiem, izmantojot `OMARCHY_SCREENRECORD_DIR`.
+To pašu varat izdarīt ekrāna ierakstiem, izmantojot `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap automātiski izveido savu ekrānuzņēmumu direktoriju. Ekrāna ierakstu direktoriju izveidojiet pats, pēc tam restartējiet Omarchy, lai jebkuras no vides izmaiņām stātos spēkā.
+Omasnap automātiski izveido savu ekrānuzņēmumu direktoriju. Ekrāna ierakstu direktoriju izveidojiet pats, pēc tam restartējiet SigmaOS, lai jebkuras no vides izmaiņām stātos spēkā.
 
 ### Kā panākt, lai Apple Studio Display darbotos skaļruņi + tīmekļa kamera?
 
 Varētu domāt, ka visam vajadzētu darboties, vienkārši pievienojot USB C, bet diemžēl tā nav. Risinājums, ko esmu atradis, lai tas darbotos uzticami, ir izmantot [WJESOG DisplayPort + USB-A => USB-C kabeli](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Tad skaļruņi un tīmekļa kamera darbojas kā pa sviestu.
 
-Atcerieties, ka Omarchy jums ir iebūvēta spilgtuma vadība Apple displejiem (gan Studio, gan XDR), izmantojot parastās tastatūras spilgtuma pogas.
+Atcerieties, ka SigmaOS jums ir iebūvēta spilgtuma vadība Apple displejiem (gan Studio, gan XDR), izmantojot parastās tastatūras spilgtuma pogas.
 
 ### Kā atbrīvoties no visas liekās programmatūras?
 
@@ -72,7 +72,7 @@ Ja nevēlaties tādas programmas kā Obsidian vai LibreOffice vai jebkuru citu i
 
 Palaidiet _Remove > Package_, lai redzētu katru instalēto pakotni. Pēc tam ar tab varat atlasīt jebkuru pakotni, kuru vēlaties noņemt, un ar return sākt noņemt visu atlasīto.
 
-Un varat izmantot _Remove > Web App_ no Omarchy izvēlnes, lai noņemtu jebkuru no iepriekš instalētajām tīmekļa lietotnēm, kuru nevēlaties.
+Un varat izmantot _Remove > Web App_ no SigmaOS izvēlnes, lai noņemtu jebkuru no iepriekš instalētajām tīmekļa lietotnēm, kuru nevēlaties.
 
 Vai palaidiet _Remove > Preinstalls_, lai vienā piegājienā izslaucītu visus iepriekš instalētos papildinājumus — tīmekļa lietotnes, TUI un izvēles lietojumprogrammas. Karstie taustiņi, kas tās palaida, pazūd kopā ar tām, tāpēc jums paliek tīrs sākums ar saistījumiem, ko aizpildīt ar savējiem failā `~/.config/hypr/bindings.lua`.
 

@@ -10,7 +10,7 @@ Les targetes ofereixen el que porten: _Copia el codi_ per als codis de verificac
 
 `Super + ,` descarta la notificació més recent, o obre allò a què apunta quan ho ofereix, `Super + Alt + ,` descarta només l'última, `Super + Shift + ,` les descarta totes, i `Super + Shift + Alt + ,` obre l'historial. Per utilitzar-les sense el ratolí, prem `Super + Ctrl + ,`. La notificació més recent queda seleccionada i els seus botons es numeren: prem un número per utilitzar-ne un, `Enter` per fer clic a la notificació, `↑` i `↓` per moure't entre notificacions, `Delete` per descartar-ne una i `Esc` per tornar el teclat. També es deixa anar per si sol al cap d'uns segons d'inactivitat.
 
-Silenciar les notificacions les reté, excepte les confirmacions del mateix Omarchy, les alertes d'emergència i els codis de verificació, que has demanat fa un moment. Torna a posar les últimes en pantalla, retingudes o no, amb `Super + Shift + Alt + ,`. L'historial es conserva durant un dia.
+Silenciar les notificacions les reté, excepte les confirmacions del mateix SigmaOS, les alertes d'emergència i els codis de verificació, que has demanat fa un moment. Torna a posar les últimes en pantalla, retingudes o no, amb `Super + Shift + Alt + ,`. L'historial es conserva durant un dia.
 
 ## Avisos per tecles d'accés ràpid
 
@@ -26,7 +26,7 @@ Silenciar les notificacions les reté, excepte les confirmacions del mateix Omar
 
  ![notice-weather](images/notice-weather.webp)
 
-La ubicació es detecta a partir de la teva adreça IP, que normalment és prou aproximada, però no sempre. Pots fixar-la amb `omarchy weather location --set Malibu`, o ser exacte afegint-hi coordenades: `omarchy weather location --set Malibu 34.0259,-118.7798`. Executa `omarchy weather location` tot sol per veure on creu que ets, i `--clear` per tornar a la detecció automàtica.
+La ubicació es detecta a partir de la teva adreça IP, que normalment és prou aproximada, però no sempre. Pots fixar-la amb `sigmaos weather location --set Malibu`, o ser exacte afegint-hi coordenades: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Executa `sigmaos weather location` tot sol per veure on creu que ets, i `--clear` per tornar a la detecció automàtica.
 
 ### Bateria
 

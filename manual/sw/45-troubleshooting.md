@@ -2,23 +2,23 @@
 
 ### Nimeharibu mfumo wangu kwa sasisho!
 
-Jaribu kwanza [kurudisha mfumo wako](47-system-snapshots.md) kwenye toleo la kabla ya sasisho lako la hivi karibuni. Ikiwa hilo halifanyi kazi, tumia `omarchy-debug` kushiriki tatizo lako kwenye #omarchy-help katika Discord. Na ikiwa yote hayo yatashindikana, unaweza kusakinisha upya usanidi na vifurushi chaguomsingi kwa kutumia `omarchy-reinstall`.
+Jaribu kwanza [kurudisha mfumo wako](47-system-snapshots.md) kwenye toleo la kabla ya sasisho lako la hivi karibuni. Ikiwa hilo halifanyi kazi, tumia `sigmaos-debug` kushiriki tatizo lako kwenye #sigmaos-help katika Discord. Na ikiwa yote hayo yatashindikana, unaweza kusakinisha upya usanidi na vifurushi chaguomsingi kwa kutumia `sigmaos-reinstall`.
 
 ### Kwa nini baadhi ya programu ni kubwa sana kwenye onyesho langu?
 
-Omarchy huchukulia kuwa una onyesho la ubora wa juu la 2x, kwa hivyo huweka `GDK_SCALE` kuwa 2 hadi uchague kipimo kwenye paneli ya monita. Ikiwa uko kwenye onyesho la 1x na programu za GTK au X11 zinatokea kubwa kupita kiasi, lichagulie 1x kwenye paneli ya monita, au ongeza `hl.env("GDK_SCALE", "1")` kwenye `~/.config/hypr/monitors.lua` (na kisha uanzishe upya programu yoyote iliyo kubwa kupita kiasi). Tazama [mwongozo kuhusu monita](33-monitors.md).
+SigmaOS huchukulia kuwa una onyesho la ubora wa juu la 2x, kwa hivyo huweka `GDK_SCALE` kuwa 2 hadi uchague kipimo kwenye paneli ya monita. Ikiwa uko kwenye onyesho la 1x na programu za GTK au X11 zinatokea kubwa kupita kiasi, lichagulie 1x kwenye paneli ya monita, au ongeza `hl.env("GDK_SCALE", "1")` kwenye `~/.config/hypr/monitors.lua` (na kisha uanzishe upya programu yoyote iliyo kubwa kupita kiasi). Tazama [mwongozo kuhusu monita](33-monitors.md).
 
 Kwa Spotify, unaweza kutumia `Ctrl + Minus` kupunguza ukubwa wa UI (na `Ctrl + Plus` kuifanya iwe kubwa zaidi).
 
 ### Kwa nini vifungo vyangu vyote vya kitufe cha Super vimeacha kufanya kazi?
 
-Kwenye baadhi ya laptopu za ASUS ROG na TUF, `Fn + Super` ni mchanganyiko rahisi kukosa unaowasha na kuzima kufuli ya programu dhibiti ya kitufe cha Windows (iliyokusudiwa kwa michezo ya video ili usitoke kwenye mchezo kwa bahati mbaya). Hakuna chochote kwenye skrini kinachokuambia kuwa imetokea. Kufuli ikiwa imewashwa, Super haitoi chochote kabisa — kwa hivyo kila kifungo cha Omarchy kinachotumia Super huacha tu kufanya kazi, na inaonekana kama Hyprland imeharibika.
+Kwenye baadhi ya laptopu za ASUS ROG na TUF, `Fn + Super` ni mchanganyiko rahisi kukosa unaowasha na kuzima kufuli ya programu dhibiti ya kitufe cha Windows (iliyokusudiwa kwa michezo ya video ili usitoke kwenye mchezo kwa bahati mbaya). Hakuna chochote kwenye skrini kinachokuambia kuwa imetokea. Kufuli ikiwa imewashwa, Super haitoi chochote kabisa — kwa hivyo kila kifungo cha SigmaOS kinachotumia Super huacha tu kufanya kazi, na inaonekana kama Hyprland imeharibika.
 
 Bonyeza `Fn + Super` mara moja kabla ya kuchimba ndani ya `~/.config/hypr/`, na ikiwa hiyo hairudishi Super, ibonyeze tena ili usiache kufuli ikiwa imewashwa. Hii si Fn-lock, ambayo hubadilisha tu kile safu ya vitufe vya F hufanya.
 
 ### Wi-Fi, Bluetooth, sauti, au trackpad yangu imeacha tu kufanya kazi
 
-Kabla ya kuwasha upya, jaribu kuwasha upya mfumo mdogo unaosababisha tatizo peke yake. _Update > Hardware_ kwenye menyu ya Omarchy ina Wi-Fi, Bluetooth, Audio, na Trackpad, na kupakia upya mojawapo kati ya hizo huondoa tatizo katika hali nyingi za "ilikuwa inafanya kazi dakika tano zilizopita" — vifaa vya masikioni vya Bluetooth visivyotaka kuunganishwa tena, trackpad iliyokufa baada ya kusitisha, sauti iliyopotea ulipochomoa monita.
+Kabla ya kuwasha upya, jaribu kuwasha upya mfumo mdogo unaosababisha tatizo peke yake. _Update > Hardware_ kwenye menyu ya SigmaOS ina Wi-Fi, Bluetooth, Audio, na Trackpad, na kupakia upya mojawapo kati ya hizo huondoa tatizo katika hali nyingi za "ilikuwa inafanya kazi dakika tano zilizopita" — vifaa vya masikioni vya Bluetooth visivyotaka kuunganishwa tena, trackpad iliyokufa baada ya kusitisha, sauti iliyopotea ulipochomoa monita.
 
 ### Kwa nini spika zangu za nje hazichezi?
 
@@ -26,7 +26,7 @@ Labda kwa sababu hazijawekwa kama kifaa kikuu cha kutoa sauti. Bofya aikoni ya s
 
 ### Spika za laptopu yangu zinasikika vibaya
 
-Kwenye baadhi ya laptopu, Omarchy hutumia kiotomatiki urekebishaji wa spika unaosahihisha mwitikio wa masafa wa spika zilizojengwa ndani. `omarchy audio tuning status` inakuambia kama mmoja unafanya kazi kwenye mashine yako, na `omarchy audio tuning off` huizima ikiwa unapendelea kusikia spika kama zilivyo bila urekebishaji.
+Kwenye baadhi ya laptopu, SigmaOS hutumia kiotomatiki urekebishaji wa spika unaosahihisha mwitikio wa masafa wa spika zilizojengwa ndani. `sigmaos audio tuning status` inakuambia kama mmoja unafanya kazi kwenye mashine yako, na `sigmaos audio tuning off` huizima ikiwa unapendelea kusikia spika kama zilivyo bila urekebishaji.
 
 ### Kwa nini siwezi kuingia au kutumia sudo kwa nenosiri langu?
 

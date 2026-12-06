@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# omarchy:summary=Wait for the desktop notification server to accept notifications
-# omarchy:args=[timeout-seconds]
-# omarchy:hidden=true
+# sigmaos:summary=Wait for the desktop notification server to accept notifications
+# sigmaos:args=[timeout-seconds]
+# sigmaos:hidden=true
 
 set -uo pipefail
 
@@ -20,7 +20,7 @@ notification_server_ready() {
 # notification bus name before notify-send has anywhere to deliver.
 attempts=$((timeout * 10))
 while (( attempts > 0 )); do
-  if omarchy-shell notifications ping >/dev/null 2>&1 && notification_server_ready; then
+  if sigmaos-shell notifications ping >/dev/null 2>&1 && notification_server_ready; then
     exit 0
   fi
   attempts=$((attempts - 1))

@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# omarchy:summary=Remove the Minecraft launcher along with its worlds, mods, and caches.
-# omarchy:requires-sudo=true
+# sigmaos:summary=Remove the Minecraft launcher along with its worlds, mods, and caches.
+# sigmaos:requires-sudo=true
 
 set -e
 
-omarchy-pkg-drop minecraft-launcher
+sigmaos-pkg-drop minecraft-launcher
 
 rm -rf \
   "$HOME/.minecraft" \

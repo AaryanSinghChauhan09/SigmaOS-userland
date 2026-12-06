@@ -1,8 +1,8 @@
 # Teemad
 
-Omarchyga on kaasas kakskümmend kolm ilusat teemat. Saad nende vahel valida Omarchy menüüs valiku _Välimus > Teema_ kaudu (`Super + Space`) või hüpata otse teemavalijasse klahvidega `Super + Ctrl + T`.
+SigmaOSga on kaasas kakskümmend kolm ilusat teemat. Saad nende vahel valida SigmaOS menüüs valiku _Välimus > Teema_ kaudu (`Super + Space`) või hüpata otse teemavalijasse klahvidega `Super + Ctrl + T`.
 
-Iga teema kujundab töölauda, terminali, neovimi, tegevusvaadet (btop), sinu brauserit (Chrome, Chromium, Edge või Brave) ja kogu Omarchy kesta: ülariba, menüüd, teavitusi, OSD-d ja lukustuskuva. (Obsidiani puhul pead Omarchy teema valima käsitsi rakendusesiseselt valiku _Välimus > Teemad_ kaudu).
+Iga teema kujundab töölauda, terminali, neovimi, tegevusvaadet (btop), sinu brauserit (Chrome, Chromium, Edge või Brave) ja kogu SigmaOS kesta: ülariba, menüüd, teavitusi, OSD-d ja lukustuskuva. (Obsidiani puhul pead SigmaOS teema valima käsitsi rakendusesiseselt valiku _Välimus > Teemad_ kaudu).
 
 Teemadel on hulk taustapilte, mille vahel saad valida klahvidega `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Rakenduste käivitaja ja doki ikoonid on joonistatud sinu teema värvides, seega
 - _Arcade_ joonistab samad rakendused 8-bitise pikslikunstina, nagu vana mängukonsool seda teeks.
 - _Original_ näitab iga rakendust ikooniga, mille selle tegija talle andis.
 
-Teise inimese tehtud ikoonikomplekti saad installida valikuga _Installi > Stiil > Ikoonid_ (või käsuga `omarchy icons install <git url>`) ja selle uuesti eemaldada valiku _Eemalda > Ikoonid_ alt. _Värskenda > Lisaikoonid_ toob sinu installitud komplektide uusima versiooni.
+Teise inimese tehtud ikoonikomplekti saad installida valikuga _Installi > Stiil > Ikoonid_ (või käsuga `sigmaos icons install <git url>`) ja selle uuesti eemaldada valiku _Eemalda > Ikoonid_ alt. _Värskenda > Lisaikoonid_ toob sinu installitud komplektide uusima versiooni.
 
-Oma komplekti tegemiseks pane ikoonid kausta `~/.config/omarchy/icons/<name>/`, üks fail iga rakenduse kohta, nimega rakenduse `.desktop`-faili `Icon=` rea järgi. `.svg`-lõpuline fail kuvatakse sellisena, nagu see on. `.svg.tpl`-lõpuline fail joonistatakse teema värvides: kirjuta `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` või `{{ icon_shadow }}` sinna, kuhu kuulub värv. Vaikekomplekt kaustas `/usr/share/omarchy/icons/papercraft/` on hea koht alustamiseks. Lisa `preview.png`, et oma komplekti valijas näidata; ilma selleta joonistab Omarchy eelvaate sinu ikoonidest. Vaikekomplekti üksiku ikooni muutmiseks pane oma versioon kausta `~/.config/omarchy/icons/papercraft/`.
+Oma komplekti tegemiseks pane ikoonid kausta `~/.config/sigmaos/icons/<name>/`, üks fail iga rakenduse kohta, nimega rakenduse `.desktop`-faili `Icon=` rea järgi. `.svg`-lõpuline fail kuvatakse sellisena, nagu see on. `.svg.tpl`-lõpuline fail joonistatakse teema värvides: kirjuta `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` või `{{ icon_shadow }}` sinna, kuhu kuulub värv. Vaikekomplekt kaustas `/usr/share/sigmaos/icons/papercraft/` on hea koht alustamiseks. Lisa `preview.png`, et oma komplekti valijas näidata; ilma selleta joonistab SigmaOS eelvaate sinu ikoonidest. Vaikekomplekti üksiku ikooni muutmiseks pane oma versioon kausta `~/.config/sigmaos/icons/papercraft/`.
 
 ### Avamiskujundused
 

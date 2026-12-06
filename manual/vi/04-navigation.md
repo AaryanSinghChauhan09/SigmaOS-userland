@@ -1,8 +1,8 @@
 # Điều hướng
 
-Mọi thứ trong Omarchy đều diễn ra qua bàn phím — _MỌI THỨ!_ Khi hệ thống mới khởi động, bạn thực sự không thể làm được gì chỉ bằng chuột. Nhưng bạn có thể nhấn `Super + Space` để mở Omarchy Menu và từ đây bạn có thể làm gần như mọi thứ.
+Mọi thứ trong SigmaOS đều diễn ra qua bàn phím — _MỌI THỨ!_ Khi hệ thống mới khởi động, bạn thực sự không thể làm được gì chỉ bằng chuột. Nhưng bạn có thể nhấn `Super + Space` để mở SigmaOS Menu và từ đây bạn có thể làm gần như mọi thứ.
 
-Nhưng Omarchy menu thậm chí không được thiết kế để là cách chính để vận hành hệ thống trong phần lớn thời gian. Chúng ta có thể nhanh hơn thế! Tất cả các ứng dụng quan trọng nhất đều được gán trực tiếp vào các phím tắt riêng. Bạn mở terminal bằng `Super + Return` và trình duyệt bằng `Super + Shift + Return`. Hãy thử làm lần lượt từng cái, và bạn sẽ thấy sự kỳ diệu của cơ chế xếp cửa sổ của Hyprland đang hoạt động:
+Nhưng SigmaOS menu thậm chí không được thiết kế để là cách chính để vận hành hệ thống trong phần lớn thời gian. Chúng ta có thể nhanh hơn thế! Tất cả các ứng dụng quan trọng nhất đều được gán trực tiếp vào các phím tắt riêng. Bạn mở terminal bằng `Super + Return` và trình duyệt bằng `Super + Shift + Return`. Hãy thử làm lần lượt từng cái, và bạn sẽ thấy sự kỳ diệu của cơ chế xếp cửa sổ của Hyprland đang hoạt động:
 
  ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
 
@@ -30,7 +30,7 @@ Bạn cũng có thể chuyển sang toàn màn hình bằng `Super + F` hoặc t
 
 ### Bố cục dwindle so với bố cục cuộn
 
-Bố cục mặc định của Omarchy được gọi là dwindle. Nó giữ mọi cửa sổ bạn mở trên một workspace luôn hiển thị mọi lúc, ngay cả khi nó phải thu nhỏ chúng xuống.
+Bố cục mặc định của SigmaOS được gọi là dwindle. Nó giữ mọi cửa sổ bạn mở trên một workspace luôn hiển thị mọi lúc, ngay cả khi nó phải thu nhỏ chúng xuống.
 
  ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
 
@@ -56,9 +56,9 @@ hl.config({
 
 Một workspace nổi hoạt động giống như một desktop truyền thống: các cửa sổ chồng lên nhau, và bạn tự di chuyển và thay đổi kích thước chúng. Mỗi cửa sổ có một thanh tiêu đề với màu sắc của theme của bạn, cùng các nút để thu nhỏ, phóng to và đóng. `Super + M` cũng thu nhỏ cửa sổ đang được lấy tiêu điểm. Một cửa sổ đã thu nhỏ sẽ chờ trong dock; nhấp vào ứng dụng của nó để đưa nó trở lại. Nhấp vào một cửa sổ để đưa nó lên trước. Thay đổi kích thước nó từ bất kỳ cạnh hoặc góc nào. Nhấp đúp vào thanh tiêu đề để phóng to cửa sổ trong khi vẫn giữ thanh trên cùng hiển thị, và nhấp đúp lần nữa để lấy lại kích thước cũ của nó. Chrome và các trình duyệt khác dựa trên Chromium, Disks và Document Viewer bỏ qua thanh tiêu đề và thay vào đó sử dụng header riêng của chúng; `Super + Alt + F` phóng to chúng, và `Super + M` thu nhỏ chúng.
 
-Một workspace nổi cũng hiển thị một dock, với các ứng dụng đã ghim của bạn, mọi thứ đang chạy, và một lưới mọi ứng dụng phía sau nút apps, nút mà `Super + Alt + Space` và _Apps_ trong Omarchy menu cũng mở. Nhấp chuột phải vào một ứng dụng trên lưới, hoặc nhấn `Delete`, để gỡ cài đặt nó. Nhấp vào một ứng dụng để mở nó, hoặc để đưa cửa sổ của nó lên trước; nhấp lần nữa để chuyển qua lại giữa các cửa sổ của nó. Files chỉ đưa trở lại một cửa sổ từ workspace bạn đang ở và nếu không sẽ mở một cửa sổ mới, và Terminal và Agent luôn khởi động một cái khác, mặc dù một cửa sổ đã thu nhỏ sẽ trở lại trước. Nhấp chuột giữa mở một cửa sổ mới. Kéo một biểu tượng dọc theo dock để di chuyển nó; kéo một ứng dụng đang chạy vào giữa các ứng dụng khác sẽ giữ nó ở đó. Nhấp chuột phải để giữ một ứng dụng trong dock, lấy nó ra, hoặc thoát nó. Dock sẽ nhường đường cho một cửa sổ toàn màn hình. Nhấp chuột phải vào nút apps để di chuyển dock sang một cạnh khác hoặc để nó ẩn cho đến khi con trỏ chạm tới cạnh của nó. Vị trí cũng nằm trong _Appearance > Dock > Dock Position_, và `omarchy dock position left` và `omarchy dock autohide on` đặt cả hai từ terminal. Các ứng dụng bạn giữ trong dock sẽ mờ đi khi chúng không chạy.
+Một workspace nổi cũng hiển thị một dock, với các ứng dụng đã ghim của bạn, mọi thứ đang chạy, và một lưới mọi ứng dụng phía sau nút apps, nút mà `Super + Alt + Space` và _Apps_ trong SigmaOS menu cũng mở. Nhấp chuột phải vào một ứng dụng trên lưới, hoặc nhấn `Delete`, để gỡ cài đặt nó. Nhấp vào một ứng dụng để mở nó, hoặc để đưa cửa sổ của nó lên trước; nhấp lần nữa để chuyển qua lại giữa các cửa sổ của nó. Files chỉ đưa trở lại một cửa sổ từ workspace bạn đang ở và nếu không sẽ mở một cửa sổ mới, và Terminal và Agent luôn khởi động một cái khác, mặc dù một cửa sổ đã thu nhỏ sẽ trở lại trước. Nhấp chuột giữa mở một cửa sổ mới. Kéo một biểu tượng dọc theo dock để di chuyển nó; kéo một ứng dụng đang chạy vào giữa các ứng dụng khác sẽ giữ nó ở đó. Nhấp chuột phải để giữ một ứng dụng trong dock, lấy nó ra, hoặc thoát nó. Dock sẽ nhường đường cho một cửa sổ toàn màn hình. Nhấp chuột phải vào nút apps để di chuyển dock sang một cạnh khác hoặc để nó ẩn cho đến khi con trỏ chạm tới cạnh của nó. Vị trí cũng nằm trong _Appearance > Dock > Dock Position_, và `sigmaos dock position left` và `sigmaos dock autohide on` đặt cả hai từ terminal. Các ứng dụng bạn giữ trong dock sẽ mờ đi khi chúng không chạy.
 
-Các workspace mới, và bất kỳ workspace nào bạn chưa đặt bố cục riêng bằng `Super + L`, sẽ sử dụng bố cục mặc định. Thay đổi mặc định sẽ đặt lại mọi workspace không có cửa sổ thành bố cục đó, trong khi một workspace có cửa sổ trên đó sẽ giữ bố cục mà nó đang có. Một cửa sổ đã thu nhỏ vào dock vẫn được tính là một cửa sổ trên workspace mà nó đã rời khỏi. Chọn nó trong _Appearance > Workspace Layout_: Tiling, Scrolling, hoặc Floating. `omarchy hyprland workspace layout default scrolling` đặt nó từ terminal.
+Các workspace mới, và bất kỳ workspace nào bạn chưa đặt bố cục riêng bằng `Super + L`, sẽ sử dụng bố cục mặc định. Thay đổi mặc định sẽ đặt lại mọi workspace không có cửa sổ thành bố cục đó, trong khi một workspace có cửa sổ trên đó sẽ giữ bố cục mà nó đang có. Một cửa sổ đã thu nhỏ vào dock vẫn được tính là một cửa sổ trên workspace mà nó đã rời khỏi. Chọn nó trong _Appearance > Workspace Layout_: Tiling, Scrolling, hoặc Floating. `sigmaos hyprland workspace layout default scrolling` đặt nó từ terminal.
 
 ### Nhóm các cửa sổ
 

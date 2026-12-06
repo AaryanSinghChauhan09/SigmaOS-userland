@@ -22,7 +22,7 @@ Açıklama düzenleyicisi oklar, çizgiler, şekiller, vurgular, numaralı işar
 
 Kaydedilen ekran görüntüleri varsayılan olarak, `screenshot-2026-08-13_14-22-05-firefox.png` gibi bir adla `~/Pictures/Screenshots` konumuna gider. Başka bir dizin kullanmak için `OMASNAP_SCREENSHOT_DIR` değişkenini ayarlayın — oturum ortam değişkenlerini nereye koyacağınız için [SSS'ye](46-faq.md) bakın. Omasnap, ilk görüntüyü kaydettiğinde dizini oluşturur. Otomatik kaydetmeyi devre dışı bırakmak için `~/.config/omasnap/omasnap.conf` içinde `[output] autosave = false` ayarını yapın; yakalamalar o zaman yalnızca kopyalanır ve sabitleme düğmesiyle veya `Ctrl + P` ile ekranda tutabileceğiniz, 7 saniyelik bir önizlemede gösterilir.
 
-Terminalden, `omarchy screenshot` aynı katmanı açar ve başlangıç modunu seçebilirsiniz: `omarchy capture screenshot region`, `windows`, `fullscreen` veya `scroll`. `copy` veya `save` biçimindeki ikinci bir argüman, görüntüyü doğrudan o hedefe gönderir. Çıktıdan önce düzenlemek için, tam ekran düzenleyici için `omarchy screenshot --editor=overlay` veya ayrı bir pencere için `omarchy screenshot --editor=window` kullanın.
+Terminalden, `sigmaos screenshot` aynı katmanı açar ve başlangıç modunu seçebilirsiniz: `sigmaos capture screenshot region`, `windows`, `fullscreen` veya `scroll`. `copy` veya `save` biçimindeki ikinci bir argüman, görüntüyü doğrudan o hedefe gönderir. Çıktıdan önce düzenlemek için, tam ekran düzenleyici için `sigmaos screenshot --editor=overlay` veya ayrı bir pencere için `sigmaos screenshot --editor=window` kullanın.
 
 ### Seçiciyi klavyeden kullanmak
 
@@ -41,9 +41,9 @@ Bu bağlamalar yalnızca Omasnap açıkken vardır, bu yüzden kendi yapılandı
 
 ## Ekran kaydı
 
-`Alt + Print Screen`, film müziğinde ne istediğinizi soran _Trigger > Capture > Screenrecord_ öğesini açar: ses yok, masaüstü sesi, masaüstü artı mikrofon veya masaüstü artı mikrofon artı web kamerası. Bu sonuncusu yalnızca gerçekten takılı bir kameranız varsa görünür. Birini seçin; Omarchy'nin kayıt seçicisi bir bölge sürüklemenize veya bir pencereye ya da monitöre tıklamanıza izin verir.
+`Alt + Print Screen`, film müziğinde ne istediğinizi soran _Trigger > Capture > Screenrecord_ öğesini açar: ses yok, masaüstü sesi, masaüstü artı mikrofon veya masaüstü artı mikrofon artı web kamerası. Bu sonuncusu yalnızca gerçekten takılı bir kameranız varsa görünür. Birini seçin; SigmaOS'nin kayıt seçicisi bir bölge sürüklemenize veya bir pencereye ya da monitöre tıklamanıza izin verir.
 
-Kayıt, GPU üzerinde 60fps'de kodlama yapan ve gerekirse CPU'ya geri dönen gpu-screen-recorder üzerinde çalışır; Apple Silicon'ınki gibi desteklemediği GPU'larda Omarchy bunun yerine wf-recorder ile kayıt yapar. Sonuç, `screenrecording-2026-08-13_14-22-05.mp4` adlı, `~/Videos` içinde bir MP4'tür. Bunu değiştirmek için `OMARCHY_SCREENRECORD_DIR` değişkenini ayarlayın — ancak ekran görüntüsü dizininden farklı olarak, bunun önceden var olması gerektiğini, yoksa kaydın başlamayı reddedeceğini unutmayın.
+Kayıt, GPU üzerinde 60fps'de kodlama yapan ve gerekirse CPU'ya geri dönen gpu-screen-recorder üzerinde çalışır; Apple Silicon'ınki gibi desteklemediği GPU'larda SigmaOS bunun yerine wf-recorder ile kayıt yapar. Sonuç, `screenrecording-2026-08-13_14-22-05.mp4` adlı, `~/Videos` içinde bir MP4'tür. Bunu değiştirmek için `SIGMAOS_SCREENRECORD_DIR` değişkenini ayarlayın — ancak ekran görüntüsü dizininden farklı olarak, bunun önceden var olması gerektiğini, yoksa kaydın başlamayı reddedeceğini unutmayın.
 
 Kayıt yaparken, çubukta küçük bir gösterge belirir. Durdurmak için ona tıklayın. Ayrıca tekrar `Alt + Print Screen` ile veya _Trigger > Capture > Screenrecord_ altındaki, yalnızca gerçekten bir şey kayıt yaparken görünen _Stop Screenrecording_ girdisiyle de durdurabilirsiniz.
 
@@ -60,7 +60,7 @@ Bir web kamerasıyla kayıt yaptığınızda, kamera kaydettiğiniz şeyin sağ 
 
 Üç boyut vardır — küçük, orta ve büyük — ve kısayol tuşları bunlar arasında adım adım geçiş yapar. Orta varsayılandır. Kayıtla orantılıdırlar, bu yüzden ister 1080p bir monitör ister 6K bir monitör kaydediyor olun, kamera karenin aynı payını kaplar. Ve tüm bir ekran yerine bir bölge kaydettiyseniz, katman monitörün köşesi yerine o bölgenin köşesine sabitlenir, böylece çekimin içinde kalır.
 
-Ayrıca doğrudan `omarchy-capture-webcam-resize small` ile veya ortaya geri dönmek için `reset` ile de çağırabilirsiniz.
+Ayrıca doğrudan `sigmaos-capture-webcam-resize small` ile veya ortaya geri dönmek için `reset` ile de çağırabilirsiniz.
 
 ## Metin, QR kodları ve renkler
 
@@ -76,7 +76,7 @@ Bir 4K ekran kaydı veya telefonunuzdan ham bir HEIC çoğu zaman öylece gönde
 
 Resimler, genişliği 3160, 2160 ve 1080 pikselde sınırlayan yüksek, orta veya düşük kalitede jpg veya png'ye gider. Videolar 4k, 1080p veya 720p'de mp4 veya animasyonlu bir gif'e gider. Dönüştürülen dosya, adında çözünürlükle birlikte orijinalin yanına yazılır — `demo-1080p.mp4` — ve yol, dosya bırakmalarını kabul eden bir uygulamaya doğrudan yapıştırabilmeniz için bir dosya URI'si olarak panoya kopyalanır.
 
-Terminalden de çalışır, zaten ne istediğinizi biliyorsanız: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Ayrıca bir görüntüyü ASCII sanatına dönüştüren `omarchy transcode ascii` de vardır — o çoğunlukla [markalama](41-branding.md) içindir.
+Terminalden de çalışır, zaten ne istediğinizi biliyorsanız: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Ayrıca bir görüntüyü ASCII sanatına dönüştüren `sigmaos transcode ascii` de vardır — o çoğunlukla [markalama](41-branding.md) içindir.
 
 ## Bir yere gönderme
 

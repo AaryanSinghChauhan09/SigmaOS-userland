@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# omarchy:summary=Overwrite the user config for the Limine bootloader and rebuild it.
-# omarchy:requires-sudo=true
+# sigmaos:summary=Overwrite the user config for the Limine bootloader and rebuild it.
+# sigmaos:requires-sudo=true
 
 legacy_uki="/boot/EFI/Linux/$(cat /etc/machine-id)_linux.efi"
 
-if sudo test -f /boot/EFI/Linux/omarchy_linux.efi && sudo test -f "$legacy_uki"; then
+if sudo test -f /boot/EFI/Linux/sigmaos_linux.efi && sudo test -f "$legacy_uki"; then
   echo "Cleanup extra UKI"
   sudo rm -f "$legacy_uki"
 fi
@@ -13,7 +13,7 @@ echo "Resetting limine config"
 
 sudo mv /boot/limine.conf /boot/limine.conf.bak
 
-sudo cp "$OMARCHY_PATH/default/limine/limine.conf" /boot/limine.conf
+sudo cp "$SIGMAOS_PATH/default/limine/limine.conf" /boot/limine.conf
 
 sudo limine-update
 sudo limine-snapper-sync

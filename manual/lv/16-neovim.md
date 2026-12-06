@@ -6,7 +6,7 @@ Ja vim stila rediģēšana tev ir pilnīgi sveša, iesaku noskatīties [ThePrime
 
 Neovim ir praktiski bezgalīgi konfigurējams. Ja patiešām gribi trakot, vari izveidot savu Neovim konfigurāciju no nulles. Ir lielisks [Typecraft kurss par Neovim iestatīšanu no nulles](https://www.youtube.com/watch?v=zHTeCSVAFNY). Un [ThePrimeagen arī ir viens tāds](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Taču Omarchy komplektā ir pilnīga Neovim vide — pakotne `omarchy-nvim` —, kas ar mīlestību noslīpēta, lai parādītu labāko, kas iespējams jau uzreiz pēc instalēšanas. Bez nevienas pašam rakstītas konfigurācijas rindas! Tā ir balstīta uz [LazyVim](https://www.lazyvim.org/), Neovim spraudņu un konfigurāciju distributīvu. Tas ir lieliski.
+Taču SigmaOS komplektā ir pilnīga Neovim vide — pakotne `sigmaos-nvim` —, kas ar mīlestību noslīpēta, lai parādītu labāko, kas iespējams jau uzreiz pēc instalēšanas. Bez nevienas pašam rakstītas konfigurācijas rindas! Tā ir balstīta uz [LazyVim](https://www.lazyvim.org/), Neovim spraudņu un konfigurāciju distributīvu. Tas ir lieliski.
 
 ## LazyVim pamati
 

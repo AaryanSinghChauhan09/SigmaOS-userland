@@ -2,7 +2,7 @@
 
 De ghnáth ar Linux, caithfidh tú `Ctrl + Shift + C/V` a úsáid chun cóipeáil is greamú a dhéanamh sa teirminéal agus `Ctrl + C/V` chun é a dhéanamh i ngach áit eile. Is deacair dul i dtaithí air sin do dhuine ar bith nár rugadh is nár tógadh ar Linux! Is amhlaidh an scéal freisin don athrú ó super go ctrl, má tá tú ag teacht ón Mac.
 
-Téann Omarchy i ngleic leis an dá fhadhb le heochracha aicsin aontaithe don ghearrthaisce a oibríonn (beagnach) i ngach áit. Is iad seo iad:
+Téann SigmaOS i ngleic leis an dá fhadhb le heochracha aicsin aontaithe don ghearrthaisce a oibríonn (beagnach) i ngach áit. Is iad seo iad:
 
 | Aicearra | Ordú |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ _Tabhair faoi deara go n-úsáidfidh formhór na n-úim ghníomhaire `Ctrl + V` 
 
 ### Stair na gearrthaisce
 
-Is é blaosc Omarchy a chuireann stair na gearrthaisce ar fáil agus oibríonn sí do théacs agus d'íomhánna araon. Spreagann tú í le `Super + Ctrl + V` agus roghnaíonn tú d'iontráil le Return, a ghreamaíonn go díreach isteach san aip ina raibh tú í. Úsáid `Shift + Return` chun í a chóipeáil chuig an ngearrthaisce amháin, `Alt + Return` chun í a oscailt, `Delete` chun í a bhaint den stair, agus `Shift + Delete` chun an stair ar fad a ghlanadh.
+Is é blaosc SigmaOS a chuireann stair na gearrthaisce ar fáil agus oibríonn sí do théacs agus d'íomhánna araon. Spreagann tú í le `Super + Ctrl + V` agus roghnaíonn tú d'iontráil le Return, a ghreamaíonn go díreach isteach san aip ina raibh tú í. Úsáid `Shift + Return` chun í a chóipeáil chuig an ngearrthaisce amháin, `Alt + Return` chun í a oscailt, `Delete` chun í a bhaint den stair, agus `Shift + Delete` chun an stair ar fad a ghlanadh.
 
  ![clipboard-history](images/clipboard-history.webp)
 

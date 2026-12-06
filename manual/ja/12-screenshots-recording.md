@@ -22,7 +22,7 @@
 
 保存したスクリーンショットは、デフォルトで `~/Pictures/Screenshots` に置かれ、`screenshot-2026-08-13_14-22-05-firefox.png` のような名前が付きます。別のディレクトリを使うには `OMASNAP_SCREENSHOT_DIR` を設定してください。セッション環境変数をどこに置くかについては [FAQ](46-faq.md) を参照してください。Omasnap は最初の画像を保存するときにそのディレクトリを作成します。自動保存を無効にするには、`~/.config/omasnap/omasnap.conf` で `[output] autosave = false` と設定してください。その場合、キャプチャはコピーされるだけになり、7 秒間プレビューが表示されます。ピンボタンまたは `Ctrl + P` でそのプレビューを画面に留めておけます。
 
-ターミナルから `omarchy screenshot` を実行しても同じオーバーレイが開きます。開始モードは `omarchy capture screenshot region`、`windows`、`fullscreen`、`scroll` から選べます。2 番目の引数に `copy` または `save` を指定すると、画像がその宛先へ直接送られます。出力前に編集するには、フルスクリーンエディターなら `omarchy screenshot --editor=overlay` を、別ウィンドウなら `omarchy screenshot --editor=window` を使ってください。
+ターミナルから `sigmaos screenshot` を実行しても同じオーバーレイが開きます。開始モードは `sigmaos capture screenshot region`、`windows`、`fullscreen`、`scroll` から選べます。2 番目の引数に `copy` または `save` を指定すると、画像がその宛先へ直接送られます。出力前に編集するには、フルスクリーンエディターなら `sigmaos screenshot --editor=overlay` を、別ウィンドウなら `sigmaos screenshot --editor=window` を使ってください。
 
 ### キーボードでピッカーを操作する
 
@@ -41,9 +41,9 @@
 
 ## 画面録画
 
-`Alt + Print Screen` を押すと _Trigger > Capture > Screenrecord_ が開き、サウンドトラックに何を入れるか尋ねられます。オーディオなし、デスクトップオーディオ、デスクトップとマイク、またはデスクトップとマイクとウェブカメラです。最後のものは、カメラが実際に接続されている場合にだけ表示されます。1 つ選ぶと、Omarchy の録画ピッカーで領域をドラッグしたり、ウィンドウやモニターをクリックしたりできます。
+`Alt + Print Screen` を押すと _Trigger > Capture > Screenrecord_ が開き、サウンドトラックに何を入れるか尋ねられます。オーディオなし、デスクトップオーディオ、デスクトップとマイク、またはデスクトップとマイクとウェブカメラです。最後のものは、カメラが実際に接続されている場合にだけ表示されます。1 つ選ぶと、SigmaOS の録画ピッカーで領域をドラッグしたり、ウィンドウやモニターをクリックしたりできます。
 
-録画は gpu-screen-recorder で実行され、GPU で 60fps エンコードし、必要なら CPU にフォールバックします。Apple Silicon のような、サポートしていない GPU では、Omarchy は代わりに wf-recorder で録画します。結果は `~/Videos` 内の MP4 で、`screenrecording-2026-08-13_14-22-05.mp4` のような名前が付きます。それを変更するには `OMARCHY_SCREENRECORD_DIR` を設定してください。ただし、スクリーンショットのディレクトリとは違い、こちらはあらかじめ存在していなければならないことに注意してください。存在しないと録画は開始を拒否します。
+録画は gpu-screen-recorder で実行され、GPU で 60fps エンコードし、必要なら CPU にフォールバックします。Apple Silicon のような、サポートしていない GPU では、SigmaOS は代わりに wf-recorder で録画します。結果は `~/Videos` 内の MP4 で、`screenrecording-2026-08-13_14-22-05.mp4` のような名前が付きます。それを変更するには `SIGMAOS_SCREENRECORD_DIR` を設定してください。ただし、スクリーンショットのディレクトリとは違い、こちらはあらかじめ存在していなければならないことに注意してください。存在しないと録画は開始を拒否します。
 
 録画中は、バーに小さなインジケーターが表示されます。クリックすると停止します。`Alt + Print Screen` をもう一度押して停止することもできますし、_Trigger > Capture > Screenrecord_ の下にある _Stop Screenrecording_ エントリでも停止できます。こちらは実際に何かが録画中のときにだけ表示されます。
 
@@ -60,7 +60,7 @@
 
 サイズは small、medium、large の 3 つで、ホットキーでその間を段階的に切り替えます。Medium がデフォルトです。これらは録画に比例するので、1080p モニターを録画していても 6K モニターを録画していても、カメラがフレームに占める割合は同じです。ディスプレイ全体ではなく領域を録画した場合は、オーバーレイはモニターの隅ではなくその領域の隅に固定されるので、画像の中に収まります。
 
-`omarchy-capture-webcam-resize small` で直接呼び出すこともできますし、`reset` で medium に戻すこともできます。
+`sigmaos-capture-webcam-resize small` で直接呼び出すこともできますし、`reset` で medium に戻すこともできます。
 
 ## テキスト、QR コード、色
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ は QR コードに対して同じ芸当をしま�
 
 画像は high、medium、low で jpg または png になり、幅はそれぞれ 3160、2160、1080 ピクセルが上限になります。動画は 4k、1080p、720p で mp4 またはアニメーション gif になります。変換されたファイルは元のファイルの隣に、名前に解像度を含めて書き込まれ（`demo-1080p.mp4`）、そのパスはファイル URI としてクリップボードにコピーされるので、ファイルドロップを受け付けるアプリに直接貼り付けられます。
 
-すでに何が欲しいか分かっているなら、ターミナルからも動きます。`omarchy transcode ~/Videos/demo.mov mp4 1080p` です。画像を ASCII アートに変える `omarchy transcode ascii` もあります。そちらは主に [ブランディング](41-branding.md) 用です。
+すでに何が欲しいか分かっているなら、ターミナルからも動きます。`sigmaos transcode ~/Videos/demo.mov mp4 1080p` です。画像を ASCII アートに変える `sigmaos transcode ascii` もあります。そちらは主に [ブランディング](41-branding.md) 用です。
 
 ## どこかへ送る
 

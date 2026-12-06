@@ -10,7 +10,7 @@ Karten bieten das an, was sie mitbringen: _Code kopieren_ für Bestätigungscode
 
 `Super + ,` schließt die neueste Benachrichtigung oder öffnet das, worauf sie zeigt, wenn sie das anbietet, `Super + Alt + ,` schließt nur die letzte, `Super + Shift + ,` schließt sie alle, und `Super + Shift + Alt + ,` öffnet den Verlauf. Um sie ohne Maus zu nutzen, drücke `Super + Ctrl + ,`. Die neueste Benachrichtigung ist ausgewählt und ihre Buttons sind nummeriert: Drücke eine Zahl, um einen zu nutzen, `Enter`, um auf die Benachrichtigung zu klicken, `↑` und `↓`, um zwischen Benachrichtigungen zu wechseln, `Delete`, um eine zu schließen, und `Esc`, um die Tastatur zurückzugeben. Nach ein paar Sekunden ohne Eingabe lässt sie auch von selbst wieder los.
 
-Stummgeschaltete Benachrichtigungen werden zurückgehalten, außer Omarchys eigenen Bestätigungen, Notfallwarnungen und Bestätigungscodes, um die du gerade eben gebeten hast. Hole die letzten paar wieder auf den Bildschirm, zurückgehalten oder nicht, mit `Super + Shift + Alt + ,`. Der Verlauf wird einen Tag lang aufbewahrt.
+Stummgeschaltete Benachrichtigungen werden zurückgehalten, außer SigmaOSs eigenen Bestätigungen, Notfallwarnungen und Bestätigungscodes, um die du gerade eben gebeten hast. Hole die letzten paar wieder auf den Bildschirm, zurückgehalten oder nicht, mit `Super + Shift + Alt + ,`. Der Verlauf wird einen Tag lang aufbewahrt.
 
 ## Hotkey-Hinweise
 
@@ -26,7 +26,7 @@ Stummgeschaltete Benachrichtigungen werden zurückgehalten, außer Omarchys eige
 
  ![notice-weather](images/notice-weather.webp)
 
-Der Standort wird anhand deiner IP-Adresse ermittelt, was meist nah genug dran ist, aber nicht immer. Du kannst ihn mit `omarchy weather location --set Malibu` festlegen oder mit Koordinaten exakt angeben: `omarchy weather location --set Malibu 34.0259,-118.7798`. Führe `omarchy weather location` allein aus, um zu sehen, wo es dich vermutet, und `--clear`, um zur automatischen Erkennung zurückzukehren.
+Der Standort wird anhand deiner IP-Adresse ermittelt, was meist nah genug dran ist, aber nicht immer. Du kannst ihn mit `sigmaos weather location --set Malibu` festlegen oder mit Koordinaten exakt angeben: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Führe `sigmaos weather location` allein aus, um zu sehen, wo es dich vermutet, und `--clear`, um zur automatischen Erkennung zurückzukehren.
 
 ### Akku
 

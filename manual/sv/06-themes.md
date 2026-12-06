@@ -1,8 +1,8 @@
 # Teman
 
-Omarchy levereras med tjugotre vackra teman. Du kan välja mellan dem via _Utseende > Tema_ i Omarchy-menyn (`Super + Space`) eller hoppa direkt till temaväljaren med `Super + Ctrl + T`.
+SigmaOS levereras med tjugotre vackra teman. Du kan välja mellan dem via _Utseende > Tema_ i SigmaOS-menyn (`Super + Space`) eller hoppa direkt till temaväljaren med `Super + Ctrl + T`.
 
-Varje tema sätter stilen för skrivbordet, terminalen, neovim, aktivitetsskärmen (btop), din webbläsare (Chrome, Chromium, Edge eller Brave) och hela Omarchy-skalet: översta raden, menyn, aviseringar, OSD och låsskärmen. (För Obsidian måste du manuellt välja Omarchy-temat via _Utseende > Teman_ inne i appen).
+Varje tema sätter stilen för skrivbordet, terminalen, neovim, aktivitetsskärmen (btop), din webbläsare (Chrome, Chromium, Edge eller Brave) och hela SigmaOS-skalet: översta raden, menyn, aviseringar, OSD och låsskärmen. (För Obsidian måste du manuellt välja SigmaOS-temat via _Utseende > Teman_ inne i appen).
 
 Teman har en uppsättning bakgrundsbilder som du kan välja mellan med `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Ikonerna i appstartaren och dockan ritas i ditt temas färger, så de ändras ti
 - _Arcade_ ritar samma appar som 8-bitars pixelkonst, som en gammal spelkonsol skulle göra.
 - _Original_ visar varje app med ikonen som dess skapare gav den.
 
-Du kan installera en ikonuppsättning som någon annan har gjort med _Installera > Stil > Ikoner_ (eller `omarchy icons install <git url>`), och ta bort den igen under _Ta bort > Ikoner_. _Uppdatera > Extra ikoner_ hämtar den senaste versionen av uppsättningarna du har installerat.
+Du kan installera en ikonuppsättning som någon annan har gjort med _Installera > Stil > Ikoner_ (eller `sigmaos icons install <git url>`), och ta bort den igen under _Ta bort > Ikoner_. _Uppdatera > Extra ikoner_ hämtar den senaste versionen av uppsättningarna du har installerat.
 
-För att göra din egen, lägg dina ikoner i `~/.config/omarchy/icons/<name>/`, en fil per app, namngiven efter `Icon=`-raden i appens `.desktop`-fil. En fil som slutar på `.svg` visas som den är. En fil som slutar på `.svg.tpl` ritas i temats färger: skriv `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` eller `{{ icon_shadow }}` där en färg ska vara. Standarduppsättningen i `/usr/share/omarchy/icons/papercraft/` är ett bra ställe att utgå från. Lägg till en `preview.png` för att visa din uppsättning i väljaren; utan en sådan ritar Omarchy en förhandsvisning från dina ikoner. För att ändra en enskild ikon i standarduppsättningen, lägg din version i `~/.config/omarchy/icons/papercraft/`.
+För att göra din egen, lägg dina ikoner i `~/.config/sigmaos/icons/<name>/`, en fil per app, namngiven efter `Icon=`-raden i appens `.desktop`-fil. En fil som slutar på `.svg` visas som den är. En fil som slutar på `.svg.tpl` ritas i temats färger: skriv `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` eller `{{ icon_shadow }}` där en färg ska vara. Standarduppsättningen i `/usr/share/sigmaos/icons/papercraft/` är ett bra ställe att utgå från. Lägg till en `preview.png` för att visa din uppsättning i väljaren; utan en sådan ritar SigmaOS en förhandsvisning från dina ikoner. För att ändra en enskild ikon i standarduppsättningen, lägg din version i `~/.config/sigmaos/icons/papercraft/`.
 
 ### Upplåsningar
 

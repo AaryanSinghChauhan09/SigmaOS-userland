@@ -1,14 +1,14 @@
 # Thanh trên cùng
 
-Dải dọc trên cùng màn hình của bạn là thanh Omarchy. Nó không phải một thanh trạng thái gắn thêm vào mà là một phần của Omarchy shell, tiến trình Quickshell duy nhất chạy dài hạn cũng vẽ menu, các thông báo, các cửa sổ bật lên OSD và màn hình khóa. Đó là lý do nó ăn khớp hoàn hảo với mọi thứ còn lại và là lý do một panel mở ra ngay lập tức thay vì khởi chạy một ứng dụng mới.
+Dải dọc trên cùng màn hình của bạn là thanh SigmaOS. Nó không phải một thanh trạng thái gắn thêm vào mà là một phần của SigmaOS shell, tiến trình Quickshell duy nhất chạy dài hạn cũng vẽ menu, các thông báo, các cửa sổ bật lên OSD và màn hình khóa. Đó là lý do nó ăn khớp hoàn hảo với mọi thứ còn lại và là lý do một panel mở ra ngay lập tức thay vì khởi chạy một ứng dụng mới.
 
 Nó cũng là phần duy nhất của desktop luôn hiện trên màn hình, nên rất đáng để biết tất cả những glyph nhỏ xíu đó làm gì.
 
 ## Mặc định có gì trên đó
 
-Thanh có ba phần. Ở bên trái là logo Omarchy (trình khởi chạy menu) và các chỉ báo không gian làm việc. Ở giữa bạn có các chỉ báo trạng thái, đồng hồ, Elsewhen (một đồng hồ thế giới), thời tiết và một huy hiệu cập nhật Omarchy. Ở bên phải: khay hệ thống, bố cục bàn phím (khi có nhiều hơn một bố cục hoặc phương thức nhập được cấu hình), agents, bluetooth, mạng, âm thanh, màn hình hiển thị và nguồn điện.
+Thanh có ba phần. Ở bên trái là logo SigmaOS (trình khởi chạy menu) và các chỉ báo không gian làm việc. Ở giữa bạn có các chỉ báo trạng thái, đồng hồ, Elsewhen (một đồng hồ thế giới), thời tiết và một huy hiệu cập nhật SigmaOS. Ở bên phải: khay hệ thống, bố cục bàn phím (khi có nhiều hơn một bố cục hoặc phương thức nhập được cấu hình), agents, bluetooth, mạng, âm thanh, màn hình hiển thị và nguồn điện.
 
-Một vài trong số đó chỉ xuất hiện khi chúng có điều gì đó để nói. Bố cục bàn phím chỉ xuất hiện nếu bạn đã cấu hình nhiều hơn một bố cục hoặc phương thức nhập. Huy hiệu cập nhật chỉ xuất hiện khi có một bản cập nhật Omarchy đang chờ.
+Một vài trong số đó chỉ xuất hiện khi chúng có điều gì đó để nói. Bố cục bàn phím chỉ xuất hiện nếu bạn đã cấu hình nhiều hơn một bố cục hoặc phương thức nhập. Huy hiệu cập nhật chỉ xuất hiện khi có một bản cập nhật SigmaOS đang chờ.
 
 ## Nhấp chuột xung quanh
 
@@ -16,7 +16,7 @@ Gần như mọi widget đều làm gì đó khi nhấp trái, phải và giữa
 
 | Widget | Trái | Phải | Giữa / cuộn |
 | --- | --- | --- | --- |
-| Menu | Menu Omarchy | Terminal mới | — |
+| Menu | Menu SigmaOS | Terminal mới | — |
 | Không gian làm việc | Chuyển tiêu điểm tới không gian làm việc đó trên màn hình này | — | Cuộn: không gian làm việc tiếp theo/trước |
 | Đồng hồ | Cửa sổ bật lên lịch | Chuyển luân phiên định dạng nhãn | Giữa: bộ chọn múi giờ |
 | Đồng hồ thế giới | Panel đồng hồ thế giới | Làm mới | Giữa: làm mới |
@@ -30,7 +30,7 @@ Gần như mọi widget đều làm gì đó khi nhấp trái, phải và giữa
 | Media | Phát/tạm dừng | Cửa sổ bật lên ảnh bìa | Giữa: tiếp theo · cuộn: trước/tiếp theo |
 | Agents | Panel Agents | Khởi chạy agent của bạn | Giữa: làm mới mức sử dụng |
 | Khay hệ thống | Di chuột để hiện ngăn kéo | Nhấp phải vào chevron để quản lý | — |
-| Cập nhật Omarchy | Chạy cập nhật | — | — |
+| Cập nhật SigmaOS | Chạy cập nhật | — | — |
 
 Không phải mọi thứ trong bảng đó đều có trên thanh của bạn ngay từ đầu. Widget media (MPRIS đang phát, với một bản nhạc và nghệ sĩ cuộn qua) và widget micrô đều được tích hợp sẵn nhưng tắt theo mặc định — hãy thêm chúng nếu bạn muốn, như mô tả bên dưới.
 
@@ -68,7 +68,7 @@ Mọi panel đều dùng được bàn phím cũng như chuột: các phím mũi
 
 Hai widget nữa chỉ xuất hiện trên thanh một khi bạn cài đặt dịch vụ tương ứng từ **Install → Service**, và cả hai đều đáng để biết vì chúng làm được nhiều hơn là chỉ báo cáo trạng thái.
 
-Panel **Tailscale** kết nối và ngắt kết nối tailnet, chuyển đổi giữa các tài khoản, và chọn một exit node (cả máy của bạn và các vùng Mullvad đều xuất hiện trong danh sách đó). Nó cũng duyệt các máy của bạn — và khi một máy được chọn, `s` sẽ gửi các tệp tới nó qua Taildrop, đó là cách nhanh nhất để chuyển một tệp tới điện thoại hoặc một laptop khác của bạn. `c` sao chép IP của máy, `n` sao chép tên của nó, và `d` sao chép tên DNS đầy đủ của nó. Cũng có một nút gửi trên mỗi hàng máy, nếu bạn thích nhấp chuột hơn. Điều tương tự từ terminal là `omarchy tailscale send <machine> [file...]`.
+Panel **Tailscale** kết nối và ngắt kết nối tailnet, chuyển đổi giữa các tài khoản, và chọn một exit node (cả máy của bạn và các vùng Mullvad đều xuất hiện trong danh sách đó). Nó cũng duyệt các máy của bạn — và khi một máy được chọn, `s` sẽ gửi các tệp tới nó qua Taildrop, đó là cách nhanh nhất để chuyển một tệp tới điện thoại hoặc một laptop khác của bạn. `c` sao chép IP của máy, `n` sao chép tên của nó, và `d` sao chép tên DNS đầy đủ của nó. Cũng có một nút gửi trên mỗi hàng máy, nếu bạn thích nhấp chuột hơn. Điều tương tự từ terminal là `sigmaos tailscale send <machine> [file...]`.
 
 Panel **Dropbox** xử lý đăng nhập, hiển thị dung lượng lưu trữ bạn đã dùng, và liệt kê các tệp đã đồng bộ gần đây.
 
@@ -95,19 +95,19 @@ Nếu bạn thích chọn từ một menu hơn, **Appearance → Menu Bar** có 
 Những điều tương tự cũng có các lệnh, đó là thứ bạn cần cho một thiết lập [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Để thêm hoặc gỡ bỏ hoàn toàn một widget, hãy dùng các lệnh plugin. `omarchy plugin list` in ra mọi widget mà shell biết cùng với id của nó, và sau đó:
+Để thêm hoặc gỡ bỏ hoàn toàn một widget, hãy dùng các lệnh plugin. `sigmaos plugin list` in ra mọi widget mà shell biết cùng với id của nó, và sau đó:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Ẩn thanh
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Tệp cấu hình
 
-Tất cả được lưu trong `~/.config/omarchy/shell.json`, dưới khóa `bar`. Đây là một phiên bản đã rút gọn:
+Tất cả được lưu trong `~/.config/sigmaos/shell.json`, dưới khóa `bar`. Đây là một phiên bản đã rút gọn:
 
 ```json
 {
@@ -125,20 +125,20 @@ Tất cả được lưu trong `~/.config/omarchy/shell.json`, dưới khóa `ba
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Mọi widget là một mục trong một trong năm mảng bố cục, và các cài đặt của nó nằm ngay trên mục đó — không có tệp cài đặt riêng và không có đối tượng con `config`. `format`, `formatAlt` (thứ mà nhấp phải chuyển luân phiên tới) và `verticalFormat` của đồng hồ đều nằm ngay ở đó trên `{ "id": "omarchy.clock" }`.
+Mọi widget là một mục trong một trong năm mảng bố cục, và các cài đặt của nó nằm ngay trên mục đó — không có tệp cài đặt riêng và không có đối tượng con `config`. `format`, `formatAlt` (thứ mà nhấp phải chuyển luân phiên tới) và `verticalFormat` của đồng hồ đều nằm ngay ở đó trên `{ "id": "sigmaos.clock" }`.
 
 `center` là hộp ở giữa thanh: mọi thứ trong đó đều được căn giữa trên màn hình như một nhóm. `centerBegin` và `centerEnd` bám vào hai bên của hộp, đó là cách đồng hồ luôn ở chính giữa ngay cả khi thời tiết và huy hiệu cập nhật đến rồi đi. Đặt nhiều hơn một widget vào `center` và chúng sẽ được căn giữa cùng nhau; để nó trống và `centerBegin` cùng `centerEnd` sẽ gặp nhau ở giữa thanh.
 
-Một quy tắc đáng để ghi nhớ: **một khi bạn đã có `shell.json` của riêng mình, nó là chuẩn chính thức**. Cho tới khi bạn tùy chỉnh bất cứ thứ gì, shell đọc tệp mặc định của Omarchy. Ngay khi bạn kéo một widget, chạy `omarchy bar`, hoặc tự sửa tệp, nó là của bạn — không có việc hợp nhất sâu nào cả, nên các widget mặc định mới trong các bản phát hành Omarchy tương lai sẽ không tự động xuất hiện trên thanh của bạn. `omarchy bar defaults` đưa bố cục được đóng gói sẵn trở lại bất cứ khi nào bạn muốn một khởi đầu sạch sẽ.
+Một quy tắc đáng để ghi nhớ: **một khi bạn đã có `shell.json` của riêng mình, nó là chuẩn chính thức**. Cho tới khi bạn tùy chỉnh bất cứ thứ gì, shell đọc tệp mặc định của SigmaOS. Ngay khi bạn kéo một widget, chạy `sigmaos bar`, hoặc tự sửa tệp, nó là của bạn — không có việc hợp nhất sâu nào cả, nên các widget mặc định mới trong các bản phát hành SigmaOS tương lai sẽ không tự động xuất hiện trên thanh của bạn. `sigmaos bar defaults` đưa bố cục được đóng gói sẵn trở lại bất cứ khi nào bạn muốn một khởi đầu sạch sẽ.
 
 Cùng tệp đó cũng giữ các thời gian chờ không hoạt động của bạn ở cấp cao nhất, bên ngoài khóa `bar`: `idle.screensaver` và `idle.lock`, cả hai đều tính bằng giây kể từ khi bạn ngừng hoạt động. Vì vậy trình bảo vệ màn hình mặc định sẽ kích hoạt ở 150 giây và khóa ở 300 giây.

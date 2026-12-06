@@ -8,7 +8,7 @@
 
 | سطح | وہاں کیا ہوتا ہے | مثالیں |
 | --- | --- | --- |
-| `Super + key` | نظام: ونڈوز، ورک اسپیسز، لے آؤٹس، اور بنیادی مینوز | `Super + Space` Omarchy مینو، `Super + W` ونڈو بند کریں، `Super + F` فل اسکرین |
+| `Super + key` | نظام: ونڈوز، ورک اسپیسز، لے آؤٹس، اور بنیادی مینوز | `Super + Space` SigmaOS مینو، `Super + W` ونڈو بند کریں، `Super + F` فل اسکرین |
 | `Super + Shift + key` | ایپس | `Super + Shift + B` براؤزر، `Super + Shift + E` ای میل، `Super + Shift + N` ایڈیٹر |
 | `Super + Ctrl + key` | پینلز اور سسٹم مینوز | `Super + Ctrl + A` آڈیو، `Super + Ctrl + N` نیٹ ورک، `Super + Ctrl + C` کیپچر مینو |
 | `Super + Ctrl + Alt + key` | فوری اقدامات اور نوٹسز | `Super + Ctrl + Alt + T` وقت دکھائیں، `Super + Ctrl + Alt + B` بیٹری، `Super + Ctrl + Alt + C` اسکرین شاٹ |
@@ -34,7 +34,7 @@
 
 | ہاٹ کی | فنکشن |
 | ----------------------- | --------------------- |
-| `Super + Space` | Omarchy مینو (ایپس اور باقی سب کچھ) |
+| `Super + Space` | SigmaOS مینو (ایپس اور باقی سب کچھ) |
 | `Super + Alt + Space` | ایپ گرڈ |
 | `Super + Escape` | سسٹم مینو (معطل کریں، دوبارہ شروع کریں، وغیرہ) |
 | `Super + Ctrl + L` | کمپیوٹر لاک کریں |
@@ -123,7 +123,7 @@
 | `Super + Ctrl + .` | میڈیا ٹرانس کوڈ کریں |
 | `Super + Shift + Ctrl + A` | اپنا ڈیفالٹ ایجنٹ شروع کریں |
 | `Power` key | سسٹم مینو |
-| `Super + Shift + Copilot` key | Omarchy مینو |
+| `Super + Shift + Copilot` key | SigmaOS مینو |
 
 ## ایڈجسٹمنٹس
 
@@ -189,7 +189,7 @@
 | `Super + V` | پیسٹ |
 | `Super + Ctrl + V` | کلپ بورڈ مینیجر |
 
-عام طور پر Linux پر، آپ کو ٹرمینل میں کاپی'n'پیسٹ کے لیے `Ctrl + Shift + C/V` اور باقی ہر جگہ کے لیے `Ctrl + C/V` درکار ہوتا ہے۔ یہ Omarchy کی یکجا کلپ بورڈ ہاٹ کیز ہر جگہ کام کرتی ہیں۔
+عام طور پر Linux پر، آپ کو ٹرمینل میں کاپی'n'پیسٹ کے لیے `Ctrl + Shift + C/V` اور باقی ہر جگہ کے لیے `Ctrl + C/V` درکار ہوتا ہے۔ یہ SigmaOS کی یکجا کلپ بورڈ ہاٹ کیز ہر جگہ کام کرتی ہیں۔
 
 ## کیپچر
 
@@ -211,7 +211,7 @@
 
 اسکرین ریکارڈنگز کے ساتھ، ہاٹ کی پہلے پوچھتی ہے کہ آپ کون سی آڈیو چاہتے ہیں، پھر ریکارڈنگ شروع کرتی ہے۔ روکنے کے لیے اسے دوبارہ دبائیں۔ تفصیلات کے لیے [اسکرین شاٹس اور ریکارڈنگ](12-screenshots-recording.md) دیکھیں۔
 
-تمام کیپچر اختیارات Omarchy مینو (`Super + Space`) میں _Trigger > Capture_ کے تحت بھی دستیاب ہیں۔
+تمام کیپچر اختیارات SigmaOS مینو (`Super + Space`) میں _Trigger > Capture_ کے تحت بھی دستیاب ہیں۔
 
 ## اطلاعات
 
@@ -233,9 +233,9 @@
 | `Super + Backspace` | ونڈو پر شفافیت ٹوگل کریں |
 | `Super + Ctrl + Backspace` | سنگل ونڈو کے مربع پہلو کو ٹوگل کریں |
 
-اضافی پس منظر کی تصاویر `~/.config/omarchy/backgrounds/<theme name>` میں رہتی ہیں۔ Omarchy مینو میں _Install > Style > Background_ کے ذریعے بھی دستیاب ہیں۔
+اضافی پس منظر کی تصاویر `~/.config/sigmaos/backgrounds/<theme name>` میں رہتی ہیں۔ SigmaOS مینو میں _Install > Style > Background_ کے ذریعے بھی دستیاب ہیں۔
 
-تمام اسٹائل اختیارات Omarchy مینو (`Super + Space`) میں _Appearance_ کے تحت بھی دستیاب ہیں۔
+تمام اسٹائل اختیارات SigmaOS مینو (`Super + Space`) میں _Appearance_ کے تحت بھی دستیاب ہیں۔
 
 ## ٹوگلز
 
@@ -336,7 +336,7 @@
 
 ## Ghostty ٹرمینل
 
-Ghostty ٹرمینل Omarchy مینو کے ذریعے _Install > Terminal_ استعمال کر کے انسٹال کیا جاتا ہے۔
+Ghostty ٹرمینل SigmaOS مینو کے ذریعے _Install > Terminal_ استعمال کر کے انسٹال کیا جاتا ہے۔
 
 | ہاٹ کی | فنکشن |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Ghostty ٹرمینل Omarchy مینو کے ذریعے _Install > Terminal_ اس�
 | `Shift + CapsLock Space N` | آپ کا نام (جیسا کہ سیٹ اپ پر درج کیا گیا) |
 | `Shift + CapsLock Space E` | آپ کی ای میل (جیسا کہ سیٹ اپ پر درج کیا گیا) |
 
-آپ `~/.XCompose` میں ترمیم کر کے اپنے مزید شامل کر سکتے ہیں، پھر تبدیلیاں لاگو کرانے کے لیے ٹرمینل میں `omarchy restart xcompose` چلائیں۔
+آپ `~/.XCompose` میں ترمیم کر کے اپنے مزید شامل کر سکتے ہیں، پھر تبدیلیاں لاگو کرانے کے لیے ٹرمینل میں `sigmaos restart xcompose` چلائیں۔

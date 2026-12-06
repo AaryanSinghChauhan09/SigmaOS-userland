@@ -1,28 +1,28 @@
 #!/bin/bash
 
-# omarchy:summary=Edit, set, or reset screensaver branding
-# omarchy:group=branding
-# omarchy:name=screensaver
-# omarchy:args=<image|text|reset>
-# omarchy:examples=omarchy branding screensaver image | omarchy branding screensaver text | omarchy branding screensaver reset
+# sigmaos:summary=Edit, set, or reset screensaver branding
+# sigmaos:group=branding
+# sigmaos:name=screensaver
+# sigmaos:args=<image|text|reset>
+# sigmaos:examples=sigmaos branding screensaver image | sigmaos branding screensaver text | sigmaos branding screensaver reset
 
 set -euo pipefail
 
 case "${1:-}" in
 image)
-  image=$(omarchy-file-select --title "$(omarchy-i18n branding.pickScreensaverImage)" --extensions "png svg")
-  if omarchy-transcode-ascii "$image" ~/.config/omarchy/branding/screensaver.txt; then
-    omarchy-launch-screensaver force >/dev/null 2>&1
+  image=$(sigmaos-file-select --title "$(sigmaos-i18n branding.pickScreensaverImage)" --extensions "png svg")
+  if sigmaos-transcode-ascii "$image" ~/.config/sigmaos/branding/screensaver.txt; then
+    sigmaos-launch-screensaver force >/dev/null 2>&1
   fi
   ;;
 text)
-  omarchy-launch-editor ~/.config/omarchy/branding/screensaver.txt >/dev/null 2>&1 && omarchy-launch-screensaver force >/dev/null 2>&1
+  sigmaos-launch-editor ~/.config/sigmaos/branding/screensaver.txt >/dev/null 2>&1 && sigmaos-launch-screensaver force >/dev/null 2>&1
   ;;
 reset)
-  cp "$OMARCHY_PATH/logo.txt" ~/.config/omarchy/branding/screensaver.txt && omarchy-launch-screensaver force >/dev/null 2>&1
+  cp "$SIGMAOS_PATH/logo.txt" ~/.config/sigmaos/branding/screensaver.txt && sigmaos-launch-screensaver force >/dev/null 2>&1
   ;;
 *)
-  echo "Usage: omarchy-branding-screensaver <image|text|reset>" >&2
+  echo "Usage: sigmaos-branding-screensaver <image|text|reset>" >&2
   exit 1
   ;;
 esac

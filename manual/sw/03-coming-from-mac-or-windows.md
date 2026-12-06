@@ -1,12 +1,12 @@
 # Kutoka Mac au Windows
 
-Ikiwa umetumia miaka mingi kwenye macOS au Windows, vidole vyako vinajua mambo mamia ambayo ubongo wako umesahau kwamba uliwahi kuyajifunza. Sura hii ndiyo tabaka la tafsiri: pale ambapo silika hizo huenda katika Omarchy. Vipengele vyenyewe vimeelezewa kwa kina mahali pengine — hii ni ramani tu.
+Ikiwa umetumia miaka mingi kwenye macOS au Windows, vidole vyako vinajua mambo mamia ambayo ubongo wako umesahau kwamba uliwahi kuyajifunza. Sura hii ndiyo tabaka la tafsiri: pale ambapo silika hizo huenda katika SigmaOS. Vipengele vyenyewe vimeelezewa kwa kina mahali pengine — hii ni ramani tu.
 
 ### Super ndiyo kitovu cha kila kitu
 
-Kumbukumbu yote ya misuli uliyojenga kuhusu Cmd au kitufe cha Windows huhamia kwenye kitufe kimoja: Super. Hicho ndicho kitufe cha Windows kwenye kibodi ya PC, na ndicho nanga ya karibu kila hotkey katika Omarchy.
+Kumbukumbu yote ya misuli uliyojenga kuhusu Cmd au kitufe cha Windows huhamia kwenye kitufe kimoja: Super. Hicho ndicho kitufe cha Windows kwenye kibodi ya PC, na ndicho nanga ya karibu kila hotkey katika SigmaOS.
 
-Silika yako ya Spotlight au Raycast au menyu ya Start inakuwa `Super + Space`. Hiyo hufungua menyu ya Omarchy, ambayo huzindua programu, hubadilisha mipangilio, husakinisha programu, hunasa skrini — karibu kila kitu. Anza kuandika ili kuchuja. `Super + Alt + Space` huonyesha kila programu kwenye gridi moja, jinsi Launchpad inavyofanya. Tazama [urambazaji](04-navigation.md).
+Silika yako ya Spotlight au Raycast au menyu ya Start inakuwa `Super + Space`. Hiyo hufungua menyu ya SigmaOS, ambayo huzindua programu, hubadilisha mipangilio, husakinisha programu, hunasa skrini — karibu kila kitu. Anza kuandika ili kuchuja. `Super + Alt + Space` huonyesha kila programu kwenye gridi moja, jinsi Launchpad inavyofanya. Tazama [urambazaji](04-navigation.md).
 
 ### Hakuna aikoni za eneo-kazi, na doki huonekana tu unapoelea
 
@@ -22,20 +22,20 @@ Nafasi za kazi zitahisi kufahamika: ni Spaces za macOS au eneo-kazi pepe za Wind
 
 ### Kunakili na kubandika hufanya kazi tu
 
-Kwenye Mac ulikuwa na Cmd + C kila mahali. Kwenye Windows ulikuwa na Ctrl + C kila mahali — isipokuwa terminali, ambapo huua programu yako. Omarchy hukupa `Super + C`, `Super + X`, na `Super + V`, na hufanya kazi kila mahali, ikiwa ni pamoja na terminali. Hakuna silika tofauti ya kujifunza kwa ajili ya shell.
+Kwenye Mac ulikuwa na Cmd + C kila mahali. Kwenye Windows ulikuwa na Ctrl + C kila mahali — isipokuwa terminali, ambapo huua programu yako. SigmaOS hukupa `Super + C`, `Super + X`, na `Super + V`, na hufanya kazi kila mahali, ikiwa ni pamoja na terminali. Hakuna silika tofauti ya kujifunza kwa ajili ya shell.
 
 Watu wa Windows: historia yako ya ubao wa kunakili ya Win + V iko kwenye `Super + Ctrl + V`, na huhifadhi picha pamoja na maandishi. Tazama [ubao wa kunakili na historia iliyounganishwa](08-unified-clipboard-history.md).
 
 ### Jedwali la tafsiri
 
-| Unachotafuta | Katika Omarchy |
+| Unachotafuta | Katika SigmaOS |
 | ------------- | ---------- |
-| Spotlight / Raycast / Start menu | `Super + Space` — menyu ya Omarchy |
+| Spotlight / Raycast / Start menu | `Super + Space` — menyu ya SigmaOS |
 | AirDrop | LocalSend, kupitia `Super + Ctrl + S` — tazama [GUIs](22-guis.md) |
 | Cmd + Shift + 4 / Win + Shift + S | `Super + Ctrl + Alt + C` au `Print Screen` — tazama [picha za skrini na kurekodi](12-screenshots-recording.md) |
 | Notification Center | Historia ya arifa kwenye `Super + Shift + Alt + ,` |
 | Time Machine (kwa mfumo) | [Picha za mfumo](47-system-snapshots.md) za kiotomatiki kwenye kila sasisho |
-| App Store / kupakua kisakinishi | _Install_ kwenye menyu, au `omarchy pkg add` — tazama [vifurushi vingine](29-other-packages.md) |
+| App Store / kupakua kisakinishi | _Install_ kwenye menyu, au `sigmaos pkg add` — tazama [vifurushi vingine](29-other-packages.md) |
 | System Settings / Control Panel | _Setup_ kwenye menyu, ambayo huhariri faili tupu za usanidi — tazama [dotfiles](31-dotfiles.md) |
 | Finder / File Explorer | Files, kwenye `Super + Shift + F` — tazama [GUIs](22-guis.md) |
 | Safari / Edge | Google Chrome kwenye `Super + Shift + Return`; chagua nyingine chini ya _Setup > Defaults > Browser_ — tazama [vivinjari](23-browsers.md) |
@@ -46,7 +46,7 @@ Watu wa Windows: historia yako ya ubao wa kunakili ya Win + V iko kwenye `Super 
 
 Mipangilio mingi huishi katika faili za maandishi unazohariri, si paneli unazobofya kupitia. Hilo linasikika la kizamani hadi utambue kwamba linamaanisha kila marekebisho yanaweza kuonekana, kunakiliwa kwenye mashine yako ijayo, na kuwekwa katika udhibiti wa matoleo. Menyu ya _Setup_ hukupeleka moja kwa moja kwenye faili sahihi na huwasha upya chochote kinachohitaji kuwashwa upya unapomaliza.
 
-Masasisho huja kupitia amri moja — _Update > Omarchy_ — ambayo husasisha Omarchy yenyewe na kila kifurushi kwenye mfumo, ikichukua picha ya mfumo kwanza. Hakuna visasisishi vya kila programu vinavyokusumbua bila mpangilio. Tazama [masasisho](30-updates.md).
+Masasisho huja kupitia amri moja — _Update > SigmaOS_ — ambayo husasisha SigmaOS yenyewe na kila kifurushi kwenye mfumo, ikichukua picha ya mfumo kwanza. Hakuna visasisishi vya kila programu vinavyokusumbua bila mpangilio. Tazama [masasisho](30-updates.md).
 
 Programu huja kutoka kwa kidhibiti vifurushi, si kutoka kwa visakinishi vilivyopakuliwa.
 
@@ -54,7 +54,7 @@ Na unapofunga dirisha, programu hujiondoa kweli. Hakuna hali ya kati ya macOS am
 
 ### Kwenye vifaa vya Mac
 
-Omarchy hufanya kazi vizuri kwenye Mac za Intel, na kwenye Mac za M1, M2 na M3 zenye Omarchy for Apple Silicon. Tazama [msaada wa Mac](44-mac-support.md). Na kibodi ni mpole kwako: Omarchy haipangi upya chochote, na Linux huchukulia kitufe cha Command kama Super, kwa hiyo Super hukaa pale pale ambapo Cmd ilikuwa kila mara. Kidole chako gumba hakitagundua kuhama.
+SigmaOS hufanya kazi vizuri kwenye Mac za Intel, na kwenye Mac za M1, M2 na M3 zenye SigmaOS for Apple Silicon. Tazama [msaada wa Mac](44-mac-support.md). Na kibodi ni mpole kwako: SigmaOS haipangi upya chochote, na Linux huchukulia kitufe cha Command kama Super, kwa hiyo Super hukaa pale pale ambapo Cmd ilikuwa kila mara. Kidole chako gumba hakitagundua kuhama.
 
 ### Ipe wiki mbili
 

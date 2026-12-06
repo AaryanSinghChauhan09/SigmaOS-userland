@@ -10,7 +10,7 @@ Kort tilbyr det de bærer: _Kopier kode_ for verifiseringskoder (holdt utenfor [
 
 `Super + ,` avviser den nyeste varslingen, eller åpner det den peker til når den tilbyr det, `Super + Alt + ,` avviser bare den siste, `Super + Shift + ,` avviser alle, og `Super + Shift + Alt + ,` åpner historikken. For å bruke dem uten musen, trykk `Super + Ctrl + ,`. Den nyeste varslingen velges og knappene nummereres: trykk et tall for å bruke en, `Enter` for å klikke på varslingen, `↑` og `↓` for å flytte mellom varsler, `Delete` for å avvise en, og `Esc` for å gi tastaturet tilbake. Den slipper også taket av seg selv etter noen sekunders inaktivitet.
 
-Å dempe varsler holder dem tilbake, unntatt Omarchys egne bekreftelser, nødvarsler og verifiseringskoder, som du ba om for et øyeblikk siden. Sett de siste få tilbake på skjermen, holdt tilbake eller ikke, med `Super + Shift + Alt + ,`. Historikken oppbevares i én dag.
+Å dempe varsler holder dem tilbake, unntatt SigmaOSs egne bekreftelser, nødvarsler og verifiseringskoder, som du ba om for et øyeblikk siden. Sett de siste få tilbake på skjermen, holdt tilbake eller ikke, med `Super + Shift + Alt + ,`. Historikken oppbevares i én dag.
 
 ## Hurtigtastvarsler
 
@@ -26,7 +26,7 @@ Kort tilbyr det de bærer: _Kopier kode_ for verifiseringskoder (holdt utenfor [
 
  ![notice-weather](images/notice-weather.webp)
 
-Stedet oppdages fra IP-adressen din, noe som vanligvis er nær nok, men ikke alltid. Du kan presisere det med `omarchy weather location --set Malibu`, eller være nøyaktig ved å legge til koordinater: `omarchy weather location --set Malibu 34.0259,-118.7798`. Kjør `omarchy weather location` på egen hånd for å se hvor den tror du er, og `--clear` for å gå tilbake til automatisk oppdagelse.
+Stedet oppdages fra IP-adressen din, noe som vanligvis er nær nok, men ikke alltid. Du kan presisere det med `sigmaos weather location --set Malibu`, eller være nøyaktig ved å legge til koordinater: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Kjør `sigmaos weather location` på egen hånd for å se hvor den tror du er, og `--clear` for å gå tilbake til automatisk oppdagelse.
 
 ### Batteri
 

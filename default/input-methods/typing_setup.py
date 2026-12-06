@@ -17,7 +17,7 @@ def localized(command, *args):
 def keyboard_catalog():
   # Read the same choices as the ISO and first-boot form, then convert console
   # keymaps through systemd's mapping, just as localectl does during install.
-  choices = setup.run(["bash", "-c", 'source "$1"; printf "%s\\n" "$OMARCHY_KEYBOARD_LAYOUTS"',
+  choices = setup.run(["bash", "-c", 'source "$1"; printf "%s\\n" "$SIGMAOS_KEYBOARD_LAYOUTS"',
                        "bash", str(setup.ROOT / "install/provisioning/setup-form.sh")])
   mappings = {}
   for line in Path("/usr/share/systemd/kbd-model-map").read_text().splitlines():
@@ -28,7 +28,7 @@ def keyboard_catalog():
     variant = fields[3].split(",")[0]
     mappings.setdefault(fields[0], layout + (":" + variant if variant != "-" else ""))
   # The console names systemd's table lacks convert as keyboard_xkb_settings in
-  # omarchy-provision-owner does, so a choice types what it did at install.
+  # sigmaos-provision-owner does, so a choice types what it did at install.
   mappings.update({"bg-cp1251": "bg:phonetic", "colemak": "us:colemak", "cz": "cz:qwerty",
                    "kyrgyz": "kg", "de_CH-latin1": "ch", "no-latin1": "no"})
   catalog = {}
@@ -59,7 +59,7 @@ def picker_rows(catalog, selected):
 def choose(title, catalog, selected, kind, overrides=None):
   catalog = {**catalog, **{key: catalog.get(key, key) for key in selected}}
   rows = picker_rows(catalog, selected)
-  args = ["omarchy-menu-select", title] + list(rows.values())
+  args = ["sigmaos-menu-select", title] + list(rows.values())
   on_change = ["/usr/bin/python3", str(setup.ROOT / "default/input-methods/typing_setup.py"), "apply", kind, json.dumps({"catalog": catalog, "overrides": overrides or {}})]
   args += ["--", "--multiple", "--width", "620", "--maxheight", "650", "--on-change", json.dumps(on_change), "--change-key", "typing:" + kind]
   for key in selected:
@@ -114,14 +114,14 @@ def configure_inputs():
 def load_engines(names, catalog):
   packages = sorted({package for name in names for package in setup.PRESETS.get(name, {}).get("packages", [])})
   absent = [package for package in packages
-            if subprocess.run(["omarchy-pkg-present", package], capture_output=True).returncode]
+            if subprocess.run(["sigmaos-pkg-present", package], capture_output=True).returncode]
   if absent or any(name not in setup.PRESETS for name in names):
     labels = ", ".join(catalog.get(name, name) for name in names)
     missing = " ".join(absent) or "its engine"
-    raise RuntimeError(localized("omarchy-i18n input.installEngineToUse", missing, labels))
+    raise RuntimeError(localized("sigmaos-i18n input.installEngineToUse", missing, labels))
   # Fcitx discovers engines only at startup, so one installed while it was
   # running (by an update, say) needs a restart before it can be selected.
-  setup.run(["omarchy-restart-xcompose"])
+  setup.run(["sigmaos-restart-xcompose"])
   for name in names:
     setup.wait_ready(name)
 
@@ -168,7 +168,7 @@ def seed_language(method):
 
 def keyboard_values(selected):
   if not selected:
-    raise ValueError(localized("omarchy-i18n input.keyboardLayoutRequired"))
+    raise ValueError(localized("sigmaos-i18n input.keyboardLayoutRequired"))
   parts = [value.split(":", 1) for value in selected]
   # Preserve the installer's Latin-leading rule for desktop keybindings.
   if parts[0][0] in setup.NON_LATIN:
@@ -181,7 +181,7 @@ def keyboard_values(selected):
 def save_keyboard(selected):
   layouts, variants = keyboard_values(selected)
   config_home = Path(os.environ.get("XDG_CONFIG_HOME") or str(Path.home() / ".config"))
-  path = config_home / "omarchy/keyboard-layouts"
+  path = config_home / "sigmaos/keyboard-layouts"
   original = setup.read(path) if path.exists() else None
   group, old_layout, before = setup.live_group()
   group_changed = False
@@ -195,7 +195,7 @@ def save_keyboard(selected):
     expected = [layout + (":" + variant if variant else "")
                 for layout, variant in zip(layouts.split(","), variants.split(","))]
     if keyboard_selection() != expected:
-      raise RuntimeError(localized("omarchy-i18n input.keyboardLayoutOverride"))
+      raise RuntimeError(localized("sigmaos-i18n input.keyboardLayoutOverride"))
     first_layout = layouts.split(",")[0]
     first_variant = variants.split(",")[0]
     group_layout = first_layout + ("-" + first_variant if first_variant else "")
@@ -260,7 +260,7 @@ def main():
   kind = sys.argv[2] if applying else sys.argv[1] if len(sys.argv) == 2 else ""
   if kind not in ("input", "keyboard"):
     raise ValueError("Choose keyboard or input setup")
-  failed = "omarchy-i18n input.inputMethodsFailed" if kind == "input" else "omarchy-i18n input.keyboardLayoutsFailed"
+  failed = "sigmaos-i18n input.inputMethodsFailed" if kind == "input" else "sigmaos-i18n input.keyboardLayoutsFailed"
   try:
     if applying:
       apply_selection(kind, json.loads(sys.argv[3]), json.loads(sys.argv[4]))
@@ -270,7 +270,7 @@ def main():
       configure_keyboard()
   except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
     title = subprocess.run(failed.split(), text=True, capture_output=True, check=True).stdout.strip()
-    subprocess.run(["omarchy-notification-send", title, str(error)], check=True)
+    subprocess.run(["sigmaos-notification-send", title, str(error)], check=True)
     raise SystemExit(1)
 
 

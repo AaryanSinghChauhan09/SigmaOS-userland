@@ -1,15 +1,15 @@
 #!/bin/bash
 
-# omarchy:summary=Save or restore the focused Hyprland window width
-# omarchy:args=<save|restore>
-# omarchy:examples=omarchy hyprland window width save | omarchy-hyprland-window-width restore
+# sigmaos:summary=Save or restore the focused Hyprland window width
+# sigmaos:args=<save|restore>
+# sigmaos:examples=sigmaos hyprland window width save | sigmaos-hyprland-window-width restore
 
 set -euo pipefail
 
-STATE_DIR="$HOME/.local/state/omarchy/windows"
+STATE_DIR="$HOME/.local/state/sigmaos/windows"
 
 usage() {
-  echo "Usage: omarchy-hyprland-window-width save|restore" >&2
+  echo "Usage: sigmaos-hyprland-window-width save|restore" >&2
   exit 1
 }
 
@@ -40,14 +40,14 @@ notify_missing_width() {
   local key="$1"
   local workspace="$2"
 
-  omarchy-notification-send -g  "$(omarchy-i18n window.noSavedWidth "$key" "$workspace")" "$(omarchy-i18n window.saveWidthHint)"
+  sigmaos-notification-send -g  "$(sigmaos-i18n window.noSavedWidth "$key" "$workspace")" "$(sigmaos-i18n window.saveWidthHint)"
 }
 
 notify_saved_width() {
   local key="$1"
   local workspace="$2"
 
-  omarchy-notification-send -g  "$(omarchy-i18n window.savedWidth "$key" "$workspace")" "$(omarchy-i18n window.restoreWidthHint)"
+  sigmaos-notification-send -g  "$(sigmaos-i18n window.savedWidth "$key" "$workspace")" "$(sigmaos-i18n window.restoreWidthHint)"
 }
 
 hypr_dispatch() {

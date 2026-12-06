@@ -8,7 +8,7 @@
 
 | מישור | מה נמצא שם | דוגמאות |
 | --- | --- | --- |
-| `Super + key` | המערכת: חלונות, סביבות עבודה, פריסות ותפריטי ליבה | `Super + Space` תפריט Omarchy, `Super + W` סגירת חלון, `Super + F` מסך מלא |
+| `Super + key` | המערכת: חלונות, סביבות עבודה, פריסות ותפריטי ליבה | `Super + Space` תפריט SigmaOS, `Super + W` סגירת חלון, `Super + F` מסך מלא |
 | `Super + Shift + key` | אפליקציות | `Super + Shift + B` דפדפן, `Super + Shift + E` דוא"ל, `Super + Shift + N` עורך |
 | `Super + Ctrl + key` | פאנלים ותפריטי מערכת | `Super + Ctrl + A` שמע, `Super + Ctrl + N` רשת, `Super + Ctrl + C` תפריט לכידה |
 | `Super + Ctrl + Alt + key` | פעולות מהירות והודעות | `Super + Ctrl + Alt + T` הצגת השעה, `Super + Ctrl + Alt + B` סוללה, `Super + Ctrl + Alt + C` צילום מסך |
@@ -34,7 +34,7 @@
 
 | קיצור מקלדת                  | פעולה              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | תפריט Omarchy (אפליקציות וכל השאר)    |
+| `Super + Space`           | תפריט SigmaOS (אפליקציות וכל השאר)    |
 | `Super + Alt + Space` | רשת אפליקציות |
 | `Super + Escape` | תפריט מערכת (השהיה, הפעלה מחדש וכו')  |
 | `Super + Ctrl + L` | נעילת המחשב |
@@ -123,7 +123,7 @@
 | `Super + Ctrl + .` | המרת מדיה |
 | `Super + Shift + Ctrl + A` | הפעלת סוכן ברירת המחדל שלך |
 | `Power` key | תפריט מערכת |
-| `Super + Shift + Copilot` key | תפריט Omarchy |
+| `Super + Shift + Copilot` key | תפריט SigmaOS |
 
 ## כוונונים
 
@@ -189,7 +189,7 @@
 | `Super + V`           | הדבקה    |
 | `Super + Ctrl + V`           | מנהל לוח הגזירים    |
 
-בדרך כלל ב-Linux, צריך `Ctrl + Shift + C/V` כדי להעתיק ולהדביק במסוף ו-`Ctrl + C/V` כדי לעשות זאת בכל מקום אחר. קיצורי לוח הגזירים המאוחדים האלה של Omarchy עובדים בכל מקום.
+בדרך כלל ב-Linux, צריך `Ctrl + Shift + C/V` כדי להעתיק ולהדביק במסוף ו-`Ctrl + C/V` כדי לעשות זאת בכל מקום אחר. קיצורי לוח הגזירים המאוחדים האלה של SigmaOS עובדים בכל מקום.
 
 ## לכידה
 
@@ -211,7 +211,7 @@
 
 בהקלטות מסך, קיצור המקלדת שואל תחילה איזה שמע אתה רוצה, ואז מתחיל להקליט. לחץ עליו שוב כדי לעצור. ראה [צילומי מסך והקלטה](12-screenshots-recording.md) לפרטים.
 
-כל אפשרויות הלכידה זמינות גם תחת _Trigger > Capture_ בתפריט Omarchy (`Super + Space`).
+כל אפשרויות הלכידה זמינות גם תחת _Trigger > Capture_ בתפריט SigmaOS (`Super + Space`).
 
 ## התראות
 
@@ -233,9 +233,9 @@
 | `Super + Backspace` | הפעלה/כיבוי של שקיפות בחלון |
 | `Super + Ctrl + Backspace` | הפעלה/כיבוי של יחס ריבועי לחלון יחיד |
 
-תמונות רקע נוספות נמצאות ב-`~/.config/omarchy/backgrounds/<theme name>`. זמין גם דרך _Install > Style > Background_ בתפריט Omarchy.
+תמונות רקע נוספות נמצאות ב-`~/.config/sigmaos/backgrounds/<theme name>`. זמין גם דרך _Install > Style > Background_ בתפריט SigmaOS.
 
-כל אפשרויות הסגנון זמינות גם תחת _Appearance_ בתפריט Omarchy (`Super + Space`).
+כל אפשרויות הסגנון זמינות גם תחת _Appearance_ בתפריט SigmaOS (`Super + Space`).
 
 ## מתגים
 
@@ -336,7 +336,7 @@
 
 ## מסוף Ghostty
 
-מסוף Ghostty מותקן באמצעות _Install > Terminal_ דרך תפריט Omarchy.
+מסוף Ghostty מותקן באמצעות _Install > Terminal_ דרך תפריט SigmaOS.
 
 | קיצור מקלדת                  | פעולה              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@
 | `Shift + CapsLock Space N` | השם שלך (כפי שהוזן בהגדרה)  |
 | `Shift + CapsLock Space E` | הדוא"ל שלך (כפי שהוזן בהגדרה)  |
 
-ניתן להוסיף עוד משלך על ידי עריכת `~/.XCompose`, ואז הפעלת `omarchy restart xcompose` במסוף כדי שהשינויים ייקלטו.
+ניתן להוסיף עוד משלך על ידי עריכת `~/.XCompose`, ואז הפעלת `sigmaos restart xcompose` במסוף כדי שהשינויים ייקלטו.

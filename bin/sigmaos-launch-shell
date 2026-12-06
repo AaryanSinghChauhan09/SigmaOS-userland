@@ -1,30 +1,30 @@
 #!/bin/bash
 
-# omarchy:summary=Launch the Omarchy shell with its log kept in the journal
-# omarchy:hidden=true
+# sigmaos:summary=Launch the SigmaOS shell with its log kept in the journal
+# sigmaos:hidden=true
 
 # Quickshell only logs to its instance runtime dir (tmpfs), so when the shell
 # dies the idle/lock event trail is gone after a reboot. The journal keeps it
-# across sessions, bounded and timestamped, under the omarchy-shell tag.
+# across sessions, bounded and timestamped, under the sigmaos-shell tag.
 #
 # Backgrounded because bash defers a trap until a foreground command returns but
 # interrupts wait. systemd-cat execs, so the job is Quickshell itself.
 #
-# Quickshell's own reloading is off; Omarchy restarts the shell deliberately.
-# A package upgrade rewriting $OMARCHY_PATH/shell would otherwise reload it
+# Quickshell's own reloading is off; SigmaOS restarts the shell deliberately.
+# A package upgrade rewriting $SIGMAOS_PATH/shell would otherwise reload it
 # against a half-written tree, and that failed reload leaves a second engine
 # generation behind that turns the next restart's IPC kill into a crash.
 #
 # Quickshell's crash handler is off too. It opens a report dialog that takes
 # focus after every crash, after the shell is already back, so a key typed at
 # that moment lands on "Open report page". The relaunch below covers what the
-# handler did, and systemd-coredump with omarchy-crash-watch reports the crash.
+# handler did, and systemd-coredump with sigmaos-crash-watch reports the crash.
 run_shell() {
   local startup_background
-  startup_background=$(readlink -f "$HOME/.local/state/omarchy/current/background" 2>/dev/null)
-  OMARCHY_STARTUP_BACKGROUND="$startup_background" \
+  startup_background=$(readlink -f "$HOME/.local/state/sigmaos/current/background" 2>/dev/null)
+  SIGMAOS_STARTUP_BACKGROUND="$startup_background" \
     QS_DISABLE_FILE_WATCHER=1 QS_NO_RELOAD_POPUP=1 QS_DISABLE_CRASH_HANDLER=1 \
-    systemd-cat -t omarchy-shell -- quickshell -n -p "$OMARCHY_PATH/shell" &
+    systemd-cat -t sigmaos-shell -- quickshell -n -p "$SIGMAOS_PATH/shell" &
   shell_pid=$!
 
   local status
@@ -56,7 +56,7 @@ compositor_alive() {
 # With its crash handler off, a shell that dies of a signal stays dead, and Qt
 # leaves through _exit() when the Wayland connection fails, raising no signal at
 # all: either way no bar. Supervise those deaths. A clean exit is a deliberate stop
-# (omarchy-restart-shell starts its own replacement); a signal here means the
+# (sigmaos-restart-shell starts its own replacement); a signal here means the
 # session is going, and has to reach the shell the launcher used to exec.
 terminating=0
 shell_pid=""
@@ -90,10 +90,10 @@ while true; do
   fi
 
   if (( ++attempts > 5 )); then
-    logger -t omarchy-shell "Giving up on the Omarchy shell after $attempts relaunches in under a minute."
+    logger -t sigmaos-shell "Giving up on the SigmaOS shell after $attempts relaunches in under a minute."
     exit 1
   fi
 
-  logger -t omarchy-shell "Omarchy shell exited with status $status; relaunching."
+  logger -t sigmaos-shell "SigmaOS shell exited with status $status; relaunching."
   sleep 1
 done

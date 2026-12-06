@@ -1,8 +1,8 @@
 # Þemu
 
-Omarchy fylgja tuttugu og þrjú falleg þemu. Þú getur valið á milli þeirra í gegnum _Útlit > Þema_ í Omarchy-valmyndinni (`Super + Space`) eða hoppað beint í þemavalið með `Super + Ctrl + T`.
+SigmaOS fylgja tuttugu og þrjú falleg þemu. Þú getur valið á milli þeirra í gegnum _Útlit > Þema_ í SigmaOS-valmyndinni (`Super + Space`) eða hoppað beint í þemavalið með `Super + Ctrl + T`.
 
-Hvert þema stílfærir skjáborðið, terminal, neovim, virkniskjáinn (btop), vafrann þinn (Chrome, Chromium, Edge eða Brave) og alla Omarchy-skelina: efstu stikuna, valmyndina, tilkynningar, OSD og lásskjáinn. (Fyrir Obsidian þarftu að velja Omarchy-þemað handvirkt í gegnum _Útlit > Þemu_ inni í forritinu).
+Hvert þema stílfærir skjáborðið, terminal, neovim, virkniskjáinn (btop), vafrann þinn (Chrome, Chromium, Edge eða Brave) og alla SigmaOS-skelina: efstu stikuna, valmyndina, tilkynningar, OSD og lásskjáinn. (Fyrir Obsidian þarftu að velja SigmaOS-þemað handvirkt í gegnum _Útlit > Þemu_ inni í forritinu).
 
 Þemu hafa safn af bakgrunnsmyndum sem þú getur valið á milli með `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Táknin í forritaræsinum og bryggjunni eru teiknuð í litum þemans þíns, s
 - _Arcade_ teiknar sömu forrit sem 8-bita pixlalist, eins og gömul leikjatölva gerði.
 - _Original_ sýnir hvert forrit með tákninu sem höfundur þess gaf því.
 
-Þú getur sett upp táknasafn sem einhver annar hefur búið til með _Uppsetning > Stíll > Tákn_ (eða `omarchy icons install <git url>`) og fjarlægt það aftur undir _Fjarlæging > Tákn_. _Uppfærsla > Aukatákn_ sækir nýjustu útgáfu safnanna sem þú hefur sett upp.
+Þú getur sett upp táknasafn sem einhver annar hefur búið til með _Uppsetning > Stíll > Tákn_ (eða `sigmaos icons install <git url>`) og fjarlægt það aftur undir _Fjarlæging > Tákn_. _Uppfærsla > Aukatákn_ sækir nýjustu útgáfu safnanna sem þú hefur sett upp.
 
-Til að búa til þitt eigið skaltu setja táknin þín í `~/.config/omarchy/icons/<name>/`, eina skrá fyrir hvert forrit, nefnda eftir `Icon=`-línunni í `.desktop`-skrá forritsins. Skrá sem endar á `.svg` er sýnd eins og hún er. Skrá sem endar á `.svg.tpl` er teiknuð í litum þemans: skrifaðu `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` eða `{{ icon_shadow }}` þar sem litur skal vera. Sjálfgefna safnið í `/usr/share/omarchy/icons/papercraft/` er góður staður til að byrja á. Bættu við `preview.png` til að sýna safnið þitt í valglugganum; án þess teiknar Omarchy forsýningu út frá táknunum þínum. Til að breyta einu tákni í sjálfgefna safninu skaltu setja útgáfuna þína í `~/.config/omarchy/icons/papercraft/`.
+Til að búa til þitt eigið skaltu setja táknin þín í `~/.config/sigmaos/icons/<name>/`, eina skrá fyrir hvert forrit, nefnda eftir `Icon=`-línunni í `.desktop`-skrá forritsins. Skrá sem endar á `.svg` er sýnd eins og hún er. Skrá sem endar á `.svg.tpl` er teiknuð í litum þemans: skrifaðu `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` eða `{{ icon_shadow }}` þar sem litur skal vera. Sjálfgefna safnið í `/usr/share/sigmaos/icons/papercraft/` er góður staður til að byrja á. Bættu við `preview.png` til að sýna safnið þitt í valglugganum; án þess teiknar SigmaOS forsýningu út frá táknunum þínum. Til að breyta einu tákni í sjálfgefna safninu skaltu setja útgáfuna þína í `~/.config/sigmaos/icons/papercraft/`.
 
 ### Opnunarhönnun
 

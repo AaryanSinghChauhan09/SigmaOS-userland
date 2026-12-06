@@ -2,7 +2,7 @@
 
 Na Linuxu obvykle potřebujete `Ctrl + Shift + C/V` na kopírování a vkládání v terminálu a `Ctrl + C/V` na totéž všude jinde. Na to si těžko zvyká každý, kdo se na Linuxu nenarodil a nevyrostl! Stejně tak přechod ze super na ctrl, pokud přicházíte z Macu.
 
-Omarchy řeší oba problémy jednotnými klávesovými zkratkami pro schránku, které fungují (téměř) všude. Jsou to:
+SigmaOS řeší oba problémy jednotnými klávesovými zkratkami pro schránku, které fungují (téměř) všude. Jsou to:
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Pomocí `Super + A` a následně `Super + C` zkopírujete vše v aktivním texto
 
 ### Historie schránky
 
-Historii schránky zajišťuje shell Omarchy a funguje pro text i obrázky. Spustíte ji pomocí `Super + Ctrl + V` a svou položku vyberete klávesou return, čímž ji vložíte přímo do aplikace, ve které jste byli. Pomocí `Shift + Return` ji pouze zkopírujete do schránky, pomocí `Alt + Return` ji otevřete, pomocí `Delete` ji odstraníte z historie a pomocí `Shift + Delete` vymažete celou historii.
+Historii schránky zajišťuje shell SigmaOS a funguje pro text i obrázky. Spustíte ji pomocí `Super + Ctrl + V` a svou položku vyberete klávesou return, čímž ji vložíte přímo do aplikace, ve které jste byli. Pomocí `Shift + Return` ji pouze zkopírujete do schránky, pomocí `Alt + Return` ji otevřete, pomocí `Delete` ji odstraníte z historie a pomocí `Shift + Delete` vymažete celou historii.
 
  ![clipboard-history](images/clipboard-history.webp)
 

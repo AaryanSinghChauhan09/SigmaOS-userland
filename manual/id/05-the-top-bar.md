@@ -1,14 +1,14 @@
 # Bar Atas
 
-Strip di sepanjang bagian atas layar Anda adalah bar Omarchy. Ini bukan bar status yang ditempel begitu saja, melainkan bagian dari shell Omarchy, proses Quickshell tunggal yang berjalan lama dan juga menggambar menu, notifikasi, popup OSD, dan layar kunci. Itulah sebabnya temanya menyatu sempurna dengan semua hal lainnya dan mengapa sebuah panel terbuka seketika, bukan dengan memunculkan aplikasi baru.
+Strip di sepanjang bagian atas layar Anda adalah bar SigmaOS. Ini bukan bar status yang ditempel begitu saja, melainkan bagian dari shell SigmaOS, proses Quickshell tunggal yang berjalan lama dan juga menggambar menu, notifikasi, popup OSD, dan layar kunci. Itulah sebabnya temanya menyatu sempurna dengan semua hal lainnya dan mengapa sebuah panel terbuka seketika, bukan dengan memunculkan aplikasi baru.
 
 Ini juga satu-satunya bagian desktop yang selalu ada di layar, jadi layak untuk mengetahui apa fungsi semua glif kecil itu.
 
 ## Yang tampil secara default
 
-Bar ini memiliki tiga bagian. Di kiri ada logo Omarchy (peluncur menu) dan indikator workspace. Di tengah ada indikator status, jam, Elsewhen (jam dunia), cuaca, dan lencana pembaruan Omarchy. Di kanan: system tray, tata letak keyboard (ketika lebih dari satu tata letak atau metode input dikonfigurasi), agen, bluetooth, jaringan, audio, tampilan, dan daya.
+Bar ini memiliki tiga bagian. Di kiri ada logo SigmaOS (peluncur menu) dan indikator workspace. Di tengah ada indikator status, jam, Elsewhen (jam dunia), cuaca, dan lencana pembaruan SigmaOS. Di kanan: system tray, tata letak keyboard (ketika lebih dari satu tata letak atau metode input dikonfigurasi), agen, bluetooth, jaringan, audio, tampilan, dan daya.
 
-Beberapa di antaranya hanya muncul ketika mereka punya sesuatu untuk disampaikan. Tata letak keyboard hanya muncul jika Anda telah mengonfigurasi lebih dari satu tata letak atau metode input. Lencana pembaruan hanya muncul ketika ada pembaruan Omarchy yang menunggu.
+Beberapa di antaranya hanya muncul ketika mereka punya sesuatu untuk disampaikan. Tata letak keyboard hanya muncul jika Anda telah mengonfigurasi lebih dari satu tata letak atau metode input. Lencana pembaruan hanya muncul ketika ada pembaruan SigmaOS yang menunggu.
 
 ## Mengklik di sana-sini
 
@@ -16,7 +16,7 @@ Hampir setiap widget melakukan sesuatu saat diklik kiri, kanan, dan tengah, dan 
 
 | Widget | Kiri | Kanan | Tengah / gulir |
 | --- | --- | --- | --- |
-| Menu | Menu Omarchy | Terminal baru | — |
+| Menu | Menu SigmaOS | Terminal baru | — |
 | Workspaces | Fokuskan workspace itu di monitor ini | — | Gulir: workspace berikutnya/sebelumnya |
 | Jam | Popup kalender | Putar format label | Tengah: pemilih zona waktu |
 | Jam dunia | Panel jam dunia | Segarkan | Tengah: segarkan |
@@ -30,7 +30,7 @@ Hampir setiap widget melakukan sesuatu saat diklik kiri, kanan, dan tengah, dan 
 | Media | Putar/jeda | Popup sampul album | Tengah: berikutnya · gulir: sebelumnya/berikutnya |
 | Agen | Panel agen | Luncurkan agen Anda | Tengah: segarkan penggunaan |
 | Tray | Arahkan kursor untuk membuka laci | Klik kanan pada chevron untuk mengelola | — |
-| Pembaruan Omarchy | Jalankan pembaruan | — | — |
+| Pembaruan SigmaOS | Jalankan pembaruan | — | — |
 
 Tidak semua yang ada di tabel itu ada di bar Anda sejak awal. Widget media (MPRIS now-playing, dengan trek dan artis yang bergulir) dan widget mikrofon keduanya sudah terpasang tetapi nonaktif secara default — tambahkan jika Anda menginginkannya, seperti yang dijelaskan di bawah.
 
@@ -68,7 +68,7 @@ Setiap panel juga menerima keyboard maupun mouse: panah untuk bergerak, Return u
 
 Dua widget lagi muncul di bar hanya setelah Anda memasang layanan yang cocok dari **Install → Service**, dan keduanya layak diketahui karena mereka melakukan lebih dari sekadar melaporkan status.
 
-Panel **Tailscale** menghubungkan dan memutuskan tailnet, beralih antar akun, dan memilih exit node (mesin Anda sendiri maupun wilayah Mullvad sama-sama muncul di daftar itu). Panel ini juga menelusuri mesin-mesin Anda — dan dengan satu mesin terpilih, `s` mengirim file ke mesin itu melalui Taildrop, yang merupakan cara tercepat untuk memindahkan file ke ponsel atau laptop lain Anda. `c` menyalin IP mesin itu, `n` namanya, dan `d` nama DNS lengkapnya. Ada juga tombol kirim di setiap baris mesin, jika Anda lebih suka mengklik. Hal yang sama dari terminal adalah `omarchy tailscale send <machine> [file...]`.
+Panel **Tailscale** menghubungkan dan memutuskan tailnet, beralih antar akun, dan memilih exit node (mesin Anda sendiri maupun wilayah Mullvad sama-sama muncul di daftar itu). Panel ini juga menelusuri mesin-mesin Anda — dan dengan satu mesin terpilih, `s` mengirim file ke mesin itu melalui Taildrop, yang merupakan cara tercepat untuk memindahkan file ke ponsel atau laptop lain Anda. `c` menyalin IP mesin itu, `n` namanya, dan `d` nama DNS lengkapnya. Ada juga tombol kirim di setiap baris mesin, jika Anda lebih suka mengklik. Hal yang sama dari terminal adalah `sigmaos tailscale send <machine> [file...]`.
 
 Panel **Dropbox** menangani login, menunjukkan berapa banyak penyimpanan yang telah Anda gunakan, dan mencantumkan file yang baru-baru ini disinkronkan.
 
@@ -95,19 +95,19 @@ Jika Anda lebih suka memilih dari menu, **Appearance → Menu Bar** punya posisi
 Hal yang sama punya perintah, yang merupakan yang Anda inginkan untuk penyiapan [dotfiles](31-dotfiles.md):
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Untuk menambah atau menghapus widget sepenuhnya, gunakan perintah plugin. `omarchy plugin list` mencetak setiap widget yang diketahui shell beserta id-nya, dan kemudian:
+Untuk menambah atau menghapus widget sepenuhnya, gunakan perintah plugin. `sigmaos plugin list` mencetak setiap widget yang diketahui shell beserta id-nya, dan kemudian:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Menyembunyikan bar
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## File konfigurasi
 
-Semua itu disimpan di `~/.config/omarchy/shell.json`, di bawah kunci `bar`. Berikut versi yang dipangkas:
+Semua itu disimpan di `~/.config/sigmaos/shell.json`, di bawah kunci `bar`. Berikut versi yang dipangkas:
 
 ```json
 {
@@ -125,20 +125,20 @@ Semua itu disimpan di `~/.config/omarchy/shell.json`, di bawah kunci `bar`. Beri
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Setiap widget adalah satu entri di salah satu dari lima array layout, dan pengaturannya duduk sebaris pada entri itu — tidak ada file pengaturan terpisah dan tidak ada sub-objek `config`. `format`, `formatAlt` (yang diputar oleh klik kanan), dan `verticalFormat` milik jam semuanya tinggal tepat di sana pada `{ "id": "omarchy.clock" }`.
+Setiap widget adalah satu entri di salah satu dari lima array layout, dan pengaturannya duduk sebaris pada entri itu — tidak ada file pengaturan terpisah dan tidak ada sub-objek `config`. `format`, `formatAlt` (yang diputar oleh klik kanan), dan `verticalFormat` milik jam semuanya tinggal tepat di sana pada `{ "id": "sigmaos.clock" }`.
 
 `center` adalah kotak di tengah bar: semua yang ada di dalamnya terpusat di layar sebagai satu kelompok. `centerBegin` dan `centerEnd` menggantung di kedua sisi kotak, yang merupakan cara jam tetap tepat di tengah bahkan selagi cuaca dan lencana pembaruan datang dan pergi. Taruh lebih dari satu widget di `center` dan mereka akan terpusat bersama; biarkan kosong dan `centerBegin` dan `centerEnd` bertemu di tengah bar.
 
-Satu aturan yang layak diinternalisasi: **begitu Anda punya `shell.json` Anda sendiri, itulah yang kanonis**. Sampai Anda menyesuaikan apa pun, shell membaca file default Omarchy. Begitu Anda menyeret sebuah widget, menjalankan `omarchy bar`, atau mengedit file itu sendiri, Anda memilikinya — tidak ada penggabungan mendalam, jadi widget default baru di rilis Omarchy mendatang tidak akan muncul di bar Anda secara otomatis. `omarchy bar defaults` mengembalikan layout bawaan kapan pun Anda menginginkan awal yang bersih.
+Satu aturan yang layak diinternalisasi: **begitu Anda punya `shell.json` Anda sendiri, itulah yang kanonis**. Sampai Anda menyesuaikan apa pun, shell membaca file default SigmaOS. Begitu Anda menyeret sebuah widget, menjalankan `sigmaos bar`, atau mengedit file itu sendiri, Anda memilikinya — tidak ada penggabungan mendalam, jadi widget default baru di rilis SigmaOS mendatang tidak akan muncul di bar Anda secara otomatis. `sigmaos bar defaults` mengembalikan layout bawaan kapan pun Anda menginginkan awal yang bersih.
 
 File yang sama juga menyimpan pengaturan waktu idle Anda di tingkat atas, di luar kunci `bar`: `idle.screensaver` dan `idle.lock`, keduanya dalam detik sejak Anda mulai idle. Jadi screensaver default mulai bekerja pada 150 detik dan penguncian pada 300 detik.

@@ -6,7 +6,7 @@ Jika anda benar-benar baharu dengan penyuntingan gaya vim, saya cadangkan anda m
 
 Kini Neovim pada asasnya boleh dikonfigurasikan tanpa had. Jika anda benar-benar mahu menjadi gila, anda boleh mencipta konfigurasi Neovim anda sendiri dari awal. Terdapat kursus yang hebat daripada [Typecraft tentang menyediakan Neovim dari awal](https://www.youtube.com/watch?v=zHTeCSVAFNY). Dan [ThePrimeagen juga mempunyai satu](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Tetapi Omarchy disertakan dengan persediaan Neovim yang lengkap — pakej `omarchy-nvim` — yang telah ditala dengan penuh teliti untuk mempamerkan yang terbaik daripada apa yang mungkin serta-merta. Tanpa anda perlu menulis sebaris konfigurasi pun! Ia dibina berasaskan [LazyVim](https://www.lazyvim.org/), sebuah pengedaran plugin dan konfigurasi Neovim. Ia sungguh hebat.
+Tetapi SigmaOS disertakan dengan persediaan Neovim yang lengkap — pakej `sigmaos-nvim` — yang telah ditala dengan penuh teliti untuk mempamerkan yang terbaik daripada apa yang mungkin serta-merta. Tanpa anda perlu menulis sebaris konfigurasi pun! Ia dibina berasaskan [LazyVim](https://www.lazyvim.org/), sebuah pengedaran plugin dan konfigurasi Neovim. Ia sungguh hebat.
 
 ## Asas LazyVim
 

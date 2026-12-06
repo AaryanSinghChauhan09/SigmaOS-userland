@@ -1,5 +1,5 @@
 #!/bin/bash
 
-# omarchy:summary=Launch or attach to the Work tmux session in a terminal
+# sigmaos:summary=Launch or attach to the Work tmux session in a terminal
 
-exec omarchy-launch-terminal bash -c "tmux attach || tmux new -s Work"
+exec sigmaos-launch-terminal bash -c "tmux attach || tmux new -s Work"

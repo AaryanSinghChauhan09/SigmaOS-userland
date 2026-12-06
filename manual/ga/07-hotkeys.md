@@ -8,7 +8,7 @@ Suíonn gach eochair aicearra ar phlána, arna socrú ag a modhnóirí, agus tá
 
 | Plána | Cad a chónaíonn ann | Samplaí |
 | --- | --- | --- |
-| `Super + key` | An córas: fuinneoga, spásanna oibre, leaganacha amach, agus croí-roghchláir | `Super + Space` roghchlár Omarchy, `Super + W` dún fuinneog, `Super + F` lánscáileán |
+| `Super + key` | An córas: fuinneoga, spásanna oibre, leaganacha amach, agus croí-roghchláir | `Super + Space` roghchlár SigmaOS, `Super + W` dún fuinneog, `Super + F` lánscáileán |
 | `Super + Shift + key` | Aipeanna | `Super + Shift + B` brabhsálaí, `Super + Shift + E` ríomhphost, `Super + Shift + N` eagarthóir |
 | `Super + Ctrl + key` | Painéil agus roghchláir chórais | `Super + Ctrl + A` fuaim, `Super + Ctrl + N` líonra, `Super + Ctrl + C` roghchlár gabhála |
 | `Super + Ctrl + Alt + key` | Gníomhartha tapa agus fógraí | `Super + Ctrl + Alt + T` taispeáin an t-am, `Super + Ctrl + Alt + B` cadhnra, `Super + Ctrl + Alt + C` gabháil scáileáin |
@@ -34,7 +34,7 @@ Mura n-oireann réamhshocrú duit (abair gur mian leat `Super + Shift + S` le ha
 
 | Eochair Aicearra | Feidhm |
 | ----------------------- | --------------------- |
-| `Super + Space` | Roghchlár Omarchy (aipeanna agus gach rud eile) |
+| `Super + Space` | Roghchlár SigmaOS (aipeanna agus gach rud eile) |
 | `Super + Alt + Space` | Greille aip |
 | `Super + Escape` | Roghchlár córais (cuir ar fionraí, atosaigh, srl) |
 | `Super + Ctrl + L` | Glasáil an ríomhaire |
@@ -123,7 +123,7 @@ Ar cheap tadhaill, aistríonn svaidhpeanna trí mhéar agus ceithre mhéar spás
 | `Super + Ctrl + .` | Traschódáil meán |
 | `Super + Shift + Ctrl + A` | Tosaigh do ghníomhaire réamhshocraithe |
 | `Power` key | Roghchlár córais |
-| `Super + Shift + Copilot` key | Roghchlár Omarchy |
+| `Super + Shift + Copilot` key | Roghchlár SigmaOS |
 
 ## Coigeartuithe
 
@@ -189,7 +189,7 @@ Athraigh/cuir ceangail leis in `~/.config/hypr/bindings.lua`.
 | `Super + V` | Greamaigh |
 | `Super + Ctrl + V` | Bainisteoir na gearrthaisce |
 
-De ghnáth ar Linux, caithfidh tú `Ctrl + Shift + C/V` a úsáid chun cóipeáil's greamú a dhéanamh sa teirminéal agus `Ctrl + C/V` chun é a dhéanamh i ngach áit eile. Oibríonn na heochracha aicearra aontaithe gearrthaisce Omarchy seo i ngach áit.
+De ghnáth ar Linux, caithfidh tú `Ctrl + Shift + C/V` a úsáid chun cóipeáil's greamú a dhéanamh sa teirminéal agus `Ctrl + C/V` chun é a dhéanamh i ngach áit eile. Oibríonn na heochracha aicearra aontaithe gearrthaisce SigmaOS seo i ngach áit.
 
 ## Gabháil
 
@@ -211,7 +211,7 @@ De ghnáth ar Linux, caithfidh tú `Ctrl + Shift + C/V` a úsáid chun cóipeái
 
 Le taifeadtaí scáileáin, fiafraíonn an eochair aicearra ar dtús cén fhuaim atá uait, ansin tosaíonn sí ag taifeadadh. Buail arís í chun stopadh. Féach [gabhálacha scáileáin agus taifeadadh](12-screenshots-recording.md) le haghaidh na sonraí.
 
-Tá gach rogha gabhála ar fáil freisin faoi _Trigger > Capture_ i roghchlár Omarchy (`Super + Space`).
+Tá gach rogha gabhála ar fáil freisin faoi _Trigger > Capture_ i roghchlár SigmaOS (`Super + Space`).
 
 ## Fógraí
 
@@ -233,9 +233,9 @@ Tá gach rogha gabhála ar fáil freisin faoi _Trigger > Capture_ i roghchlár O
 | `Super + Backspace` | Scoránaigh trédhearcacht ar fhuinneog |
 | `Super + Ctrl + Backspace` | Scoránaigh cóimheas gné cearnógach aon-fhuinneoige |
 
-Cónaíonn íomhánna cúlra breise in `~/.config/omarchy/backgrounds/<theme name>`. Ar fáil freisin trí _Install > Style > Background_ i roghchlár Omarchy.
+Cónaíonn íomhánna cúlra breise in `~/.config/sigmaos/backgrounds/<theme name>`. Ar fáil freisin trí _Install > Style > Background_ i roghchlár SigmaOS.
 
-Tá gach rogha stíle ar fáil freisin faoi _Appearance_ i roghchlár Omarchy (`Super + Space`).
+Tá gach rogha stíle ar fáil freisin faoi _Appearance_ i roghchlár SigmaOS (`Super + Space`).
 
 ## Scoránaigh
 
@@ -336,7 +336,7 @@ Caithfear na feidhmeanna seo a rith taobh istigh de sheisiún Tmux.
 
 ## Teirminéal Ghostty
 
-Suiteáiltear teirminéal Ghostty trí _Install > Terminal_ a úsáid i roghchlár Omarchy.
+Suiteáiltear teirminéal Ghostty trí _Install > Terminal_ a úsáid i roghchlár SigmaOS.
 
 | Eochair Aicearra | Feidhm |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Is féidir leat `Super + Ctrl + E` a úsáid chun roghnóir emoji iomlán a thai
 | `Shift + CapsLock Space N` | D'ainm (mar a cuireadh isteach é le linn na socraithe) |
 | `Shift + CapsLock Space E` | Do ríomhphost (mar a cuireadh isteach é le linn na socraithe) |
 
-Is féidir leat níos mó de do chuid féin a chur leis trí `~/.XCompose` a chur in eagar, agus ansin `omarchy restart xcompose` a rith sa teirminéal chun go nglacfar leis na hathruithe.
+Is féidir leat níos mó de do chuid féin a chur leis trí `~/.XCompose` a chur in eagar, agus ansin `sigmaos restart xcompose` a rith sa teirminéal chun go nglacfar leis na hathruithe.

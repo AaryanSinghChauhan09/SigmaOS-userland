@@ -10,7 +10,7 @@
 
 `Super + ,` 会关闭最新的一条通知，或者在通知提供该操作时打开它指向的内容，`Super + Alt + ,` 只会关闭最后一条，`Super + Shift + ,` 会关闭全部通知，`Super + Shift + Alt + ,` 则会打开历史记录。不用鼠标也能操作：按下 `Super + Ctrl + ,`。最新的一条通知会被选中，它上面的按钮会被编号：按数字即可使用对应按钮，按 `Enter` 点击通知，按 `↑` 和 `↓` 在通知之间移动，按 `Delete` 关闭一条，按 `Esc` 将键盘交还回去。闲置几秒后，它也会自动退出。
 
-将通知静音后，通知会被拦住，但 Omarchy 自己的确认通知、紧急警报以及你刚刚索要的验证码除外。用 `Super + Shift + Alt + ,` 将最近的几条重新显示到屏幕上，不管它们是否被拦住。历史记录保留一天。
+将通知静音后，通知会被拦住，但 SigmaOS 自己的确认通知、紧急警报以及你刚刚索要的验证码除外。用 `Super + Shift + Alt + ,` 将最近的几条重新显示到屏幕上，不管它们是否被拦住。历史记录保留一天。
 
 ## 快捷键通知
 
@@ -26,7 +26,7 @@
 
  ![notice-weather](images/notice-weather.webp)
 
-位置是根据你的 IP 地址检测出来的，通常足够接近，但并不总是如此。你可以用 `omarchy weather location --set Malibu` 将其固定下来，或者加上坐标来精确指定：`omarchy weather location --set Malibu 34.0259,-118.7798`。单独运行 `omarchy weather location` 可以查看它认为你所在的位置，使用 `--clear` 则可恢复自动检测。
+位置是根据你的 IP 地址检测出来的，通常足够接近，但并不总是如此。你可以用 `sigmaos weather location --set Malibu` 将其固定下来，或者加上坐标来精确指定：`sigmaos weather location --set Malibu 34.0259,-118.7798`。单独运行 `sigmaos weather location` 可以查看它认为你所在的位置，使用 `--clear` 则可恢复自动检测。
 
 ### 电池
 

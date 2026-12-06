@@ -1,6 +1,6 @@
 # Inštalácia v režime dual boot
 
-Omarchy môžete nainštalovať na jeden oddiel popri Windowse alebo iných inštaláciách.
+SigmaOS môžete nainštalovať na jeden oddiel popri Windowse alebo iných inštaláciách.
 
 Táto metóda inštalácie stále predvolene zahŕňa šifrovanie oddielu pomocou LUKS, takže sa v podstate nelíši od inštalácie na celý disk a jednoducho vyžaduje, aby bolo na disku k dispozícii voľné miesto.
 
@@ -14,17 +14,17 @@ Nájdite príslušný oddiel, kliknite naň pravým tlačidlom myši a vyberte m
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Zadajte veľkosť, o ktorú chcete zväzok zmenšiť. Upozorňujeme, že to bude veľkosť vašej budúcej inštalácie Omarchy vrátane zavádzacieho oddielu.
+ Zadajte veľkosť, o ktorú chcete zväzok zmenšiť. Upozorňujeme, že to bude veľkosť vašej budúcej inštalácie SigmaOS vrátane zavádzacieho oddielu.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Keď budete hotoví, mali by ste vidieť niečo podobné, kde 50GB časť je v tomto príklade miestom, kam nainštalujeme Omarchy.
+Keď budete hotoví, mali by ste vidieť niečo podobné, kde 50GB časť je v tomto príklade miestom, kam nainštalujeme SigmaOS.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Inštalácia Omarchy
+## Inštalácia SigmaOS
 
-Proces inštalácie Omarchy je v podstate rovnaký ako zvyčajne. Po výbere disku dostanete možnosť **Free space install**. Vyberte túto možnosť, aby ste zabránili vymazaniu celého disku.
+Proces inštalácie SigmaOS je v podstate rovnaký ako zvyčajne. Po výbere disku dostanete možnosť **Free space install**. Vyberte túto možnosť, aby ste zabránili vymazaniu celého disku.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Skontrolujte, či všetko vyzerá dobre, a počkajte, kým sa inštalácia dokon
 
 ## Pridanie ďalších inštalácií do zavádzača
 
-Po dokončení inštalácie Omarchy si všimnete, že zavádzač Limine je teraz predvolený. Pomocou neho môžete do Limine pridať aj možnosti pre svoje ďalšie inštalácie, napríklad Windows.
+Po dokončení inštalácie SigmaOS si všimnete, že zavádzač Limine je teraz predvolený. Pomocou neho môžete do Limine pridať aj možnosti pre svoje ďalšie inštalácie, napríklad Windows.
 
-Ak chcete pridať ďalšie operačné systémy, spustite `limine-scan` a podľa pokynov pridajte požadované položky do svojej konfigurácie Limine. Ponuka zavádzania zostáva predvolene skrytá a Omarchy sa spustí po jednej sekunde. Ak chcete vybrať Windows alebo inú položku, stlačte ľubovoľnú klávesu hneď, ako sa Limine spustí; keď sa zobrazí ponuka, pomocou klávesov so šípkami vyberte položku a stlačte Enter. Ak sa Omarchy spustí skôr, než stihnete stlačiť klávesu, reštartujte počítač a skúste to znova.
+Ak chcete pridať ďalšie operačné systémy, spustite `limine-scan` a podľa pokynov pridajte požadované položky do svojej konfigurácie Limine. Ponuka zavádzania zostáva predvolene skrytá a SigmaOS sa spustí po jednej sekunde. Ak chcete vybrať Windows alebo inú položku, stlačte ľubovoľnú klávesu hneď, ako sa Limine spustí; keď sa zobrazí ponuka, pomocou klávesov so šípkami vyberte položku a stlačte Enter. Ak sa SigmaOS spustí skôr, než stihnete stlačiť klávesu, reštartujte počítač a skúste to znova.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ Je dôležité poznamenať, že táto metóda inštalácie nie je kompatibilná 
 
 ## Opätovná inštalácia Windowsu
 
-Ak bol tento počítač dodaný s Windowsom, jeho produktový kľúč je uložený vo firmvéri. Spustite `omarchy windows key`, aby sa zobrazil, takže si budete môcť Windows znova aktivovať, ak ho niekedy na tomto počítači preinštalujete.
+Ak bol tento počítač dodaný s Windowsom, jeho produktový kľúč je uložený vo firmvéri. Spustite `sigmaos windows key`, aby sa zobrazil, takže si budete môcť Windows znova aktivovať, ak ho niekedy na tomto počítači preinštalujete.

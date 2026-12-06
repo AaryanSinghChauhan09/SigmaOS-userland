@@ -10,7 +10,7 @@
 
 `Super + ,`는 가장 최근 알림을 닫거나, 알림이 가리키는 곳을 여는 기능을 제공하면 그곳을 엽니다. `Super + Alt + ,`는 마지막 알림만 닫고, `Super + Shift + ,`는 모두 닫으며, `Super + Shift + Alt + ,`는 히스토리를 엽니다. 마우스 없이 사용하려면 `Super + Ctrl + ,`를 누르세요. 가장 최근 알림이 선택되고 버튼에 번호가 매겨집니다. 번호를 눌러 버튼을 사용하고, `Enter`를 눌러 알림을 클릭하고, `↑`와 `↓`로 알림 사이를 이동하고, `Delete`로 알림 하나를 닫고, `Esc`로 키보드를 돌려줍니다. 몇 초간 입력이 없어도 자동으로 해제됩니다.
 
-알림을 무음으로 설정하면 알림이 보류되지만, 방금 전에 요청한 Omarchy 자체 확인, 긴급 알림, 인증 코드는 예외입니다. 보류 여부와 관계없이 `Super + Shift + Alt + ,`를 이용해 최근 몇 개를 다시 화면에 표시하세요. 히스토리는 하루 동안 보관됩니다.
+알림을 무음으로 설정하면 알림이 보류되지만, 방금 전에 요청한 SigmaOS 자체 확인, 긴급 알림, 인증 코드는 예외입니다. 보류 여부와 관계없이 `Super + Shift + Alt + ,`를 이용해 최근 몇 개를 다시 화면에 표시하세요. 히스토리는 하루 동안 보관됩니다.
 
 ## 단축키 알림
 
@@ -26,7 +26,7 @@
 
  ![notice-weather](images/notice-weather.webp)
 
-위치는 IP 주소로 감지되며, 보통은 충분히 가깝지만 항상 그런 것은 아닙니다. `omarchy weather location --set Malibu`로 고정할 수 있고, 좌표를 추가해 정확하게 지정할 수도 있습니다: `omarchy weather location --set Malibu 34.0259,-118.7798`. `omarchy weather location`을 단독으로 실행하면 현재 위치로 인식한 곳을 확인할 수 있고, `--clear`를 사용하면 자동 감지로 돌아갑니다.
+위치는 IP 주소로 감지되며, 보통은 충분히 가깝지만 항상 그런 것은 아닙니다. `sigmaos weather location --set Malibu`로 고정할 수 있고, 좌표를 추가해 정확하게 지정할 수도 있습니다: `sigmaos weather location --set Malibu 34.0259,-118.7798`. `sigmaos weather location`을 단독으로 실행하면 현재 위치로 인식한 곳을 확인할 수 있고, `--clear`를 사용하면 자동 감지로 돌아갑니다.
 
 ### 배터리
 

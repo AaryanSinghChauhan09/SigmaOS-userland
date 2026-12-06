@@ -2,10 +2,10 @@
 Version=1.0
 Name=Amp
 Comment=Start Amp in a terminal
-Exec=omarchy-agent --agent amp --app-id=org.omarchy.amp
-Icon=omarchy-agent-amp
-StartupWMClass=org.omarchy.amp
+Exec=sigmaos-agent --agent amp --app-id=org.sigmaos.amp
+Icon=sigmaos-agent-amp
+StartupWMClass=org.sigmaos.amp
 Terminal=false
 Type=Application
 Categories=Development;
-X-Omarchy-Dock-Click=new
+X-SigmaOS-Dock-Click=new

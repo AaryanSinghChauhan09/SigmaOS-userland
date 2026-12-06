@@ -1,14 +1,14 @@
 # Augšējā josla
 
-Josla gar ekrāna augšmalu ir Omarchy josla. Tā nav pieskrūvēta statusa josla, bet gan Omarchy apvalka daļa — viena ilgstoši darbojošās Quickshell procesa daļa, kas zīmē arī izvēlni, paziņojumus, OSD uznirstošos logus un bloķēšanas ekrānu. Tāpēc tā tematiski lieliski sader ar visu pārējo un tāpēc panelis atveras uzreiz, nevis palaiž jaunu lietotni.
+Josla gar ekrāna augšmalu ir SigmaOS josla. Tā nav pieskrūvēta statusa josla, bet gan SigmaOS apvalka daļa — viena ilgstoši darbojošās Quickshell procesa daļa, kas zīmē arī izvēlni, paziņojumus, OSD uznirstošos logus un bloķēšanas ekrānu. Tāpēc tā tematiski lieliski sader ar visu pārējo un tāpēc panelis atveras uzreiz, nevis palaiž jaunu lietotni.
 
 Tā ir arī vienīgā darbvirsmas daļa, kas vienmēr ir ekrānā, tāpēc ir vērts zināt, ko dara visi tie mazie simboli.
 
 ## Kas tajā ir pēc noklusējuma
 
-Joslai ir trīs sadaļas. Kreisajā pusē atrodas Omarchy logotips (izvēlnes palaidējs) un darbvietu indikatori. Centrā ir statusa indikatori, pulkstenis, Elsewhen (pasaules pulkstenis), laikapstākļi un Omarchy atjauninājumu nozīmīte. Labajā pusē: sistēmas paplāte, tastatūras izkārtojums (kad ir konfigurēts vairāk nekā viens izkārtojums vai ievades metode), aģenti, Bluetooth, tīkls, audio, displejs un barošana.
+Joslai ir trīs sadaļas. Kreisajā pusē atrodas SigmaOS logotips (izvēlnes palaidējs) un darbvietu indikatori. Centrā ir statusa indikatori, pulkstenis, Elsewhen (pasaules pulkstenis), laikapstākļi un SigmaOS atjauninājumu nozīmīte. Labajā pusē: sistēmas paplāte, tastatūras izkārtojums (kad ir konfigurēts vairāk nekā viens izkārtojums vai ievades metode), aģenti, Bluetooth, tīkls, audio, displejs un barošana.
 
-Daži no tiem parādās tikai tad, kad tiem ir ko teikt. Tastatūras izkārtojums parādās tikai tad, ja esat konfigurējuši vairāk nekā vienu izkārtojumu vai ievades metodi. Atjauninājumu nozīmīte parādās tikai tad, kad gaida Omarchy atjauninājums.
+Daži no tiem parādās tikai tad, kad tiem ir ko teikt. Tastatūras izkārtojums parādās tikai tad, ja esat konfigurējuši vairāk nekā vienu izkārtojumu vai ievades metodi. Atjauninājumu nozīmīte parādās tikai tad, kad gaida SigmaOS atjauninājums.
 
 ## Klikšķināšana apkārt
 
@@ -16,7 +16,7 @@ Gandrīz katrs logrīks kaut ko dara ar kreiso, labo un vidējo klikšķi, un va
 
 | Logrīks | Kreisais | Labais | Vidējais / ritināšana |
 | --- | --- | --- | --- |
-| Izvēlne | Omarchy izvēlne | Jauns terminālis | — |
+| Izvēlne | SigmaOS izvēlne | Jauns terminālis | — |
 | Darbvietas | Fokusēt šo darbvietu šajā monitorā | — | Ritināt: nākamā/iepriekšējā darbvieta |
 | Pulkstenis | Kalendāra uznirstošais logs | Cikliski mainīt etiķetes formātu | Vidējais: laika joslu izvēlne |
 | Pasaules pulkstenis | Pasaules pulksteņa panelis | Atsvaidzināt | Vidējais: atsvaidzināt |
@@ -30,7 +30,7 @@ Gandrīz katrs logrīks kaut ko dara ar kreiso, labo un vidējo klikšķi, un va
 | Multivide | Atskaņot/pauzēt | Vāka attēla uznirstošais logs | Vidējais: nākamais · ritināt: iepriekšējais/nākamais |
 | Aģenti | Aģentu panelis | Palaist savu aģentu | Vidējais: atsvaidzināt lietojumu |
 | Paplāte | Uzturēt kursoru virsū, lai parādītu atvilktni | Ar labo pogu noklikšķināt uz ševrona, lai pārvaldītu | — |
-| Omarchy atjauninājums | Palaist atjauninājumu | — | — |
+| SigmaOS atjauninājums | Palaist atjauninājumu | — | — |
 
 Ne viss šajā tabulā uzreiz ir jūsu joslā. Multivides logrīks (MPRIS pašlaik atskaņotais, ar ritinošu dziesmu un izpildītāju) un mikrofona logrīks abi ir iebūvēti, bet pēc noklusējuma izslēgti — pievienojiet tos, ja vēlaties, kā aprakstīts tālāk.
 
@@ -68,7 +68,7 @@ Katrs panelis pieņem gan tastatūru, gan peli: bultiņas pārvieto, Return akti
 
 Vēl divi logrīki parādās joslā tikai tad, kad no **Install → Service** instalējat atbilstošo pakalpojumu, un abus ir vērts zināt, jo tie dara vairāk nekā tikai ziņo par statusu.
 
-**Tailscale** panelis pievieno un atvieno tailnet, pārslēdzas starp kontiem un izvēlas izejas mezglu (šajā sarakstā parādās gan jūsu pašu mašīnas, gan Mullvad reģioni). Tas arī pārlūko jūsu mašīnas — un, kad viena ir atlasīta, `s` nosūta tai failus caur Taildrop, kas ir ātrākais veids, kā pārvietot failu uz jūsu tālruni vai citu klēpjdatoru. `c` kopē mašīnas IP, `n` tās nosaukumu un `d` tās pilno DNS nosaukumu. Katrā mašīnas rindā ir arī sūtīšanas poga, ja drīzāk klikšķinātu. Tas pats no termināļa ir `omarchy tailscale send <machine> [file...]`.
+**Tailscale** panelis pievieno un atvieno tailnet, pārslēdzas starp kontiem un izvēlas izejas mezglu (šajā sarakstā parādās gan jūsu pašu mašīnas, gan Mullvad reģioni). Tas arī pārlūko jūsu mašīnas — un, kad viena ir atlasīta, `s` nosūta tai failus caur Taildrop, kas ir ātrākais veids, kā pārvietot failu uz jūsu tālruni vai citu klēpjdatoru. `c` kopē mašīnas IP, `n` tās nosaukumu un `d` tās pilno DNS nosaukumu. Katrā mašīnas rindā ir arī sūtīšanas poga, ja drīzāk klikšķinātu. Tas pats no termināļa ir `sigmaos tailscale send <machine> [file...]`.
 
 **Dropbox** panelis apstrādā pieteikšanos, rāda, cik daudz krātuves esat izmantojuši, un uzskaita nesen sinhronizētos failus.
 
@@ -95,19 +95,19 @@ Ja vēlaties izvēlēties no izvēlnes, **Appearance → Menu Bar** ir pozīcija
 Tām pašām lietām ir komandas, kas ir tas, ko vēlaties [dotfiles](31-dotfiles.md) iestatījumam:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Lai pilnībā pievienotu vai noņemtu logrīku, izmantojiet spraudņu komandas. `omarchy plugin list` izdrukā katru logrīku, ko apvalks zina, ar tā id, un pēc tam:
+Lai pilnībā pievienotu vai noņemtu logrīku, izmantojiet spraudņu komandas. `sigmaos plugin list` izdrukā katru logrīku, ko apvalks zina, ar tā id, un pēc tam:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Joslas paslēpšana
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfigurācijas fails
 
-Viss tiek glabāts `~/.config/omarchy/shell.json` ar atslēgu `bar`. Šeit ir saīsināta versija:
+Viss tiek glabāts `~/.config/sigmaos/shell.json` ar atslēgu `bar`. Šeit ir saīsināta versija:
 
 ```json
 {
@@ -125,20 +125,20 @@ Viss tiek glabāts `~/.config/omarchy/shell.json` ar atslēgu `bar`. Šeit ir sa
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Katrs logrīks ir viens ieraksts vienā no pieciem izkārtojuma masīviem, un tā iestatījumi atrodas tieši šajā ierakstā — nav atsevišķa iestatījumu faila un nav `config` apakšobjekta. Pulksteņa `format`, `formatAlt` (uz ko ciklē labais klikšķis) un `verticalFormat` visi atrodas tieši tur, uz `{ "id": "omarchy.clock" }`.
+Katrs logrīks ir viens ieraksts vienā no pieciem izkārtojuma masīviem, un tā iestatījumi atrodas tieši šajā ierakstā — nav atsevišķa iestatījumu faila un nav `config` apakšobjekta. Pulksteņa `format`, `formatAlt` (uz ko ciklē labais klikšķis) un `verticalFormat` visi atrodas tieši tur, uz `{ "id": "sigmaos.clock" }`.
 
 `center` ir kaste joslas vidū: viss tajā ir centrēts ekrānā kā viena grupa. `centerBegin` un `centerEnd` karājas kastes abās pusēs, un tā pulkstenis paliek precīzi centrā pat tad, kad laikapstākļi un atjauninājumu nozīmīte nāk un iet. Ievietojiet `center` vairāk nekā vienu logrīku, un tie tiek centrēti kopā; atstājiet to tukšu, un `centerBegin` un `centerEnd` satiekas joslas vidū.
 
-Viens noteikums, ko vērts iegaumēt: **kad jums ir savs `shell.json`, tas ir kanonisks**. Kamēr neko nepielāgojat, apvalks nolasa Omarchy noklusējuma failu. Tiklīdz velkat logrīku, palaižat `omarchy bar` vai rediģējat failu paši, tas pieder jums — nav dziļas sapludināšanas, tāpēc jauni noklusējuma logrīki turpmākajos Omarchy izlaidumos jūsu joslā automātiski neparādīsies. `omarchy bar defaults` atgriež piegādāto izkārtojumu ikreiz, kad vēlaties tīru lapu.
+Viens noteikums, ko vērts iegaumēt: **kad jums ir savs `shell.json`, tas ir kanonisks**. Kamēr neko nepielāgojat, apvalks nolasa SigmaOS noklusējuma failu. Tiklīdz velkat logrīku, palaižat `sigmaos bar` vai rediģējat failu paši, tas pieder jums — nav dziļas sapludināšanas, tāpēc jauni noklusējuma logrīki turpmākajos SigmaOS izlaidumos jūsu joslā automātiski neparādīsies. `sigmaos bar defaults` atgriež piegādāto izkārtojumu ikreiz, kad vēlaties tīru lapu.
 
 Tajā pašā failā augšējā līmenī, ārpus atslēgas `bar`, atrodas arī jūsu dīkstāves laiki: `idle.screensaver` un `idle.lock`, abi sekundēs kopš brīža, kad sākāt būt dīkstāvē. Tātad noklusējuma ekrānsaudzētājs ieslēdzas pēc 150 sekundēm, bet bloķēšana — pēc 300.

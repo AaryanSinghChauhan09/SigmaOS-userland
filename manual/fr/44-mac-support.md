@@ -1,10 +1,10 @@
 # Prise en charge des Mac
 
-## Omarchy pour Apple Silicon
+## SigmaOS pour Apple Silicon
 
-Omarchy pour Apple Silicon est une solution officielle d'Omacom, lancée pour la première fois avec Omarchy 4.5. Elle s'installe à côté de macOS, et vous choisissez entre les deux au démarrage de votre Mac.
+SigmaOS pour Apple Silicon est une solution officielle d'Omacom, lancée pour la première fois avec SigmaOS 4.5. Elle s'installe à côté de macOS, et vous choisissez entre les deux au démarrage de votre Mac.
 
-Vous avez reçu un avis concernant Omarchy Mac ? Allez à [Vous venez d'Omarchy Mac](#coming-from-omarchy-mac).
+Vous avez reçu un avis concernant SigmaOS Mac ? Allez à [Vous venez d'SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Elle fonctionne sur ces Mac :
 
@@ -20,39 +20,39 @@ Elle fonctionne sur ces Mac :
 
 Les Mac M4 et plus récents ne sont pas encore pris en charge. La prise en charge du M4 est en test sur le canal edge et arrive ensuite. L'installateur vérifie votre Mac avant de modifier quoi que ce soit.
 
-Sur n'importe quel Mac Apple Silicon, y compris les M4 et plus récents, vous pouvez exécuter Omarchy dans une machine virtuelle avec [Try Omarchy](https://github.com/omacom/try-omarchy).
+Sur n'importe quel Mac Apple Silicon, y compris les M4 et plus récents, vous pouvez exécuter SigmaOS dans une machine virtuelle avec [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Ce qu'il vous faut
 
 - macOS 15 Sequoia ou version ultérieure, et un compte administrateur
-- De l'espace disque libre pour Omarchy. L'installateur suggère une taille et vous permet de la modifier.
+- De l'espace disque libre pour SigmaOS. L'installateur suggère une taille et vous permet de la modifier.
 - Une sauvegarde de votre Mac, une alimentation électrique et une connexion internet. L'installation télécharge plusieurs gigaoctets.
 
 ### Installation
 
-Vous l'installez depuis macOS. Installez l'Omarchy Installer avec [Homebrew](https://brew.sh) :
+Vous l'installez depuis macOS. Installez l'SigmaOS Installer avec [Homebrew](https://brew.sh) :
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Ou téléchargez le plus récent Omarchy Installer depuis sa [page des versions](https://github.com/omacom/omarchy-mac-installer/releases) et ouvrez-le.
+Ou téléchargez le plus récent SigmaOS Installer depuis sa [page des versions](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) et ouvrez-le.
 
-L'installateur vérifie votre Mac, vous présente le plan et fait de la place pour Omarchy en réduisant la partition macOS. macOS reste sur le disque et aucun lecteur USB n'est nécessaire. Une fois la première étape terminée, il vous guide pour finir la configuration dans macOS Recovery : éteignez, maintenez le bouton d'alimentation enfoncé jusqu'à ce que « Loading startup options » apparaisse, choisissez Omarchy et suivez les étapes.
+L'installateur vérifie votre Mac, vous présente le plan et fait de la place pour SigmaOS en réduisant la partition macOS. macOS reste sur le disque et aucun lecteur USB n'est nécessaire. Une fois la première étape terminée, il vous guide pour finir la configuration dans macOS Recovery : éteignez, maintenez le bouton d'alimentation enfoncé jusqu'à ce que « Loading startup options » apparaisse, choisissez SigmaOS et suivez les étapes.
 
-Au premier démarrage, Omarchy demande un mot de passe qui chiffre son disque. Il n'y a pas de clé de récupération : si vous oubliez le mot de passe, vos fichiers Omarchy ne pourront pas être récupérés.
+Au premier démarrage, SigmaOS demande un mot de passe qui chiffre son disque. Il n'y a pas de clé de récupération : si vous oubliez le mot de passe, vos fichiers SigmaOS ne pourront pas être récupérés.
 
-Pour basculer entre Omarchy et macOS plus tard, éteignez, puis maintenez le bouton d'alimentation enfoncé jusqu'à ce que les options de démarrage apparaissent et choisissez-en un.
+Pour basculer entre SigmaOS et macOS plus tard, éteignez, puis maintenez le bouton d'alimentation enfoncé jusqu'à ce que les options de démarrage apparaissent et choisissez-en un.
 
-### Vous venez d'Omarchy Mac
+### Vous venez d'SigmaOS Mac
 
-Omarchy Mac fait désormais partie d'Omarchy pour Apple Silicon, et tous les Mac qui l'exécutaient sont pris en charge. Votre installation actuelle continue de fonctionner, et ses paquets système se mettent toujours à jour, mais elle ne reçoit plus de mises à jour Omarchy. Il n'y a ni date limite ni mise à niveau sur place : vous sauvegardez, vous supprimez l'ancienne installation, vous installez à neuf et vous restaurez. Les étapes 2 à 5 se déroulent dans macOS, alors ouvrez cette page sur votre téléphone avant de redémarrer.
+SigmaOS Mac fait désormais partie d'SigmaOS pour Apple Silicon, et tous les Mac qui l'exécutaient sont pris en charge. Votre installation actuelle continue de fonctionner, et ses paquets système se mettent toujours à jour, mais elle ne reçoit plus de mises à jour SigmaOS. Il n'y a ni date limite ni mise à niveau sur place : vous sauvegardez, vous supprimez l'ancienne installation, vous installez à neuf et vous restaurez. Les étapes 2 à 5 se déroulent dans macOS, alors ouvrez cette page sur votre téléphone avant de redémarrer.
 
-1. **Sauvegardez depuis Omarchy, hors du Mac.** La suppression de l'ancienne installation l'efface, et macOS ne peut pas lire le disque Omarchy. Copiez votre dossier personnel vers un disque externe ou un autre ordinateur, y compris les clés SSH et GPG, les profils de navigateur et le travail non poussé. Enregistrez votre liste de paquets avec `pacman -Qqe > ~/packages.txt`. Sauvegardez aussi macOS, car la suppression et l'installation redimensionnent toutes les deux son disque.
+1. **Sauvegardez depuis SigmaOS, hors du Mac.** La suppression de l'ancienne installation l'efface, et macOS ne peut pas lire le disque SigmaOS. Copiez votre dossier personnel vers un disque externe ou un autre ordinateur, y compris les clés SSH et GPG, les profils de navigateur et le travail non poussé. Enregistrez votre liste de paquets avec `pacman -Qqe > ~/packages.txt`. Sauvegardez aussi macOS, car la suppression et l'installation redimensionnent toutes les deux son disque.
 2. **Démarrez votre Mac sous macOS.** Éteignez, maintenez le bouton d'alimentation enfoncé jusqu'à ce que les options de démarrage apparaissent, et choisissez macOS.
-3. **Installez l'Omarchy Installer** comme indiqué dans [Installation](#installing).
-4. **Supprimez l'ancienne installation.** Ouvrez l'Omarchy Installer et choisissez Installation > Remove Omarchy. Il indique ce qu'il va supprimer et restitue l'espace à macOS. S'il ne reconnaît pas votre installation, il s'arrête sans modifier le disque. Demandez de l'aide sur [Discord](https://discord.gg/tXFUdasqhY) plutôt que de supprimer des partitions à la main, ce qui peut effacer macOS.
-5. **Installez Omarchy pour Apple Silicon** avec l'installateur.
+3. **Installez l'SigmaOS Installer** comme indiqué dans [Installation](#installing).
+4. **Supprimez l'ancienne installation.** Ouvrez l'SigmaOS Installer et choisissez Installation > Remove SigmaOS. Il indique ce qu'il va supprimer et restitue l'espace à macOS. S'il ne reconnaît pas votre installation, il s'arrête sans modifier le disque. Demandez de l'aide sur [Discord](https://discord.gg/tXFUdasqhY) plutôt que de supprimer des partitions à la main, ce qui peut effacer macOS.
+5. **Installez SigmaOS pour Apple Silicon** avec l'installateur.
 6. **Restaurez vos fichiers.** Ramenez vos paramètres petit à petit plutôt que de copier tout `~/.config` par-dessus les nouveaux paramètres par défaut, car les anciens paramètres peuvent les remplacer.
 
 ### Bon à savoir
@@ -60,17 +60,17 @@ Omarchy Mac fait désormais partie d'Omarchy pour Apple Silicon, et tous les Mac
 - Sur les MacBook M1 et M2, sortez de veille en ouvrant le capot ou en appuyant sur le bouton d'alimentation.
 - Des questions ou des problèmes : demandez sur notre [Discord](https://discord.gg/tXFUdasqhY).
 
-Le [README de l'installateur](https://github.com/omacom/omarchy-mac-installer#readme) couvre les canaux de publication, la mise à jour de l'installateur et la suppression d'Omarchy.
+Le [README de l'installateur](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) couvre les canaux de publication, la mise à jour de l'installateur et la suppression d'SigmaOS.
 
 ## Les Mac Intel
 
-Lors d'un simple test, nous avons réussi à obtenir 36 % de gains de performance sur un MacBook Pro de 2019 simplement en installant Omarchy.
+Lors d'un simple test, nous avons réussi à obtenir 36 % de gains de performance sur un MacBook Pro de 2019 simplement en installant SigmaOS.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Installer Omarchy sur Mac
+### Installer SigmaOS sur Mac
 
-Pour le moment, Omarchy ne peut être que le **seul** système d'exploitation installé. Pendant l'installation, le disque sera effacé et MacOS ne pourra plus démarrer.
+Pour le moment, SigmaOS ne peut être que le **seul** système d'exploitation installé. Pendant l'installation, le disque sera effacé et MacOS ne pourra plus démarrer.
 
 Vous pourrez toujours le restaurer plus tard via Internet Recovery si vous le souhaitez.
 
@@ -99,13 +99,13 @@ L'installateur détecte le matériel Mac et applique automatiquement les correct
 
 ### Limitations connues
 
-Les membres de la communauté travaillent constamment à des solutions à ces difficultés, alors si elles vous posent problème, rejoignez #omarchy-on-other sur notre [Discord](https://discord.gg/tXFUdasqhY) et voyez s'il existe des méthodes à jour pour les résoudre.
+Les membres de la communauté travaillent constamment à des solutions à ces difficultés, alors si elles vous posent problème, rejoignez #sigmaos-on-other sur notre [Discord](https://discord.gg/tXFUdasqhY) et voyez s'il existe des méthodes à jour pour les résoudre.
 
 #### Caméra FaceTime HD
 
 Le pilote de la caméra bloque la machine s'il est chargé lorsque le Mac entre en hibernation, il est donc déchargé au préalable. Il ne peut pas être déchargé tant qu'une application a la caméra ouverte, l'hibernation est donc annulée avec une notification nommant l'application : fermez-la et relancez l'hibernation. Cela inclut l'hibernation automatique en cas de batterie critique, et le suspend-then-hibernate, qui est refusé avant la suspension. La suspension ordinaire est refusée par le pilote lui-même tant que la caméra est ouverte, sans notification.
 
-Le firmware de la caméra est téléchargé depuis Apple, la caméra ne fonctionne donc qu'une fois que le Mac a été en ligne. Le téléchargement commence au démarrage et est réessayé toutes les 15 minutes tant que le problème vient du réseau ; si le fichier d'Apple a changé, il s'arrête et attend une mise à jour d'Omarchy. Si la caméra n'apparaît pas, `journalctl -u facetimehd-firmware-fetcher` explique pourquoi, `sudo systemctl restart facetimehd-firmware-fetcher` réessaie, et un redémarrage charge le pilote si le téléchargement s'est terminé mais que la caméra n'est toujours pas là.
+Le firmware de la caméra est téléchargé depuis Apple, la caméra ne fonctionne donc qu'une fois que le Mac a été en ligne. Le téléchargement commence au démarrage et est réessayé toutes les 15 minutes tant que le problème vient du réseau ; si le fichier d'Apple a changé, il s'arrête et attend une mise à jour d'SigmaOS. Si la caméra n'apparaît pas, `journalctl -u facetimehd-firmware-fetcher` explique pourquoi, `sudo systemctl restart facetimehd-firmware-fetcher` réessaie, et un redémarrage charge le pilote si le téléchargement s'est terminé mais que la caméra n'est toujours pas là.
 
 #### Appareils avec puce T1
 
@@ -150,4 +150,4 @@ L'iMac 27 pouces de 2017 n'a pas de puce T2, l'installateur le configure donc co
 - Le réglage de la luminosité n'a aucun effet
 - La mise en veille bloque la machine ; seul un redémarrage par le bouton d'alimentation permet de la récupérer
 
-Un patcheur communautaire pour ce modèle corrige l'écran, le son et la luminosité : [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Un patcheur communautaire pour ce modèle corrige l'écran, le son et la luminosité : [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

@@ -22,7 +22,7 @@ Annoteringsredigeraren kan rita pilar, linjer, former, markeringar, numrerade ma
 
 Sparade skärmbilder hamnar i `~/Pictures/Screenshots` som standard, med ett namn som `screenshot-2026-08-13_14-22-05-firefox.png`. Ställ in `OMASNAP_SCREENSHOT_DIR` för att använda en annan katalog — se [FAQ:n](46-faq.md) för var du ska placera sessionsmiljövariabler. Omasnap skapar katalogen när den sparar den första bilden. Ställ in `[output] autosave = false` i `~/.config/omasnap/omasnap.conf` för att inaktivera automatisk sparning; fångster kopieras då bara, och visas i en förhandsgranskning i 7 sekunder som du kan hålla kvar på skärmen med dess nålknapp eller `Ctrl + P`.
 
-Från terminalen öppnar `omarchy screenshot` samma överlägg, och du kan välja dess startläge: `omarchy capture screenshot region`, `windows`, `fullscreen` eller `scroll`. Ett andra argument med `copy` eller `save` skickar bilden rakt till den destinationen. För att redigera före utdata använder du `omarchy screenshot --editor=overlay` för en redigerare i helskärm eller `omarchy screenshot --editor=window` för ett separat fönster.
+Från terminalen öppnar `sigmaos screenshot` samma överlägg, och du kan välja dess startläge: `sigmaos capture screenshot region`, `windows`, `fullscreen` eller `scroll`. Ett andra argument med `copy` eller `save` skickar bilden rakt till den destinationen. För att redigera före utdata använder du `sigmaos screenshot --editor=overlay` för en redigerare i helskärm eller `sigmaos screenshot --editor=window` för ett separat fönster.
 
 ### Styra väljaren från tangentbordet
 
@@ -41,9 +41,9 @@ Dessa bindningar finns bara medan Omasnap är öppet, så de kan inte krocka med
 
 ## Skärminspelning
 
-`Alt + Print Screen` öppnar _Trigger > Capture > Screenrecord_, som frågar vad du vill ha på ljudspåret: inget ljud, skrivbordsljud, skrivbord plus mikrofon, eller skrivbord plus mikrofon plus webbkamera. Det sista alternativet visas bara om du faktiskt har en kamera inkopplad. Välj ett så låter Omarchys inspelningsväljare dig dra ett område eller klicka på ett fönster eller en skärm.
+`Alt + Print Screen` öppnar _Trigger > Capture > Screenrecord_, som frågar vad du vill ha på ljudspåret: inget ljud, skrivbordsljud, skrivbord plus mikrofon, eller skrivbord plus mikrofon plus webbkamera. Det sista alternativet visas bara om du faktiskt har en kamera inkopplad. Välj ett så låter SigmaOSs inspelningsväljare dig dra ett område eller klicka på ett fönster eller en skärm.
 
-Inspelningen körs på gpu-screen-recorder, som kodar på GPU:n i 60fps och faller tillbaka på CPU:n om den måste; på GPU:er som den inte stöder, som Apple Silicons, spelar Omarchy in med wf-recorder i stället. Resultatet är en MP4 i `~/Videos`, med namnet `screenrecording-2026-08-13_14-22-05.mp4`. Ställ in `OMARCHY_SCREENRECORD_DIR` för att ändra det — men observera att till skillnad från skärmbildskatalogen måste den här finnas redan, annars vägrar inspelningen att starta.
+Inspelningen körs på gpu-screen-recorder, som kodar på GPU:n i 60fps och faller tillbaka på CPU:n om den måste; på GPU:er som den inte stöder, som Apple Silicons, spelar SigmaOS in med wf-recorder i stället. Resultatet är en MP4 i `~/Videos`, med namnet `screenrecording-2026-08-13_14-22-05.mp4`. Ställ in `SIGMAOS_SCREENRECORD_DIR` för att ändra det — men observera att till skillnad från skärmbildskatalogen måste den här finnas redan, annars vägrar inspelningen att starta.
 
 Medan du spelar in dyker en liten indikator upp i listen. Klicka på den för att stoppa. Du kan också stoppa med `Alt + Print Screen` igen, eller med posten _Stop Screenrecording_ under _Trigger > Capture > Screenrecord_, som bara visas medan något faktiskt spelar in.
 
@@ -60,7 +60,7 @@ När du spelar in med en webbkamera visas kameran som ett fastnålat, beskuret p
 
 Det finns tre storlekar — liten, mellan och stor — och snabbtangenterna stegar mellan dem. Mellan är standard. De är proportionella mot inspelningen, så kameran tar upp samma andel av bilden oavsett om du spelar in en 1080p-skärm eller en 6K-skärm. Och om du spelade in ett område i stället för en hel skärm förankras överlägget i det områdets hörn i stället för skärmens, så det stannar innanför bilden.
 
-Du kan också anropa det direkt med `omarchy-capture-webcam-resize small`, eller `reset` för att gå tillbaka till mellan.
+Du kan också anropa det direkt med `sigmaos-capture-webcam-resize small`, eller `reset` för att gå tillbaka till mellan.
 
 ## Text, QR-koder och färger
 
@@ -76,7 +76,7 @@ En 4K-skärminspelning eller en rå HEIC från din telefon är ofta för stor f�
 
 Bilder går till jpg eller png i hög, mellan eller låg, vilket begränsar bredden till 3160, 2160 och 1080 pixlar. Videor går till mp4 eller en animerad gif i 4k, 1080p eller 720p. Den konverterade filen skrivs bredvid originalet med upplösningen i namnet — `demo-1080p.mp4` — och sökvägen kopieras till urklipp som en fil-URI, så du kan klistra in den direkt i en app som tar emot filsläpp.
 
-Det fungerar från terminalen också, om du redan vet vad du vill: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Det finns också `omarchy transcode ascii`, som förvandlar en bild till ASCII-konst — den är mest till för [varumärkesprofilering](41-branding.md).
+Det fungerar från terminalen också, om du redan vet vad du vill: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Det finns också `sigmaos transcode ascii`, som förvandlar en bild till ASCII-konst — den är mest till för [varumärkesprofilering](41-branding.md).
 
 ## Skicka den någonstans
 

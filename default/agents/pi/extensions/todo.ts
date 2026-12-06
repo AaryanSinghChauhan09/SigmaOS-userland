@@ -63,17 +63,17 @@ function summary(todos: Todo[]): string {
 }
 
 export default function (pi: ExtensionAPI) {
-  if (process.env.OMARCHY_PI_SUBAGENT) return;
+  if (process.env.SIGMAOS_PI_SUBAGENT) return;
 
   let todos: Todo[] = [];
 
   const showWidget = (ctx: ExtensionContext) => {
     if (!ctx.hasUI) return;
     if (!todos.some(open)) {
-      ctx.ui.setWidget("omarchy-todos", undefined);
+      ctx.ui.setWidget("sigmaos-todos", undefined);
       return;
     }
-    ctx.ui.setWidget("omarchy-todos", (_tui, theme) => {
+    ctx.ui.setWidget("sigmaos-todos", (_tui, theme) => {
       const lines = [theme.fg("muted", `Todos ${summary(todos)}`), ...todos.map((todo) => `  ${mark(todo, theme)}`)];
       return new Text(lines.join("\n"), 0, 0);
     });

@@ -10,7 +10,7 @@ Cardurile oferă ce conțin: _Copiază codul_ pentru codurile de verificare (ți
 
 `Super + ,` închide cea mai nouă notificare sau deschide ținta ei când oferă asta, `Super + Alt + ,` închide doar ultima, `Super + Shift + ,` le închide pe toate, iar `Super + Shift + Alt + ,` deschide istoricul. Ca să le folosești fără mouse, apasă `Super + Ctrl + ,`. Cea mai nouă notificare este selectată, iar butoanele ei sunt numerotate: apasă un număr ca să folosești unul, `Enter` ca să dai clic pe notificare, `↑` și `↓` ca să te muți între notificări, `Delete` ca să închizi una și `Esc` ca să redai tastatura. Se eliberează și singură după câteva secunde fără activitate.
 
-Dacă pui notificările pe silențios, ele sunt reținute, cu excepția confirmărilor proprii Omarchy, a alertelor de urgență și a codurilor de verificare, pe care le-ai cerut acum o clipă. Repune ultimele câteva pe ecran, reținute sau nu, cu `Super + Shift + Alt + ,`. Istoricul este păstrat o zi.
+Dacă pui notificările pe silențios, ele sunt reținute, cu excepția confirmărilor proprii SigmaOS, a alertelor de urgență și a codurilor de verificare, pe care le-ai cerut acum o clipă. Repune ultimele câteva pe ecran, reținute sau nu, cu `Super + Shift + Alt + ,`. Istoricul este păstrat o zi.
 
 ## Notificări prin taste rapide
 
@@ -26,7 +26,7 @@ Dacă pui notificările pe silențios, ele sunt reținute, cu excepția confirm�
 
  ![notice-weather](images/notice-weather.webp)
 
-Locația este detectată după adresa ta IP, ceea ce de obicei este suficient de precis, dar nu întotdeauna. O poți fixa cu `omarchy weather location --set Malibu` sau poți fi exact adăugând coordonate: `omarchy weather location --set Malibu 34.0259,-118.7798`. Rulează `omarchy weather location` singur ca să vezi unde crede că ești și `--clear` ca să revii la detectarea automată.
+Locația este detectată după adresa ta IP, ceea ce de obicei este suficient de precis, dar nu întotdeauna. O poți fixa cu `sigmaos weather location --set Malibu` sau poți fi exact adăugând coordonate: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Rulează `sigmaos weather location` singur ca să vezi unde crede că ești și `--clear` ca să revii la detectarea automată.
 
 ### Baterie
 

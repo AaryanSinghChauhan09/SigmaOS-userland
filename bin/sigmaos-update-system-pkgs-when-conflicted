@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Retry a system package update that hit a conflict
-# omarchy:hidden=true
+# sigmaos:summary=Retry a system package update that hit a conflict
+# sigmaos:hidden=true
 
-# Internal to omarchy-update-system-pkgs. Not a command to run by hand: it acts
+# Internal to sigmaos-update-system-pkgs. Not a command to run by hand: it acts
 # on a pacman error report, and an old or hand-written one would move live files
 # out of the way for an upgrade that is not happening.
 #
@@ -18,18 +18,18 @@
 
 set -e
 
-[[ ${OMARCHY_UPDATE_CONFLICT:-} == 1 ]] || {
-  echo "omarchy-update-system-pkgs-when-conflicted runs as part of omarchy update" >&2
+[[ ${SIGMAOS_UPDATE_CONFLICT:-} == 1 ]] || {
+  echo "sigmaos-update-system-pkgs-when-conflicted runs as part of sigmaos update" >&2
   exit 1
 }
 
-errors=${1:?usage: omarchy-update-system-pkgs-when-conflicted <pacman-error-report>}
+errors=${1:?usage: sigmaos-update-system-pkgs-when-conflicted <pacman-error-report>}
 
 # Where a file pacman is taking over gets moved, mirroring its full path. Kept
 # out of the directory it came from: SDDM reads every file in sddm.conf.d
 # whatever its extension, and systemd-sleep runs every executable in
 # system-sleep, so a copy left beside the original would still be live.
-replaced=${OMARCHY_REPLACED_DIR:-/var/lib/omarchy/replaced}
+replaced=${SIGMAOS_REPLACED_DIR:-/var/lib/sigmaos/replaced}
 
 # Anything moved that the upgrade didn't end up installing goes back, whether
 # the retry failed or the move loop itself was interrupted partway. Nothing here
@@ -71,13 +71,13 @@ if grep -q 'unresolvable package conflicts detected' "$errors"; then
   # ask; either way pacman would sit on a prompt nobody answers. An upgrade that
   # isn't running --noconfirm puts its questions on stderr and reads the answers
   # from stdin, so those are the two that have to be a terminal.
-  if [[ ${OMARCHY_UPDATE_UNATTENDED:-} == 1 || ! -t 0 || ! -t 2 ]]; then
-    echo -e "\e[33m\nThis upgrade needs an answer. Run omarchy update interactively to give it.\e[0m" >&2
+  if [[ ${SIGMAOS_UPDATE_UNATTENDED:-} == 1 || ! -t 0 || ! -t 2 ]]; then
+    echo -e "\e[33m\nThis upgrade needs an answer. Run sigmaos update interactively to give it.\e[0m" >&2
     exit 1
   fi
 
   echo -e "\e[33m\nA package conflict stopped this upgrade. Running it again so you can answer:\e[0m"
-  OMARCHY_UPDATE_INTERACTIVE=1 omarchy-update-system-pkgs
+  SIGMAOS_UPDATE_INTERACTIVE=1 sigmaos-update-system-pkgs
   exit 0
 fi
 
@@ -89,7 +89,7 @@ fi
 # x)" is not, so the end anchor takes only ours. -Qo re-checks the live database
 # before anything moves.
 mapfile -t leftovers < <(
-  grep -oP '^omarchy(-dev|-settings|-settings-dev)?: \K.+(?= exists in filesystem$)' "$errors" |
+  grep -oP '^sigmaos(-dev|-settings|-settings-dev)?: \K.+(?= exists in filesystem$)' "$errors" |
     while IFS= read -r path; do pacman -Qo "$path" &>/dev/null || echo "$path"; done
 )
 ((${#leftovers[@]})) || exit 1
@@ -102,8 +102,8 @@ mapfile -t leftovers < <(
 # package owns that it can't do without (written by its image or installer).
 # Its boot package vouches for the takeover or refuses it, and the files stay.
 # Where the platform registers none, nothing resolves and nothing asks for root.
-takeover=$(omarchy-lifecycle-dispatch --resolve update-takeover) || exit 1
-if [[ -n $takeover ]] && ! sudo omarchy-lifecycle-dispatch update-takeover "${leftovers[@]}"; then
+takeover=$(sigmaos-lifecycle-dispatch --resolve update-takeover) || exit 1
+if [[ -n $takeover ]] && ! sudo sigmaos-lifecycle-dispatch update-takeover "${leftovers[@]}"; then
   echo -e "\e[33m\nThis platform keeps these files, so the upgrade can't take them over:\e[0m" >&2
   printf '  %s\n' "${leftovers[@]}" >&2
   exit 1
@@ -119,7 +119,7 @@ for path in "${leftovers[@]}"; do
 done
 echo
 
-if OMARCHY_UPDATE_RETRY=1 omarchy-update-system-pkgs; then
+if SIGMAOS_UPDATE_RETRY=1 sigmaos-update-system-pkgs; then
   moved=()
   exit 0
 fi

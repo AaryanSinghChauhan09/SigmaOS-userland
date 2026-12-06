@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Stikan mun sjálfkrafa sýna núverandi lyklaborðsuppsetningu þína þegar þ�
 Hægrismelltu á klukkuna á stikunni til að fletta í gegnum algengu sniðin, þar á meðal 12 stunda sniðin. Þú getur líka stillt sniðið beint:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Þetta mun birta sunnudagur 10:55 AM.
 
 ### Hvernig breyti ég tímabeltinu mínu?
 
-Keyrðu _Uppsetning > Svæði > Tímabelti_ í Omarchy-valmyndinni og veldu af listanum. Ef tímabeltið er rétt en klukkan sjálf hefur rekið, endurræsir _Uppfærsla > Tími_ tímasamstillinguna fyrir þig.
+Keyrðu _Uppsetning > Svæði > Tímabelti_ í SigmaOS-valmyndinni og veldu af listanum. Ef tímabeltið er rétt en klukkan sjálf hefur rekið, endurræsir _Uppfærsla > Tími_ tímasamstillinguna fyrir þig.
 
 ### Hvernig breyti ég DNS-inu mínu, deili Wi-Fi-inu mínu eða athuga hraða tengingarinnar minnar?
 
@@ -36,7 +36,7 @@ Keyrðu _Uppsetning > Svæði > Tímabelti_ í Omarchy-valmyndinni og veldu af l
 
 ### Hvernig athuga ég hversu hraður diskurinn minn er?
 
-_Ræsa > Hraðapróf > Diskhraðapróf_ mælir lifandi les- og skrifhraða á drifinu þínu, eða `omarchy disk speedtest` úr skipanalínunni.
+_Ræsa > Hraðapróf > Diskhraðapróf_ mælir lifandi les- og skrifhraða á drifinu þínu, eða `sigmaos disk speedtest` úr skipanalínunni.
 
 ### Hvernig bæti ég við prentara?
 
@@ -56,15 +56,15 @@ Vistaðar skjámyndir fara sjálfgefið í `~/Pictures/Screenshots`. Til að not
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Þú getur gert það sama fyrir skjáupptökur með `OMARCHY_SCREENRECORD_DIR`.
+Þú getur gert það sama fyrir skjáupptökur með `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap býr sjálfkrafa til möppu skjámyndanna sinna. Búðu til möppuna fyrir skjáupptökur sjálfur og endurræstu svo Omarchy til að önnur hvor umhverfisbreytingin taki gildi.
+Omasnap býr sjálfkrafa til möppu skjámyndanna sinna. Búðu til möppuna fyrir skjáupptökur sjálfur og endurræstu svo SigmaOS til að önnur hvor umhverfisbreytingin taki gildi.
 
 ### Hvernig fæ ég hátalarana + vefmyndavélina til að virka á Apple Studio Display mínum?
 
 Maður myndi halda að allt ætti bara að virka með því að stinga USB C í samband, en því miður er það ekki raunin. Lausnin sem ég hef fundið til að láta þetta virka áreiðanlega er að nota [WJESOG DisplayPort + USB-A => USB-C snúruna](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Þá virka hátalarar og vefmyndavél eins og í sögu.
 
-Mundu að þú hefur innbyggða birtustýringu í Omarchy fyrir Apple-skjáina (bæði Studio og XDR) með venjulegu birtuhnöppunum á lyklaborðinu.
+Mundu að þú hefur innbyggða birtustýringu í SigmaOS fyrir Apple-skjáina (bæði Studio og XDR) með venjulegu birtuhnöppunum á lyklaborðinu.
 
 ### Hvernig losna ég við allan auka hugbúnaðinn?
 
@@ -72,7 +72,7 @@ Ef þú vilt ekki forrit á borð við Obsidian eða LibreOffice eða neitt anna
 
 Keyrðu _Fjarlægja > Pakki_ til að sjá hvern pakka sem er uppsettur. Þá geturðu valið hvaða pakka sem þú vilt fjarlægja með tab og byrjað að fjarlægja allt sem þú hefur valið með return.
 
-Og þú getur notað _Fjarlægja > Vefforrit_ úr Omarchy-valmyndinni til að fjarlægja öll fyrirfram uppsettu vefforritin sem þú vilt ekki.
+Og þú getur notað _Fjarlægja > Vefforrit_ úr SigmaOS-valmyndinni til að fjarlægja öll fyrirfram uppsettu vefforritin sem þú vilt ekki.
 
 Eða keyrðu _Fjarlægja > Fyrirfram uppsett_ til að sópa út öllum fyrirfram uppsettum aukahlutum — vefforritum, TUI-forritum og valfrjálsum forritum — í einu lagi. Flýtilyklarnir sem ræstu þau hverfa með þeim, svo þú situr uppi með hreint borð af bindingum til að fylla með þínum eigin í `~/.config/hypr/bindings.lua`.
 

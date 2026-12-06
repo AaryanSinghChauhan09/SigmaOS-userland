@@ -1,14 +1,14 @@
 # Den øverste bjælke
 
-Striben langs toppen af din skærm er Omarchy-bjælken. Den er ikke en påskruet statusbjælke, men en del af Omarchy-skallen, den ene langvarige Quickshell-proces, der også tegner menuen, notifikationerne, OSD-popups og låseskærmen. Derfor matcher den temaet perfekt med alt andet, og derfor åbner et panel med det samme i stedet for at starte en ny app.
+Striben langs toppen af din skærm er SigmaOS-bjælken. Den er ikke en påskruet statusbjælke, men en del af SigmaOS-skallen, den ene langvarige Quickshell-proces, der også tegner menuen, notifikationerne, OSD-popups og låseskærmen. Derfor matcher den temaet perfekt med alt andet, og derfor åbner et panel med det samme i stedet for at starte en ny app.
 
 Det er også den eneste del af skrivebordet, der altid er på skærmen, så det er værd at vide, hvad alle de små symboler gør.
 
 ## Hvad der er på den som standard
 
-Bjælken har tre sektioner. Til venstre sidder Omarchy-logoet (menustarteren) og arbejdsområdeindikatorerne. I midten får du statusindikatorerne, uret, Elsewhen (et verdensur), vejret og et Omarchy-opdateringsmærke. Til højre: systembakken, tastaturlayoutet (når mere end ét layout eller én inputmetode er konfigureret), agenter, bluetooth, netværk, lyd, skærm og strøm.
+Bjælken har tre sektioner. Til venstre sidder SigmaOS-logoet (menustarteren) og arbejdsområdeindikatorerne. I midten får du statusindikatorerne, uret, Elsewhen (et verdensur), vejret og et SigmaOS-opdateringsmærke. Til højre: systembakken, tastaturlayoutet (når mere end ét layout eller én inputmetode er konfigureret), agenter, bluetooth, netværk, lyd, skærm og strøm.
 
-Nogle af dem vises kun, når de har noget at sige. Tastaturlayoutet vises kun, hvis du har konfigureret mere end ét layout eller én inputmetode. Opdateringsmærket vises kun, når der venter en Omarchy-opdatering.
+Nogle af dem vises kun, når de har noget at sige. Tastaturlayoutet vises kun, hvis du har konfigureret mere end ét layout eller én inputmetode. Opdateringsmærket vises kun, når der venter en SigmaOS-opdatering.
 
 ## At klikke rundt
 
@@ -16,7 +16,7 @@ Næsten hver widget gør noget ved venstre-, højre- og midterklik, og flere rea
 
 | Widget | Venstre | Højre | Midten / rul |
 | --- | --- | --- | --- |
-| Menu | Omarchy-menu | Ny terminal | — |
+| Menu | SigmaOS-menu | Ny terminal | — |
 | Arbejdsområder | Fokuser det arbejdsområde på denne skærm | — | Rul: næste/forrige arbejdsområde |
 | Ur | Kalender-popup | Skift mellem etiketformater | Midten: tidszonevælger |
 | Verdensur | Verdensur-panel | Opdater | Midten: opdater |
@@ -30,7 +30,7 @@ Næsten hver widget gør noget ved venstre-, højre- og midterklik, og flere rea
 | Medier | Afspil/pause | Coverbillede-popup | Midten: næste · rul: forrige/næste |
 | Agenter | Agentpanel | Start din agent | Midten: opdater forbrug |
 | Bakke | Hold musen over for at vise skuffen | Højreklik på chevronen for at administrere | — |
-| Omarchy-opdatering | Kør opdateringen | — | — |
+| SigmaOS-opdatering | Kør opdateringen | — | — |
 
 Ikke alt i den tabel er på din bjælke fra start. Mediewidgeten (MPRIS nu spiller, med et rullende spor og kunstner) og mikrofonwidgeten er begge indbyggede, men slået fra som standard — tilføj dem, hvis du vil have dem, som beskrevet nedenfor.
 
@@ -68,7 +68,7 @@ Hvert panel tager imod tastaturet såvel som musen: pile flytter, Return aktiver
 
 To widgets mere vises kun på bjælken, når du installerer den tilsvarende tjeneste fra **Install → Service**, og begge er værd at kende, fordi de gør mere end at rapportere status.
 
-**Tailscale**-panelet tilslutter og afbryder tailnet, skifter mellem konti og vælger en exit node (både dine egne maskiner og Mullvad-regioner vises på den liste). Det gennemser også dine maskiner — og med én valgt sender `s` filer til den over Taildrop, hvilket er den hurtigste måde at flytte en fil til din telefon eller en anden bærbar på. `c` kopierer maskinens IP, `n` dens navn og `d` dens fulde DNS-navn. Der er også en send-knap på hver maskinrække, hvis du hellere vil klikke. Det samme fra terminalen er `omarchy tailscale send <machine> [file...]`.
+**Tailscale**-panelet tilslutter og afbryder tailnet, skifter mellem konti og vælger en exit node (både dine egne maskiner og Mullvad-regioner vises på den liste). Det gennemser også dine maskiner — og med én valgt sender `s` filer til den over Taildrop, hvilket er den hurtigste måde at flytte en fil til din telefon eller en anden bærbar på. `c` kopierer maskinens IP, `n` dens navn og `d` dens fulde DNS-navn. Der er også en send-knap på hver maskinrække, hvis du hellere vil klikke. Det samme fra terminalen er `sigmaos tailscale send <machine> [file...]`.
 
 **Dropbox**-panelet håndterer login, viser, hvor meget lagerplads du har brugt, og viser nyligt synkroniserede filer.
 
@@ -95,19 +95,19 @@ Hvis du hellere vil vælge fra en menu, har **Appearance → Menu Bar** position
 De samme ting har kommandoer, hvilket er det, du vil have til en [dotfiles](31-dotfiles.md)-opsætning:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-For at tilføje eller fjerne en widget helt skal du bruge plugin-kommandoerne. `omarchy plugin list` udskriver hver widget, skallen kender, med dens id, og derefter:
+For at tilføje eller fjerne en widget helt skal du bruge plugin-kommandoerne. `sigmaos plugin list` udskriver hver widget, skallen kender, med dens id, og derefter:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Skjulning af bjælken
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfigurationsfilen
 
-Det hele er gemt i `~/.config/omarchy/shell.json`, under nøglen `bar`. Her er en beskåret version:
+Det hele er gemt i `~/.config/sigmaos/shell.json`, under nøglen `bar`. Her er en beskåret version:
 
 ```json
 {
@@ -125,20 +125,20 @@ Det hele er gemt i `~/.config/omarchy/shell.json`, under nøglen `bar`. Her er e
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Hver widget er én post i et af de fem layout-arrays, og dens indstillinger sidder inline på den post — der er ingen separat indstillingsfil og intet `config`-underobjekt. Urets `format`, `formatAlt` (det, højreklik skifter til) og `verticalFormat` bor alle lige der på `{ "id": "omarchy.clock" }`.
+Hver widget er én post i et af de fem layout-arrays, og dens indstillinger sidder inline på den post — der er ingen separat indstillingsfil og intet `config`-underobjekt. Urets `format`, `formatAlt` (det, højreklik skifter til) og `verticalFormat` bor alle lige der på `{ "id": "sigmaos.clock" }`.
 
 `center` er boksen i midten af bjælken: alt i den er centreret på skærmen som én gruppe. `centerBegin` og `centerEnd` hænger på begge sider af boksen, hvilket er sådan, uret forbliver helt i midten, selv når vejret og opdateringsmærket kommer og går. Sæt mere end én widget i `center`, og de centreres sammen; lad den stå tom, og `centerBegin` og `centerEnd` mødes i midten af bjælken.
 
-Én regel, der er værd at internalisere: **når du først har din egen `shell.json`, er den kanonisk**. Indtil du tilpasser noget, læser skallen Omarchys standardfil. I det øjeblik du trækker en widget, kører `omarchy bar` eller selv redigerer filen, ejer du den — der er ingen dyb fletning, så nye standardwidgets i fremtidige Omarchy-udgivelser vises ikke automatisk på din bjælke. `omarchy bar defaults` sætter det leverede layout tilbage, når du vil have en ren tavle.
+Én regel, der er værd at internalisere: **når du først har din egen `shell.json`, er den kanonisk**. Indtil du tilpasser noget, læser skallen SigmaOSs standardfil. I det øjeblik du trækker en widget, kører `sigmaos bar` eller selv redigerer filen, ejer du den — der er ingen dyb fletning, så nye standardwidgets i fremtidige SigmaOS-udgivelser vises ikke automatisk på din bjælke. `sigmaos bar defaults` sætter det leverede layout tilbage, når du vil have en ren tavle.
 
 Den samme fil indeholder også dine inaktivitetstider på øverste niveau, uden for nøglen `bar`: `idle.screensaver` og `idle.lock`, begge i sekunder, siden du blev inaktiv. Så standardpauseskærmen starter ved 150 sekunder og låsen ved 300.

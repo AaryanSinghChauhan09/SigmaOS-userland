@@ -1,12 +1,12 @@
 #!/bin/bash
 
-# omarchy:summary=Install Signal and launch it.
-# omarchy:requires-sudo=true
+# sigmaos:summary=Install Signal and launch it.
+# sigmaos:requires-sudo=true
 
 set -e
 
 echo "Installing Signal..."
-omarchy-pkg-add signal-desktop
+sigmaos-pkg-add signal-desktop
 
 echo "Opening Signal..."
 setsid uwsm-app -- /usr/bin/signal-desktop >/dev/null 2>&1 &

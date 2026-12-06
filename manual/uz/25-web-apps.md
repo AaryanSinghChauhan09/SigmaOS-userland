@@ -1,10 +1,10 @@
 # Veb-ilovalar
 
-Omarchy menyusida (`Super + Space`) _Oʻrnatish > Veb-ilova_ orqali oʻzingizning veb-ilovalaringizni qoʻshishingiz mumkin. Unda ilova nomi, ilova URL manzili va, favicon orqali ololmasa, belgi URL manzili soʻraladi. Koʻplab mashhur veb-ilovalar uchun ajoyib PNG belgilarni [Dashboard Icons](https://dashboardicons.com) da topishingiz mumkin.
+SigmaOS menyusida (`Super + Space`) _Oʻrnatish > Veb-ilova_ orqali oʻzingizning veb-ilovalaringizni qoʻshishingiz mumkin. Unda ilova nomi, ilova URL manzili va, favicon orqali ololmasa, belgi URL manzili soʻraladi. Koʻplab mashhur veb-ilovalar uchun ajoyib PNG belgilarni [Dashboard Icons](https://dashboardicons.com) da topishingiz mumkin.
 
 Keyin ularga ilovalarni ishga tushirgich (`Super + Space`) orqali kirish mumkin boʻladi va ular chiroyli ramkasiz veb-ilova oynasidan foydalanadi.
 
-Agar veb-ilovani olib tashlamoqchi boʻlsangiz, Omarchy menyusida _Olib tashlash > Veb-ilova_ ga oʻting, xolos.
+Agar veb-ilovani olib tashlamoqchi boʻlsangiz, SigmaOS menyusida _Olib tashlash > Veb-ilova_ ga oʻting, xolos.
 
 Veb-ilova yorliqlaridan foydalanishdan oldin barcha hisoblaringizga oddiy brauzer orqali kirib olganingiz maʼqul. Ingichka oʻrash ramkasi 1password bilan yaxshi ishlamaydi, shuning uchun avval toʻgʻridan-toʻgʻri kirib olish osonroq.
 
@@ -12,17 +12,17 @@ Bu veb-ilovalar uchun barcha klaviatura tezkor tugmalarini `~/.config/hypr/bindi
 
 Veb-ilovada boʻlganingizda, `Shift + Alt + L` yordamida joriy URL manzilni almashish buferiga nusxalashingiz mumkin.
 
-Odatiy holatda, Omarchy allaqachon turli xil standart ilovalar toʻplami bilan birga keladi:
+Odatiy holatda, SigmaOS allaqachon turli xil standart ilovalar toʻplami bilan birga keladi:
 
 ## HEY
 
-[HEY](https://www.hey.com/) — Gmail, Outlook yoki Apple Mail dan charchagan odamlar uchun ajoyib muqobil boʻladigan elektron pochta va taqvim xizmati. U Omarchy paydo boʻlgan [37signals](https://37signals.com/) tomonidan yaratilgan.
+[HEY](https://www.hey.com/) — Gmail, Outlook yoki Apple Mail dan charchagan odamlar uchun ajoyib muqobil boʻladigan elektron pochta va taqvim xizmati. U SigmaOS paydo boʻlgan [37signals](https://37signals.com/) tomonidan yaratilgan.
 
 HEY Email ni `Super + Shift + E` yordamida ishga tushirishingiz, `Super + Shift + Alt + E` yordamida toʻgʻridan-toʻgʻri yangi xat yozishga oʻtishingiz va HEY Calendar ni `Super + Shift + C` yordamida ishga tushirishingiz mumkin.
 
 ## Basecamp
 
-[Basecamp](https://basecamp.com/) — kichik jamoalarga tezroq harakat qilish va koʻproq natijaga erishishga yordam beradigan loyihalarni boshqarish xizmati. Trello, Slack, Asana, Notion yoki boshqa narsalarni yamoq qilib birlashtirish oʻrniga, Basecamp bilan hammasini bir joyda olishingiz mumkin. U Omarchy paydo boʻlgan [37signals](https://37signals.com/) tomonidan yaratilgan.
+[Basecamp](https://basecamp.com/) — kichik jamoalarga tezroq harakat qilish va koʻproq natijaga erishishga yordam beradigan loyihalarni boshqarish xizmati. Trello, Slack, Asana, Notion yoki boshqa narsalarni yamoq qilib birlashtirish oʻrniga, Basecamp bilan hammasini bir joyda olishingiz mumkin. U SigmaOS paydo boʻlgan [37signals](https://37signals.com/) tomonidan yaratilgan.
 
 Basecamp ni ilovalarni ishga tushirgich (`Super + Space`) yordamida ishga tushirishingiz mumkin
 
@@ -42,7 +42,7 @@ Grok ni `Super + Shift + Alt + A` yordamida ishga tushirishingiz mumkin.
 
 [WhatsApp](https://www.whatsapp.com/) — dunyodagi eng mashhur xabar almashish xizmatlaridan biri, veb-versiyasi esa Linux uchun ajoyib imkoniyatdir.
 
-WhatsApp ni `Super + Shift + Alt + G` yordamida ishga tushirishingiz mumkin. U Omarchy ning WhatsApp Slim kengaytmasi bilan ochiladi, bu uni mavzuingizga moslashtiradi va oyna tor boʻlganda chatlar roʻyxatini yigʻadi.
+WhatsApp ni `Super + Shift + Alt + G` yordamida ishga tushirishingiz mumkin. U SigmaOS ning WhatsApp Slim kengaytmasi bilan ochiladi, bu uni mavzuingizga moslashtiradi va oyna tor boʻlganda chatlar roʻyxatini yigʻadi.
 
 ## Google ilovalari
 
@@ -70,19 +70,19 @@ Netflix ni ilovalarni ishga tushirgich (`Super + Space`) yordamida ishga tushira
 
 ## Zoom
 
-[Zoom](https://zoom.us/) — AQSHda ishlatiladigan eng mashhur videochat tizimidir. Butun dunyo boʻylab ajoyib aloqalar. Va 40 daqiqalik uchrashuvlarni toʻlov hisobi boʻlmasa ham oʻtkazish mumkin. Omarchy Zoom ning veb-mijozini oʻrab beradi va zoom uchrashuv havolalari toʻgʻridan-toʻgʻri unda ochiladi.
+[Zoom](https://zoom.us/) — AQSHda ishlatiladigan eng mashhur videochat tizimidir. Butun dunyo boʻylab ajoyib aloqalar. Va 40 daqiqalik uchrashuvlarni toʻlov hisobi boʻlmasa ham oʻtkazish mumkin. SigmaOS Zoom ning veb-mijozini oʻrab beradi va zoom uchrashuv havolalari toʻgʻridan-toʻgʻri unda ochiladi.
 
 Zoom ni ilovalarni ishga tushirgich (`Super + Space`) yordamida ishga tushirasiz.
 
 ## Discord
 
-[Discord](https://discord.com/) — koʻpchilik oʻyin va ochiq kod hamjamiyatlari, jumladan [Omarchy ning oʻziniki](https://discord.gg/tXFUdasqhY) ham toʻplanadigan joydir.
+[Discord](https://discord.com/) — koʻpchilik oʻyin va ochiq kod hamjamiyatlari, jumladan [SigmaOS ning oʻziniki](https://discord.gg/tXFUdasqhY) ham toʻplanadigan joydir.
 
 Discord ni ilovalarni ishga tushirgich (`Super + Space`) yordamida ishga tushirasiz.
 
 ## Microsoft ilovalari
 
-Outlook, Word, Excel, PowerPoint, Teams va OneDrive ni veb-ilovalar sifatida qoʻshish uchun _Oʻrnatish > Xizmat > Microsoft_ ni tanlang. Har bir ilovaning oʻz ishga tushirgichi bor va u tijorat Microsoft 365 URL manzillari hamda mavjud brauzer profilingizdan foydalanib, toʻgʻridan-toʻgʻri ochiladi. Ular Omarchy ning boshqa veb-ilovalari kabi brauzer ilovasi oynalarida ochiladi; ular alohida Teams for Linux mijozini oʻrnatmaydi.
+Outlook, Word, Excel, PowerPoint, Teams va OneDrive ni veb-ilovalar sifatida qoʻshish uchun _Oʻrnatish > Xizmat > Microsoft_ ni tanlang. Har bir ilovaning oʻz ishga tushirgichi bor va u tijorat Microsoft 365 URL manzillari hamda mavjud brauzer profilingizdan foydalanib, toʻgʻridan-toʻgʻri ochiladi. Ular SigmaOS ning boshqa veb-ilovalari kabi brauzer ilovasi oynalarida ochiladi; ular alohida Teams for Linux mijozini oʻrnatmaydi.
 
 Toʻplamni _Olib tashlash > Xizmatlar > Microsoft_ bilan olib tashlang yoki alohida ilovalarni _Olib tashlash > Veb-ilova_ bilan olib tashlang. Faqat kerakli ilovalarni _Oʻrnatish > Veb-ilova_ orqali ham oʻrnatishingiz mumkin.
 
@@ -91,7 +91,7 @@ Hukumat yoki suveren bulut uchun, tashkilotingiz taqdim etgan URL manzilidan foy
 Ishga kirishlarni alohida saqlash uchun, har bir ishga tushirgichning `Exec=` qatoriga brauzer maʼlumotlari katalogini qoʻshing:
 
 ```ini
-Exec=omarchy-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
+Exec=sigmaos-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
 ```
 
-Namuna katalogni oʻzingiz tanlagan mutlaq yoʻl bilan almashtiring va ishga kirishlarni ular orasida ulashish uchun barcha oltita ishga tushirgichda ham xuddi shu yoʻldan foydalaning. Veb-ilovalar Omarchy tanlagan qoʻllab-quvvatlanadigan brauzerdan foydalanadi, standart brauzer qoʻllab-quvvatlanmasa, Chrome ga qaytadi.
+Namuna katalogni oʻzingiz tanlagan mutlaq yoʻl bilan almashtiring va ishga kirishlarni ular orasida ulashish uchun barcha oltita ishga tushirgichda ham xuddi shu yoʻldan foydalaning. Veb-ilovalar SigmaOS tanlagan qoʻllab-quvvatlanadigan brauzerdan foydalanadi, standart brauzer qoʻllab-quvvatlanmasa, Chrome ga qaytadi.

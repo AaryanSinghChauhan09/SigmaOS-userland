@@ -6,7 +6,7 @@ vim tarzı düzenlemeye tamamen yeniyseniz, YouTube'da [ThePrimeagen'ın Vim As 
 
 Şimdi Neovim temelde sonsuz derecede yapılandırılabilir. Gerçekten işi çılgınlığa vurmak isterseniz, kendi Neovim yapılandırmanızı sıfırdan oluşturabilirsiniz. [Typecraft'ın Neovim'i sıfırdan kurma konusunda harika bir kursu](https://www.youtube.com/watch?v=zHTeCSVAFNY) var. [ThePrimeagen'ın da bir tane kursu var](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Ama Omarchy, kutudan çıktığı haliyle mümkün olanın en iyisini sergilemek üzere özenle ayarlanmış eksiksiz bir Neovim kurulumuyla — `omarchy-nvim` paketiyle — geliyor. Tek bir satır yapılandırma yazmanıza gerek kalmadan! Neovim eklentileri ve yapılandırmalarından oluşan bir dağıtım olan [LazyVim](https://www.lazyvim.org/) üzerine inşa edilmiştir. Müthiş bir şey.
+Ama SigmaOS, kutudan çıktığı haliyle mümkün olanın en iyisini sergilemek üzere özenle ayarlanmış eksiksiz bir Neovim kurulumuyla — `sigmaos-nvim` paketiyle — geliyor. Tek bir satır yapılandırma yazmanıza gerek kalmadan! Neovim eklentileri ve yapılandırmalarından oluşan bir dağıtım olan [LazyVim](https://www.lazyvim.org/) üzerine inşa edilmiştir. Müthiş bir şey.
 
 ## LazyVim Temelleri
 

@@ -6,7 +6,7 @@ Kui vim-stiilis redigeerimine on sulle täiesti uus, soovitan vaadata YouTube'is
 
 Neovim on põhimõtteliselt lõputult seadistatav. Kui tahad tõesti hulluks minna, võid luua oma Neovimi seadistuse nullist. Typecraftil on suurepärane kursus [Neovimi nullist seadistamise kohta](https://www.youtube.com/watch?v=zHTeCSVAFNY). Ja [ThePrimeagenil on samuti üks](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Aga Omarchyga tuleb kaasa täielik Neovimi seadistus — pakett `omarchy-nvim` — mis on armastusega häälestatud näitama parimat, mis kohe karbist võttes võimalik on. Ilma et peaksid kirjutama ainsatki seadistusrida! See on ehitatud [LazyVimile](https://www.lazyvim.org/), Neovimi pluginate ja seadistuste distributsioonile. See on äge.
+Aga SigmaOSga tuleb kaasa täielik Neovimi seadistus — pakett `sigmaos-nvim` — mis on armastusega häälestatud näitama parimat, mis kohe karbist võttes võimalik on. Ilma et peaksid kirjutama ainsatki seadistusrida! See on ehitatud [LazyVimile](https://www.lazyvim.org/), Neovimi pluginate ja seadistuste distributsioonile. See on äge.
 
 ## LazyVimi põhitõed
 

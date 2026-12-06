@@ -20,11 +20,11 @@ Obsidian ist für alle Zwecke kostenlos, einschließlich persönlicher, kommerzi
 
 Obsidian bietet außerdem ein [kommerzielles Add-on zur Synchronisierung](https://obsidian.md/sync) mit mobilen Apps auf iOS und Android. (https://obsidian.md/pricing).
 
-Du startest Obsidian mit `Super + Shift + O`. Um die Theme-Synchronisierung zu nutzen, musst du in den Einstellungen das Theme `Omarchy` auswählen.
+Du startest Obsidian mit `Super + Shift + O`. Um die Theme-Synchronisierung zu nutzen, musst du in den Einstellungen das Theme `SigmaOS` auswählen.
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) ist Omarchys eigene kinderleichte Markdown-Schreib-App. Keine Vaults, keine Plugins, nur du und die Worte.
+[Omawrite](https://github.com/omacom-io/omawrite) ist SigmaOSs eigene kinderleichte Markdown-Schreib-App. Keine Vaults, keine Plugins, nur du und die Worte.
 
 Du startest Omawrite mit `Super + Shift + W`.
 
@@ -44,18 +44,18 @@ Du startest Aether über den App-Launcher (`Super + Space`).
 
 [LocalSend](https://localsend.org/) lässt dich Dateien an andere Geräte im selben Netzwerk senden, auf denen die App läuft, ähnlich wie Apples AirDrop. Sie ist allerdings plattformübergreifend, sodass du Dateien an Windows, macOS, Android, iOS und natürlich Linux senden und von dort empfangen kannst.
 
-Du kannst das Share-Menü mit `Super + Ctrl + S` oder unter _Trigger > Share_ im Omarchy-Menü öffnen. Es bietet dir vier Optionen:
+Du kannst das Share-Menü mit `Super + Ctrl + S` oder unter _Trigger > Share_ im SigmaOS-Menü öffnen. Es bietet dir vier Optionen:
 
 - **Clipboard** sendet alles, was du kopiert hast, als Textdatei. Ideal, um einen Link oder einen Schnipsel auf dein Handy zu bekommen, ohne dir selbst eine E-Mail zu schicken.
 - **File** öffnet eine Dateiauswahl, in der du mehrere auf einmal auswählen kannst.
 - **Folder** sendet ein gesamtes Verzeichnis.
 - **Receive** öffnet LocalSend selbst, damit ein anderes Gerät dir etwas senden kann.
 
-Dasselbe geht vom Terminal aus mit `omarchy share clipboard`, `omarchy share file [path]` und `omarchy share folder [path]`. Lässt du den Pfad weg, bekommst du die Auswahl.
+Dasselbe geht vom Terminal aus mit `sigmaos share clipboard`, `sigmaos share file [path]` und `sigmaos share folder [path]`. Lässt du den Pfad weg, bekommst du die Auswahl.
 
 Du kannst auch direkt aus dem Dateimanager senden: Klicke in Files mit der rechten Maustaste auf eine beliebige Auswahl und teile sie mit LocalSend.
 
-Omarchys Firewall ist standardmäßig geschlossen, mit Ausnahme des Ports von LocalSend, sodass das auf einer frischen Installation sofort funktioniert. Siehe [Sicherheit](48-security.md).
+SigmaOSs Firewall ist standardmäßig geschlossen, mit Ausnahme des Ports von LocalSend, sodass das auf einer frischen Installation sofort funktioniert. Siehe [Sicherheit](48-security.md).
 
 ## LibreOffice
 
@@ -65,25 +65,25 @@ Du startest LibreOffice über den App-Launcher (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) ist Omarchys eigene kinderleichte Präsentations-App. Deine Präsentation ist eine einzelne Markdown-Datei mit ihren Bildern und Videos daneben: Schreibe jede Folie unter einer Live-Vorschau, ziehe Folien in die richtige Reihenfolge, und präsentiere dann im Vollbildmodus oder exportiere nach PDF und PowerPoint. Sie übernimmt sogar dein Omarchy-Theme.
+[Hype](https://github.com/omacom/hype) ist SigmaOSs eigene kinderleichte Präsentations-App. Deine Präsentation ist eine einzelne Markdown-Datei mit ihren Bildern und Videos daneben: Schreibe jede Folie unter einer Live-Vorschau, ziehe Folien in die richtige Reihenfolge, und präsentiere dann im Vollbildmodus oder exportiere nach PDF und PowerPoint. Sie übernimmt sogar dein SigmaOS-Theme.
 
 Du startest Hype über den App-Launcher (`Super + Space`). Drücke `?` darin, um alle Tastaturkürzel zu sehen.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) ist Omarchys eigene kinderleichte Möglichkeit, PDFs zu signieren und auszufüllen. Platziere deine gespeicherte Unterschrift, Text und das heutige Datum irgendwo auf einer Seite und speichere dann eine signierte Kopie neben dem Original. Siehe [PDFs ausfüllen](27-filling-out-pdfs.md) für die Anleitung.
+[Signed](https://github.com/omacom/signed) ist SigmaOSs eigene kinderleichte Möglichkeit, PDFs zu signieren und auszufüllen. Platziere deine gespeicherte Unterschrift, Text und das heutige Datum irgendwo auf einer Seite und speichere dann eine signierte Kopie neben dem Original. Siehe [PDFs ausfüllen](27-filling-out-pdfs.md) für die Anleitung.
 
 Du startest Signed über den App-Launcher (`Super + Space`) oder öffnest ein PDF damit aus dem Dateimanager.
 
 ## Game Vibes
 
-Game Vibes im App-Launcher (`Super + Space`) ist der Ort, an dem Omarchys kleine Spiele leben: Checkmate, ein 3D-Schachspiel gegen einen Freund oder den eingebauten Gegner; Cards, Klondike Solitaire; Death Wish, ein pixelgenauer Platformer mit zehn Räumen voller Stacheln und Sägen; und Neon Swarm, ein Arcade-Shooter. Jedes ist eine einzelne Webseite, die deinem Theme folgt. Wähle eines mit den Pfeiltasten und `Enter` aus und kehre mit `Esc` vom Titelbildschirm eines Spiels oder mit `Q`, während es pausiert ist, zur Liste zurück. Es öffnet sich im Vollbildmodus: `Super + F` macht daraus ein Fenster und `Super + W` schließt es.
+Game Vibes im App-Launcher (`Super + Space`) ist der Ort, an dem SigmaOSs kleine Spiele leben: Checkmate, ein 3D-Schachspiel gegen einen Freund oder den eingebauten Gegner; Cards, Klondike Solitaire; Death Wish, ein pixelgenauer Platformer mit zehn Räumen voller Stacheln und Sägen; und Neon Swarm, ein Arcade-Shooter. Jedes ist eine einzelne Webseite, die deinem Theme folgt. Wähle eines mit den Pfeiltasten und `Enter` aus und kehre mit `Esc` vom Titelbildschirm eines Spiels oder mit `Q`, während es pausiert ist, zur Liste zurück. Es öffnet sich im Vollbildmodus: `Super + F` macht daraus ein Fenster und `Super + W` schließt es.
 
-Die Spiele, die du mit einem Agenten erstellst, tauchen hier ebenfalls auf: Wähle _Make something cool → Game_ im Agenten-Panel und beschreibe eines, oder nenne ein Spiel, das bereits in Game Vibes ist, um weiter daran zu arbeiten. Der Agent kopiert es nach `~/Games/vibes`, wo du es nach Belieben ändern kannst, und öffnet es, wenn er fertig ist. Du kannst diese Kopie selbst mit `omarchy games vibes copy <game>` erstellen. Ein Spiel, das jemand anderes teilt, wird wie ein Theme installiert: Wähle _Install > Gaming > Game Vibes_ und füge seine Git-Adresse ein, oder führe `omarchy games vibes install <git-repo-url>` aus. _Remove > Gaming_ entfernt eines wieder, und _Update > Game Vibes Games_ holt neue Versionen. Spiele laden three.js aus dem Web, sodass sie zum Starten eine Verbindung brauchen.
+Die Spiele, die du mit einem Agenten erstellst, tauchen hier ebenfalls auf: Wähle _Make something cool → Game_ im Agenten-Panel und beschreibe eines, oder nenne ein Spiel, das bereits in Game Vibes ist, um weiter daran zu arbeiten. Der Agent kopiert es nach `~/Games/vibes`, wo du es nach Belieben ändern kannst, und öffnet es, wenn er fertig ist. Du kannst diese Kopie selbst mit `sigmaos games vibes copy <game>` erstellen. Ein Spiel, das jemand anderes teilt, wird wie ein Theme installiert: Wähle _Install > Gaming > Game Vibes_ und füge seine Git-Adresse ein, oder führe `sigmaos games vibes install <git-repo-url>` aus. _Remove > Gaming_ entfernt eines wieder, und _Update > Game Vibes Games_ holt neue Versionen. Spiele laden three.js aus dem Web, sodass sie zum Starten eine Verbindung brauchen.
 
 ## Omacalc
 
-[Omacalc](https://github.com/omacom-io/omacalc) ist Omarchys eigener kinderleichter Rechner, der sich in einem schwebenden Fenster öffnet.
+[Omacalc](https://github.com/omacom-io/omacalc) ist SigmaOSs eigener kinderleichter Rechner, der sich in einem schwebenden Fenster öffnet.
 
 Du startest Omacalc mit `Super + Shift + Q` (oder mit der Rechner-Taste, falls deine Tastatur eine hat).
 
@@ -91,11 +91,11 @@ Du startest Omacalc mit `Super + Shift + Q` (oder mit der Rechner-Taste, falls d
 
 [Signal](https://signal.org/) ist der Pionier der E2E-verschlüsselten Nachrichtenübermittlung und eine hervorragende Kommunikationsoption für alle, die lieber nicht über einen der großen Tech-Konzerne gehen möchten.
 
-Du startest Signal mit `Super + Shift + G`. Es ist nicht Teil der Basisinstallation, sodass Omarchy dir beim ersten Drücken anbieten wird, es für dich zu installieren (es befindet sich auch unter _Install > Service_ im Omarchy-Menü).
+Du startest Signal mit `Super + Shift + G`. Es ist nicht Teil der Basisinstallation, sodass SigmaOS dir beim ersten Drücken anbieten wird, es für dich zu installieren (es befindet sich auch unter _Install > Service_ im SigmaOS-Menü).
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) ist Omarchys eigener kinderleichter Bildbetrachter und Medienplayer: ein Fenster für deine Fotos, Videos und Musik. Öffne ein Foto und die Pfeiltasten blättern durch den Rest seines Ordners, `N` und `P` tun das für alles, und `Ctrl + M` zeigt den gesamten Ordner als Raster. Es zeigt auch HEIC-, AVIF- und JPEG XL-Fotos und macht bei allem Längeren dort weiter, wo du aufgehört hast.
+[Omaview](https://github.com/omacom/omaview) ist SigmaOSs eigener kinderleichter Bildbetrachter und Medienplayer: ein Fenster für deine Fotos, Videos und Musik. Öffne ein Foto und die Pfeiltasten blättern durch den Rest seines Ordners, `N` und `P` tun das für alles, und `Ctrl + M` zeigt den gesamten Ordner als Raster. Es zeigt auch HEIC-, AVIF- und JPEG XL-Fotos und macht bei allem Längeren dort weiter, wo du aufgehört hast.
 
 Drücke `F` für Vollbild, `E`, um ein Bild in Omasnap zu bearbeiten oder ein Video in Omacut zu trimmen, `Ctrl + P`, um ein Bild zu drucken, und `Delete`, um eine Datei in den Papierkorb zu verschieben (`Ctrl + Z` holt sie zurück). Drücke `?` darin, um alle Tastaturkürzel zu sehen.
 
@@ -103,13 +103,13 @@ Du startest Omaview als _Media Viewer_ über den App-Launcher (`Super + Space`) 
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) ist Omarchys eigener kinderleichter Video-Trimmer. Wenn du nur Anfang und Ende eines Clips abschneiden musst, schlägt das das Hochfahren eines vollwertigen Video-Editors um Längen.
+[Omacut](https://github.com/omacom-io/omacut) ist SigmaOSs eigener kinderleichter Video-Trimmer. Wenn du nur Anfang und Ende eines Clips abschneiden musst, schlägt das das Hochfahren eines vollwertigen Video-Editors um Längen.
 
 Du startest Omacut über den App-Launcher (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) ist Omarchys eigener kinderleichter Webcam-Recorder. Wähle deine Kamera und dein Mikrofon einmal aus, drücke dann `Space`, um aufzunehmen, und erneut, um dieselbe Aufnahme zu pausieren und fortzusetzen. Er nimmt immer in der höchsten Auflösung deiner Kamera auf, mit einer Live-Mikrofonanzeige, sodass du deine Pegel überprüfen kannst, bevor du startest.
+[Monologue](https://github.com/omacom/monologue) ist SigmaOSs eigener kinderleichter Webcam-Recorder. Wähle deine Kamera und dein Mikrofon einmal aus, drücke dann `Space`, um aufzunehmen, und erneut, um dieselbe Aufnahme zu pausieren und fortzusetzen. Er nimmt immer in der höchsten Auflösung deiner Kamera auf, mit einer Live-Mikrofonanzeige, sodass du deine Pegel überprüfen kannst, bevor du startest.
 
 Beende die Aufnahme und sie öffnet sich sofort in einem eingebauten Editor. Doppelklicke auf einen Clip, um ihn zu teilen, ziehe an den Griffen, um jedes Stück zu trimmen, und entferne die Teile, die du nicht willst. Speichere ihn dann als MP4. Deine Originalaufnahme wird aufbewahrt, bis du sie verwirfst, sodass du jederzeit zurückkommen und sie anders schneiden kannst.
 

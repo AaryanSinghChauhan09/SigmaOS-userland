@@ -1,8 +1,8 @@
 # आम छोटे बदलाव
 
-यह Omarchy setup में किए जाने वाले आम अनुकूलनों का संग्रह है। ध्यान रखें कि system updates के लिए कभी-कभी कुछ configs को उनकी मूल स्थिति में वापस लाना ज़रूरी हो सकता है। अगर ऐसा होता है, तो आपके बदलाव खोएंगे नहीं, बल्कि मूल file के बगल में एक `.bak.<timestamp>` file में रख दिए जाएंगे।
+यह SigmaOS setup में किए जाने वाले आम अनुकूलनों का संग्रह है। ध्यान रखें कि system updates के लिए कभी-कभी कुछ configs को उनकी मूल स्थिति में वापस लाना ज़रूरी हो सकता है। अगर ऐसा होता है, तो आपके बदलाव खोएंगे नहीं, बल्कि मूल file के बगल में एक `.bak.<timestamp>` file में रख दिए जाएंगे।
 
-अगर आप कुछ गड़बड़ कर दें, तो आप Omarchy मेनू में _Update > Config_ के ज़रिए अलग-अलग configs को उनके मूल setup में वापस ला सकते हैं। अगर आप _वाकई_ सब कुछ गड़बड़ कर दें, तो आप `omarchy reinstall configs` से सभी configs reset कर सकते हैं, या `omarchy reinstall` से हर default package और config फिर से install कर सकते हैं।
+अगर आप कुछ गड़बड़ कर दें, तो आप SigmaOS मेनू में _Update > Config_ के ज़रिए अलग-अलग configs को उनके मूल setup में वापस ला सकते हैं। अगर आप _वाकई_ सब कुछ गड़बड़ कर दें, तो आप `sigmaos reinstall configs` से सभी configs reset कर सकते हैं, या `sigmaos reinstall` से हर default package और config फिर से install कर सकते हैं।
 
 ### सभी tray icons हर समय दिखाएं
 
@@ -10,7 +10,7 @@ By default, Dropbox, 1password या Steam जैसे tray icons tray expande
 
 ### गोल window कोने
 
-Omarchy का default design चौकोर कोनों वाला है, लेकिन अगर आप इसे थोड़ा नरम करना चाहते हैं, तो Omarchy मेनू में _Appearance > Windows > Window Corners > Rounded Corners_ चुनें, या `omarchy hyprland corners rounded` चलाएं। _Theme Corners_ उस पर वापस चला जाता है जो theme उपयोग करता है। अपना खुद का radius चुनने के लिए, _Theme Corners_ (`omarchy hyprland corners theme`) पर ही रहें, क्योंकि Rounded और Sharp आपकी config के बाद load होते हैं और उसे override कर देते हैं, और `~/.config/hypr/looknfeel.lua` में rounding को uncomment करें:
+SigmaOS का default design चौकोर कोनों वाला है, लेकिन अगर आप इसे थोड़ा नरम करना चाहते हैं, तो SigmaOS मेनू में _Appearance > Windows > Window Corners > Rounded Corners_ चुनें, या `sigmaos hyprland corners rounded` चलाएं। _Theme Corners_ उस पर वापस चला जाता है जो theme उपयोग करता है। अपना खुद का radius चुनने के लिए, _Theme Corners_ (`sigmaos hyprland corners theme`) पर ही रहें, क्योंकि Rounded और Sharp आपकी config के बाद load होते हैं और उसे override कर देते हैं, और `~/.config/hypr/looknfeel.lua` में rounding को uncomment करें:
 
 ```
 hl.config({

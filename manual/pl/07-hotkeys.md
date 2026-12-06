@@ -8,7 +8,7 @@ Każdy skrót klawiszowy znajduje się na płaszczyźnie wyznaczonej przez jego 
 
 | Płaszczyzna | Co tam się znajduje | Przykłady |
 | --- | --- | --- |
-| `Super + key` | System: okna, obszary robocze, układy i główne menu | `Super + Space` menu Omarchy, `Super + W` zamknij okno, `Super + F` pełny ekran |
+| `Super + key` | System: okna, obszary robocze, układy i główne menu | `Super + Space` menu SigmaOS, `Super + W` zamknij okno, `Super + F` pełny ekran |
 | `Super + Shift + key` | Aplikacje | `Super + Shift + B` przeglądarka, `Super + Shift + E` e-mail, `Super + Shift + N` edytor |
 | `Super + Ctrl + key` | Panele i menu systemowe | `Super + Ctrl + A` audio, `Super + Ctrl + N` sieć, `Super + Ctrl + C` menu przechwytywania |
 | `Super + Ctrl + Alt + key` | Szybkie akcje i komunikaty | `Super + Ctrl + Alt + T` pokaż czas, `Super + Ctrl + Alt + B` bateria, `Super + Ctrl + Alt + C` zrzut ekranu |
@@ -34,7 +34,7 @@ Jeśli domyślny Ci nie pasuje (powiedzmy, że chcesz `Super + Shift + S` dla zr
 
 | Skrót | Funkcja |
 | ----------------------- | --------------------- |
-| `Super + Space` | Menu Omarchy (aplikacje i wszystko inne) |
+| `Super + Space` | Menu SigmaOS (aplikacje i wszystko inne) |
 | `Super + Alt + Space` | Siatka aplikacji |
 | `Super + Escape` | Menu systemowe (uśpij, uruchom ponownie itd.) |
 | `Super + Ctrl + L` | Zablokuj komputer |
@@ -123,7 +123,7 @@ Skróty zmiany rozmiaru używają fizycznych klawiszy `code:20` i `code:21` (XKB
 | `Super + Ctrl + .` | Transkoduj media |
 | `Super + Shift + Ctrl + A` | Uruchom swojego domyślnego agenta |
 | `Power` key | Menu systemowe |
-| `Super + Shift + Copilot` key | Menu Omarchy |
+| `Super + Shift + Copilot` key | Menu SigmaOS |
 
 ## Regulacje
 
@@ -189,7 +189,7 @@ Zmień/dodaj powiązania w `~/.config/hypr/bindings.lua`.
 | `Super + V` | Wklej |
 | `Super + Ctrl + V` | Menedżer schowka |
 
-Zazwyczaj w systemie Linux potrzebujesz `Ctrl + Shift + C/V`, aby kopiować i wklejać w terminalu, oraz `Ctrl + C/V`, aby robić to wszędzie indziej. Te ujednolicone skróty schowka Omarchy działają wszędzie.
+Zazwyczaj w systemie Linux potrzebujesz `Ctrl + Shift + C/V`, aby kopiować i wklejać w terminalu, oraz `Ctrl + C/V`, aby robić to wszędzie indziej. Te ujednolicone skróty schowka SigmaOS działają wszędzie.
 
 ## Przechwytywanie
 
@@ -211,7 +211,7 @@ Zazwyczaj w systemie Linux potrzebujesz `Ctrl + Shift + C/V`, aby kopiować i wk
 
 W przypadku nagrań ekranu skrót najpierw pyta, jakiego dźwięku chcesz, a potem rozpoczyna nagrywanie. Naciśnij go ponownie, aby zatrzymać. Zobacz [zrzuty ekranu i nagrywanie](12-screenshots-recording.md), aby poznać szczegóły.
 
-Wszystkie opcje przechwytywania są też dostępne w _Trigger > Capture_ w menu Omarchy (`Super + Space`).
+Wszystkie opcje przechwytywania są też dostępne w _Trigger > Capture_ w menu SigmaOS (`Super + Space`).
 
 ## Powiadomienia
 
@@ -233,9 +233,9 @@ Wszystkie opcje przechwytywania są też dostępne w _Trigger > Capture_ w menu 
 | `Super + Backspace` | Przełącz przezroczystość okna |
 | `Super + Ctrl + Backspace` | Przełącz kwadratowe proporcje pojedynczego okna |
 
-Dodatkowe obrazy tła znajdują się w `~/.config/omarchy/backgrounds/<theme name>`. Dostępne też przez _Install > Style > Background_ w menu Omarchy.
+Dodatkowe obrazy tła znajdują się w `~/.config/sigmaos/backgrounds/<theme name>`. Dostępne też przez _Install > Style > Background_ w menu SigmaOS.
 
-Wszystkie opcje stylu są też dostępne w _Appearance_ w menu Omarchy (`Super + Space`).
+Wszystkie opcje stylu są też dostępne w _Appearance_ w menu SigmaOS (`Super + Space`).
 
 ## Przełączniki
 
@@ -336,7 +336,7 @@ Te funkcje muszą być uruchamiane wewnątrz sesji Tmux.
 
 ## Terminal Ghostty
 
-Terminal Ghostty instaluje się za pomocą _Install > Terminal_ z menu Omarchy.
+Terminal Ghostty instaluje się za pomocą _Install > Terminal_ z menu SigmaOS.
 
 | Skrót | Funkcja |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Możesz użyć `Super + Ctrl + E`, aby pokazać kompletny wybierak emoji, który
 | `Shift + CapsLock Space N` | Twoje imię i nazwisko (podane podczas konfiguracji) |
 | `Shift + CapsLock Space E` | Twój e-mail (podany podczas konfiguracji) |
 
-Możesz dodać więcej własnych, edytując `~/.XCompose`, a następnie uruchamiając `omarchy restart xcompose` w terminalu, aby zmiany zostały wykryte.
+Możesz dodać więcej własnych, edytując `~/.XCompose`, a następnie uruchamiając `sigmaos restart xcompose` w terminalu, aby zmiany zostały wykryte.

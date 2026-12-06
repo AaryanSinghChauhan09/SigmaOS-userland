@@ -22,7 +22,7 @@ Annotatsiooniredaktor oskab joonistada nooli, jooni, kujundeid, esiletõste, num
 
 Salvestatud ekraanipildid satuvad vaikimisi kausta `~/Pictures/Screenshots`, nimega nagu `screenshot-2026-08-13_14-22-05-firefox.png`. Määra `OMASNAP_SCREENSHOT_DIR`, et kasutada teist kausta — vaata [KKK-d](46-faq.md), et teada saada, kuhu seansi keskkonnamuutujad panna. Omasnap loob kausta, kui salvestab esimese pildi. Määra `~/.config/omasnap/omasnap.conf` failis `[output] autosave = false`, et automaatne salvestamine keelata; hõived siis ainult kopeeritakse ja neid näidatakse 7 sekundit eelvaates, mille saad selle kinnitusnupuga või `Ctrl + P` abil ekraanile jätta.
 
-Terminalist avab `omarchy screenshot` sama kihi ja saad valida selle algrežiimi: `omarchy capture screenshot region`, `windows`, `fullscreen` või `scroll`. Teine argument `copy` või `save` saadab pildi otse sellesse sihtkohta. Et enne väljundit muuta, kasuta `omarchy screenshot --editor=overlay` täisekraaniredaktori jaoks või `omarchy screenshot --editor=window` eraldi akna jaoks.
+Terminalist avab `sigmaos screenshot` sama kihi ja saad valida selle algrežiimi: `sigmaos capture screenshot region`, `windows`, `fullscreen` või `scroll`. Teine argument `copy` või `save` saadab pildi otse sellesse sihtkohta. Et enne väljundit muuta, kasuta `sigmaos screenshot --editor=overlay` täisekraaniredaktori jaoks või `sigmaos screenshot --editor=window` eraldi akna jaoks.
 
 ### Valija juhtimine klaviatuurilt
 
@@ -41,9 +41,9 @@ Need seosed on olemas ainult kuni Omasnap on avatud, nii et need ei saa sinu end
 
 ## Ekraanisalvestus
 
-`Alt + Print Screen` avab _Trigger > Capture > Screenrecord_, mis küsib, mida sa heliribal tahad: heli puudub, töölaua heli, töölaud pluss mikrofon või töölaud pluss mikrofon pluss veebikaamera. See viimane ilmub ainult siis, kui sul on tegelikult kaamera ühendatud. Vali üks ja Omarchy salvestusvalija laseb sul lohistada piirkonna või klõpsata akent või monitori.
+`Alt + Print Screen` avab _Trigger > Capture > Screenrecord_, mis küsib, mida sa heliribal tahad: heli puudub, töölaua heli, töölaud pluss mikrofon või töölaud pluss mikrofon pluss veebikaamera. See viimane ilmub ainult siis, kui sul on tegelikult kaamera ühendatud. Vali üks ja SigmaOS salvestusvalija laseb sul lohistada piirkonna või klõpsata akent või monitori.
 
-Salvestus töötab gpu-screen-recorder peal, mis kodeerib GPU peal 60fps ja läheb vajadusel tagasi CPU peale; GPU-del, mida see ei toeta, näiteks Apple Silicon omadel, salvestab Omarchy selle asemel wf-recorder abil. Tulemus on MP4 kaustas `~/Videos`, nimega `screenrecording-2026-08-13_14-22-05.mp4`. Määra `OMARCHY_SCREENRECORD_DIR`, et seda muuta — aga pane tähele, et erinevalt ekraanipiltide kaustast peab see juba olemas olema, muidu salvestus keeldub käivitumast.
+Salvestus töötab gpu-screen-recorder peal, mis kodeerib GPU peal 60fps ja läheb vajadusel tagasi CPU peale; GPU-del, mida see ei toeta, näiteks Apple Silicon omadel, salvestab SigmaOS selle asemel wf-recorder abil. Tulemus on MP4 kaustas `~/Videos`, nimega `screenrecording-2026-08-13_14-22-05.mp4`. Määra `SIGMAOS_SCREENRECORD_DIR`, et seda muuta — aga pane tähele, et erinevalt ekraanipiltide kaustast peab see juba olemas olema, muidu salvestus keeldub käivitumast.
 
 Kuni sa salvestad, ilmub ribale väike indikaator. Klõpsa seda, et peatada. Saad peatada ka uuesti `Alt + Print Screen` abil või _Stop Screenrecording_ kirje abil _Trigger > Capture > Screenrecord_ all, mis ilmub ainult kuni midagi tegelikult salvestab.
 
@@ -60,7 +60,7 @@ Kui salvestad veebikaameraga, ilmub kaamera kinnitatud, kärbitud portreeaknana 
 
 Suurusi on kolm — väike, keskmine ja suur — ja klahvikombinatsioonid astuvad nende vahel. Keskmine on vaikimisi. Need on salvestuse suhtes proportsionaalsed, nii et kaamera võtab sama osa kaadrist, olenemata sellest, kas salvestad 1080p monitori või 6K oma. Ja kui salvestasid pigem piirkonna kui kogu ekraani, ankurdub kiht selle piirkonna nurga, mitte monitori nurga külge, nii et see jääb pildi sisse.
 
-Saad seda ka otse kutsuda `omarchy-capture-webcam-resize small` abil või `reset` abil, et minna tagasi keskmise peale.
+Saad seda ka otse kutsuda `sigmaos-capture-webcam-resize small` abil või `reset` abil, et minna tagasi keskmise peale.
 
 ## Tekst, QR koodid ja värvid
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ teeb sama triki QR koodide jaoks. Vali piirkond, m
 
 Pildid lähevad jpg või png formaati kõrge, keskmise või madala tasemega, mis piiravad laiuse vastavalt 3160, 2160 ja 1080 pikslini. Videod lähevad mp4 või animeeritud gif formaati 4k, 1080p või 720p tasemel. Teisendatud fail kirjutatakse originaali kõrvale, eraldusvõime nime sees — `demo-1080p.mp4` — ja tee kopeeritakse lõikelauale faili URI-na, nii et saad selle otse kleepida rakendusse, mis võtab failide lohistamisi vastu.
 
-See töötab ka terminalist, kui tead juba, mida tahad: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Olemas on ka `omarchy transcode ascii`, mis muudab pildi ASCII kunstiks — see on enamasti [brändingu](41-branding.md) jaoks.
+See töötab ka terminalist, kui tead juba, mida tahad: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Olemas on ka `sigmaos transcode ascii`, mis muudab pildi ASCII kunstiks — see on enamasti [brändingu](41-branding.md) jaoks.
 
 ## Selle kuhugi saatmine
 

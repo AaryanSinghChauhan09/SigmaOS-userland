@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Returns a list of all the available power profiles on the system.
-# omarchy:args=[--active-state]
+# sigmaos:summary=Returns a list of all the available power profiles on the system.
+# sigmaos:args=[--active-state]
 
 if [[ ${1:-} != "" && ${1:-} != "--active-state" ]]; then
-  echo "Usage: omarchy-powerprofiles-list [--active-state]" >&2
+  echo "Usage: sigmaos-powerprofiles-list [--active-state]" >&2
   exit 1
 fi
 

@@ -1,8 +1,8 @@
 # Bežné úpravy
 
-Toto je zbierka bežných prispôsobení nastavenia Omarchy. Berte na vedomie, že pri systémových aktualizáciách môže byť občas potrebné obnoviť niektoré konfigurácie do pôvodného stavu. Ak sa to stane, vaše zmeny sa nestratia, ale uložia sa do súboru `.bak.<timestamp>` vedľa originálu.
+Toto je zbierka bežných prispôsobení nastavenia SigmaOS. Berte na vedomie, že pri systémových aktualizáciách môže byť občas potrebné obnoviť niektoré konfigurácie do pôvodného stavu. Ak sa to stane, vaše zmeny sa nestratia, ale uložia sa do súboru `.bak.<timestamp>` vedľa originálu.
 
-Ak niečo pokazíte, jednotlivé konfigurácie môžete obnoviť do pôvodného nastavenia cez _Update > Config_ v menu Omarchy. Ak to _naozaj_ všetko pokazíte, všetky konfigurácie môžete resetovať cez `omarchy reinstall configs`, alebo preinštalovať každý predvolený balík a konfiguráciu pomocou `omarchy reinstall`.
+Ak niečo pokazíte, jednotlivé konfigurácie môžete obnoviť do pôvodného nastavenia cez _Update > Config_ v menu SigmaOS. Ak to _naozaj_ všetko pokazíte, všetky konfigurácie môžete resetovať cez `sigmaos reinstall configs`, alebo preinštalovať každý predvolený balík a konfiguráciu pomocou `sigmaos reinstall`.
 
 ### Všetky ikony v systémovej lište zobrazovať neustále
 
@@ -10,7 +10,7 @@ Ikony v systémovej lište, ako napríklad Dropbox, 1password alebo Steam, sú p
 
 ### Zaoblené rohy okien
 
-Predvolený dizajn Omarchy má hranaté rohy, ale ak ho chcete trochu zjemniť, vyberte _Appearance > Windows > Window Corners > Rounded Corners_ v menu Omarchy, alebo spustite `omarchy hyprland corners rounded`. _Theme Corners_ sa vráti k tomu, čo používa téma. Ak si chcete vybrať vlastný polomer, zostaňte pri _Theme Corners_ (`omarchy hyprland corners theme`), pretože Rounded a Sharp sa načítajú po vašej konfigurácii a prepíšu ju, a odkomentujte zaoblenie v `~/.config/hypr/looknfeel.lua`:
+Predvolený dizajn SigmaOS má hranaté rohy, ale ak ho chcete trochu zjemniť, vyberte _Appearance > Windows > Window Corners > Rounded Corners_ v menu SigmaOS, alebo spustite `sigmaos hyprland corners rounded`. _Theme Corners_ sa vráti k tomu, čo používa téma. Ak si chcete vybrať vlastný polomer, zostaňte pri _Theme Corners_ (`sigmaos hyprland corners theme`), pretože Rounded a Sharp sa načítajú po vašej konfigurácii a prepíšu ju, a odkomentujte zaoblenie v `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

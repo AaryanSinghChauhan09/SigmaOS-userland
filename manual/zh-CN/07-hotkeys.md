@@ -8,7 +8,7 @@
 
 | 平面 | 放在那里的内容 | 示例 |
 | --- | --- | --- |
-| `Super + key` | 系统：窗口、工作区、布局和核心菜单 | `Super + Space` Omarchy 菜单，`Super + W` 关闭窗口，`Super + F` 全屏 |
+| `Super + key` | 系统：窗口、工作区、布局和核心菜单 | `Super + Space` SigmaOS 菜单，`Super + W` 关闭窗口，`Super + F` 全屏 |
 | `Super + Shift + key` | 应用 | `Super + Shift + B` 浏览器，`Super + Shift + E` 邮件，`Super + Shift + N` 编辑器 |
 | `Super + Ctrl + key` | 面板和系统菜单 | `Super + Ctrl + A` 音频，`Super + Ctrl + N` 网络，`Super + Ctrl + C` 捕获菜单 |
 | `Super + Ctrl + Alt + key` | 快捷操作和通知提示 | `Super + Ctrl + Alt + T` 显示时间，`Super + Ctrl + Alt + B` 电池，`Super + Ctrl + Alt + C` 截图 |
@@ -34,7 +34,7 @@
 
 | 快捷键                  | 功能              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy 菜单（应用和其他一切）    |
+| `Super + Space`           | SigmaOS 菜单（应用和其他一切）    |
 | `Super + Alt + Space` | 应用网格 |
 | `Super + Escape` | 系统菜单（挂起、重启等）  |
 | `Super + Ctrl + L` | 锁定电脑 |
@@ -123,7 +123,7 @@
 | `Super + Ctrl + .` | 转码媒体 |
 | `Super + Shift + Ctrl + A` | 启动你的默认 agent |
 | `Power` 键 | 系统菜单 |
-| `Super + Shift + Copilot` 键 | Omarchy 菜单 |
+| `Super + Shift + Copilot` 键 | SigmaOS 菜单 |
 
 ## 调节
 
@@ -189,7 +189,7 @@
 | `Super + V`           | 粘贴    |
 | `Super + Ctrl + V`           | 剪贴板管理器    |
 
-在 Linux 上，通常你需要在终端中用 `Ctrl + Shift + C/V` 复制粘贴，在其他地方用 `Ctrl + C/V`。这些 Omarchy 统一剪贴板快捷键到处都能用。
+在 Linux 上，通常你需要在终端中用 `Ctrl + Shift + C/V` 复制粘贴，在其他地方用 `Ctrl + C/V`。这些 SigmaOS 统一剪贴板快捷键到处都能用。
 
 ## 捕获
 
@@ -211,7 +211,7 @@
 
 对于录屏，快捷键会先询问你要哪种音频，然后开始录制。再次按下即可停止。详情见[截图与录制](12-screenshots-recording.md)。
 
-所有捕获选项也可以在 Omarchy 菜单（`Super + Space`）的 _Trigger > Capture_ 下访问。
+所有捕获选项也可以在 SigmaOS 菜单（`Super + Space`）的 _Trigger > Capture_ 下访问。
 
 ## 通知
 
@@ -233,9 +233,9 @@
 | `Super + Backspace` | 切换窗口透明度 |
 | `Super + Ctrl + Backspace` | 切换单窗口方形比例 |
 
-额外的背景图片位于 `~/.config/omarchy/backgrounds/<theme name>`。也可以通过 Omarchy 菜单中的 _Install > Style > Background_ 使用。
+额外的背景图片位于 `~/.config/sigmaos/backgrounds/<theme name>`。也可以通过 SigmaOS 菜单中的 _Install > Style > Background_ 使用。
 
-所有样式选项也可以在 Omarchy 菜单（`Super + Space`）的 _Appearance_ 下访问。
+所有样式选项也可以在 SigmaOS 菜单（`Super + Space`）的 _Appearance_ 下访问。
 
 ## 开关
 
@@ -336,7 +336,7 @@
 
 ## Ghostty 终端
 
-Ghostty 终端通过 Omarchy 菜单中的 _Install > Terminal_ 安装。
+Ghostty 终端通过 SigmaOS 菜单中的 _Install > Terminal_ 安装。
 
 | 快捷键                  | 功能              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Ghostty 终端通过 Omarchy 菜单中的 _Install > Terminal_ 安装。
 | `Shift + CapsLock Space N` | 你的名字（按设置时输入的）  |
 | `Shift + CapsLock Space E` | 你的电子邮件（按设置时输入的）  |
 
-你可以通过编辑 `~/.XCompose` 添加更多你自己的内容，然后在终端中运行 `omarchy restart xcompose`，让更改被拾取生效。
+你可以通过编辑 `~/.XCompose` 添加更多你自己的内容，然后在终端中运行 `sigmaos restart xcompose`，让更改被拾取生效。

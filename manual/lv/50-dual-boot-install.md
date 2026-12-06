@@ -1,6 +1,6 @@
 # Divkāršās sāknēšanas instalēšana
 
-Omarchy vari instalēt vienā nodalījumā līdzās Windows vai citām instalācijām.
+SigmaOS vari instalēt vienā nodalījumā līdzās Windows vai citām instalācijām.
 
 Šī instalēšanas metode pēc noklusējuma joprojām ietver nodalījuma LUKS šifrēšanu, tāpēc tā faktiski neatšķiras no instalēšanas visā diskā un vienkārši prasa, lai diskā būtu pieejama brīva vieta.
 
@@ -14,17 +14,17 @@ Atrodi atbilstošo nodalījumu, noklikšķini uz tā ar peles labo pogu un izvē
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Ievadi apjomu, par kādu vēlies samazināt sējumu. Ņem vērā, ka tas būs tavas nākamās Omarchy instalācijas lielums, ieskaitot sāknēšanas nodalījumu.
+ Ievadi apjomu, par kādu vēlies samazināt sējumu. Ņem vērā, ka tas būs tavas nākamās SigmaOS instalācijas lielums, ieskaitot sāknēšanas nodalījumu.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Kad būsi pabeidzis, vajadzētu redzēt kaut ko līdzīgu šim, kur 50GB sadaļa šajā piemērā ir vieta, kur instalēsim Omarchy.
+Kad būsi pabeidzis, vajadzētu redzēt kaut ko līdzīgu šim, kur 50GB sadaļa šajā piemērā ir vieta, kur instalēsim SigmaOS.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Omarchy instalēšana
+## SigmaOS instalēšana
 
-Omarchy instalēšanas process faktiski ir tāds pats kā parasti. Kad būsi atlasījis disku, tev tiks piedāvāta opcija **Instalēšana brīvajā vietā**. Atlasī šo opciju, lai neizdzēstu visu disku.
+SigmaOS instalēšanas process faktiski ir tāds pats kā parasti. Kad būsi atlasījis disku, tev tiks piedāvāta opcija **Instalēšana brīvajā vietā**. Atlasī šo opciju, lai neizdzēstu visu disku.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Apstiprini, ka viss izskatās labi, un gaidi, līdz instalēšana pabeigsies kā
 
 ## Citu instalāciju pievienošana sāknēšanas ielādētājam
 
-Kad būsi pabeidzis Omarchy instalēšanu, pamanīsi, ka tagad noklusējuma sāknēšanas ielādētājs ir Limine. Ar to vari Limine pievienot arī opcijas citām instalācijām, piemēram, Windows.
+Kad būsi pabeidzis SigmaOS instalēšanu, pamanīsi, ka tagad noklusējuma sāknēšanas ielādētājs ir Limine. Ar to vari Limine pievienot arī opcijas citām instalācijām, piemēram, Windows.
 
-Lai pievienotu citas operētājsistēmas, palaid `limine-scan` un seko norādēm, lai savai Limine konfigurācijai pievienotu vajadzīgos ierakstus. Sāknēšanas izvēlne pēc noklusējuma paliek paslēpta un pēc vienas sekundes palaiž Omarchy. Lai izvēlētos Windows vai citu ierakstu, nospied jebkuru taustiņu, tiklīdz Limine sāk darboties; kad parādās izvēlne, izmanto bulttaustiņus, lai atlasītu ierakstu, un nospied Enter. Ja Omarchy sāk darboties, pirms paspēj nospiest taustiņu, restartē un mēģini vēlreiz.
+Lai pievienotu citas operētājsistēmas, palaid `limine-scan` un seko norādēm, lai savai Limine konfigurācijai pievienotu vajadzīgos ierakstus. Sāknēšanas izvēlne pēc noklusējuma paliek paslēpta un pēc vienas sekundes palaiž SigmaOS. Lai izvēlētos Windows vai citu ierakstu, nospied jebkuru taustiņu, tiklīdz Limine sāk darboties; kad parādās izvēlne, izmanto bulttaustiņus, lai atlasītu ierakstu, un nospied Enter. Ja SigmaOS sāk darboties, pirms paspēj nospiest taustiņu, restartē un mēģini vēlreiz.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ Svarīgi ņemt vērā, ka šī instalēšanas metode nav saderīga ar Bitlocker,
 
 ## Windows pārinstalēšana
 
-Ja šis dators tika piegādāts ar Windows, tā produkta atslēga ir saglabāta programmaparatūrā. Palaid `omarchy windows key`, lai to izdrukātu, lai varētu Windows atkal aktivizēt, ja kādreiz to šajā datorā pārinstalēsi.
+Ja šis dators tika piegādāts ar Windows, tā produkta atslēga ir saglabāta programmaparatūrā. Palaid `sigmaos windows key`, lai to izdrukātu, lai varētu Windows atkal aktivizēt, ja kādreiz to šajā datorā pārinstalēsi.

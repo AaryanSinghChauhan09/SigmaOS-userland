@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ La barra mostrarà automàticament la distribució de teclat actual un cop hagis
 Fes clic amb el botó dret al rellotge de la barra per recórrer els formats habituals, inclosos els de 12 hores. També pots definir el format directament:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Això mostrarà diumenge 10:55 AM.
 
 ### Com puc canviar la meva zona horària?
 
-Executa _Setup > Region > Timezone_ al menú d'Omarchy i tria'n un de la llista. Si la zona horària és correcta però el rellotge s'ha desviat, _Update > Time_ reinicia la sincronització horària per tu.
+Executa _Setup > Region > Timezone_ al menú d'SigmaOS i tria'n un de la llista. Si la zona horària és correcta però el rellotge s'ha desviat, _Update > Time_ reinicia la sincronització horària per tu.
 
 ### Com puc canviar el meu DNS, compartir el meu Wi-Fi o comprovar la velocitat de la meva connexió?
 
@@ -36,7 +36,7 @@ Tot això és a [xarxes](35-networking.md).
 
 ### Com puc comprovar com de ràpid és el meu disc?
 
-_Trigger > Speed Test > Disk Speed Test_ mesura en directe la velocitat de lectura i escriptura de la teva unitat, o `omarchy disk speedtest` des del terminal.
+_Trigger > Speed Test > Disk Speed Test_ mesura en directe la velocitat de lectura i escriptura de la teva unitat, o `sigmaos disk speedtest` des del terminal.
 
 ### Com puc afegir una impressora?
 
@@ -56,15 +56,15 @@ Les captures de pantalla desades van a `~/Pictures/Screenshots` per defecte. Per
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Pots fer el mateix per als enregistraments de pantalla amb `OMARCHY_SCREENRECORD_DIR`.
+Pots fer el mateix per als enregistraments de pantalla amb `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap crea el seu directori de captures de pantalla automàticament. Crea tu mateix el directori d'enregistraments de pantalla i després reinicia Omarchy perquè qualsevol dels dos canvis d'entorn tingui efecte.
+Omasnap crea el seu directori de captures de pantalla automàticament. Crea tu mateix el directori d'enregistraments de pantalla i després reinicia SigmaOS perquè qualsevol dels dos canvis d'entorn tingui efecte.
 
 ### Com puc fer que funcionin els altaveus + la càmera web al meu Apple Studio Display?
 
 Pensaries que tot hauria de funcionar només connectant l'USB C, però malauradament no és així. La solució que he trobat perquè funcioni de manera fiable és fer servir [el cable WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Llavors els altaveus i la càmera web funcionen de meravella.
 
-Recorda que tens control de brillantor integrat a Omarchy per als Apple Displays (tant Studio com XDR) amb els botons normals de brillantor del teclat.
+Recorda que tens control de brillantor integrat a SigmaOS per als Apple Displays (tant Studio com XDR) amb els botons normals de brillantor del teclat.
 
 ### Com puc desfer-me de tot el programari extra?
 
@@ -72,7 +72,7 @@ Si no vols programes com Obsidian o LibreOffice o cap de la resta de coses prein
 
 Executa _Remove > Package_ per veure tots els paquets instal·lats. Llavors pots seleccionar qualsevol paquet que vulguis eliminar amb tab, i començar a eliminar tot el que hagis seleccionat amb return.
 
-I pots fer servir _Remove > Web App_ des del menú d'Omarchy per eliminar qualsevol de les aplicacions web preinstal·lades que no vulguis.
+I pots fer servir _Remove > Web App_ des del menú d'SigmaOS per eliminar qualsevol de les aplicacions web preinstal·lades que no vulguis.
 
 O executa _Remove > Preinstalls_ per escombrar tots els extres preinstal·lats — aplicacions web, TUIs i aplicacions opcionals — d'un sol cop. Les tecles d'accés ràpid que les engegaven desapareixen amb elles, així que et queda una pissarra neta de dreceres per omplir amb les teves a `~/.config/hypr/bindings.lua`.
 

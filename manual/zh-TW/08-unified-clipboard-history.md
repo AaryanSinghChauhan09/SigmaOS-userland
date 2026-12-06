@@ -2,7 +2,7 @@
 
 通常在 Linux 上，你在終端機裡需要用 `Ctrl + Shift + C/V` 來複製貼上，在其他地方則要用 `Ctrl + C/V`。對於不是從小在 Linux 環境長大的人來說，這真的很難適應！如果你是從 Mac 轉過來的，從 super 切換到 ctrl 也一樣難適應。
 
-Omarchy 用統一的剪貼簿快捷鍵解決了這兩個問題，（幾乎）在任何地方都能用。它們是：
+SigmaOS 用統一的剪貼簿快捷鍵解決了這兩個問題，（幾乎）在任何地方都能用。它們是：
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ _請注意，大多數 agent harness 會用 `Ctrl + V` 貼上圖片，但用 `Su
 
 ### 剪貼簿歷史記錄
 
-剪貼簿歷史記錄由 Omarchy shell 提供，文字和圖片都適用。你可以用 `Super + Ctrl + V` 觸發它，並用 return 選取你要的項目，它就會直接貼到你剛才所在的應用程式中。用 `Shift + Return` 只會將它複製到剪貼簿，用 `Alt + Return` 會開啟它，用 `Delete` 會將它從歷史記錄中移除，用 `Shift + Delete` 則會清除整個歷史記錄。
+剪貼簿歷史記錄由 SigmaOS shell 提供，文字和圖片都適用。你可以用 `Super + Ctrl + V` 觸發它，並用 return 選取你要的項目，它就會直接貼到你剛才所在的應用程式中。用 `Shift + Return` 只會將它複製到剪貼簿，用 `Alt + Return` 會開啟它，用 `Delete` 會將它從歷史記錄中移除，用 `Shift + Delete` 則會清除整個歷史記錄。
 
  ![clipboard-history](images/clipboard-history.webp)
 

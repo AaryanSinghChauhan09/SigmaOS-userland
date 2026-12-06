@@ -1,14 +1,14 @@
 # 頂部列
 
-螢幕頂端的那條長條就是 Omarchy 列。它不是外加的狀態列，而是 Omarchy shell 的一部分，也就是那個長時間執行的單一 Quickshell 程序，它同時也負責繪製選單、通知、OSD 彈出視窗和鎖定畫面。這就是為什麼它的主題能和其他所有東西完美契合，也是為什麼面板能立即開啟，而不用再啟動一個新的應用程式。
+螢幕頂端的那條長條就是 SigmaOS 列。它不是外加的狀態列，而是 SigmaOS shell 的一部分，也就是那個長時間執行的單一 Quickshell 程序，它同時也負責繪製選單、通知、OSD 彈出視窗和鎖定畫面。這就是為什麼它的主題能和其他所有東西完美契合，也是為什麼面板能立即開啟，而不用再啟動一個新的應用程式。
 
 它也是桌面上唯一永遠顯示在螢幕上的部分，所以很值得搞清楚那些小圖示到底能做什麼。
 
 ## 預設有哪些東西
 
-這條列有三個區段。左邊是 Omarchy 標誌（選單啟動器）和工作區指示器。中間是狀態指示器、時鐘、Elsewhen（世界時鐘）、天氣，以及 Omarchy 更新徽章。右邊則是：系統匣、鍵盤配置（當你設定了不只一種配置或輸入法時）、agents、bluetooth、網路、音訊、顯示和電源。
+這條列有三個區段。左邊是 SigmaOS 標誌（選單啟動器）和工作區指示器。中間是狀態指示器、時鐘、Elsewhen（世界時鐘）、天氣，以及 SigmaOS 更新徽章。右邊則是：系統匣、鍵盤配置（當你設定了不只一種配置或輸入法時）、agents、bluetooth、網路、音訊、顯示和電源。
 
-其中有幾個只會在有事要說的時候才出現。鍵盤配置只有在你設定了不只一種配置或輸入法時才會出現。更新徽章只有在有 Omarchy 更新正在等待時才會出現。
+其中有幾個只會在有事要說的時候才出現。鍵盤配置只有在你設定了不只一種配置或輸入法時才會出現。更新徽章只有在有 SigmaOS 更新正在等待時才會出現。
 
 ## 到處點點看
 
@@ -16,7 +16,7 @@
 
 | 元件 | 左鍵 | 右鍵 | 中鍵 / 滾動 |
 | --- | --- | --- | --- |
-| 選單 | Omarchy 選單 | 新終端機 | — |
+| 選單 | SigmaOS 選單 | 新終端機 | — |
 | 工作區 | 在此顯示器上聚焦該工作區 | — | 滾動：下一個／上一個工作區 |
 | 時鐘 | 行事曆彈出視窗 | 循環切換標籤格式 | 中鍵：時區選擇器 |
 | 世界時鐘 | 世界時鐘面板 | 重新整理 | 中鍵：重新整理 |
@@ -30,7 +30,7 @@
 | 媒體 | 播放／暫停 | 封面圖彈出視窗 | 中鍵：下一首 · 滾動：上一首／下一首 |
 | Agents | Agents 面板 | 啟動你的 agent | 中鍵：重新整理用量 |
 | 系統匣 | 懸停以展開抽屜 | 在 chevron 上按右鍵進行管理 | — |
-| Omarchy 更新 | 執行更新 | — | — |
+| SigmaOS 更新 | 執行更新 | — | — |
 
 那張表裡的東西並不都在你開箱時的列上。媒體元件（MPRIS 正在播放，帶有可滾動的曲目和演出者）和麥克風元件都已內建，但預設都是關閉的——想用的話就把它們加上去，方法如下所述。
 
@@ -68,7 +68,7 @@
 
 還有兩個元件只有在你從 **Install → Service** 安裝了對應的服務之後才會出現在列上，而且兩個都值得了解一下，因為它們不只是回報狀態。
 
-**Tailscale** 面板可以連接和中斷 tailnet 的連線、在帳號之間切換，並選擇一個 exit node（你自己的機器和 Mullvad 區域都會出現在那份清單裡）。它也能瀏覽你的機器——而且選定一台之後，按 `s` 就能透過 Taildrop 把檔案傳給它，這是把檔案移到你的手機或另一台筆電最快的方法。`c` 複製那台機器的 IP，`n` 複製它的名稱，`d` 複製它的完整 DNS 名稱。每個機器列上也有一個傳送按鈕，如果你比較想用點的。同樣的事情從終端機做就是 `omarchy tailscale send <machine> [file...]`。
+**Tailscale** 面板可以連接和中斷 tailnet 的連線、在帳號之間切換，並選擇一個 exit node（你自己的機器和 Mullvad 區域都會出現在那份清單裡）。它也能瀏覽你的機器——而且選定一台之後，按 `s` 就能透過 Taildrop 把檔案傳給它，這是把檔案移到你的手機或另一台筆電最快的方法。`c` 複製那台機器的 IP，`n` 複製它的名稱，`d` 複製它的完整 DNS 名稱。每個機器列上也有一個傳送按鈕，如果你比較想用點的。同樣的事情從終端機做就是 `sigmaos tailscale send <machine> [file...]`。
 
 **Dropbox** 面板處理登入、顯示你已用了多少儲存空間，並列出最近同步的檔案。
 
@@ -95,19 +95,19 @@
 同樣的事情也有指令，這正是你為 [dotfiles 設定](31-dotfiles.md) 安裝環境時想要的：
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-若要完全新增或移除一個元件，使用 plugin 指令。`omarchy plugin list` 會印出 shell 所知道的每個元件，連同它的 id，然後：
+若要完全新增或移除一個元件，使用 plugin 指令。`sigmaos plugin list` 會印出 shell 所知道的每個元件，連同它的 id，然後：
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## 隱藏這條列
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## 設定檔
 
-這一切都儲存在 `~/.config/omarchy/shell.json` 裡，放在 `bar` 鍵底下。這是一個修剪過的版本：
+這一切都儲存在 `~/.config/sigmaos/shell.json` 裡，放在 `bar` 鍵底下。這是一個修剪過的版本：
 
 ```json
 {
@@ -125,20 +125,20 @@ omarchy plugin disable omarchy.weather
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-每個元件都是五個 layout 陣列之一中的一個條目，而它的設定就直接寫在那個條目上——沒有另外的設定檔，也沒有 `config` 子物件。時鐘的 `format`、`formatAlt`（右鍵會循環切換到的東西）和 `verticalFormat` 全都直接住在 `{ "id": "omarchy.clock" }` 上。
+每個元件都是五個 layout 陣列之一中的一個條目，而它的設定就直接寫在那個條目上——沒有另外的設定檔，也沒有 `config` 子物件。時鐘的 `format`、`formatAlt`（右鍵會循環切換到的東西）和 `verticalFormat` 全都直接住在 `{ "id": "sigmaos.clock" }` 上。
 
 `center` 是這條列正中間的盒子：裡面的一切都以一組的形式置中在螢幕上。`centerBegin` 和 `centerEnd` 掛在這個盒子的兩側，這就是為什麼即使天氣和更新徽章來來去去，時鐘都還能保持正中央。把不只一個元件放進 `center`，它們會一起置中；把它留空，`centerBegin` 和 `centerEnd` 就會在列的中間相遇。
 
-有一條值得內化的規則：**一旦你有了自己的 `shell.json`，它就是權威來源**。在你自訂任何東西之前，shell 會讀取 Omarchy 的預設檔案。你一拖曳一個元件、執行 `omarchy bar`，或自己編輯這個檔案，你就擁有它了——沒有深層合併，所以未來 Omarchy 版本中的新預設元件不會自動出現在你的列上。`omarchy bar defaults` 能在你想要一張乾淨的白紙時，隨時把出廠的配置放回去。
+有一條值得內化的規則：**一旦你有了自己的 `shell.json`，它就是權威來源**。在你自訂任何東西之前，shell 會讀取 SigmaOS 的預設檔案。你一拖曳一個元件、執行 `sigmaos bar`，或自己編輯這個檔案，你就擁有它了——沒有深層合併，所以未來 SigmaOS 版本中的新預設元件不會自動出現在你的列上。`sigmaos bar defaults` 能在你想要一張乾淨的白紙時，隨時把出廠的配置放回去。
 
 同一個檔案也會在頂層保存你的閒置計時，在 `bar` 鍵之外：`idle.screensaver` 和 `idle.lock`，兩者都是從你閒置開始算的秒數。所以預設的螢幕保護程式會在 150 秒時啟動，而鎖定會在 300 秒時啟動。

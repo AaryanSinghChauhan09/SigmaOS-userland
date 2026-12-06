@@ -2,10 +2,10 @@
 Version=1.0
 Name=Devin CLI
 Comment=Start Devin CLI in a terminal
-Exec=omarchy-agent --agent devin --app-id=org.omarchy.devin
-Icon=omarchy-agent-devin
-StartupWMClass=org.omarchy.devin
+Exec=sigmaos-agent --agent devin --app-id=org.sigmaos.devin
+Icon=sigmaos-agent-devin
+StartupWMClass=org.sigmaos.devin
 Terminal=false
 Type=Application
 Categories=Development;
-X-Omarchy-Dock-Click=new
+X-SigmaOS-Dock-Click=new

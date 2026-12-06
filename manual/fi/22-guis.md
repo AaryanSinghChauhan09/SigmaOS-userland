@@ -20,11 +20,11 @@ Obsidian on ilmainen kaikkiin tarkoituksiin, myös henkilökohtaiseen, kaupallis
 
 Obsidian tarjoaa myös [kaupallisen synkronointilisäosan](https://obsidian.md/sync) mobiilisovellusten kanssa iOS:llä ja Androidilla. (https://obsidian.md/pricing).
 
-Käynnistät Obsidianin näppäimillä `Super + Shift + O`. Jos haluat käyttää teemojen synkronointia, sinun on valittava asetuksista `Omarchy`-teema.
+Käynnistät Obsidianin näppäimillä `Super + Shift + O`. Jos haluat käyttää teemojen synkronointia, sinun on valittava asetuksista `SigmaOS`-teema.
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) on Omarchyn oma äärimmäisen yksinkertainen Markdown-kirjoitussovellus. Ei holveja, ei lisäosia, vain sinä ja sanat.
+[Omawrite](https://github.com/omacom-io/omawrite) on SigmaOSn oma äärimmäisen yksinkertainen Markdown-kirjoitussovellus. Ei holveja, ei lisäosia, vain sinä ja sanat.
 
 Käynnistät Omawritein näppäimillä `Super + Shift + W`.
 
@@ -44,18 +44,18 @@ Käynnistät Aetherin sovelluskäynnistimestä (`Super + Space`).
 
 [LocalSend](https://localsend.org/) antaa lähettää tiedostoja muihin samassa verkossa oleviin laitteisiin, joissa sovellus on käytössä, Applen AirDropin tapaan. Se on kuitenkin monialustainen, joten voit lähettää tiedostoja Windowsiin, macOS:ään, Androidiin, iOS:ään ja tietenkin Linuxiin ja niistä takaisin.
 
-Voit avata Share-valikon näppäimillä `Super + Ctrl + S` tai Omarchy-valikosta kohdasta _Trigger > Share_. Se antaa neljä vaihtoehtoa:
+Voit avata Share-valikon näppäimillä `Super + Ctrl + S` tai SigmaOS-valikosta kohdasta _Trigger > Share_. Se antaa neljä vaihtoehtoa:
 
 - **Clipboard** lähettää kopioimasi sisällön tekstitiedostona. Erinomainen tapa saada linkki tai koodinpätkä puhelimeesi lähettämättä itsellesi sähköpostia.
 - **File** avaa tiedostonvalitsimen, jossa voit valita useita kerralla.
 - **Folder** lähettää kokonaisen kansion.
 - **Receive** avaa varsinaisen LocalSendin, jotta toinen laite voi lähettää jotain sinulle.
 
-Sama toimii päätteestä komennoilla `omarchy share clipboard`, `omarchy share file [path]` ja `omarchy share folder [path]`. Jätä polku pois, niin saat valitsimen.
+Sama toimii päätteestä komennoilla `sigmaos share clipboard`, `sigmaos share file [path]` ja `sigmaos share folder [path]`. Jätä polku pois, niin saat valitsimen.
 
 Voit myös lähettää suoraan tiedostonhallinnasta: napsauta mitä tahansa valintaa Filesissa hiiren oikealla painikkeella ja jaa se LocalSendilla.
 
-Omarchyn palomuuri on oletuksena suljettu lukuun ottamatta LocalSendin porttia, joten tämä toimii suoraan uudessa asennuksessa. Katso [tietoturva](48-security.md).
+SigmaOSn palomuuri on oletuksena suljettu lukuun ottamatta LocalSendin porttia, joten tämä toimii suoraan uudessa asennuksessa. Katso [tietoturva](48-security.md).
 
 ## LibreOffice
 
@@ -65,25 +65,25 @@ Käynnistät LibreOfficen sovelluskäynnistimestä (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) on Omarchyn oma äärimmäisen yksinkertainen esityssovellus. Esityksesi on yksi Markdown-tiedosto, jonka kuvat ja videot ovat sen vieressä: kirjoita jokainen dia elävän esikatselun alle, raahaa diat järjestykseen ja esitä sitten koko näytöllä tai vie PDF:ksi ja PowerPointiin. Se poimii jopa Omarchy-teemasi.
+[Hype](https://github.com/omacom/hype) on SigmaOSn oma äärimmäisen yksinkertainen esityssovellus. Esityksesi on yksi Markdown-tiedosto, jonka kuvat ja videot ovat sen vieressä: kirjoita jokainen dia elävän esikatselun alle, raahaa diat järjestykseen ja esitä sitten koko näytöllä tai vie PDF:ksi ja PowerPointiin. Se poimii jopa SigmaOS-teemasi.
 
 Käynnistät Hypen sovelluskäynnistimestä (`Super + Space`). Paina `?` sovelluksessa nähdäksesi kaikki pikanäppäimet.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) on Omarchyn oma äärimmäisen yksinkertainen tapa allekirjoittaa PDF:iä ja täyttää niitä. Sijoita tallennettu allekirjoituksesi, tekstiä ja tämän päivän päivämäärä minne tahansa sivulle ja tallenna sitten allekirjoitettu kopio alkuperäisen viereen. Katso ohjeet kohdasta [PDF-tiedostojen täyttäminen](27-filling-out-pdfs.md).
+[Signed](https://github.com/omacom/signed) on SigmaOSn oma äärimmäisen yksinkertainen tapa allekirjoittaa PDF:iä ja täyttää niitä. Sijoita tallennettu allekirjoituksesi, tekstiä ja tämän päivän päivämäärä minne tahansa sivulle ja tallenna sitten allekirjoitettu kopio alkuperäisen viereen. Katso ohjeet kohdasta [PDF-tiedostojen täyttäminen](27-filling-out-pdfs.md).
 
 Käynnistät Signedin sovelluskäynnistimestä (`Super + Space`) tai avaat sillä PDF:n tiedostonhallinnasta.
 
 ## Game Vibes
 
-Game Vibes, sovelluskäynnistimessä (`Super + Space`), on paikka, jossa Omarchyn pienet pelit asuvat: Checkmate, 3D-shakkipeli ystävää tai sisäänrakennettua vastustajaa vastaan; Cards, Klondike-pasianssi; Death Wish, pikselintarkka tasohyppely, jossa on kymmenen huonetta täynnä piikkejä ja sahoja; ja Neon Swarm, arcade-räiskintä. Jokainen on yksi verkkosivu, joka noudattaa teemaasi. Valitse yksi nuolilla ja `Enter`-näppäimellä ja palaa luetteloon pelin otsikkoruudusta `Esc`-näppäimellä tai `Q`-näppäimellä, kun peli on tauotettu. Se avautuu koko näytölle: `Super + F` tekee siitä ikkunan ja `Super + W` sulkee sen.
+Game Vibes, sovelluskäynnistimessä (`Super + Space`), on paikka, jossa SigmaOSn pienet pelit asuvat: Checkmate, 3D-shakkipeli ystävää tai sisäänrakennettua vastustajaa vastaan; Cards, Klondike-pasianssi; Death Wish, pikselintarkka tasohyppely, jossa on kymmenen huonetta täynnä piikkejä ja sahoja; ja Neon Swarm, arcade-räiskintä. Jokainen on yksi verkkosivu, joka noudattaa teemaasi. Valitse yksi nuolilla ja `Enter`-näppäimellä ja palaa luetteloon pelin otsikkoruudusta `Esc`-näppäimellä tai `Q`-näppäimellä, kun peli on tauotettu. Se avautuu koko näytölle: `Super + F` tekee siitä ikkunan ja `Super + W` sulkee sen.
 
-Myös agentilla tekemäsi pelit näkyvät täällä: valitse agenttipaneelista _Make something cool → Game_ ja kuvaile peli, tai nimeä Game Vibesissa jo oleva peli jatkaaksesi sen työstämistä. Agentti kopioi sen kansioon `~/Games/vibes`, jossa se on sinun muutettavissasi, ja avaa sen, kun se on valmis. Voit tehdä kopion itse komennolla `omarchy games vibes copy <game>`. Jonkun toisen jakama peli asentuu teeman tapaan: valitse _Install > Gaming > Game Vibes_ ja liitä sen git-osoite, tai suorita `omarchy games vibes install <git-repo-url>`. _Remove > Gaming_ poistaa pelin taas, ja _Update > Game Vibes Games_ hakee uudet versiot. Pelit lataavat three.js:n verkosta, joten ne tarvitsevat yhteyden käynnistyäkseen.
+Myös agentilla tekemäsi pelit näkyvät täällä: valitse agenttipaneelista _Make something cool → Game_ ja kuvaile peli, tai nimeä Game Vibesissa jo oleva peli jatkaaksesi sen työstämistä. Agentti kopioi sen kansioon `~/Games/vibes`, jossa se on sinun muutettavissasi, ja avaa sen, kun se on valmis. Voit tehdä kopion itse komennolla `sigmaos games vibes copy <game>`. Jonkun toisen jakama peli asentuu teeman tapaan: valitse _Install > Gaming > Game Vibes_ ja liitä sen git-osoite, tai suorita `sigmaos games vibes install <git-repo-url>`. _Remove > Gaming_ poistaa pelin taas, ja _Update > Game Vibes Games_ hakee uudet versiot. Pelit lataavat three.js:n verkosta, joten ne tarvitsevat yhteyden käynnistyäkseen.
 
 ## Omacalc
 
-[Omacalc](https://github.com/omacom-io/omacalc) on Omarchyn oma äärimmäisen yksinkertainen laskin, joka avautuu kelluvassa ikkunassa.
+[Omacalc](https://github.com/omacom-io/omacalc) on SigmaOSn oma äärimmäisen yksinkertainen laskin, joka avautuu kelluvassa ikkunassa.
 
 Käynnistät Omacalcin näppäimillä `Super + Shift + Q` (tai laskinnäppäimellä, jos näppäimistössäsi on sellainen).
 
@@ -91,11 +91,11 @@ Käynnistät Omacalcin näppäimillä `Super + Shift + Q` (tai laskinnäppäimel
 
 [Signal](https://signal.org/) on E2E-salatun viestinnän pioneeri ja erinomainen viestintävaihtoehto kaikille, jotka eivät haluaisi kulkea jonkin suuren teknologiakonglomeraatin kautta.
 
-Käynnistät Signalin näppäimillä `Super + Shift + G`. Se ei ole osa perusasennusta, joten kun painat sitä ensimmäisen kerran, Omarchy tarjoaa sen asentamista puolestasi (se on myös Omarchy-valikossa kohdassa _Install > Service_).
+Käynnistät Signalin näppäimillä `Super + Shift + G`. Se ei ole osa perusasennusta, joten kun painat sitä ensimmäisen kerran, SigmaOS tarjoaa sen asentamista puolestasi (se on myös SigmaOS-valikossa kohdassa _Install > Service_).
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) on Omarchyn oma äärimmäisen yksinkertainen kuvankatselin ja mediasoitin: yksi ikkuna valokuvillesi, videoillesi ja musiikillesi. Avaa valokuva, niin nuolinäppäimillä voit selata sen kansion loput sisällöt läpi, `N` ja `P` tekevät saman kaikelle sisällölle, ja `Ctrl + M` näyttää koko kansion ruudukkona. Se näyttää myös HEIC-, AVIF- ja JPEG XL -valokuvia ja jatkaa kaikessa pitkässä sisällössä siitä, mihin jäit.
+[Omaview](https://github.com/omacom/omaview) on SigmaOSn oma äärimmäisen yksinkertainen kuvankatselin ja mediasoitin: yksi ikkuna valokuvillesi, videoillesi ja musiikillesi. Avaa valokuva, niin nuolinäppäimillä voit selata sen kansion loput sisällöt läpi, `N` ja `P` tekevät saman kaikelle sisällölle, ja `Ctrl + M` näyttää koko kansion ruudukkona. Se näyttää myös HEIC-, AVIF- ja JPEG XL -valokuvia ja jatkaa kaikessa pitkässä sisällössä siitä, mihin jäit.
 
 Paina `F` koko näyttöä varten, `E` muokataksesi kuvaa Omasnapissa tai leikataksesi videota Omacutissa, `Ctrl + P` tulostaaksesi kuvan ja `Delete` siirtääksesi tiedoston roskakoriin (`Ctrl + Z` tuo sen takaisin). Paina `?` sovelluksessa nähdäksesi kaikki pikanäppäimet.
 
@@ -103,13 +103,13 @@ Käynnistät Omaviewin _Media Viewer_ -nimellä sovelluskäynnistimestä (`Super
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) on Omarchyn oma äärimmäisen yksinkertainen videoleikkuri. Kun sinun tarvitsee vain katkaista klipin alku ja loppu, se päihittää täyden videoeditorin käynnistämisen.
+[Omacut](https://github.com/omacom-io/omacut) on SigmaOSn oma äärimmäisen yksinkertainen videoleikkuri. Kun sinun tarvitsee vain katkaista klipin alku ja loppu, se päihittää täyden videoeditorin käynnistämisen.
 
 Käynnistät Omacutin sovelluskäynnistimestä (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) on Omarchyn oma äärimmäisen yksinkertainen verkkokameratallennin. Valitse kamerasi ja mikrofonisi kerran, paina sitten `Space` tallentaaksesi ja uudelleen tauottaaksesi ja jatkaaksesi samaa otosta. Se tallentaa aina kamerasi korkeimmalla tarkkuudella, ja siinä on reaaliaikainen mikrofonimittari, joten voit tarkistaa tasosi ennen aloittamista.
+[Monologue](https://github.com/omacom/monologue) on SigmaOSn oma äärimmäisen yksinkertainen verkkokameratallennin. Valitse kamerasi ja mikrofonisi kerran, paina sitten `Space` tallentaaksesi ja uudelleen tauottaaksesi ja jatkaaksesi samaa otosta. Se tallentaa aina kamerasi korkeimmalla tarkkuudella, ja siinä on reaaliaikainen mikrofonimittari, joten voit tarkistaa tasosi ennen aloittamista.
 
 Lopeta otos, niin se avautuu heti sisäänrakennetussa editorissa. Kaksoisnapsauta klippiä jakaaksesi sen, raahaa kahvoja leikataksesi jokaista palaa ja poista osat, joita et halua. Tallenna se sitten MP4:nä. Alkuperäinen tallenteesi säilytetään, kunnes hylkäät sen, joten voit aina palata ja leikata sen toisin.
 

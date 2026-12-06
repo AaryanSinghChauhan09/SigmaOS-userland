@@ -22,7 +22,7 @@
 
 已儲存的截圖預設會落在 `~/Pictures/Screenshots`，名稱如 `screenshot-2026-08-13_14-22-05-firefox.png`。設定 `OMASNAP_SCREENSHOT_DIR` 可以使用另一個目錄——請參閱[常見問題](46-faq.md)，了解工作階段環境變數該放在哪裡。Omasnap 會在儲存第一張截圖時建立該目錄。在 `~/.config/omasnap/omasnap.conf` 中設定 `[output] autosave = false` 可停用自動儲存；屆時擷取內容只會被複製，並在預覽中顯示 7 秒，你可以透過它的釘選按鈕或 `Ctrl + P` 讓它持續留在畫面上。
 
-從終端機執行 `omarchy screenshot` 會開啟同一個覆疊介面，你也可以選擇它的起始模式：`omarchy capture screenshot region`、`windows`、`fullscreen` 或 `scroll`。第二個參數為 `copy` 或 `save` 時，會將截圖直接送往該目的地。若要在輸出前編輯，使用 `omarchy screenshot --editor=overlay` 開啟全螢幕編輯器，或使用 `omarchy screenshot --editor=window` 在獨立視窗中編輯。
+從終端機執行 `sigmaos screenshot` 會開啟同一個覆疊介面，你也可以選擇它的起始模式：`sigmaos capture screenshot region`、`windows`、`fullscreen` 或 `scroll`。第二個參數為 `copy` 或 `save` 時，會將截圖直接送往該目的地。若要在輸出前編輯，使用 `sigmaos screenshot --editor=overlay` 開啟全螢幕編輯器，或使用 `sigmaos screenshot --editor=window` 在獨立視窗中編輯。
 
 ### 用鍵盤操作選取工具
 
@@ -41,9 +41,9 @@
 
 ## 螢幕錄影
 
-`Alt + Print Screen` 會開啟 _Trigger > Capture > Screenrecord_，它會詢問你要在音軌中收錄什麼：無音訊、桌面音訊、桌面加麥克風，或桌面加麥克風加網路攝影機。最後一個選項只有在你確實接上攝影機時才會出現。選好後，Omarchy 的錄影選取工具會讓你拖曳出一個區域，或點按某個視窗或螢幕。
+`Alt + Print Screen` 會開啟 _Trigger > Capture > Screenrecord_，它會詢問你要在音軌中收錄什麼：無音訊、桌面音訊、桌面加麥克風，或桌面加麥克風加網路攝影機。最後一個選項只有在你確實接上攝影機時才會出現。選好後，SigmaOS 的錄影選取工具會讓你拖曳出一個區域，或點按某個視窗或螢幕。
 
-錄影使用 gpu-screen-recorder 執行，它以 GPU 編碼、速度為 60fps，必要時會改用 CPU；在它不支援的 GPU 上，例如 Apple Silicon 的 GPU，Omarchy 則改用 wf-recorder 錄影。成果是位於 `~/Videos` 的 MP4，名稱為 `screenrecording-2026-08-13_14-22-05.mp4`。設定 `OMARCHY_SCREENRECORD_DIR` 可以變更這個位置——但請注意，它與截圖目錄不同，這個目錄必須事先存在，否則錄影會拒絕開始。
+錄影使用 gpu-screen-recorder 執行，它以 GPU 編碼、速度為 60fps，必要時會改用 CPU；在它不支援的 GPU 上，例如 Apple Silicon 的 GPU，SigmaOS 則改用 wf-recorder 錄影。成果是位於 `~/Videos` 的 MP4，名稱為 `screenrecording-2026-08-13_14-22-05.mp4`。設定 `SIGMAOS_SCREENRECORD_DIR` 可以變更這個位置——但請注意，它與截圖目錄不同，這個目錄必須事先存在，否則錄影會拒絕開始。
 
 錄影時，列上會出現一個小指示器。點按它即可停止。你也可以再次按下 `Alt + Print Screen`，或使用 _Trigger > Capture > Screenrecord_ 下的 _Stop Screenrecording_ 項目來停止；該項目只在確實有東西正在錄影時才會出現。
 
@@ -60,7 +60,7 @@
 
 共有三種大小——小、中、大——熱鍵可在它們之間逐級切換。預設為中。它們與錄影畫面成比例，因此無論你錄的是 1080p 螢幕還是 6K 螢幕，攝影機都會佔據畫面中相同的比例。而如果你錄的是某個區域而非整個顯示器，覆疊畫面會錨定在該區域的角落而非螢幕的角落，因此會一直留在鏡頭內。
 
-你也可以直接用 `omarchy-capture-webcam-resize small` 呼叫它，或用 `reset` 回到中。
+你也可以直接用 `sigmaos-capture-webcam-resize small` 呼叫它，或用 `reset` 回到中。
 
 ## 文字、QR 碼與顏色
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ 對 QR 碼也玩同樣的把戲。選取含有該�
 
 圖片可轉成 jpg 或 png 的高、中、低三檔，寬度上限分別為 3160、2160 和 1080 像素。影片可轉成 mp4 或動畫 gif 的 4k、1080p 或 720p。轉換後的檔案會寫在原始檔案旁邊，名稱中帶有解析度——`demo-1080p.mp4`——其路徑則以檔案 URI 的形式複製到剪貼簿，因此你可以直接將它貼到接受檔案拖放的應用程式中。
 
-如果你已經知道自己要什麼，它也可以從終端機運作：`omarchy transcode ~/Videos/demo.mov mp4 1080p`。還有 `omarchy transcode ascii`，它會將一張圖片變成 ASCII 藝術——這個功能主要用於[品牌形象](41-branding.md)。
+如果你已經知道自己要什麼，它也可以從終端機運作：`sigmaos transcode ~/Videos/demo.mov mp4 1080p`。還有 `sigmaos transcode ascii`，它會將一張圖片變成 ASCII 藝術——這個功能主要用於[品牌形象](41-branding.md)。
 
 ## 傳送到其他地方
 

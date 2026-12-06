@@ -1,8 +1,8 @@
 # Tema
 
-Omarchy disertakan dengan dua puluh tiga tema yang cantik. Anda boleh memilih antaranya melalui _Penampilan > Tema_ dalam Menu Omarchy (`Super + Space`) atau terus ke pemilih tema menggunakan `Super + Ctrl + T`.
+SigmaOS disertakan dengan dua puluh tiga tema yang cantik. Anda boleh memilih antaranya melalui _Penampilan > Tema_ dalam Menu SigmaOS (`Super + Space`) atau terus ke pemilih tema menggunakan `Super + Ctrl + T`.
 
-Setiap tema menggayakan desktop, terminal, neovim, skrin aktiviti (btop), pelayar anda (Chrome, Chromium, Edge atau Brave), dan keseluruhan shell Omarchy: bar atas, menu, pemberitahuan, OSD, dan skrin kunci. (Untuk Obsidian, anda mesti memilih tema Omarchy secara manual melalui _Penampilan > Tema_ di dalam aplikasi).
+Setiap tema menggayakan desktop, terminal, neovim, skrin aktiviti (btop), pelayar anda (Chrome, Chromium, Edge atau Brave), dan keseluruhan shell SigmaOS: bar atas, menu, pemberitahuan, OSD, dan skrin kunci. (Untuk Obsidian, anda mesti memilih tema SigmaOS secara manual melalui _Penampilan > Tema_ di dalam aplikasi).
 
 Tema mempunyai set imej latar yang boleh anda pilih antaranya menggunakan `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Ikon dalam pelancar aplikasi dan dock dilukis dalam warna tema anda, jadi ikon t
 - _Arcade_ melukis aplikasi yang sama sebagai seni piksel 8-bit, seperti yang dilakukan oleh konsol permainan lama.
 - _Original_ menunjukkan setiap aplikasi dengan ikon yang diberikan oleh pembuatnya.
 
-Anda boleh memasang set ikon yang dibuat oleh orang lain dengan _Pasang > Gaya > Ikon_ (atau `omarchy icons install <git url>`), dan mengalih keluarnya semula di bawah _Alih Keluar > Ikon_. _Kemas Kini > Ikon Tambahan_ mengambil versi terkini set yang telah anda pasang.
+Anda boleh memasang set ikon yang dibuat oleh orang lain dengan _Pasang > Gaya > Ikon_ (atau `sigmaos icons install <git url>`), dan mengalih keluarnya semula di bawah _Alih Keluar > Ikon_. _Kemas Kini > Ikon Tambahan_ mengambil versi terkini set yang telah anda pasang.
 
-Untuk membuat set anda sendiri, letakkan ikon anda di `~/.config/omarchy/icons/<name>/`, satu fail untuk setiap aplikasi, dinamakan sempena baris `Icon=` dalam fail `.desktop` aplikasi tersebut. Fail yang berakhir dengan `.svg` ditunjukkan sebagaimana adanya. Fail yang berakhir dengan `.svg.tpl` dilukis dalam warna tema: tulis `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` atau `{{ icon_shadow }}` di tempat warna sepatutnya diletakkan. Set lalai di `/usr/share/omarchy/icons/papercraft/` ialah tempat yang baik untuk bermula. Tambahkan `preview.png` untuk menunjukkan set anda dalam pemilih; tanpanya, Omarchy melukis pratonton daripada ikon anda. Untuk menukar satu ikon daripada set lalai, letakkan versi anda di `~/.config/omarchy/icons/papercraft/`.
+Untuk membuat set anda sendiri, letakkan ikon anda di `~/.config/sigmaos/icons/<name>/`, satu fail untuk setiap aplikasi, dinamakan sempena baris `Icon=` dalam fail `.desktop` aplikasi tersebut. Fail yang berakhir dengan `.svg` ditunjukkan sebagaimana adanya. Fail yang berakhir dengan `.svg.tpl` dilukis dalam warna tema: tulis `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` atau `{{ icon_shadow }}` di tempat warna sepatutnya diletakkan. Set lalai di `/usr/share/sigmaos/icons/papercraft/` ialah tempat yang baik untuk bermula. Tambahkan `preview.png` untuk menunjukkan set anda dalam pemilih; tanpanya, SigmaOS melukis pratonton daripada ikon anda. Untuk menukar satu ikon daripada set lalai, letakkan versi anda di `~/.config/sigmaos/icons/papercraft/`.
 
 ### Buka kunci
 

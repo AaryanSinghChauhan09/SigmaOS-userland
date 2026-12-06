@@ -1,29 +1,29 @@
-# Omarchy pada...
+# SigmaOS pada...
 
 ### Mac Apple Silicon
 
-Omarchy untuk Apple Silicon berjalan pada Mac M1, M2 dan M3 dan dipasang di sebelah macOS. Lihat [Omarchy untuk Apple Silicon](44-mac-support.md#omarchy-for-apple-silicon) dalam bab sokongan Mac.
+SigmaOS untuk Apple Silicon berjalan pada Mac M1, M2 dan M3 dan dipasang di sebelah macOS. Lihat [SigmaOS untuk Apple Silicon](44-mac-support.md#sigmaos-for-apple-silicon) dalam bab sokongan Mac.
 
-### Cuba Omarchy pada Mac
+### Cuba SigmaOS pada Mac
 
-[Try Omarchy](https://github.com/omacom/try-omarchy) menjalankan Omarchy dalam mesin maya pada mana-mana Mac Apple Silicon dengan macOS 15 atau lebih baharu, tanpa perlu membuat partition atau memasang apa-apa di sebelah macOS.
+[Try SigmaOS](https://github.com/omacom/try-sigmaos) menjalankan SigmaOS dalam mesin maya pada mana-mana Mac Apple Silicon dengan macOS 15 atau lebih baharu, tanpa perlu membuat partition atau memasang apa-apa di sebelah macOS.
 
 ### VirtualBox
 
-VirtualBox ialah pelari VM yang popular. [Anda juga boleh menjalankan Omarchy di dalamnya](https://github.com/omacom/omarchy/discussions/176). Tetapi prestasinya mungkin tidak begitu baik.
+VirtualBox ialah pelari VM yang popular. [Anda juga boleh menjalankan SigmaOS di dalamnya](https://github.com/omacom/omarchy/discussions/176). Tetapi prestasinya mungkin tidak begitu baik.
 
 ### VMware Workstation pada Windows 11
 
-Satu lagi pelari VM yang popular untuk Windows. [Omarchy juga telah disediakan di dalamnya](https://github.com/omacom/omarchy/discussions/572).
+Satu lagi pelari VM yang popular untuk Windows. [SigmaOS juga telah disediakan di dalamnya](https://github.com/omacom/omarchy/discussions/572).
 
 ### Steam Deck
 
-Steam Deck berjalan pada Arch, yang bermaksud anda boleh menjalankan Omarchy pada Steam Deck anda. Altynbek Orumbayev mempunyai [skrip persediaan penuh dan penjelasan tentang cara melakukannya](https://github.com/aorumbayev/deckarchy). Bukankah itu hebat!
+Steam Deck berjalan pada Arch, yang bermaksud anda boleh menjalankan SigmaOS pada Steam Deck anda. Altynbek Orumbayev mempunyai [skrip persediaan penuh dan penjelasan tentang cara melakukannya](https://github.com/aorumbayev/deckarchy). Bukankah itu hebat!
 
 ### NixOS
 
-Omarchy sebenarnya ialah Arch + Hyprland, tetapi Henry Sipp telah [memindahkan teras persediaan ini kepada NixOS](https://github.com/henrysipp/omarchy-nix). Jadi jika anda sudah terpikat dengan Nix, inilah titik permulaan yang baik. Ia mungkin atau mungkin tidak terus dikemas kini dengan perubahan Omarchy terkini, tetapi ia tetap agak hebat!
+SigmaOS sebenarnya ialah Arch + Hyprland, tetapi Henry Sipp telah [memindahkan teras persediaan ini kepada NixOS](https://github.com/henrysipp/sigmaos-nix). Jadi jika anda sudah terpikat dengan Nix, inilah titik permulaan yang baik. Ia mungkin atau mungkin tidak terus dikemas kini dengan perubahan SigmaOS terkini, tetapi ia tetap agak hebat!
 
 ### Sesuatu yang lain!
 
-Jika anda cuba menjalankan Omarchy pada konfigurasi yang bukan lalai, anda patut menyertai saluran #omarchy-on-other di [Discord komuniti kami](https://discord.gg/tXFUdasqhY).
+Jika anda cuba menjalankan SigmaOS pada konfigurasi yang bukan lalai, anda patut menyertai saluran #sigmaos-on-other di [Discord komuniti kami](https://discord.gg/tXFUdasqhY).

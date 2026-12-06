@@ -10,7 +10,7 @@ Kartochkalar o'zi olib kelganini taklif qiladi: tasdiqlash kodlari uchun _Kodni 
 
 `Super + ,` eng yangi bildirishnomani yopadi yoki u shunday imkoniyatni taklif qilsa, u ko'rsatgan narsani ochadi, `Super + Alt + ,` faqat oxirgisini yopadi, `Super + Shift + ,` hammasini yopadi va `Super + Shift + Alt + ,` tarixni ochadi. Ulardan sichqonchasiz foydalanish uchun `Super + Ctrl + ,` ni bosing. Eng yangi bildirishnoma tanlanadi va uning tugmalari raqamlanadi: birini ishlatish uchun raqamni bosing, bildirishnomani bosish uchun `Enter` ni, bildirishnomalar orasida harakatlanish uchun `↑` va `↓` ni, bittasini yopish uchun `Delete` ni va klaviaturani qaytarib berish uchun `Esc` ni bosing. U bir necha soniya harakatsizlikdan keyin o'zi ham qo'yib yuboradi.
 
-Bildirishnomalarni ovozsiz qilish ularni ushlab turadi, bundan Omarchy'ning o'z tasdiqlari, favqulodda ogohlantirishlar va siz bir zum oldin so'ragan tasdiqlash kodlari mustasno. Oxirgi bir nechtasini, ushlab turilgan bo'ladimi yoki yo'qmi, `Super + Shift + Alt + ,` bilan ekranga qaytaring. Tarix bir kun saqlanadi.
+Bildirishnomalarni ovozsiz qilish ularni ushlab turadi, bundan SigmaOS'ning o'z tasdiqlari, favqulodda ogohlantirishlar va siz bir zum oldin so'ragan tasdiqlash kodlari mustasno. Oxirgi bir nechtasini, ushlab turilgan bo'ladimi yoki yo'qmi, `Super + Shift + Alt + ,` bilan ekranga qaytaring. Tarix bir kun saqlanadi.
 
 ## Tezkor tugmalar xabarnomalari
 
@@ -26,7 +26,7 @@ Bildirishnomalarni ovozsiz qilish ularni ushlab turadi, bundan Omarchy'ning o'z 
 
  ![notice-weather](images/notice-weather.webp)
 
-Joylashuv IP manzilingiz bo'yicha aniqlanadi, bu odatda yetarlicha yaqin chiqadi, lekin har doim ham emas. Uni `omarchy weather location --set Malibu` bilan aniq belgilab qo'yishingiz yoki koordinatalarni qo'shib, mutlaqo aniq qilishingiz mumkin: `omarchy weather location --set Malibu 34.0259,-118.7798`. Qayerda deb o'ylayotganini ko'rish uchun `omarchy weather location` ni alohida ishga tushiring, avtomatik aniqlashga qaytish uchun esa `--clear` dan foydalaning.
+Joylashuv IP manzilingiz bo'yicha aniqlanadi, bu odatda yetarlicha yaqin chiqadi, lekin har doim ham emas. Uni `sigmaos weather location --set Malibu` bilan aniq belgilab qo'yishingiz yoki koordinatalarni qo'shib, mutlaqo aniq qilishingiz mumkin: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Qayerda deb o'ylayotganini ko'rish uchun `sigmaos weather location` ni alohida ishga tushiring, avtomatik aniqlashga qaytish uchun esa `--clear` dan foydalaning.
 
 ### Batareya
 

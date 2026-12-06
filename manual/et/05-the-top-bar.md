@@ -1,14 +1,14 @@
 # Ülemine riba
 
-Ekraani ülaosas olev riba on Omarchy riba. See ei ole külge poltitud olekuriba, vaid osa Omarchy kestast, ühest pikaajalisest Quickshell protsessist, mis joonistab ka menüü, teavitused, OSD hüpikud ja lukustuskuva. Seepärast sobitub see teemalt täiuslikult kõige muuga ja paneel avaneb kohe, selle asemel et uut rakendust käivitada.
+Ekraani ülaosas olev riba on SigmaOS riba. See ei ole külge poltitud olekuriba, vaid osa SigmaOS kestast, ühest pikaajalisest Quickshell protsessist, mis joonistab ka menüü, teavitused, OSD hüpikud ja lukustuskuva. Seepärast sobitub see teemalt täiuslikult kõige muuga ja paneel avaneb kohe, selle asemel et uut rakendust käivitada.
 
 See on ka ainus töölaua osa, mis on alati ekraanil, nii et tasub teada, mida kõik need väikesed glüüfid teevad.
 
 ## Mis sellel vaikimisi on
 
-Ribal on kolm jaotist. Vasakul istub Omarchy logo (menüükäivitaja) ja tööalade näitajad. Keskel on olekunäitajad, kell, Elsewhen (maailmakell), ilm ja Omarchy värskendusmärk. Paremal: süsteemisalv, klaviatuuripaigutus (kui on seadistatud rohkem kui üks paigutus või sisestusmeetod), agendid, bluetooth, võrk, heli, ekraan ja toide.
+Ribal on kolm jaotist. Vasakul istub SigmaOS logo (menüükäivitaja) ja tööalade näitajad. Keskel on olekunäitajad, kell, Elsewhen (maailmakell), ilm ja SigmaOS värskendusmärk. Paremal: süsteemisalv, klaviatuuripaigutus (kui on seadistatud rohkem kui üks paigutus või sisestusmeetod), agendid, bluetooth, võrk, heli, ekraan ja toide.
 
-Mõned neist ilmuvad ainult siis, kui neil on midagi öelda. Klaviatuuripaigutus ilmub ainult siis, kui oled seadistanud rohkem kui ühe paigutuse või sisestusmeetodi. Värskendusmärk ilmub ainult siis, kui Omarchy värskendus ootab.
+Mõned neist ilmuvad ainult siis, kui neil on midagi öelda. Klaviatuuripaigutus ilmub ainult siis, kui oled seadistanud rohkem kui ühe paigutuse või sisestusmeetodi. Värskendusmärk ilmub ainult siis, kui SigmaOS värskendus ootab.
 
 ## Klõpsamine
 
@@ -16,7 +16,7 @@ Peaaegu iga vidin teeb vasaku, parema ja keskmise klõpsu korral midagi ning mit
 
 | Vidin | Vasak | Parem | Keskmine / kerimine |
 | --- | --- | --- | --- |
-| Menüü | Omarchy menüü | Uus terminal | — |
+| Menüü | SigmaOS menüü | Uus terminal | — |
 | Tööalad | Fokuseeri see tööala sellel monitoril | — | Kerimine: järgmine/eelmine tööala |
 | Kell | Kalendri hüpik | Vaheta sildiformaati tsükliliselt | Keskmine: ajavööndi valija |
 | Maailmakell | Maailmakella paneel | Värskenda | Keskmine: värskenda |
@@ -30,7 +30,7 @@ Peaaegu iga vidin teeb vasaku, parema ja keskmise klõpsu korral midagi ning mit
 | Meedia | Esita/peata | Albumikaane hüpik | Keskmine: järgmine · kerimine: eelmine/järgmine |
 | Agendid | Agentide paneel | Käivita oma agent | Keskmine: värskenda kasutust |
 | Salv | Hõlju, et sahtel paljastada | Paremklõps noolel, et hallata | — |
-| Omarchy värskendus | Käivita värskendus | — | — |
+| SigmaOS värskendus | Käivita värskendus | — | — |
 
 Kõik selles tabelis ei ole sinu ribal karbist võttes. Meediavidin (MPRIS praegu mängitav, koos keriva loo ja esitajaga) ja mikrofonividin on mõlemad sisse ehitatud, kuid vaikimisi välja lülitatud — lisa need soovi korral, nagu allpool kirjeldatud.
 
@@ -68,7 +68,7 @@ Iga paneel võtab vastu nii klaviatuuri kui ka hiire: nooled liigutavad, Return 
 
 Kaks vidinat ilmuvad ribale alles siis, kui installid vastava teenuse **Install → Service** alt, ja mõlemat tasub tunda, sest need teevad rohkem kui lihtsalt olekut näitavad.
 
-**Tailscale** paneel ühendab tailnetiga ja katkestab sellega ühenduse, vahetab kontode vahel ja valib väljundsõlme (selles loendis ilmuvad nii sinu enda masinad kui ka Mullvad piirkonnad). See sirbib ka sinu masinaid — ja kui üks on valitud, saadab `s` sellele Taildropi kaudu faile, mis on kiireim viis faili telefoni või teise sülearvutisse liigutamiseks. `c` kopeerib masina IP, `n` selle nime ja `d` selle täieliku DNS nime. Igal masina real on ka saatmisnupp, kui eelistad klõpsata. Sama asi terminalist on `omarchy tailscale send <machine> [file...]`.
+**Tailscale** paneel ühendab tailnetiga ja katkestab sellega ühenduse, vahetab kontode vahel ja valib väljundsõlme (selles loendis ilmuvad nii sinu enda masinad kui ka Mullvad piirkonnad). See sirbib ka sinu masinaid — ja kui üks on valitud, saadab `s` sellele Taildropi kaudu faile, mis on kiireim viis faili telefoni või teise sülearvutisse liigutamiseks. `c` kopeerib masina IP, `n` selle nime ja `d` selle täieliku DNS nime. Igal masina real on ka saatmisnupp, kui eelistad klõpsata. Sama asi terminalist on `sigmaos tailscale send <machine> [file...]`.
 
 **Dropbox** paneel tegeleb sisselogimisega, näitab, kui palju salvestusruumi oled kasutanud, ja loetleb hiljuti sünkroonitud faile.
 
@@ -95,19 +95,19 @@ Kui eelistad menüüst valida, on **Appearance → Menu Bar** all asukoht ja **B
 Samadel asjadel on käsud, mis on see, mida soovid [dotfiles](31-dotfiles.md) seadistuse jaoks:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Vidina täielikuks lisamiseks või eemaldamiseks kasuta pluginakäske. `omarchy plugin list` prindib iga vidina, mida kest teab, koos selle id-ga, ja seejärel:
+Vidina täielikuks lisamiseks või eemaldamiseks kasuta pluginakäske. `sigmaos plugin list` prindib iga vidina, mida kest teab, koos selle id-ga, ja seejärel:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## Riba peitmine
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Konfiguratsioonifail
 
-Kõik see on salvestatud `~/.config/omarchy/shell.json` faili `bar` võtme alla. Siin on kärbitud versioon:
+Kõik see on salvestatud `~/.config/sigmaos/shell.json` faili `bar` võtme alla. Siin on kärbitud versioon:
 
 ```json
 {
@@ -125,20 +125,20 @@ Kõik see on salvestatud `~/.config/omarchy/shell.json` faili `bar` võtme alla.
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Iga vidin on üks kirje ühes viiest paigutusmassiivist ja selle seaded asuvad sellel kirjel reasiseselt — eraldi seadete faili ei ole ja `config` alamobjekti ei ole. Kella `format`, `formatAlt` (see, millele paremklõps tsükliliselt vahetab) ja `verticalFormat` elavad kõik otse seal `{ "id": "omarchy.clock" }` peal.
+Iga vidin on üks kirje ühes viiest paigutusmassiivist ja selle seaded asuvad sellel kirjel reasiseselt — eraldi seadete faili ei ole ja `config` alamobjekti ei ole. Kella `format`, `formatAlt` (see, millele paremklõps tsükliliselt vahetab) ja `verticalFormat` elavad kõik otse seal `{ "id": "sigmaos.clock" }` peal.
 
 `center` on riba keskosas olev kast: kõik selle sees on ekraanil ühe rühmana keskel. `centerBegin` ja `centerEnd` ripuvad kasti mõlemal küljel, mistõttu kell püsib täpselt keskel isegi siis, kui ilm ja värskendusmärk tulevad ja lähevad. Pane `center` alla rohkem kui üks vidin ja need on koos keskel; jäta see tühjaks ja `centerBegin` ja `centerEnd` kohtuvad riba keskel.
 
-Üks reegel, mis tasub endale selgeks teha: **kui sul on oma `shell.json`, on see kanoniline**. Kuni sa midagi ei kohanda, loeb kest Omarchy vaikefaili. Hetkel, kui lohistad vidinat, käivitad `omarchy bar` või redigeerid faili ise, kuulub see sulle — sügavat ühendamist ei toimu, nii et tulevaste Omarchy väljalasete uued vaikimisi vidinad ei ilmu sinu ribale automaatselt. `omarchy bar defaults` paneb tarnitud paigutuse tagasi, kui iganes soovid puhtalt lehelt alustada.
+Üks reegel, mis tasub endale selgeks teha: **kui sul on oma `shell.json`, on see kanoniline**. Kuni sa midagi ei kohanda, loeb kest SigmaOS vaikefaili. Hetkel, kui lohistad vidinat, käivitad `sigmaos bar` või redigeerid faili ise, kuulub see sulle — sügavat ühendamist ei toimu, nii et tulevaste SigmaOS väljalasete uued vaikimisi vidinad ei ilmu sinu ribale automaatselt. `sigmaos bar defaults` paneb tarnitud paigutuse tagasi, kui iganes soovid puhtalt lehelt alustada.
 
 Sama fail hoiab ka sinu jõudeaja ajastusi ülemisel tasemel, väljaspool `bar` võtit: `idle.screensaver` ja `idle.lock`, mõlemad sekundites alates jõudeolekusse minekust. Nii käivitub vaikimisi ekraanisäästja 150 sekundi pärast ja lukk 300 sekundi pärast.

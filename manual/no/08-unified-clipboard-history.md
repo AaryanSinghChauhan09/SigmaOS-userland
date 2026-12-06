@@ -2,7 +2,7 @@
 
 Vanligvis på Linux må du bruke `Ctrl + Shift + C/V` for å kopiere og lime inn i terminalen og `Ctrl + C/V` for å gjøre det alle andre steder. Det er vanskelig å venne seg til for alle som ikke er født og oppvokst på Linux! Det er også overgangen fra Super til Ctrl, hvis du kommer fra Mac.
 
-Omarchy løser begge problemene med enhetlige hurtigtaster for utklippstavlen som fungerer (nesten) overalt. De er:
+SigmaOS løser begge problemene med enhetlige hurtigtaster for utklippstavlen som fungerer (nesten) overalt. De er:
 
 | Hurtigtast | Handling |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Bruk `Super + A`, deretter `Super + C` for å kopiere alt i et fokusert tekstfel
 
 ### Utklippstavlehistorikk
 
-Utklippstavlehistorikken leveres av Omarchy-skallet og fungerer for både tekst og bilder. Du åpner den med `Super + Ctrl + V` og velger oppføringen med Retur, som limer den rett inn i appen du var i. Bruk `Shift + Return` for bare å kopiere den til utklippstavlen, `Alt + Return` for å åpne den, `Delete` for å fjerne den fra historikken og `Shift + Delete` for å tømme hele historikken.
+Utklippstavlehistorikken leveres av SigmaOS-skallet og fungerer for både tekst og bilder. Du åpner den med `Super + Ctrl + V` og velger oppføringen med Retur, som limer den rett inn i appen du var i. Bruk `Shift + Return` for bare å kopiere den til utklippstavlen, `Alt + Return` for å åpne den, `Delete` for å fjerne den fra historikken og `Shift + Delete` for å tømme hele historikken.
 
  ![clipboard-history](images/clipboard-history.webp)
 

@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Palkki näyttää nykyisen näppäimistöasettelusi automaattisesti, kun olet m�
 Napsauta palkin kelloa hiiren oikealla painikkeella selataksesi yleisiä muotoja, mukaan lukien 12-tuntiset muodot. Voit asettaa muodon myös suoraan:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Tämä näyttää ajan muodossa sunnuntai 10:55 AM.
 
 ### Miten vaihdan aikavyöhykkeeni?
 
-Aja Omarchy-valikossa _Setup > Region > Timezone_ ja valitse luettelosta. Jos aikavyöhyke on oikea mutta kello itse on ajautunut väärään aikaan, _Update > Time_ käynnistää ajansynkronoinnin uudelleen puolestasi.
+Aja SigmaOS-valikossa _Setup > Region > Timezone_ ja valitse luettelosta. Jos aikavyöhyke on oikea mutta kello itse on ajautunut väärään aikaan, _Update > Time_ käynnistää ajansynkronoinnin uudelleen puolestasi.
 
 ### Miten vaihdan DNS-asetuksiani, jaan Wi-Fi-yhteyteni tai tarkistan yhteysnopeuteni?
 
@@ -36,7 +36,7 @@ Ne kaikki löytyvät kohdasta [verkko](35-networking.md).
 
 ### Miten tarkistan, kuinka nopea levyni on?
 
-_Trigger > Speed Test > Disk Speed Test_ mittaa aseman reaaliaikaisen luku- ja kirjoitusnopeuden, tai käytä päätteessä komentoa `omarchy disk speedtest`.
+_Trigger > Speed Test > Disk Speed Test_ mittaa aseman reaaliaikaisen luku- ja kirjoitusnopeuden, tai käytä päätteessä komentoa `sigmaos disk speedtest`.
 
 ### Miten lisään tulostimen?
 
@@ -56,15 +56,15 @@ Tallennetut kuvakaappaukset menevät oletuksena kansioon `~/Pictures/Screenshots
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Voit tehdä saman näyttötallenteille käyttämällä muuttujaa `OMARCHY_SCREENRECORD_DIR`.
+Voit tehdä saman näyttötallenteille käyttämällä muuttujaa `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap luo kuvakaappaushakemistonsa automaattisesti. Luo näyttötallenteiden hakemisto itse ja käynnistä sitten Omarchy uudelleen, jotta kumpikin ympäristömuutos tulee voimaan.
+Omasnap luo kuvakaappaushakemistonsa automaattisesti. Luo näyttötallenteiden hakemisto itse ja käynnistä sitten SigmaOS uudelleen, jotta kumpikin ympäristömuutos tulee voimaan.
 
 ### Miten saan kaiuttimet + web-kameran toimimaan Apple Studio Display -näytössäni?
 
 Luulisi, että kaiken pitäisi toimia vain kytkemällä USB C, mutta valitettavasti näin ei ole. Ratkaisu, jonka olen löytänyt toimivan luotettavasti, on käyttää [WJESOG DisplayPort + USB-A => USB-C -kaapelia](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Sitten kaiuttimet ja web-kamera toimivat kuin unelma.
 
-Muista, että Omarchyssä on sisäänrakennettu kirkkauden säätö Apple-näytöille (sekä Studio että XDR) tavallisilla näppäimistön kirkkauspainikkeilla.
+Muista, että SigmaOSssä on sisäänrakennettu kirkkauden säätö Apple-näytöille (sekä Studio että XDR) tavallisilla näppäimistön kirkkauspainikkeilla.
 
 ### Miten pääsen eroon kaikista ylimääräisistä ohjelmistoista?
 
@@ -72,7 +72,7 @@ Jos et halua ohjelmia kuten Obsidian tai LibreOffice tai mitään muuta esiasenn
 
 Aja _Remove > Package_ nähdäksesi jokaisen asennetun paketin. Sitten voit valita tab-näppäimellä minkä tahansa paketin, jonka haluat poistaa, ja aloittaa kaiken valitsemasi poistamisen return-näppäimellä.
 
-Ja voit käyttää Omarchy-valikon kohtaa _Remove > Web App_ poistaaksesi minkä tahansa esiasennetuista verkko-sovelluksista, joita et halua.
+Ja voit käyttää SigmaOS-valikon kohtaa _Remove > Web App_ poistaaksesi minkä tahansa esiasennetuista verkko-sovelluksista, joita et halua.
 
 Tai aja _Remove > Preinstalls_ lakaistaksesi kaikki esiasennetut lisät — verkko-sovellukset, TUI:t ja valinnaiset sovellukset — yhdellä kertaa. Niitä käynnistäneet pikanäppäimet katoavat niiden mukana, joten sinulle jää puhdas pohja sidonnoille, jotka voit täyttää omillasi tiedostossa `~/.config/hypr/bindings.lua`.
 

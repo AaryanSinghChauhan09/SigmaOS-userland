@@ -1,5 +1,5 @@
 #!/bin/bash
 
-# omarchy:summary=Show the current battery status notification
+# sigmaos:summary=Show the current battery status notification
 
-omarchy-notification-send -g 󰁹 -u low "$(omarchy-battery-status)"
+sigmaos-notification-send -g 󰁹 -u low "$(sigmaos-battery-status)"

@@ -2,7 +2,7 @@
 
 Odatda Linux'da terminalda nusxa ko'chirib joylashtirish uchun `Ctrl + Shift + C/V`, boshqa hamma joyda esa buni qilish uchun `Ctrl + C/V` kerak bo'ladi. Linux'da tug'ilib o'smagan har bir kishi uchun bunga o'rganish qiyin! Mac'dan kelayotgan bo'lsangiz, Super'dan Ctrl'ga o'tish ham xuddi shunday.
 
-Omarchy bu ikkala muammoni ham (deyarli) hamma joyda ishlaydigan yagona bufer tezkor tugmalari bilan hal qiladi. Ular quyidagilar:
+SigmaOS bu ikkala muammoni ham (deyarli) hamma joyda ishlaydigan yagona bufer tezkor tugmalari bilan hal qiladi. Ular quyidagilar:
 
 | Tezkor tugma | Buyruq |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Fokusdagi matn maydonidagi yoki `Ctrl + A` ni qo'llab-quvvatlaydigan boshqa ilov
 
 ### Bufer tarixi
 
-Bufer tarixini Omarchy qobig'i taqdim etadi va u ham matn, ham rasmlar uchun ishlaydi. Uni `Super + Ctrl + V` bilan chaqirasiz va yozuvni Return bilan tanlaysiz, shunda u to'g'ridan-to'g'ri siz bo'lgan ilovaga joylashtiriladi. Uni faqat buferga nusxa ko'chirish uchun `Shift + Return` ni, uni ochish uchun `Alt + Return` ni, uni tarixdan o'chirish uchun `Delete` ni, butun tarixni tozalash uchun esa `Shift + Delete` ni ishlating.
+Bufer tarixini SigmaOS qobig'i taqdim etadi va u ham matn, ham rasmlar uchun ishlaydi. Uni `Super + Ctrl + V` bilan chaqirasiz va yozuvni Return bilan tanlaysiz, shunda u to'g'ridan-to'g'ri siz bo'lgan ilovaga joylashtiriladi. Uni faqat buferga nusxa ko'chirish uchun `Shift + Return` ni, uni ochish uchun `Alt + Return` ni, uni tarixdan o'chirish uchun `Delete` ni, butun tarixni tozalash uchun esa `Shift + Delete` ni ishlating.
 
  ![clipboard-history](images/clipboard-history.webp)
 

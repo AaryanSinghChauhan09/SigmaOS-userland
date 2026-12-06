@@ -8,7 +8,7 @@ Jedes Tastenkürzel liegt auf einer Ebene, die durch seine Modifikatortasten bes
 
 | Plane | What lives there | Examples |
 | --- | --- | --- |
-| `Super + key` | Das System: Fenster, Arbeitsbereiche, Layouts und Kernmenüs | `Super + Space` Omarchy-Menü, `Super + W` Fenster schließen, `Super + F` Vollbild |
+| `Super + key` | Das System: Fenster, Arbeitsbereiche, Layouts und Kernmenüs | `Super + Space` SigmaOS-Menü, `Super + W` Fenster schließen, `Super + F` Vollbild |
 | `Super + Shift + key` | Apps | `Super + Shift + B` Browser, `Super + Shift + E` E-Mail, `Super + Shift + N` Editor |
 | `Super + Ctrl + key` | Panels und Systemmenüs | `Super + Ctrl + A` Audio, `Super + Ctrl + N` Netzwerk, `Super + Ctrl + C` Aufnahme-Menü |
 | `Super + Ctrl + Alt + key` | Schnelle Aktionen und Hinweise | `Super + Ctrl + Alt + T` Uhrzeit anzeigen, `Super + Ctrl + Alt + B` Akku, `Super + Ctrl + Alt + C` Screenshot |
@@ -34,7 +34,7 @@ Wenn dir ein Standard nicht passt (sagen wir, du willst `Super + Shift + S` für
 
 | Hotkey                  | Function              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy-Menü (Apps und alles andere)    |
+| `Super + Space`           | SigmaOS-Menü (Apps und alles andere)    |
 | `Super + Alt + Space` | App-Übersicht |
 | `Super + Escape` | Systemmenü (Energie sparen, Neustart usw.)  |
 | `Super + Ctrl + L` | Computer sperren |
@@ -123,7 +123,7 @@ Tastenkürzel zum Ändern der Größe verwenden die physischen Tasten `code:20` 
 | `Super + Ctrl + .` | Medien transkodieren |
 | `Super + Shift + Ctrl + A` | Deinen Standard-Agenten starten |
 | `Power` key | Systemmenü |
-| `Super + Shift + Copilot` key | Omarchy-Menü |
+| `Super + Shift + Copilot` key | SigmaOS-Menü |
 
 ## Anpassungen
 
@@ -189,7 +189,7 @@ Tastenkürzel zum Ändern der Größe verwenden die physischen Tasten `code:20` 
 | `Super + V`           | Einfügen    |
 | `Super + Ctrl + V`           | Zwischenablagen-Manager    |
 
-Normalerweise brauchst du unter Linux `Ctrl + Shift + C/V` zum Kopieren und Einfügen im Terminal und `Ctrl + C/V`, um es überall sonst zu tun. Diese vereinheitlichten Omarchy-Tastenkürzel für die Zwischenablage funktionieren überall.
+Normalerweise brauchst du unter Linux `Ctrl + Shift + C/V` zum Kopieren und Einfügen im Terminal und `Ctrl + C/V`, um es überall sonst zu tun. Diese vereinheitlichten SigmaOS-Tastenkürzel für die Zwischenablage funktionieren überall.
 
 ## Aufnahme
 
@@ -211,7 +211,7 @@ Normalerweise brauchst du unter Linux `Ctrl + Shift + C/V` zum Kopieren und Einf
 
 Bei Bildschirmaufnahmen fragt das Tastenkürzel zuerst, welches Audio du willst, und startet dann die Aufnahme. Drücke es erneut, um zu stoppen. Siehe [Screenshots und Aufnahme](12-screenshots-recording.md) für die Details.
 
-Alle Aufnahmeoptionen sind auch unter _Trigger > Capture_ im Omarchy-Menü (`Super + Space`) erreichbar.
+Alle Aufnahmeoptionen sind auch unter _Trigger > Capture_ im SigmaOS-Menü (`Super + Space`) erreichbar.
 
 ## Benachrichtigungen
 
@@ -233,9 +233,9 @@ Alle Aufnahmeoptionen sind auch unter _Trigger > Capture_ im Omarchy-Menü (`Sup
 | `Super + Backspace` | Transparenz bei einem Fenster umschalten |
 | `Super + Ctrl + Backspace` | Quadratisches Seitenverhältnis für ein einzelnes Fenster umschalten |
 
-Zusätzliche Hintergrundbilder liegen in `~/.config/omarchy/backgrounds/<theme name>`. Auch über _Install > Style > Background_ im Omarchy-Menü verfügbar.
+Zusätzliche Hintergrundbilder liegen in `~/.config/sigmaos/backgrounds/<theme name>`. Auch über _Install > Style > Background_ im SigmaOS-Menü verfügbar.
 
-Alle Stiloptionen sind auch unter _Appearance_ im Omarchy-Menü (`Super + Space`) erreichbar.
+Alle Stiloptionen sind auch unter _Appearance_ im SigmaOS-Menü (`Super + Space`) erreichbar.
 
 ## Umschalten
 
@@ -336,7 +336,7 @@ Diese Funktionen müssen innerhalb einer Tmux-Sitzung ausgeführt werden.
 
 ## Ghostty Terminal
 
-Das Ghostty-Terminal wird mit _Install > Terminal_ über das Omarchy-Menü installiert.
+Das Ghostty-Terminal wird mit _Install > Terminal_ über das SigmaOS-Menü installiert.
 
 | Hotkey                  | Function              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Du kannst `Super + Ctrl + E` verwenden, um eine vollständige Emoji-Auswahl anzu
 | `Shift + CapsLock Space N` | Dein Name (wie bei der Einrichtung eingegeben)  |
 | `Shift + CapsLock Space E` | Deine E-Mail (wie bei der Einrichtung eingegeben)  |
 
-Du kannst eigene hinzufügen, indem du `~/.XCompose` bearbeitest und dann `omarchy restart xcompose` im Terminal ausführst, damit die Änderungen übernommen werden.
+Du kannst eigene hinzufügen, indem du `~/.XCompose` bearbeitest und dann `sigmaos restart xcompose` im Terminal ausführst, damit die Änderungen übernommen werden.

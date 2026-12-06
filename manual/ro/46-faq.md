@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Bara va afișa automat schema curentă de tastatură odată ce ai configurat mai
 Fă clic dreapta pe ceasul din bară pentru a parcurge formatele uzuale, inclusiv cele cu 12 ore. Poți seta formatul și direct:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Asta va afișa Duminică 10:55 AM.
 
 ### Cum îmi schimb fusul orar?
 
-Rulează _Setup > Region > Timezone_ în meniul Omarchy și alege din listă. Dacă fusul orar este corect, dar ceasul în sine a rămas în urmă, _Update > Time_ repornește sincronizarea orei pentru tine.
+Rulează _Setup > Region > Timezone_ în meniul SigmaOS și alege din listă. Dacă fusul orar este corect, dar ceasul în sine a rămas în urmă, _Update > Time_ repornește sincronizarea orei pentru tine.
 
 ### Cum îmi schimb DNS-ul, cum îmi partajez Wi-Fi-ul sau cum îmi verific viteza conexiunii?
 
@@ -36,7 +36,7 @@ Toate acestea se află în [rețea](35-networking.md).
 
 ### Cum verific cât de rapid este discul meu?
 
-_Trigger > Speed Test > Disk Speed Test_ măsoară în timp real viteza de citire și de scriere pe unitatea ta, sau `omarchy disk speedtest` din terminal.
+_Trigger > Speed Test > Disk Speed Test_ măsoară în timp real viteza de citire și de scriere pe unitatea ta, sau `sigmaos disk speedtest` din terminal.
 
 ### Cum adaug o imprimantă?
 
@@ -56,15 +56,15 @@ Capturile de ecran salvate merg în `~/Pictures/Screenshots` în mod implicit. P
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Poți face la fel pentru înregistrările de ecran folosind `OMARCHY_SCREENRECORD_DIR`.
+Poți face la fel pentru înregistrările de ecran folosind `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap își creează automat directorul pentru capturi de ecran. Creează-ți singur directorul pentru înregistrări de ecran, apoi repornește Omarchy pentru ca oricare dintre modificările de mediu să intre în vigoare.
+Omasnap își creează automat directorul pentru capturi de ecran. Creează-ți singur directorul pentru înregistrări de ecran, apoi repornește SigmaOS pentru ca oricare dintre modificările de mediu să intre în vigoare.
 
 ### Cum fac să funcționeze difuzoarele + webcamul pe Apple Studio Display-ul meu?
 
 Te-ai gândi că totul ar trebui să meargă doar conectând USB C, dar, din păcate, nu este cazul. Soluția pe care am găsit-o ca să meargă fiabil este folosirea [cablului WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Apoi difuzoarele și webcamul merg ca unse.
 
-Reține că ai control integrat al luminozității în Omarchy pentru ecranele Apple (atât Studio, cât și XDR), folosind butoanele obișnuite de luminozitate de pe tastatură.
+Reține că ai control integrat al luminozității în SigmaOS pentru ecranele Apple (atât Studio, cât și XDR), folosind butoanele obișnuite de luminozitate de pe tastatură.
 
 ### Cum scap de tot software-ul în plus?
 
@@ -72,7 +72,7 @@ Dacă nu vrei programe ca Obsidian sau LibreOffice sau orice altceva preinstalat
 
 Rulează _Remove > Package_ pentru a vedea fiecare pachet instalat. Apoi poți selecta orice pachet pe care vrei să-l elimini cu tab și poți începe să elimini tot ce ai selectat cu return.
 
-Și poți folosi _Remove > Web App_ din meniul Omarchy pentru a elimina orice aplicație web preinstalată pe care nu o vrei.
+Și poți folosi _Remove > Web App_ din meniul SigmaOS pentru a elimina orice aplicație web preinstalată pe care nu o vrei.
 
 Sau rulează _Remove > Preinstalls_ pentru a mătura dintr-o lovitură toate extraurile preinstalate — aplicații web, TUI-uri și aplicații opționale. Scurtăturile care le lansau dispar odată cu ele, așa că rămâi cu o tablă curată de combinații pe care să o umpli cu ale tale în `~/.config/hypr/bindings.lua`.
 

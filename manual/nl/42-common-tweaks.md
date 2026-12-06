@@ -1,8 +1,8 @@
 # Veelvoorkomende aanpassingen
 
-Dit is een verzameling veelvoorkomende aanpassingen aan de Omarchy-configuratie. Houd er rekening mee dat het soms nodig kan zijn dat systeemupdates bepaalde configuraties terugzetten naar hun oorspronkelijke staat. Als dit gebeurt, gaan je wijzigingen niet verloren, maar worden ze in een `.bak.<timestamp>`-bestand naast het origineel geplaatst.
+Dit is een verzameling veelvoorkomende aanpassingen aan de SigmaOS-configuratie. Houd er rekening mee dat het soms nodig kan zijn dat systeemupdates bepaalde configuraties terugzetten naar hun oorspronkelijke staat. Als dit gebeurt, gaan je wijzigingen niet verloren, maar worden ze in een `.bak.<timestamp>`-bestand naast het origineel geplaatst.
 
-Als je iets verknoeit, kun je afzonderlijke configuraties terugzetten naar hun oorspronkelijke configuratie via _Update > Config_ in het Omarchy-menu. Als je het _echt_ helemaal verknoeit, kun je alle configuraties resetten via `omarchy reinstall configs`, of elk standaardpakket en elke standaardconfiguratie opnieuw installeren met `omarchy reinstall`.
+Als je iets verknoeit, kun je afzonderlijke configuraties terugzetten naar hun oorspronkelijke configuratie via _Update > Config_ in het SigmaOS-menu. Als je het _echt_ helemaal verknoeit, kun je alle configuraties resetten via `sigmaos reinstall configs`, of elk standaardpakket en elke standaardconfiguratie opnieuw installeren met `sigmaos reinstall`.
 
 ### Alle systeemvakpictogrammen altijd weergeven
 
@@ -10,7 +10,7 @@ Standaard zijn systeemvakpictogrammen, zoals Dropbox, 1password of Steam, verbor
 
 ### Afgeronde vensterhoeken
 
-Het standaardontwerp van Omarchy heeft vierkante hoeken, maar als je dat wat wilt verzachten, kies je _Appearance > Windows > Window Corners > Rounded Corners_ in het Omarchy-menu, of voer je `omarchy hyprland corners rounded` uit. Met _Theme Corners_ ga je terug naar wat het thema gebruikt. Om je eigen radius te kiezen, blijf je op _Theme Corners_ (`omarchy hyprland corners theme`), omdat Rounded en Sharp na je configuratie worden geladen en die overschrijven, en haal je het commentaar weg bij rounding in `~/.config/hypr/looknfeel.lua`:
+Het standaardontwerp van SigmaOS heeft vierkante hoeken, maar als je dat wat wilt verzachten, kies je _Appearance > Windows > Window Corners > Rounded Corners_ in het SigmaOS-menu, of voer je `sigmaos hyprland corners rounded` uit. Met _Theme Corners_ ga je terug naar wat het thema gebruikt. Om je eigen radius te kiezen, blijf je op _Theme Corners_ (`sigmaos hyprland corners theme`), omdat Rounded en Sharp na je configuratie worden geladen en die overschrijven, en haal je het commentaar weg bij rounding in `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

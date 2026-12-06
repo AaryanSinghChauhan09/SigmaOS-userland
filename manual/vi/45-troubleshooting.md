@@ -2,23 +2,23 @@
 
 ### Tôi đã làm hỏng hệ thống bằng một bản cập nhật!
 
-Trước tiên hãy thử [khôi phục hệ thống của bạn](47-system-snapshots.md) về phiên bản trước bản cập nhật gần đây của bạn. Nếu cách đó không hiệu quả, hãy dùng `omarchy-debug` để chia sẻ vấn đề của bạn trên #omarchy-help trong Discord. Và nếu tất cả đều thất bại, bạn có thể cài đặt lại các cấu hình và gói mặc định bằng `omarchy-reinstall`.
+Trước tiên hãy thử [khôi phục hệ thống của bạn](47-system-snapshots.md) về phiên bản trước bản cập nhật gần đây của bạn. Nếu cách đó không hiệu quả, hãy dùng `sigmaos-debug` để chia sẻ vấn đề của bạn trên #sigmaos-help trong Discord. Và nếu tất cả đều thất bại, bạn có thể cài đặt lại các cấu hình và gói mặc định bằng `sigmaos-reinstall`.
 
 ### Tại sao một số ứng dụng lại quá lớn trên màn hình của tôi?
 
-Omarchy giả định bạn dùng màn hình độ phân giải cao 2x, nên nó đặt `GDK_SCALE` thành 2 cho đến khi bạn chọn một tỷ lệ trong bảng điều khiển màn hình. Nếu bạn đang dùng màn hình 1x và các ứng dụng GTK hoặc X11 hiển thị quá khổ, hãy chọn 1x cho nó trong bảng điều khiển màn hình, hoặc thêm `hl.env("GDK_SCALE", "1")` vào `~/.config/hypr/monitors.lua` (rồi khởi động lại bất kỳ ứng dụng nào đang quá khổ). Xem [hướng dẫn về màn hình](33-monitors.md).
+SigmaOS giả định bạn dùng màn hình độ phân giải cao 2x, nên nó đặt `GDK_SCALE` thành 2 cho đến khi bạn chọn một tỷ lệ trong bảng điều khiển màn hình. Nếu bạn đang dùng màn hình 1x và các ứng dụng GTK hoặc X11 hiển thị quá khổ, hãy chọn 1x cho nó trong bảng điều khiển màn hình, hoặc thêm `hl.env("GDK_SCALE", "1")` vào `~/.config/hypr/monitors.lua` (rồi khởi động lại bất kỳ ứng dụng nào đang quá khổ). Xem [hướng dẫn về màn hình](33-monitors.md).
 
 Đối với Spotify, bạn có thể dùng `Ctrl + Minus` để thu nhỏ giao diện người dùng (và `Ctrl + Plus` để phóng to hơn).
 
 ### Tại sao tất cả các phím tắt dùng phím Super của tôi đều ngừng hoạt động?
 
-Trên một số laptop ASUS ROG và TUF, `Fn + Super` là một tổ hợp phím dễ bị bỏ qua, có tác dụng bật/tắt khóa phím Windows ở cấp firmware (dành cho chơi game để bạn không vô tình thoát khỏi trò chơi). Không có gì trên màn hình cho bạn biết điều đó đã xảy ra. Khi khóa đang bật, Super không phát ra bất kỳ tín hiệu nào — vì vậy mọi phím tắt Omarchy dùng Super đều ngừng hoạt động, và trông cứ như Hyprland đã hỏng.
+Trên một số laptop ASUS ROG và TUF, `Fn + Super` là một tổ hợp phím dễ bị bỏ qua, có tác dụng bật/tắt khóa phím Windows ở cấp firmware (dành cho chơi game để bạn không vô tình thoát khỏi trò chơi). Không có gì trên màn hình cho bạn biết điều đó đã xảy ra. Khi khóa đang bật, Super không phát ra bất kỳ tín hiệu nào — vì vậy mọi phím tắt SigmaOS dùng Super đều ngừng hoạt động, và trông cứ như Hyprland đã hỏng.
 
 Hãy nhấn `Fn + Super` một lần trước khi bạn đào sâu vào `~/.config/hypr/`, và nếu cách đó không đưa Super trở lại, hãy nhấn lại một lần nữa để bạn không để khóa vẫn bật. Đây không phải là Fn-lock, thứ chỉ thay đổi chức năng của hàng phím F.
 
 ### Wi-Fi, Bluetooth, âm thanh hoặc bàn di chuột của tôi vừa ngừng hoạt động
 
-Trước khi khởi động lại máy, hãy thử khởi động lại riêng hệ thống con đang gây sự cố. _Update > Hardware_ trong menu Omarchy có Wi-Fi, Bluetooth, Audio, và Trackpad, và việc tải lại một trong số đó sẽ giải quyết phần lớn các tình huống "mới năm phút trước còn hoạt động" — một tai nghe Bluetooth không chịu kết nối lại, một bàn di chuột bị tê liệt sau khi tạm dừng, âm thanh biến mất khi bạn rút màn hình ra.
+Trước khi khởi động lại máy, hãy thử khởi động lại riêng hệ thống con đang gây sự cố. _Update > Hardware_ trong menu SigmaOS có Wi-Fi, Bluetooth, Audio, và Trackpad, và việc tải lại một trong số đó sẽ giải quyết phần lớn các tình huống "mới năm phút trước còn hoạt động" — một tai nghe Bluetooth không chịu kết nối lại, một bàn di chuột bị tê liệt sau khi tạm dừng, âm thanh biến mất khi bạn rút màn hình ra.
 
 ### Tại sao loa ngoài của tôi không phát tiếng?
 
@@ -26,7 +26,7 @@ Có lẽ vì chúng chưa được đặt làm đầu ra chính. Nhấp vào bi�
 
 ### Loa laptop của tôi nghe lạ
 
-Trên một số laptop, Omarchy tự động áp dụng một bản tinh chỉnh loa để hiệu chỉnh đáp tuyến tần số của loa tích hợp. `omarchy audio tuning status` cho bạn biết liệu một bản tinh chỉnh có đang hoạt động trên máy của bạn hay không, và `omarchy audio tuning off` sẽ tắt nó nếu bạn muốn nghe loa ở trạng thái thô nguyên bản.
+Trên một số laptop, SigmaOS tự động áp dụng một bản tinh chỉnh loa để hiệu chỉnh đáp tuyến tần số của loa tích hợp. `sigmaos audio tuning status` cho bạn biết liệu một bản tinh chỉnh có đang hoạt động trên máy của bạn hay không, và `sigmaos audio tuning off` sẽ tắt nó nếu bạn muốn nghe loa ở trạng thái thô nguyên bản.
 
 ### Tại sao tôi không thể đăng nhập hoặc dùng sudo bằng mật khẩu của mình?
 

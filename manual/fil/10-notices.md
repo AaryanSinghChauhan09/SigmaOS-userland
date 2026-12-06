@@ -10,7 +10,7 @@ Inaalok ng mga card kung ano ang dala nila: _Kopyahin ang code_ para sa mga veri
 
 Ang `Super + ,` ang nagdi-dismiss sa pinakabagong abiso, o nagbubukas sa itinuturo nito kapag iniaalok nito iyon, ang `Super + Alt + ,` ay nagdi-dismiss lamang sa huli, ang `Super + Shift + ,` ay nagdi-dismiss sa lahat ng mga ito, at ang `Super + Shift + Alt + ,` ay nagbubukas sa kasaysayan. Para gamitin ang mga ito nang walang mouse, pindutin ang `Super + Ctrl + ,`. Napili ang pinakabagong abiso at nakabilang ang mga button nito: pindutin ang isang numero para gamitin ang isa, `Enter` para i-click ang abiso, `↑` at `↓` para lumipat-lipat sa mga abiso, `Delete` para mag-dismiss ng isa, at `Esc` para ibalik ang keyboard. Kusa rin itong bumibitaw pagkalipas ng ilang segundong walang ginagawa.
 
-Pinipigilan ng pagtatahimik sa mga abiso ang mga ito, maliban sa sariling mga kumpirmasyon ng Omarchy, mga emergency alert, at mga verification code, na hiniling mo pa lang kanina. Ibalik sa screen ang ilan sa mga huli, napigilan man o hindi, gamit ang `Super + Shift + Alt + ,`. Pinapanatili ang kasaysayan sa loob ng isang araw.
+Pinipigilan ng pagtatahimik sa mga abiso ang mga ito, maliban sa sariling mga kumpirmasyon ng SigmaOS, mga emergency alert, at mga verification code, na hiniling mo pa lang kanina. Ibalik sa screen ang ilan sa mga huli, napigilan man o hindi, gamit ang `Super + Shift + Alt + ,`. Pinapanatili ang kasaysayan sa loob ng isang araw.
 
 ## Mga paunawa sa hotkey
 
@@ -26,7 +26,7 @@ Pinipigilan ng pagtatahimik sa mga abiso ang mga ito, maliban sa sariling mga ku
 
  ![notice-weather](images/notice-weather.webp)
 
-Natutukoy ang lokasyon mula sa iyong IP address, na karaniwang sapat nang malapit, pero hindi palagi. Maaari mo itong tiyakin gamit ang `omarchy weather location --set Malibu`, o maging eksakto tungkol dito sa pamamagitan ng pagdaragdag ng mga coordinate: `omarchy weather location --set Malibu 34.0259,-118.7798`. Patakbuhin ang `omarchy weather location` nang mag-isa para makita kung nasaan ka sa tingin nito, at `--clear` para bumalik sa auto-detection.
+Natutukoy ang lokasyon mula sa iyong IP address, na karaniwang sapat nang malapit, pero hindi palagi. Maaari mo itong tiyakin gamit ang `sigmaos weather location --set Malibu`, o maging eksakto tungkol dito sa pamamagitan ng pagdaragdag ng mga coordinate: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Patakbuhin ang `sigmaos weather location` nang mag-isa para makita kung nasaan ka sa tingin nito, at `--clear` para bumalik sa auto-detection.
 
 ### Baterya
 

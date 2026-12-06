@@ -22,7 +22,7 @@ annotation editor එකට ඊතල, රේඛා, හැඩ, highlights, අ�
 
 සුරකින ලද තිරපිටපත් පෙරනිමියෙන් `~/Pictures/Screenshots` වෙත යයි, `screenshot-2026-08-13_14-22-05-firefox.png` වැනි නමකින්. වෙනත් directory එකක් භාවිතා කිරීමට `OMASNAP_SCREENSHOT_DIR` සකසන්න — session environment variables තැබිය යුතු තැන සඳහා [නිතර අසන ප්‍රශ්න](46-faq.md) බලන්න. Omasnap පළමු ඡායාරූපය සුරකින විට directory එක නිර්මාණය කරයි. ස්වයංක්‍රීය සුරැකීම අක්‍රිය කිරීමට `~/.config/omasnap/omasnap.conf` හි `[output] autosave = false` සකසන්න; එවිට ග්‍රහණයන් පිටපත් කරනු ලබන්නේ පමණක් වන අතර, තත්පර 7ක් පෙන්වන preview එකක පෙන්වනු ලැබේ, එහි pin බොත්තමෙන් හෝ `Ctrl + P` වලින් එය තිරයේ රඳවා තබාගත හැකිය.
 
-terminal එකෙන්, `omarchy screenshot` එම overlay එකම විවෘත කරයි, ඔබට එහි ආරම්භක mode එක තෝරාගත හැකිය: `omarchy capture screenshot region`, `windows`, `fullscreen`, හෝ `scroll`. `copy` හෝ `save` යන දෙවන argument එක ඡායාරූපය කෙළින්ම එම ගමනාන්තයට යවයි. ප්‍රතිදානයට පෙර edit කිරීමට, fullscreen editor එකක් සඳහා `omarchy screenshot --editor=overlay` හෝ වෙනම කවුළුවක් සඳහා `omarchy screenshot --editor=window` භාවිතා කරන්න.
+terminal එකෙන්, `sigmaos screenshot` එම overlay එකම විවෘත කරයි, ඔබට එහි ආරම්භක mode එක තෝරාගත හැකිය: `sigmaos capture screenshot region`, `windows`, `fullscreen`, හෝ `scroll`. `copy` හෝ `save` යන දෙවන argument එක ඡායාරූපය කෙළින්ම එම ගමනාන්තයට යවයි. ප්‍රතිදානයට පෙර edit කිරීමට, fullscreen editor එකක් සඳහා `sigmaos screenshot --editor=overlay` හෝ වෙනම කවුළුවක් සඳහා `sigmaos screenshot --editor=window` භාවිතා කරන්න.
 
 ### යතුරුපුවරුවෙන් picker එක මෙහෙයවීම
 
@@ -41,9 +41,9 @@ selection එක ක්‍රියාත්මකව ඇති අතරතු�
 
 ## තිර පටිගත කිරීම
 
-`Alt + Print Screen` _Trigger > Capture > Screenrecord_ විවෘත කරයි, එය soundtrack එකේ ඔබට අවශ්‍ය කුමක්දැයි අසයි: ශ්‍රව්‍ය නැත, desktop ශ්‍රව්‍ය, desktop සහ microphone, හෝ desktop සහ microphone සහ webcam. එම අවසාන එක දිස්වන්නේ ඔබට ඇත්තටම camera එකක් සම්බන්ධ කර ඇත්නම් පමණි. එකක් තෝරන්න, එවිට Omarchy හි recording picker එක ඔබට ප්‍රදේශයක් ඇඳීමට හෝ කවුළුවක් හෝ මොනිටරයක් ක්ලික් කිරීමට ඉඩ දෙයි.
+`Alt + Print Screen` _Trigger > Capture > Screenrecord_ විවෘත කරයි, එය soundtrack එකේ ඔබට අවශ්‍ය කුමක්දැයි අසයි: ශ්‍රව්‍ය නැත, desktop ශ්‍රව්‍ය, desktop සහ microphone, හෝ desktop සහ microphone සහ webcam. එම අවසාන එක දිස්වන්නේ ඔබට ඇත්තටම camera එකක් සම්බන්ධ කර ඇත්නම් පමණි. එකක් තෝරන්න, එවිට SigmaOS හි recording picker එක ඔබට ප්‍රදේශයක් ඇඳීමට හෝ කවුළුවක් හෝ මොනිටරයක් ක්ලික් කිරීමට ඉඩ දෙයි.
 
-පටිගත කිරීම gpu-screen-recorder මත ධාවනය වේ, එය GPU එක මත 60fps වලින් encode කරයි, අවශ්‍ය වුවහොත් CPU එකට ආපසු යයි; Apple Silicon වැනි එය සහාය නොදක්වන GPUs මත, Omarchy ඒ වෙනුවට wf-recorder සමඟ පටිගත කරයි. ප්‍රතිඵලය `~/Videos` හි MP4 එකක් වන අතර, එය `screenrecording-2026-08-13_14-22-05.mp4` ලෙස නම් කරනු ලැබේ. එය වෙනස් කිරීමට `OMARCHY_SCREENRECORD_DIR` සකසන්න — නමුත් screenshot directory එක මෙන් නොව, මෙම එක දැනටමත් පැවතිය යුතු බව සලකන්න, නැත්නම් පටිගත කිරීම ආරම්භ වීම ප්‍රතික්ෂේප කරයි.
+පටිගත කිරීම gpu-screen-recorder මත ධාවනය වේ, එය GPU එක මත 60fps වලින් encode කරයි, අවශ්‍ය වුවහොත් CPU එකට ආපසු යයි; Apple Silicon වැනි එය සහාය නොදක්වන GPUs මත, SigmaOS ඒ වෙනුවට wf-recorder සමඟ පටිගත කරයි. ප්‍රතිඵලය `~/Videos` හි MP4 එකක් වන අතර, එය `screenrecording-2026-08-13_14-22-05.mp4` ලෙස නම් කරනු ලැබේ. එය වෙනස් කිරීමට `SIGMAOS_SCREENRECORD_DIR` සකසන්න — නමුත් screenshot directory එක මෙන් නොව, මෙම එක දැනටමත් පැවතිය යුතු බව සලකන්න, නැත්නම් පටිගත කිරීම ආරම්භ වීම ප්‍රතික්ෂේප කරයි.
 
 ඔබ පටිගත කරන අතරතුර, bar එකේ කුඩා දර්ශකයක් දිස් වේ. එය නැවැත්වීමට එය ක්ලික් කරන්න. ඔබට `Alt + Print Screen` නැවත එබීමෙන් හෝ _Trigger > Capture > Screenrecord_ යට ඇති _Stop Screenrecording_ ප්‍රවේශයෙන්ද නැවැත්විය හැකිය, එය දිස්වන්නේ යමක් ඇත්තටම පටිගත වෙමින් පවතින අතරතුර පමණි.
 
@@ -60,7 +60,7 @@ selection එක ක්‍රියාත්මකව ඇති අතරතු�
 
 ප්‍රමාණ තුනක් ඇත — කුඩා, මධ්‍යම, සහ විශාල — සහ hotkeys ඒවා අතර පියවරෙන් පියවර යයි. මධ්‍යම යනු පෙරනිමියයි. ඒවා පටිගත කිරීමට සමානුපාතික වේ, ඒ නිසා ඔබ 1080p මොනිටරයක් හෝ 6K එකක් පටිගත කළත් camera එක frame එකෙන් එකම කොටසක් ගනියි. ඔබ සම්පූර්ණ display එකක් වෙනුවට ප්‍රදේශයක් පටිගත කළේ නම්, overlay එක මොනිටරයේ කෙළවර වෙනුවට එම ප්‍රදේශයේ කෙළවරට anchor වේ, ඒ නිසා එය ඡායාරූපය තුළම රැඳී සිටියි.
 
-ඔබට එය `omarchy-capture-webcam-resize small` සමඟ කෙළින්ම ඇමතිය හැකිය, හෝ මධ්‍යම ප්‍රමාණයට ආපසු යාමට `reset` සමඟද ඇමතිය හැකිය.
+ඔබට එය `sigmaos-capture-webcam-resize small` සමඟ කෙළින්ම ඇමතිය හැකිය, හෝ මධ්‍යම ප්‍රමාණයට ආපසු යාමට `reset` සමඟද ඇමතිය හැකිය.
 
 ## පෙළ, QR codes, සහ වර්ණ
 
@@ -76,7 +76,7 @@ _Trigger > Capture > QR Code_ QR codes සඳහාද එම උපක්‍ර
 
 පින්තූර jpg හෝ png වෙත ඉහළ, මධ්‍යම, හෝ අඩු ලෙස යන අතර, ඒවා පළල පිළිවෙළින් 3160, 2160, සහ 1080 pixels වලට සීමා කරයි. Videos mp4 හෝ animated gif වෙත 4k, 1080p, හෝ 720p ලෙස යයි. Convert කරන ලද ගොනුව මුල් ගොනුව අසලම නමේ resolution එක සමඟ ලියනු ලැබේ — `demo-1080p.mp4` — සහ path එක file URI එකක් ලෙස clipboard එකට පිටපත් කරනු ලැබේ, ඒ නිසා ඔබට එය file drops ගන්නා app එකකට කෙළින්ම paste කළ හැකිය.
 
-ඔබට දැනටමත් ඔබට අවශ්‍ය දේ දැන සිටී නම්, එය terminal එකෙන්ද ක්‍රියා කරයි: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. `omarchy transcode ascii` ද ඇත, එය පින්තූරයක් ASCII art එකක් බවට පත් කරයි — එය බොහෝවිට [සන්නාමකරණය](41-branding.md) සඳහායි.
+ඔබට දැනටමත් ඔබට අවශ්‍ය දේ දැන සිටී නම්, එය terminal එකෙන්ද ක්‍රියා කරයි: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. `sigmaos transcode ascii` ද ඇත, එය පින්තූරයක් ASCII art එකක් බවට පත් කරයි — එය බොහෝවිට [සන්නාමකරණය](41-branding.md) සඳහායි.
 
 ## එය කොහේ හෝ යැවීම
 

@@ -1,8 +1,8 @@
 # Tēmas
 
-Omarchy nāk ar divdesmit trim skaistām tēmām. Tās varat izvēlēties, izmantojot _Izskats > Tēma_ Omarchy izvēlnē (`Super + Space`), vai pāriet tieši uz tēmu izvēli ar `Super + Ctrl + T`.
+SigmaOS nāk ar divdesmit trim skaistām tēmām. Tās varat izvēlēties, izmantojot _Izskats > Tēma_ SigmaOS izvēlnē (`Super + Space`), vai pāriet tieši uz tēmu izvēli ar `Super + Ctrl + T`.
 
-Katra tēma noformē darbvirsmu, termināli, neovim, aktivitāšu ekrānu (btop), jūsu pārlūku (Chrome, Chromium, Edge vai Brave) un visu Omarchy apvalku: augšējo joslu, izvēlni, paziņojumus, OSD un bloķēšanas ekrānu. (Obsidian gadījumā Omarchy tēma ir jāizvēlas manuāli, izmantojot _Izskats > Tēmas_ lietotnē.)
+Katra tēma noformē darbvirsmu, termināli, neovim, aktivitāšu ekrānu (btop), jūsu pārlūku (Chrome, Chromium, Edge vai Brave) un visu SigmaOS apvalku: augšējo joslu, izvēlni, paziņojumus, OSD un bloķēšanas ekrānu. (Obsidian gadījumā SigmaOS tēma ir jāizvēlas manuāli, izmantojot _Izskats > Tēmas_ lietotnē.)
 
 Tēmām ir fona attēlu kopa, no kuras varat izvēlēties, izmantojot `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Lietotņu palaidējā un dokā redzamās ikonas ir zīmētas jūsu tēmas krās�
 - _Arcade_ tās pašas lietotnes zīmē kā 8 bitu pikseļu mākslu, kā to darītu veca spēļu konsole.
 - _Original_ katru lietotni rāda ar ikonu, ko tai devis tās veidotājs.
 
-Kādas citas personas izveidotu ikonu kopu varat instalēt ar _Instalēt > Stils > Ikonas_ (vai `omarchy icons install <git url>`), un noņemt to atkal sadaļā _Noņemt > Ikonas_. _Atjaunināt > Papildu ikonas_ iegūst jūsu instalēto kopu jaunāko versiju.
+Kādas citas personas izveidotu ikonu kopu varat instalēt ar _Instalēt > Stils > Ikonas_ (vai `sigmaos icons install <git url>`), un noņemt to atkal sadaļā _Noņemt > Ikonas_. _Atjaunināt > Papildu ikonas_ iegūst jūsu instalēto kopu jaunāko versiju.
 
-Lai izveidotu savu kopu, ievietojiet savas ikonas mapē `~/.config/omarchy/icons/<name>/`, vienu failu katrai lietotnei, nosauktu atbilstoši lietotnes `.desktop` faila rindai `Icon=`. Fails ar paplašinājumu `.svg` tiek rādīts tāds, kāds tas ir. Fails ar paplašinājumu `.svg.tpl` tiek zīmēts tēmas krāsās: vietā, kur jābūt krāsai, ierakstiet `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` vai `{{ icon_shadow }}`. Noklusētā kopa mapē `/usr/share/omarchy/icons/papercraft/` ir laba vieta, no kuras sākt. Pievienojiet `preview.png`, lai jūsu kopa tiktu rādīta izvēlnē; bez tā Omarchy izveidos priekšskatījumu no jūsu ikonām. Lai mainītu vienu noklusētās kopas ikonu, ievietojiet savu versiju mapē `~/.config/omarchy/icons/papercraft/`.
+Lai izveidotu savu kopu, ievietojiet savas ikonas mapē `~/.config/sigmaos/icons/<name>/`, vienu failu katrai lietotnei, nosauktu atbilstoši lietotnes `.desktop` faila rindai `Icon=`. Fails ar paplašinājumu `.svg` tiek rādīts tāds, kāds tas ir. Fails ar paplašinājumu `.svg.tpl` tiek zīmēts tēmas krāsās: vietā, kur jābūt krāsai, ierakstiet `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` vai `{{ icon_shadow }}`. Noklusētā kopa mapē `/usr/share/sigmaos/icons/papercraft/` ir laba vieta, no kuras sākt. Pievienojiet `preview.png`, lai jūsu kopa tiktu rādīta izvēlnē; bez tā SigmaOS izveidos priekšskatījumu no jūsu ikonām. Lai mainītu vienu noklusētās kopas ikonu, ievietojiet savu versiju mapē `~/.config/sigmaos/icons/papercraft/`.
 
 ### Atbloķēšana
 

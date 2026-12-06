@@ -8,7 +8,7 @@ Mỗi phím tắt nằm trên một mặt phẳng, được xác định bởi c
 
 | Mặt phẳng | Những gì sống ở đó | Ví dụ |
 | --- | --- | --- |
-| `Super + key` | Hệ thống: cửa sổ, không gian làm việc, bố cục và các menu cốt lõi | `Super + Space` menu Omarchy, `Super + W` đóng cửa sổ, `Super + F` toàn màn hình |
+| `Super + key` | Hệ thống: cửa sổ, không gian làm việc, bố cục và các menu cốt lõi | `Super + Space` menu SigmaOS, `Super + W` đóng cửa sổ, `Super + F` toàn màn hình |
 | `Super + Shift + key` | Ứng dụng | `Super + Shift + B` trình duyệt, `Super + Shift + E` email, `Super + Shift + N` trình soạn thảo |
 | `Super + Ctrl + key` | Bảng điều khiển và menu hệ thống | `Super + Ctrl + A` âm thanh, `Super + Ctrl + N` mạng, `Super + Ctrl + C` menu chụp |
 | `Super + Ctrl + Alt + key` | Hành động nhanh và thông báo ngắn | `Super + Ctrl + Alt + T` hiển thị giờ, `Super + Ctrl + Alt + B` pin, `Super + Ctrl + Alt + C` ảnh chụp màn hình |
@@ -34,7 +34,7 @@ Nếu một phím mặc định không phù hợp với bạn (ví dụ bạn mu
 
 | Phím tắt                  | Chức năng              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Menu Omarchy (ứng dụng và mọi thứ khác)    |
+| `Super + Space`           | Menu SigmaOS (ứng dụng và mọi thứ khác)    |
 | `Super + Alt + Space` | Lưới ứng dụng |
 | `Super + Escape` | Menu hệ thống (tạm dừng, khởi động lại, v.v.)  |
 | `Super + Ctrl + L` | Khóa máy tính |
@@ -123,7 +123,7 @@ Các phím tắt thay đổi kích thước dùng các phím vật lý `code:20`
 | `Super + Ctrl + .` | Chuyển mã phương tiện |
 | `Super + Shift + Ctrl + A` | Khởi động agent mặc định của bạn |
 | `Power` key | Menu hệ thống |
-| `Super + Shift + Copilot` key | Menu Omarchy |
+| `Super + Shift + Copilot` key | Menu SigmaOS |
 
 ## Điều chỉnh
 
@@ -189,7 +189,7 @@ Thay đổi/thêm các gán phím trong `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Dán    |
 | `Super + Ctrl + V`           | Trình quản lý bảng nhớ tạm    |
 
-Thông thường trên Linux, bạn cần `Ctrl + Shift + C/V` để sao chép và dán trong terminal và `Ctrl + C/V` để làm điều đó ở mọi nơi khác. Các phím tắt bảng nhớ tạm hợp nhất này của Omarchy hoạt động ở mọi nơi.
+Thông thường trên Linux, bạn cần `Ctrl + Shift + C/V` để sao chép và dán trong terminal và `Ctrl + C/V` để làm điều đó ở mọi nơi khác. Các phím tắt bảng nhớ tạm hợp nhất này của SigmaOS hoạt động ở mọi nơi.
 
 ## Chụp
 
@@ -211,7 +211,7 @@ Thông thường trên Linux, bạn cần `Ctrl + Shift + C/V` để sao chép v
 
 Với ghi màn hình, phím tắt trước tiên hỏi bạn muốn âm thanh nào, rồi bắt đầu ghi. Nhấn lại để dừng. Xem [ảnh chụp màn hình và ghi hình](12-screenshots-recording.md) để biết chi tiết.
 
-Mọi tùy chọn chụp cũng có thể truy cập trong _Trigger > Capture_ trong menu Omarchy (`Super + Space`).
+Mọi tùy chọn chụp cũng có thể truy cập trong _Trigger > Capture_ trong menu SigmaOS (`Super + Space`).
 
 ## Thông báo
 
@@ -233,9 +233,9 @@ Mọi tùy chọn chụp cũng có thể truy cập trong _Trigger > Capture_ tr
 | `Super + Backspace` | Bật/tắt độ trong suốt trên một cửa sổ |
 | `Super + Ctrl + Backspace` | Bật/tắt tỉ lệ vuông cho một cửa sổ đơn |
 
-Các hình nền bổ sung sống trong `~/.config/omarchy/backgrounds/<theme name>`. Cũng có sẵn qua _Install > Style > Background_ trong menu Omarchy.
+Các hình nền bổ sung sống trong `~/.config/sigmaos/backgrounds/<theme name>`. Cũng có sẵn qua _Install > Style > Background_ trong menu SigmaOS.
 
-Mọi tùy chọn phong cách cũng có thể truy cập trong _Appearance_ trong menu Omarchy (`Super + Space`).
+Mọi tùy chọn phong cách cũng có thể truy cập trong _Appearance_ trong menu SigmaOS (`Super + Space`).
 
 ## Các công tắc
 
@@ -336,7 +336,7 @@ Các hàm này phải được chạy bên trong một phiên Tmux.
 
 ## Ghostty Terminal
 
-Terminal Ghostty được cài đặt bằng _Install > Terminal_ qua menu Omarchy.
+Terminal Ghostty được cài đặt bằng _Install > Terminal_ qua menu SigmaOS.
 
 | Phím tắt                  | Chức năng              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Bạn có thể dùng `Super + Ctrl + E` để hiển thị một bộ chọn em
 | `Shift + CapsLock Space N` | Tên của bạn (như đã nhập khi thiết lập)  |
 | `Shift + CapsLock Space E` | Email của bạn (như đã nhập khi thiết lập)  |
 
-Bạn có thể thêm nhiều hơn của riêng mình bằng cách chỉnh sửa `~/.XCompose`, rồi chạy `omarchy restart xcompose` trong terminal để các thay đổi được áp dụng.
+Bạn có thể thêm nhiều hơn của riêng mình bằng cách chỉnh sửa `~/.XCompose`, rồi chạy `sigmaos restart xcompose` trong terminal để các thay đổi được áp dụng.

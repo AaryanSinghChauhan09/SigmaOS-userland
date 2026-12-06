@@ -8,7 +8,7 @@ Iga kiirklahv asub tasandil, mille määravad selle modifikaatorid, ja igal tasa
 
 | Tasand | Mis seal elab | Näited |
 | --- | --- | --- |
-| `Super + key` | Süsteem: aknad, tööruumid, paigutused ja põhimenuüd | `Super + Space` Omarchy menüü, `Super + W` akna sulgemine, `Super + F` täisekraan |
+| `Super + key` | Süsteem: aknad, tööruumid, paigutused ja põhimenuüd | `Super + Space` SigmaOS menüü, `Super + W` akna sulgemine, `Super + F` täisekraan |
 | `Super + Shift + key` | Rakendused | `Super + Shift + B` brauser, `Super + Shift + E` e-post, `Super + Shift + N` redaktor |
 | `Super + Ctrl + key` | Paneelid ja süsteemimenüüd | `Super + Ctrl + A` heli, `Super + Ctrl + N` võrk, `Super + Ctrl + C` jäädvustamismenüü |
 | `Super + Ctrl + Alt + key` | Kiirtoimingud ja teated | `Super + Ctrl + Alt + T` kellaaja näitamine, `Super + Ctrl + Alt + B` aku, `Super + Ctrl + Alt + C` ekraanipilt |
@@ -34,7 +34,7 @@ Kui vaikesäte sulle ei sobi (näiteks tahad ekraanipiltide jaoks `Super + Shift
 
 | Kiirklahv                  | Funktsioon              |
 | ----------------------- | --------------------- |
-| `Super + Space`           | Omarchy menüü (rakendused ja kõik muu)    |
+| `Super + Space`           | SigmaOS menüü (rakendused ja kõik muu)    |
 | `Super + Alt + Space` | Rakenduste ruudustik |
 | `Super + Escape` | Süsteemimenüü (peatamine, taaskäivitamine jne)  |
 | `Super + Ctrl + L` | Arvuti lukustamine |
@@ -123,7 +123,7 @@ Suuruse muutmise otseteed kasutavad füüsilisi klahve `code:20` ja `code:21` (X
 | `Super + Ctrl + .` | Meedia transkodeerimine |
 | `Super + Shift + Ctrl + A` | Vaikeagendi käivitamine |
 | `Power` key | Süsteemimenüü |
-| `Super + Shift + Copilot` key | Omarchy menüü |
+| `Super + Shift + Copilot` key | SigmaOS menüü |
 
 ## Kohandused
 
@@ -189,7 +189,7 @@ Muuda/lisa seoseid failis `~/.config/hypr/bindings.lua`.
 | `Super + V`           | Kleebi    |
 | `Super + Ctrl + V`           | Lõikelaua haldur    |
 
-Tavaliselt vajad Linuxis terminalis kopeerimiseks ja kleepimiseks `Ctrl + Shift + C/V` ning kõikjal mujal `Ctrl + C/V`. Need Omarchy ühtsed lõikelaua kiirklahvid töötavad kõikjal.
+Tavaliselt vajad Linuxis terminalis kopeerimiseks ja kleepimiseks `Ctrl + Shift + C/V` ning kõikjal mujal `Ctrl + C/V`. Need SigmaOS ühtsed lõikelaua kiirklahvid töötavad kõikjal.
 
 ## Jäädvustamine
 
@@ -211,7 +211,7 @@ Tavaliselt vajad Linuxis terminalis kopeerimiseks ja kleepimiseks `Ctrl + Shift 
 
 Ekraanisalvestuste puhul küsib kiirklahv esmalt, millist heli soovid, seejärel alustab salvestamist. Peatamiseks vajuta seda uuesti. Üksikasju vaata jaotisest [ekraanipildid ja salvestamine](12-screenshots-recording.md).
 
-Kõik jäädvustamisvalikud on saadaval ka Omarchy menüü jaotises _Trigger > Capture_ (`Super + Space`).
+Kõik jäädvustamisvalikud on saadaval ka SigmaOS menüü jaotises _Trigger > Capture_ (`Super + Space`).
 
 ## Teavitused
 
@@ -233,9 +233,9 @@ Kõik jäädvustamisvalikud on saadaval ka Omarchy menüü jaotises _Trigger > C
 | `Super + Backspace` | Akna läbipaistvuse lülitamine |
 | `Super + Ctrl + Backspace` | Ühe akna ruudukujulise kuvasuhte lülitamine |
 
-Täiendavad taustapildid asuvad kaustas `~/.config/omarchy/backgrounds/<theme name>`. Saadaval ka Omarchy menüü kaudu _Install > Style > Background_.
+Täiendavad taustapildid asuvad kaustas `~/.config/sigmaos/backgrounds/<theme name>`. Saadaval ka SigmaOS menüü kaudu _Install > Style > Background_.
 
-Kõik stiilivalikud on saadaval ka Omarchy menüü jaotises _Appearance_ (`Super + Space`).
+Kõik stiilivalikud on saadaval ka SigmaOS menüü jaotises _Appearance_ (`Super + Space`).
 
 ## Lülitid
 
@@ -336,7 +336,7 @@ Neid funktsioone tuleb käivitada Tmuxi seansi sees.
 
 ## Ghostty Terminal
 
-Ghostty terminal installitakse Omarchy menüü kaudu _Install > Terminal_ abil.
+Ghostty terminal installitakse SigmaOS menüü kaudu _Install > Terminal_ abil.
 
 | Kiirklahv                  | Funktsioon              |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ Saad kasutada `Super + Ctrl + E`, et näidata täielikku emojivalijat, mis paneb
 | `Shift + CapsLock Space N` | Sinu nimi (nagu häälestusel sisestatud)  |
 | `Shift + CapsLock Space E` | Sinu e-post (nagu häälestusel sisestatud)  |
 
-Saad ise juurde lisada, muutes faili `~/.XCompose`, seejärel käivitades terminalis `omarchy restart xcompose`, et muudatused kasutusele võetaks.
+Saad ise juurde lisada, muutes faili `~/.XCompose`, seejärel käivitades terminalis `sigmaos restart xcompose`, et muudatused kasutusele võetaks.

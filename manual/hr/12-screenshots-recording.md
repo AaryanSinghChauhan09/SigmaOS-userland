@@ -22,7 +22,7 @@ Uređivač za označavanje može crtati strelice, crte, oblike, isticanja, numer
 
 Spremljene snimke zaslona prema zadanim postavkama završavaju u `~/Pictures/Screenshots`, s nazivom poput `screenshot-2026-08-13_14-22-05-firefox.png`. Postavite `OMASNAP_SCREENSHOT_DIR` da koristite drugi direktorij — pogledajte [Česta pitanja](46-faq.md) za mjesto gdje se stavljaju varijable okruženja sesije. Omasnap stvara direktorij kada sprema prvu snimku. Postavite `[output] autosave = false` u `~/.config/omasnap/omasnap.conf` da onemogućite automatsko spremanje; snimke se tada samo kopiraju i prikazuju u pregledu na 7 sekundi, koji možete zadržati na zaslonu njegovim gumbom za prikvačivanje ili s `Ctrl + P`.
 
-Iz terminala `omarchy screenshot` otvara isti sloj, a možete odabrati i njegov početni način: `omarchy capture screenshot region`, `windows`, `fullscreen` ili `scroll`. Drugi argument `copy` ili `save` šalje snimku izravno na to odredište. Da uredite prije izlaza, upotrijebite `omarchy screenshot --editor=overlay` za uređivač preko cijelog zaslona ili `omarchy screenshot --editor=window` za zaseban prozor.
+Iz terminala `sigmaos screenshot` otvara isti sloj, a možete odabrati i njegov početni način: `sigmaos capture screenshot region`, `windows`, `fullscreen` ili `scroll`. Drugi argument `copy` ili `save` šalje snimku izravno na to odredište. Da uredite prije izlaza, upotrijebite `sigmaos screenshot --editor=overlay` za uređivač preko cijelog zaslona ili `sigmaos screenshot --editor=window` za zaseban prozor.
 
 ### Upravljanje biračem s tipkovnice
 
@@ -41,9 +41,9 @@ Te veze postoje samo dok je Omasnap otvoren, pa se ne mogu sudariti ni s čim u 
 
 ## Snimanje zaslona
 
-`Alt + Print Screen` otvara _Trigger > Capture > Screenrecord_, koji pita što želite na zvučnoj podlozi: bez zvuka, zvuk radne površine, zvuk radne površine plus mikrofon ili zvuk radne površine plus mikrofon plus web-kameru. Ta posljednja opcija prikazuje se samo ako vam je kamera stvarno priključena. Odaberite jednu i Omarchyjev birač snimanja omogućit će vam da povučete regiju ili kliknete prozor ili monitor.
+`Alt + Print Screen` otvara _Trigger > Capture > Screenrecord_, koji pita što želite na zvučnoj podlozi: bez zvuka, zvuk radne površine, zvuk radne površine plus mikrofon ili zvuk radne površine plus mikrofon plus web-kameru. Ta posljednja opcija prikazuje se samo ako vam je kamera stvarno priključena. Odaberite jednu i SigmaOSjev birač snimanja omogućit će vam da povučete regiju ili kliknete prozor ili monitor.
 
-Snimanje radi na gpu-screen-recorderu, koji kodira na GPU-u pri 60fps i prelazi na CPU ako mora; na GPU-ovima koje ne podržava, poput onih Apple Silicona, Omarchy umjesto toga snima s wf-recorderom. Rezultat je MP4 u `~/Videos`, pod nazivom `screenrecording-2026-08-13_14-22-05.mp4`. Postavite `OMARCHY_SCREENRECORD_DIR` da to promijenite — ali imajte na umu da, za razliku od direktorija za snimke zaslona, ovaj već mora postojati, inače se snimanje odbija pokrenuti.
+Snimanje radi na gpu-screen-recorderu, koji kodira na GPU-u pri 60fps i prelazi na CPU ako mora; na GPU-ovima koje ne podržava, poput onih Apple Silicona, SigmaOS umjesto toga snima s wf-recorderom. Rezultat je MP4 u `~/Videos`, pod nazivom `screenrecording-2026-08-13_14-22-05.mp4`. Postavite `SIGMAOS_SCREENRECORD_DIR` da to promijenite — ali imajte na umu da, za razliku od direktorija za snimke zaslona, ovaj već mora postojati, inače se snimanje odbija pokrenuti.
 
 Dok snimate, u traci se pojavljuje mali pokazatelj. Kliknite ga da zaustavite. Možete zaustaviti i ponovnim pritiskom na `Alt + Print Screen` ili unosom _Stop Screenrecording_ pod _Trigger > Capture > Screenrecord_, koji se pojavljuje samo dok se nešto stvarno snima.
 
@@ -60,7 +60,7 @@ Kada snimate web-kamerom, kamera se pojavljuje kao prikvačen, izrezan portretni
 
 Postoje tri veličine — mala, srednja i velika — a prečaci korak po korak prelaze između njih. Srednja je zadana. Proporcionalne su snimci, pa kamera zauzima isti udio kadra bez obzira snimate li monitor od 1080p ili 6K. A ako ste snimili regiju, a ne cijeli zaslon, sloj se sidri za kut te regije, a ne monitora, pa ostaje unutar kadra.
 
-Možete ga pozvati i izravno s `omarchy-capture-webcam-resize small` ili `reset` da se vratite na srednju veličinu.
+Možete ga pozvati i izravno s `sigmaos-capture-webcam-resize small` ili `reset` da se vratite na srednju veličinu.
 
 ## Tekst, QR kodovi i boje
 
@@ -76,7 +76,7 @@ Snimka zaslona u 4K ili sirovi HEIC s telefona često su preveliki da ih samo po
 
 Slike idu u jpg ili png pri visokoj, srednjoj ili niskoj kvaliteti, što širinu ograničava na 3160, 2160 i 1080 piksela. Videozapisi idu u mp4 ili animirani gif pri 4k, 1080p ili 720p. Pretvorena datoteka zapisuje se pokraj izvornika, s razlučivošću u nazivu — `demo-1080p.mp4` — a putanja se kopira u međuspremnik kao URI datoteke, pa je možete zalijepiti izravno u aplikaciju koja prima ispuštanje datoteka.
 
-Radi i iz terminala, ako već znate što želite: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Postoji i `omarchy transcode ascii`, koji sliku pretvara u ASCII umjetnost — taj je uglavnom za [brendiranje](41-branding.md).
+Radi i iz terminala, ako već znate što želite: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Postoji i `sigmaos transcode ascii`, koji sliku pretvara u ASCII umjetnost — taj je uglavnom za [brendiranje](41-branding.md).
 
 ## Slanje nekamo
 

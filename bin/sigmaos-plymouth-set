@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# omarchy:summary=Set the Plymouth boot theme colors and logo
-# omarchy:args=<background-hex> <text-hex> <path-to-logo.png>
-# omarchy:examples=omarchy plymouth set '#1d2021' '#ebdbb2' ~/.local/state/omarchy/current/theme/plymouth/logo.png
-# omarchy:requires-sudo=true
+# sigmaos:summary=Set the Plymouth boot theme colors and logo
+# sigmaos:args=<background-hex> <text-hex> <path-to-logo.png>
+# sigmaos:examples=sigmaos plymouth set '#1d2021' '#ebdbb2' ~/.local/state/sigmaos/current/theme/plymouth/logo.png
+# sigmaos:requires-sudo=true
 
 set -euo pipefail
 
@@ -12,7 +12,7 @@ set -euo pipefail
 # so the privileged process never resolves a user-controlled input path.
 
 usage() {
-  echo "Usage: omarchy-plymouth-set <background-hex> <text-hex> <path-to-logo.png>" >&2
+  echo "Usage: sigmaos-plymouth-set <background-hex> <text-hex> <path-to-logo.png>" >&2
   exit 1
 }
 
@@ -35,7 +35,7 @@ else
 fi
 
 if (( EUID == 0 )); then
-  echo "Error: run omarchy-plymouth-set as your user, not under sudo." >&2
+  echo "Error: run sigmaos-plymouth-set as your user, not under sudo." >&2
   exit 1
 fi
 
@@ -94,9 +94,9 @@ run_root_transaction() {
     report_failure() {
       [[ -z $failure_reported ]] || return 0
       failure_reported=1
-      printf "omarchy-plymouth-set: refusing to publish: %s failed validation\n" "$failure_context" >&2
+      printf "sigmaos-plymouth-set: refusing to publish: %s failed validation\n" "$failure_context" >&2
       if [[ -n ${failure_hint:-} ]]; then
-        printf "omarchy-plymouth-set: %s\n" "$failure_hint" >&2
+        printf "sigmaos-plymouth-set: %s\n" "$failure_hint" >&2
       fi
     }
     trap report_failure ERR
@@ -113,7 +113,7 @@ run_root_transaction() {
     [[ $max_asset_size =~ ^[0-9]+$ ]]
     (( max_asset_size > 0 ))
 
-    failure_context="the Omarchy source tree $source_root"
+    failure_context="the SigmaOS source tree $source_root"
     canonical_source_root=$(realpath -e -- "$source_root")
     [[ $canonical_source_root == "$source_root" ]]
 
@@ -153,17 +153,17 @@ run_root_transaction() {
     }
 
     # A packaged tree must be root-owned. A development checkout is the one
-    # deliberate exception: omarchy dev link records its canonical path in a
-    # root-owned /etc/omarchy.conf. That is already an explicit decision to run
-    # privileged Omarchy commands from user-editable code in the checkout, so
+    # deliberate exception: sigmaos dev link records its canonical path in a
+    # root-owned /etc/sigmaos.conf. That is already an explicit decision to run
+    # privileged SigmaOS commands from user-editable code in the checkout, so
     # reading its packaged assets does not widen the development trust boundary.
     development_source=false
     source_root_uid=$(stat -c %u -- "$source_root")
     if (( source_root_uid != 0 )); then
-      omarchy_conf=/etc/omarchy.conf
-      failure_context="$source_root is user-owned and $omarchy_conf must contain its trusted dev-link authorization; run omarchy dev link to authorize it"
-      failure_hint="$source_root is user-owned; run omarchy dev link to authorize this development checkout, or omarchy dev unlink to use the packaged tree"
-      validate_trusted_configuration_file "$omarchy_conf"
+      sigmaos_conf=/etc/sigmaos.conf
+      failure_context="$source_root is user-owned and $sigmaos_conf must contain its trusted dev-link authorization; run sigmaos dev link to authorize it"
+      failure_hint="$source_root is user-owned; run sigmaos dev link to authorize this development checkout, or sigmaos dev unlink to use the packaged tree"
+      validate_trusted_configuration_file "$sigmaos_conf"
 
       # validate_trusted_configuration_file walks /etc up to / and leaves its own
       # subject behind in failure_context. Without restoring ours, a checkout
@@ -171,17 +171,17 @@ run_root_transaction() {
       # root-owned and not group- or world-writable" -- naming a directory that
       # passed, and sending the reader after a filesystem problem that is not
       # there.
-      failure_context="the dev-link authorization in $omarchy_conf, which must name $source_root"
+      failure_context="the dev-link authorization in $sigmaos_conf, which must name $source_root"
 
       quoted_source_root=$source_root
       quoted_source_root=${quoted_source_root//\\/\\\\}
       quoted_source_root=${quoted_source_root//\"/\\\"}
       quoted_source_root=${quoted_source_root//\$/\\\$}
       quoted_source_root=${quoted_source_root//\`/\\\`}
-      expected_config_line="export OMARCHY_PATH=\"$quoted_source_root\""
-      mapfile -t omarchy_config_lines <"$omarchy_conf"
-      (( ${#omarchy_config_lines[@]} == 1 ))
-      [[ ${omarchy_config_lines[0]} == "$expected_config_line" ]]
+      expected_config_line="export SIGMAOS_PATH=\"$quoted_source_root\""
+      mapfile -t sigmaos_config_lines <"$sigmaos_conf"
+      (( ${#sigmaos_config_lines[@]} == 1 ))
+      [[ ${sigmaos_config_lines[0]} == "$expected_config_line" ]]
       development_source=true
       failure_hint=
     fi
@@ -191,15 +191,15 @@ run_root_transaction() {
       [[ $text_hex =~ ^[0-9a-fA-F]{6}$ ]]
     fi
 
-    theme_dir=/usr/share/plymouth/themes/omarchy
-    sddm_dir=/usr/share/sddm/themes/omarchy
+    theme_dir=/usr/share/plymouth/themes/sigmaos
+    sddm_dir=/usr/share/sddm/themes/sigmaos
     plymouth_theme_assets=(
       bullet.png
       entry.png
       lock.png
       logo.png
-      omarchy.plymouth
-      omarchy.script
+      sigmaos.plymouth
+      sigmaos.script
       preview-unlock.png
       progress_bar.png
       progress_box.png
@@ -249,7 +249,7 @@ run_root_transaction() {
       install -o 0 -g 0 -m 0600 -- "$source" "$destination"
     }
 
-    staging_dir=$(mktemp -d /tmp/omarchy-plymouth.XXXXXXXX)
+    staging_dir=$(mktemp -d /tmp/sigmaos-plymouth.XXXXXXXX)
     temporary=
     cleanup() {
       [[ -z $temporary ]] || rm -f -- "$temporary"
@@ -285,18 +285,18 @@ run_root_transaction() {
       sed -i \
         -e "s/^Window.SetBackgroundTopColor.*/Window.SetBackgroundTopColor($bg_r, $bg_g, $bg_b);/" \
         -e "s/^Window.SetBackgroundBottomColor.*/Window.SetBackgroundBottomColor($bg_r, $bg_g, $bg_b);/" \
-        "$plymouth_stage/omarchy.script"
+        "$plymouth_stage/sigmaos.script"
 
       for asset in bullet.png entry.png lock.png progress_bar.png; do
         magick "$plymouth_stage/$asset" -channel RGB +level-colors "#$text_hex","#$text_hex" "$plymouth_stage/$asset"
       done
 
-      copy_trusted_file "$source_root/default/sddm/omarchy/Main.qml" "$sddm_stage/Main.qml"
+      copy_trusted_file "$source_root/default/sddm/sigmaos/Main.qml" "$sddm_stage/Main.qml"
       sed -i \
-        -e "s/#1a1b26/#__OMARCHY_SDDM_BG__/g" \
-        -e "s/#ffffff/#__OMARCHY_SDDM_TEXT__/g" \
-        -e "s/#__OMARCHY_SDDM_BG__/#$bg_hex/g" \
-        -e "s/#__OMARCHY_SDDM_TEXT__/#$text_hex/g" \
+        -e "s/#1a1b26/#__SIGMAOS_SDDM_BG__/g" \
+        -e "s/#ffffff/#__SIGMAOS_SDDM_TEXT__/g" \
+        -e "s/#__SIGMAOS_SDDM_BG__/#$bg_hex/g" \
+        -e "s/#__SIGMAOS_SDDM_TEXT__/#$text_hex/g" \
         "$sddm_stage/Main.qml"
 
       for asset in bullet.png entry.png lock.png; do
@@ -309,7 +309,7 @@ run_root_transaction() {
       find "$staging_dir" -type f -exec chmod 0600 -- {} +
     elif (( ${#sddm_assets[@]} )); then
       for asset in "${sddm_assets[@]}"; do
-        copy_trusted_file "$source_root/default/sddm/omarchy/$asset" "$sddm_stage/$asset"
+        copy_trusted_file "$source_root/default/sddm/sigmaos/$asset" "$sddm_stage/$asset"
       done
     fi
 
@@ -338,7 +338,7 @@ run_root_transaction() {
       [[ -n $parent && -n $filename && $filename != "." && $filename != ".." ]]
       validate_trusted_directory "$parent"
 
-      temporary=$(mktemp --tmpdir="$parent" ".$filename.omarchy-new.XXXXXXXX")
+      temporary=$(mktemp --tmpdir="$parent" ".$filename.sigmaos-new.XXXXXXXX")
       install -o 0 -g 0 -m 0644 -- "$source" "$temporary"
       copied_size=$(stat -c %s -- "$temporary")
       (( copied_size == source_size ))
@@ -361,7 +361,7 @@ run_root_transaction() {
       validate_trusted_directory "$sddm_dir"
       rm -f -- "$sddm_dir/logo.svg"
     fi
-  ' bash "$mode" "$OMARCHY_PATH" "$bg_hex" "$text_hex" "$((64 * 1024 * 1024))"
+  ' bash "$mode" "$SIGMAOS_PATH" "$bg_hex" "$text_hex" "$((64 * 1024 * 1024))"
 }
 
 if [[ $mode == "set" ]]; then
@@ -371,9 +371,9 @@ else
 fi
 
 if [[ $mode != "refresh-sddm" ]]; then
-  sudo plymouth-set-default-theme omarchy
+  sudo plymouth-set-default-theme sigmaos
 
-  if omarchy-cmd-present limine-mkinitcpio; then
+  if sigmaos-cmd-present limine-mkinitcpio; then
     sudo limine-mkinitcpio
   else
     sudo mkinitcpio -P

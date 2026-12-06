@@ -1,12 +1,12 @@
 # Kaksoiskäynnistysasennus
 
-Voit asentaa Omarchyn yhdelle osiolle Windowsin tai muiden asennusten rinnalle.
+Voit asentaa SigmaOSn yhdelle osiolle Windowsin tai muiden asennusten rinnalle.
 
 Tässä asennustavassa osio salataan silti oletuksena LUKS-salauksella, joten se ei käytännössä eroa koko levyn asennuksesta ja vaatii vain, että levyllä on vapaata tilaa käytettävissä.
 
 ## Tilan tekeminen Windowsissa
 
-Asentaaksesi Omarchyn Windowsin rinnalle kirjoita Käynnistä-valikkoon `disk management` ja valitse vaihtoehto **Luo ja alusta kiintolevyosioita**.
+Asentaaksesi SigmaOSn Windowsin rinnalle kirjoita Käynnistä-valikkoon `disk management` ja valitse vaihtoehto **Luo ja alusta kiintolevyosioita**.
 
  ![dual-boot-1](images/dual-boot-1.webp)
 
@@ -14,17 +14,17 @@ Etsi sopiva osio, napsauta sitä hiiren kakkospainikkeella ja valitse **Pienenn�
 
 ![dual-boot-2](images/dual-boot-2.webp)
 
- Syötä määrä, jolla haluat pienentää asemaa. Huomaa, että tämä on tulevan Omarchy-asennuksesi koko käynnistysosio mukaan lukien.
+ Syötä määrä, jolla haluat pienentää asemaa. Huomaa, että tämä on tulevan SigmaOS-asennuksesi koko käynnistysosio mukaan lukien.
 
  ![dual-boot-3](images/dual-boot-3.webp)
 
-Kun olet valmis, sinun pitäisi nähdä jotain tällaista, jossa 50 Gt:n osio on tässä esimerkissä kohta, johon asennamme Omarchyn.
+Kun olet valmis, sinun pitäisi nähdä jotain tällaista, jossa 50 Gt:n osio on tässä esimerkissä kohta, johon asennamme SigmaOSn.
 
  ![dual-boot-4](images/dual-boot-4.webp)
 
-## Omarchyn asentaminen
+## SigmaOSn asentaminen
 
-Omarchyn asennusprosessi on käytännössä samanlainen kuin tavallisesti. Kun olet valinnut levysi, saat vaihtoehdon **Vapaan tilan asennus**. Valitse se vaihtoehto estääksesi koko levyn tyhjentämisen.
+SigmaOSn asennusprosessi on käytännössä samanlainen kuin tavallisesti. Kun olet valinnut levysi, saat vaihtoehdon **Vapaan tilan asennus**. Valitse se vaihtoehto estääksesi koko levyn tyhjentämisen.
 
  ![dual-boot-5](images/dual-boot-5.webp)
 
@@ -33,9 +33,9 @@ Vahvista, että kaikki näyttää hyvältä, ja odota asennuksen valmistumista t
 
 ## Muiden asennusten lisääminen käynnistyslataajaan
 
-Kun Omarchy-asennuksesi on valmis, huomaat, että Limine-käynnistyslataaja on nyt oletuksena. Sen avulla voit lisätä Limineen vaihtoehtoja myös muita asennuksiasi, kuten Windowsia, varten.
+Kun SigmaOS-asennuksesi on valmis, huomaat, että Limine-käynnistyslataaja on nyt oletuksena. Sen avulla voit lisätä Limineen vaihtoehtoja myös muita asennuksiasi, kuten Windowsia, varten.
 
-Muiden käyttöjärjestelmien lisäämiseksi suorita `limine-scan` ja seuraa kehotteita lisätäksesi haluamasi merkinnät Limine-kokoonpanoosi. Käynnistysvalikko pysyy oletuksena piilossa ja käynnistää Omarchyn yhden sekunnin kuluttua. Valitaksesi Windowsin tai muun merkinnän paina mitä tahansa näppäintä heti Liminen käynnistyessä; kun valikko ilmestyy, valitse merkintä nuolinäppäimillä ja paina Enter. Jos Omarchy käynnistyy ennen kuin ehdit painaa näppäintä, käynnistä uudelleen ja yritä uudestaan.
+Muiden käyttöjärjestelmien lisäämiseksi suorita `limine-scan` ja seuraa kehotteita lisätäksesi haluamasi merkinnät Limine-kokoonpanoosi. Käynnistysvalikko pysyy oletuksena piilossa ja käynnistää SigmaOSn yhden sekunnin kuluttua. Valitaksesi Windowsin tai muun merkinnän paina mitä tahansa näppäintä heti Liminen käynnistyessä; kun valikko ilmestyy, valitse merkintä nuolinäppäimillä ja paina Enter. Jos SigmaOS käynnistyy ennen kuin ehdit painaa näppäintä, käynnistä uudelleen ja yritä uudestaan.
 
 ## Bitlocker
 
@@ -45,4 +45,4 @@ On tärkeää huomata, että tämä asennustapa ei ole yhteensopiva Bitlockerin 
 
 ## Windowsin uudelleenasentaminen
 
-Jos tämä tietokone toimitettiin Windowsilla, sen tuoteavain on tallennettu laiteohjelmistoon. Tulosta se suorittamalla `omarchy windows key`, jotta voit aktivoida Windowsin uudelleen, jos koskaan asennat sen uudelleen tähän koneeseen.
+Jos tämä tietokone toimitettiin Windowsilla, sen tuoteavain on tallennettu laiteohjelmistoon. Tulosta se suorittamalla `sigmaos windows key`, jotta voit aktivoida Windowsin uudelleen, jos koskaan asennat sen uudelleen tähän koneeseen.

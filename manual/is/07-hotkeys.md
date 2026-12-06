@@ -8,7 +8,7 @@ Sérhver flýtilykill situr á plani, sem ákvarðast af breytilyklunum hans, og
 
 | Plan | Hvað býr þar | Dæmi |
 | --- | --- | --- |
-| `Super + key` | Kerfið: gluggar, vinnusvæði, skipulag og kjarnavalmyndir | `Super + Space` Omarchy-valmynd, `Super + W` loka glugga, `Super + F` fullskjár |
+| `Super + key` | Kerfið: gluggar, vinnusvæði, skipulag og kjarnavalmyndir | `Super + Space` SigmaOS-valmynd, `Super + W` loka glugga, `Super + F` fullskjár |
 | `Super + Shift + key` | Forrit | `Super + Shift + B` vafri, `Super + Shift + E` tölvupóstur, `Super + Shift + N` ritill |
 | `Super + Ctrl + key` | Spjöld og kerfisvalmyndir | `Super + Ctrl + A` hljóð, `Super + Ctrl + N` netkerfi, `Super + Ctrl + C` föngunarvalmynd |
 | `Super + Ctrl + Alt + key` | Flýtiaðgerðir og tilkynningar | `Super + Ctrl + Alt + T` sýna tíma, `Super + Ctrl + Alt + B` rafhlaða, `Super + Ctrl + Alt + C` skjámynd |
@@ -34,7 +34,7 @@ Ef sjálfgefin binding hentar þér ekki (segjum að þú viljir `Super + Shift 
 
 | Flýtilykill | Fall |
 | --- | --- |
-| `Super + Space` | Omarchy-valmynd (forrit og allt annað) |
+| `Super + Space` | SigmaOS-valmynd (forrit og allt annað) |
 | `Super + Alt + Space` | Forritarist |
 | `Super + Escape` | Kerfisvalmynd (svefn, endurræsing o.s.frv.) |
 | `Super + Ctrl + L` | Læsa tölvu |
@@ -123,7 +123,7 @@ Flýtilyklar fyrir stærðarbreytingu nota efnislega lyklana `code:20` og `code:
 | `Super + Ctrl + .` | Umkóða margmiðlunarefni |
 | `Super + Shift + Ctrl + A` | Ræsa sjálfgefna umboðinn þinn |
 | `Power` lykill | Kerfisvalmynd |
-| `Super + Shift + Copilot` lykill | Omarchy-valmynd |
+| `Super + Shift + Copilot` lykill | SigmaOS-valmynd |
 
 ## Stillingar
 
@@ -189,7 +189,7 @@ Breyttu/bættu við bindingum í `~/.config/hypr/bindings.lua`.
 | `Super + V` | Líma |
 | `Super + Ctrl + V` | Klippiborðsstjóri |
 
-Venjulega í Linux þarftu `Ctrl + Shift + C/V` til að afrita og líma í útstöðinni og `Ctrl + C/V` til að gera það alls staðar annars staðar. Þessir sameinuðu klippiborðsflýtilyklar Omarchy virka alls staðar.
+Venjulega í Linux þarftu `Ctrl + Shift + C/V` til að afrita og líma í útstöðinni og `Ctrl + C/V` til að gera það alls staðar annars staðar. Þessir sameinuðu klippiborðsflýtilyklar SigmaOS virka alls staðar.
 
 ## Föngun
 
@@ -211,7 +211,7 @@ Venjulega í Linux þarftu `Ctrl + Shift + C/V` til að afrita og líma í útst
 
 Með skjáupptökum spyr flýtilykillinn fyrst hvaða hljóð þú vilt, byrjar síðan upptöku. Ýttu á hann aftur til að stöðva. Sjá [skjámyndir og upptaka](12-screenshots-recording.md) fyrir nánari upplýsingar.
 
-Allir föngunarvalkostir eru einnig aðgengilegir undir _Kveikja > Föngun_ í Omarchy-valmyndinni (`Super + Space`).
+Allir föngunarvalkostir eru einnig aðgengilegir undir _Kveikja > Föngun_ í SigmaOS-valmyndinni (`Super + Space`).
 
 ## Tilkynningar
 
@@ -233,9 +233,9 @@ Allir föngunarvalkostir eru einnig aðgengilegir undir _Kveikja > Föngun_ í O
 | `Super + Backspace` | Kveikja/slökkva á gegnsæi á glugga |
 | `Super + Ctrl + Backspace` | Kveikja/slökkva á ferköntuðu hlutfalli fyrir einn glugga |
 
-Aukabakgrunnsmyndir eru í `~/.config/omarchy/backgrounds/<theme name>`. Einnig aðgengilegt í gegnum _Setja upp > Stíll > Bakgrunnur_ í Omarchy-valmyndinni.
+Aukabakgrunnsmyndir eru í `~/.config/sigmaos/backgrounds/<theme name>`. Einnig aðgengilegt í gegnum _Setja upp > Stíll > Bakgrunnur_ í SigmaOS-valmyndinni.
 
-Allir stílvalkostir eru einnig aðgengilegir undir _Útlit_ í Omarchy-valmyndinni (`Super + Space`).
+Allir stílvalkostir eru einnig aðgengilegir undir _Útlit_ í SigmaOS-valmyndinni (`Super + Space`).
 
 ## Rofar
 
@@ -336,7 +336,7 @@ Forskeytislykillinn er `Ctrl + Space` (`Ctrl + B` virkar líka). Þú getur brey
 
 ## Ghostty Terminal
 
-Ghostty-útstöð er sett upp með _Setja upp > Útstöð_ í gegnum Omarchy-valmyndina.
+Ghostty-útstöð er sett upp með _Setja upp > Útstöð_ í gegnum SigmaOS-valmyndina.
 
 | Flýtilykill | Fall |
 | --- | --- |
@@ -427,4 +427,4 @@ Ghostty-útstöð er sett upp með _Setja upp > Útstöð_ í gegnum Omarchy-val
 | `Shift + CapsLock Space N` | Nafnið þitt (eins og það var slegið inn við uppsetningu) |
 | `Shift + CapsLock Space E` | Netfangið þitt (eins og það var slegið inn við uppsetningu) |
 
-Þú getur bætt við fleiri eigin með því að breyta `~/.XCompose`, keyra síðan `omarchy restart xcompose` í útstöðinni til að breytingarnar verði teknar upp.
+Þú getur bætt við fleiri eigin með því að breyta `~/.XCompose`, keyra síðan `sigmaos restart xcompose` í útstöðinni til að breytingarnar verði teknar upp.

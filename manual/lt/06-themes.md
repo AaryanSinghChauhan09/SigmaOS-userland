@@ -1,8 +1,8 @@
 # Temos
 
-Omarchy pateikiama su dvidešimt trimis gražiomis temomis. Jas galite pasirinkti per _Išvaizda > Tema_ Omarchy meniu (`Super + Space`) arba pereiti tiesiai prie temų pasirinkimo naudodami `Super + Ctrl + T`.
+SigmaOS pateikiama su dvidešimt trimis gražiomis temomis. Jas galite pasirinkti per _Išvaizda > Tema_ SigmaOS meniu (`Super + Space`) arba pereiti tiesiai prie temų pasirinkimo naudodami `Super + Ctrl + T`.
 
-Kiekviena tema formuoja darbalaukio, terminalo, neovim, aktyvumo ekrano (btop), jūsų naršyklės (Chrome, Chromium, Edge arba Brave) ir visos Omarchy sąsajos stilių: viršutinę juostą, meniu, pranešimus, OSD ir užrakinimo ekraną. (Obsidian programoje Omarchy temą turite rankiniu būdu pasirinkti per _Išvaizda > Temos_ pačioje programoje).
+Kiekviena tema formuoja darbalaukio, terminalo, neovim, aktyvumo ekrano (btop), jūsų naršyklės (Chrome, Chromium, Edge arba Brave) ir visos SigmaOS sąsajos stilių: viršutinę juostą, meniu, pranešimus, OSD ir užrakinimo ekraną. (Obsidian programoje SigmaOS temą turite rankiniu būdu pasirinkti per _Išvaizda > Temos_ pačioje programoje).
 
 Temos turi foninių paveikslėlių rinkinį, iš kurio galite rinktis naudodami `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Programų paleidyklėje ir doke esančios piktogramos nupieštos jūsų temos sp
 - _Arcade_ tas pačias programas piešia kaip 8 bitų pikselių grafiką, kaip tai darytų sena žaidimų konsolė.
 - _Original_ kiekvieną programą rodo su piktograma, kurią jai suteikė jos kūrėjas.
 
-Kito sukurto piktogramų rinkinį galite įdiegti per _Įdiegti > Stilius > Piktogramos_ (arba `omarchy icons install <git url>`), o pašalinti jį vėl galite per _Pašalinti > Piktogramos_. _Atnaujinti > Papildomos piktogramos_ atsiunčia naujausią jūsų įdiegtų rinkinių versiją.
+Kito sukurto piktogramų rinkinį galite įdiegti per _Įdiegti > Stilius > Piktogramos_ (arba `sigmaos icons install <git url>`), o pašalinti jį vėl galite per _Pašalinti > Piktogramos_. _Atnaujinti > Papildomos piktogramos_ atsiunčia naujausią jūsų įdiegtų rinkinių versiją.
 
-Norėdami sukurti savo rinkinį, įdėkite piktogramas į `~/.config/omarchy/icons/<name>/`, po vieną failą kiekvienai programai, pavadintą pagal programos `.desktop` failo eilutę `Icon=`. Failas, besibaigiantis `.svg`, rodomas toks, koks yra. Failas, besibaigiantis `.svg.tpl`, piešiamas temos spalvomis: toje vietoje, kur turi būti spalva, rašykite `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` arba `{{ icon_shadow }}`. Numatytasis rinkinys, esantis `/usr/share/omarchy/icons/papercraft/`, yra gera vieta pradėti. Pridėkite `preview.png`, kad jūsų rinkinys būtų rodomas pasirinkimo lange; be jo Omarchy peržiūrą nupieš iš jūsų piktogramų. Norėdami pakeisti vieną numatytojo rinkinio piktogramą, įdėkite savo versiją į `~/.config/omarchy/icons/papercraft/`.
+Norėdami sukurti savo rinkinį, įdėkite piktogramas į `~/.config/sigmaos/icons/<name>/`, po vieną failą kiekvienai programai, pavadintą pagal programos `.desktop` failo eilutę `Icon=`. Failas, besibaigiantis `.svg`, rodomas toks, koks yra. Failas, besibaigiantis `.svg.tpl`, piešiamas temos spalvomis: toje vietoje, kur turi būti spalva, rašykite `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` arba `{{ icon_shadow }}`. Numatytasis rinkinys, esantis `/usr/share/sigmaos/icons/papercraft/`, yra gera vieta pradėti. Pridėkite `preview.png`, kad jūsų rinkinys būtų rodomas pasirinkimo lange; be jo SigmaOS peržiūrą nupieš iš jūsų piktogramų. Norėdami pakeisti vieną numatytojo rinkinio piktogramą, įdėkite savo versiją į `~/.config/sigmaos/icons/papercraft/`.
 
 ### Atrakinimai
 

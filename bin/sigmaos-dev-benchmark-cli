@@ -1,21 +1,21 @@
 #!/bin/bash
 
-# omarchy:summary=Measure Omarchy CLI response times
-# omarchy:args=[--repeat=<count>]
-# omarchy:examples=omarchy dev benchmark cli | omarchy dev benchmark cli --repeat=10
+# sigmaos:summary=Measure SigmaOS CLI response times
+# sigmaos:args=[--repeat=<count>]
+# sigmaos:examples=sigmaos dev benchmark cli | sigmaos dev benchmark cli --repeat=10
 
 set -euo pipefail
 
-OMARCHY_BIN_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
-CLI="$OMARCHY_BIN_DIR/omarchy"
+SIGMAOS_BIN_DIR=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+CLI="$SIGMAOS_BIN_DIR/sigmaos"
 REPEAT=5
 
 show_help() {
   cat <<'EOF'
 Usage:
-  omarchy dev benchmark cli [--repeat=<count>]
+  sigmaos dev benchmark cli [--repeat=<count>]
 
-Measure response times for common Omarchy CLI surfaces.
+Measure response times for common SigmaOS CLI surfaces.
 
 Options:
   --repeat=<count>  Number of times to run each case (default: 5)
@@ -100,13 +100,13 @@ if [[ ! $REPEAT =~ ^[0-9]+$ ]] || (( REPEAT < 1 )); then
   exit 2
 fi
 
-printf 'Omarchy CLI benchmark (%d runs each)\n\n' "$REPEAT"
-run_case "omarchy" "$CLI"
-run_case "omarchy --help" "$CLI" --help
-run_case "omarchy commands" "$CLI" commands
-run_case "omarchy commands --json" "$CLI" commands --json
-run_case "omarchy commands --all --json" "$CLI" commands --all --json
-run_case "omarchy theme set --help" "$CLI" theme set --help
-run_case "omarchy screenshot --help" "$CLI" screenshot --help
-run_case "omarchy restart --help" "$CLI" restart --help
-run_case "omarchy theme current" "$CLI" theme current
+printf 'SigmaOS CLI benchmark (%d runs each)\n\n' "$REPEAT"
+run_case "sigmaos" "$CLI"
+run_case "sigmaos --help" "$CLI" --help
+run_case "sigmaos commands" "$CLI" commands
+run_case "sigmaos commands --json" "$CLI" commands --json
+run_case "sigmaos commands --all --json" "$CLI" commands --all --json
+run_case "sigmaos theme set --help" "$CLI" theme set --help
+run_case "sigmaos screenshot --help" "$CLI" screenshot --help
+run_case "sigmaos restart --help" "$CLI" restart --help
+run_case "sigmaos theme current" "$CLI" theme current

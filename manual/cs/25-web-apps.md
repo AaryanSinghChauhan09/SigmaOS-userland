@@ -1,10 +1,10 @@
 # Webové aplikace
 
-Vlastní webové aplikace můžete přidat pomocí _Install > Web App_ v nabídce Omarchy (`Super + Space`). Zeptá se vás na název aplikace, URL aplikace a URL ikony, pokud ji nedokáže získat přes favicon. Skvělé ikony PNG pro mnoho populárních webových aplikací najdete na [Dashboard Icons](https://dashboardicons.com).
+Vlastní webové aplikace můžete přidat pomocí _Install > Web App_ v nabídce SigmaOS (`Super + Space`). Zeptá se vás na název aplikace, URL aplikace a URL ikony, pokud ji nedokáže získat přes favicon. Skvělé ikony PNG pro mnoho populárních webových aplikací najdete na [Dashboard Icons](https://dashboardicons.com).
 
 Budou pak přístupné přes spouštěč aplikací (`Super + Space`) a používají krásné bezrámové okno webové aplikace.
 
-Pokud chcete webovou aplikaci odebrat, stačí přejít do _Remove > Web App_ v nabídce Omarchy.
+Pokud chcete webovou aplikaci odebrat, stačí přejít do _Remove > Web App_ v nabídce SigmaOS.
 
 Nejlepší je přihlásit se ke všem svým účtům pomocí běžného prohlížeče, než začnete používat zkratky webových aplikací. Tenký obalový rámec s 1password moc dobře nefunguje, takže je prostě jednodušší být předem přihlášený přímo.
 
@@ -12,17 +12,17 @@ Všechny klávesové zkratky pro tyto webové aplikace můžete změnit v `~/.co
 
 Když jste ve webové aplikaci, můžete aktuální URL zkopírovat do schránky pomocí `Shift + Alt + L`.
 
-Omarchy ve výchozím nastavení už obsahuje řadu výchozích aplikací:
+SigmaOS ve výchozím nastavení už obsahuje řadu výchozích aplikací:
 
 ## HEY
 
-[HEY](https://www.hey.com/) je e-mailová a kalendářová služba, která slouží jako skvělá alternativa pro lidi, kteří už mají dost služeb Gmail, Outlook nebo Apple Mail. Vytváří ji [37signals](https://37signals.com/), odkud Omarchy pochází.
+[HEY](https://www.hey.com/) je e-mailová a kalendářová služba, která slouží jako skvělá alternativa pro lidi, kteří už mají dost služeb Gmail, Outlook nebo Apple Mail. Vytváří ji [37signals](https://37signals.com/), odkud SigmaOS pochází.
 
 HEY Email spustíte pomocí `Super + Shift + E`, rovnou přejít k psaní nového e-mailu můžete pomocí `Super + Shift + Alt + E` a HEY Calendar spustíte pomocí `Super + Shift + C`.
 
 ## Basecamp
 
-[Basecamp](https://basecamp.com/) je služba pro řízení projektů, která pomáhá malým týmům postupovat rychleji a dosahovat většího pokroku. Místo abyste lepili dohromady změť služeb Trello, Slack, Asana, Notion nebo čehokoli jiného, můžete mít vše na jednom místě s Basecamp. Vytváří ji [37signals](https://37signals.com/), odkud Omarchy pochází.
+[Basecamp](https://basecamp.com/) je služba pro řízení projektů, která pomáhá malým týmům postupovat rychleji a dosahovat většího pokroku. Místo abyste lepili dohromady změť služeb Trello, Slack, Asana, Notion nebo čehokoli jiného, můžete mít vše na jednom místě s Basecamp. Vytváří ji [37signals](https://37signals.com/), odkud SigmaOS pochází.
 
 Basecamp spustíte pomocí spouštěče aplikací (`Super + Space`)
 
@@ -42,7 +42,7 @@ Grok spustíte pomocí `Super + Shift + Alt + A`.
 
 [WhatsApp](https://www.whatsapp.com/) je jedna z nejpopulárnějších služeb pro posílání zpráv na světě a webová verze je pro Linux skvělou volbou.
 
-WhatsApp spustíte pomocí `Super + Shift + Alt + G`. Otevírá se s rozšířením WhatsApp Slim od Omarchy, díky kterému se přizpůsobí vašemu motivu a při úzkém okně sbalí seznam chatů.
+WhatsApp spustíte pomocí `Super + Shift + Alt + G`. Otevírá se s rozšířením WhatsApp Slim od SigmaOS, díky kterému se přizpůsobí vašemu motivu a při úzkém okně sbalí seznam chatů.
 
 ## Aplikace Google
 
@@ -70,19 +70,19 @@ Netflix spustíte pomocí spouštěče aplikací (`Super + Space`).
 
 ## Zoom
 
-[Zoom](https://zoom.us/) je nejpopulárnější systém pro videohovory používaný v USA. Skvělé spojení po celém světě. A 40minutové schůzky můžete pořádat i bez placeného účtu. Omarchy obaluje webového klienta Zoom a odkazy na schůzky v Zoom se v něm otevřou přímo.
+[Zoom](https://zoom.us/) je nejpopulárnější systém pro videohovory používaný v USA. Skvělé spojení po celém světě. A 40minutové schůzky můžete pořádat i bez placeného účtu. SigmaOS obaluje webového klienta Zoom a odkazy na schůzky v Zoom se v něm otevřou přímo.
 
 Zoom spustíte pomocí spouštěče aplikací (`Super + Space`).
 
 ## Discord
 
-[Discord](https://discord.com/) je místo, kde se schází většina herních a open source komunit, včetně [vlastní komunity Omarchy](https://discord.gg/tXFUdasqhY).
+[Discord](https://discord.com/) je místo, kde se schází většina herních a open source komunit, včetně [vlastní komunity SigmaOS](https://discord.gg/tXFUdasqhY).
 
 Discord spustíte pomocí spouštěče aplikací (`Super + Space`).
 
 ## Aplikace Microsoft
 
-Vyberte _Install > Service > Microsoft_ a přidejte Outlook, Word, Excel, PowerPoint, Teams a OneDrive jako webové aplikace. Každá aplikace má vlastní spouštěč a otevírá se přímo, používá komerční URL Microsoft 365 a váš stávající profil prohlížeče. Otevírají se ve stejných oknech prohlížečových aplikací jako ostatní webové aplikace Omarchy; neinstalují samostatného klienta Teams for Linux.
+Vyberte _Install > Service > Microsoft_ a přidejte Outlook, Word, Excel, PowerPoint, Teams a OneDrive jako webové aplikace. Každá aplikace má vlastní spouštěč a otevírá se přímo, používá komerční URL Microsoft 365 a váš stávající profil prohlížeče. Otevírají se ve stejných oknech prohlížečových aplikací jako ostatní webové aplikace SigmaOS; neinstalují samostatného klienta Teams for Linux.
 
 Balíček odeberete pomocí _Remove > Services > Microsoft_, jednotlivé aplikace odeberete pomocí _Remove > Web App_. Přes _Install > Web App_ si také můžete nainstalovat jen ty aplikace, které chcete.
 
@@ -91,7 +91,7 @@ Pro státní nebo suverénní cloud upravte URL na řádku `Exec=` v příslušn
 Pokud chcete pracovní přihlášení oddělit, připojte ke každému řádku `Exec=` spouštěče adresář dat prohlížeče:
 
 ```ini
-Exec=omarchy-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
+Exec=sigmaos-launch-webapp "https://teams.cloud.microsoft/" --user-data-dir=/absolute/path/to/work-browser-profile
 ```
 
-Nahraďte ukázkový adresář absolutní cestou podle svého výběru a stejnou cestu použijte u všech šesti spouštěčů, aby mezi nimi sdílely pracovní přihlášení. Webové aplikace používají podporovaný prohlížeč vybraný v Omarchy a vrátí se k Chrome, když výchozí prohlížeč není podporovaný.
+Nahraďte ukázkový adresář absolutní cestou podle svého výběru a stejnou cestu použijte u všech šesti spouštěčů, aby mezi nimi sdílely pracovní přihlášení. Webové aplikace používají podporovaný prohlížeč vybraný v SigmaOS a vrátí se k Chrome, když výchozí prohlížeč není podporovaný.

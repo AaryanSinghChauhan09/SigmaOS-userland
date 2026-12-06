@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# omarchy:summary=Restart SDDM after sleep if no local seat session exists
-# omarchy:group=system
-# omarchy:hidden=true
+# sigmaos:summary=Restart SDDM after sleep if no local seat session exists
+# sigmaos:group=system
+# sigmaos:hidden=true
 
 set -euo pipefail
 

@@ -6,7 +6,7 @@ Ef þú ert alveg nýr í ritvinnslu í vim-stíl mæli ég með að þú skoði
 
 Neovim er í raun óendanlega stillanlegt. Ef þú vilt virkilega láta vaða geturðu búið til þína eigin Neovim-stillingu frá grunni. Það er frábært námskeið frá [Typecraft um að setja upp Neovim frá grunni](https://www.youtube.com/watch?v=zHTeCSVAFNY). Og [ThePrimeagen er líka með eitt](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-En Omarchy fylgir fullkomin Neovim-uppsetning — `omarchy-nvim` pakkinn — sem hefur verið stillt af kærleika til að sýna það besta sem hægt er beint úr kassanum. Án þess að þú þurfir að skrifa eina einustu línu af stillingum! Hún er byggð á [LazyVim](https://www.lazyvim.org/), dreifingu Neovim-viðbóta og stillinga. Það er æði.
+En SigmaOS fylgir fullkomin Neovim-uppsetning — `sigmaos-nvim` pakkinn — sem hefur verið stillt af kærleika til að sýna það besta sem hægt er beint úr kassanum. Án þess að þú þurfir að skrifa eina einustu línu af stillingum! Hún er byggð á [LazyVim](https://www.lazyvim.org/), dreifingu Neovim-viðbóta og stillinga. Það er æði.
 
 ## Grunnurinn í LazyVim
 

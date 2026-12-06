@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ hl.config({
 انقر بزر الماوس الأيمن على الساعة في الشريط للتنقل بين التنسيقات الشائعة، بما في ذلك تنسيقات 12 ساعة. يمكنك أيضًا تعيين التنسيق مباشرة:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 سيعرض هذا الأحد 10:55 AM.
 
 ### كيف أغيّر منطقتي الزمنية؟
 
-شغّل _Setup > Region > Timezone_ في قائمة Omarchy واختر من القائمة. إذا كانت المنطقة الزمنية صحيحة لكن الساعة نفسها انحرفت، فسيقوم _Update > Time_ بإعادة تشغيل مزامنة الوقت نيابة عنك.
+شغّل _Setup > Region > Timezone_ في قائمة SigmaOS واختر من القائمة. إذا كانت المنطقة الزمنية صحيحة لكن الساعة نفسها انحرفت، فسيقوم _Update > Time_ بإعادة تشغيل مزامنة الوقت نيابة عنك.
 
 ### كيف أغيّر DNS الخاص بي، أو أشارك Wi-Fi، أو أتحقق من سرعة اتصالي؟
 
@@ -36,7 +36,7 @@ omarchy bar set omarchy.clock format "dddd h:mm AP"
 
 ### كيف أتحقق من سرعة القرص لدي؟
 
-يقيس _Trigger > Speed Test > Disk Speed Test_ سرعة القراءة والكتابة المباشرة على محرك الأقراص لديك، أو `omarchy disk speedtest` من الطرفية.
+يقيس _Trigger > Speed Test > Disk Speed Test_ سرعة القراءة والكتابة المباشرة على محرك الأقراص لديك، أو `sigmaos disk speedtest` من الطرفية.
 
 ### كيف أضيف طابعة؟
 
@@ -56,15 +56,15 @@ omarchy bar set omarchy.clock format "dddd h:mm AP"
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-يمكنك فعل الشيء نفسه لتسجيلات الشاشة باستخدام `OMARCHY_SCREENRECORD_DIR`.
+يمكنك فعل الشيء نفسه لتسجيلات الشاشة باستخدام `SIGMAOS_SCREENRECORD_DIR`.
 
-ينشئ Omasnap دليل لقطات الشاشة تلقائيًا. أنشئ دليل تسجيل الشاشة بنفسك، ثم أعد تشغيل Omarchy لكي يسري أي من تغييري البيئة.
+ينشئ Omasnap دليل لقطات الشاشة تلقائيًا. أنشئ دليل تسجيل الشاشة بنفسك، ثم أعد تشغيل SigmaOS لكي يسري أي من تغييري البيئة.
 
 ### كيف أجعل مكبرات الصوت + كاميرا الويب تعمل على Apple Studio Display لدي؟
 
 قد تظن أن كل شيء يجب أن يعمل بمجرد توصيل USB C، لكن للأسف ليس هذا هو الحال. الحل الذي وجدته لجعله يعمل بشكل موثوق هو استخدام [كابل WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). عندها تعمل مكبرات الصوت وكاميرا الويب كالسحر.
 
-تذكّر أن لديك تحكمًا مدمجًا في السطوع في Omarchy لشاشات Apple (كل من Studio و XDR) باستخدام أزرار سطوع لوحة المفاتيح العادية.
+تذكّر أن لديك تحكمًا مدمجًا في السطوع في SigmaOS لشاشات Apple (كل من Studio و XDR) باستخدام أزرار سطوع لوحة المفاتيح العادية.
 
 ### كيف أتخلص من كل البرامج الإضافية؟
 
@@ -72,7 +72,7 @@ export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 
 شغّل _Remove > Package_ لرؤية كل حزمة مثبتة. ثم يمكنك تحديد أي حزمة تريد إزالتها باستخدام tab، وبدء إزالة كل ما حددته باستخدام return.
 
-ويمكنك استخدام _Remove > Web App_ من قائمة Omarchy لإزالة أي من تطبيقات الويب المثبتة مسبقًا التي لا تريدها.
+ويمكنك استخدام _Remove > Web App_ من قائمة SigmaOS لإزالة أي من تطبيقات الويب المثبتة مسبقًا التي لا تريدها.
 
 أو شغّل _Remove > Preinstalls_ لمسح كل الإضافات المثبتة مسبقًا — تطبيقات الويب و TUIs والتطبيقات الاختيارية — دفعة واحدة. مفاتيح الاختصار التي شغّلتها تختفي معها، فتُترك مع قائمة نظيفة من الارتباطات لملئها بارتباطاتك الخاصة في `~/.config/hypr/bindings.lua`.
 

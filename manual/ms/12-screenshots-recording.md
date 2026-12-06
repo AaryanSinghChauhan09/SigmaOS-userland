@@ -22,7 +22,7 @@ Editor anotasi boleh melukis anak panah, garisan, bentuk, sorotan, penanda berno
 
 Tangkapan skrin yang disimpan tiba di `~/Pictures/Screenshots` secara lalai, dengan nama seperti `screenshot-2026-08-13_14-22-05-firefox.png`. Tetapkan `OMASNAP_SCREENSHOT_DIR` untuk menggunakan direktori lain — lihat [Soalan Lazim](46-faq.md) untuk tempat meletakkan pemboleh ubah persekitaran sesi. Omasnap mencipta direktori itu apabila ia menyimpan tangkapan pertama. Tetapkan `[output] autosave = false` dalam `~/.config/omasnap/omasnap.conf` untuk melumpuhkan penyimpanan automatik; tangkapan kemudian hanya disalin, dan ditunjukkan dalam pratonton selama 7 saat yang boleh anda kekalkan pada skrin dengan butang pinnya atau `Ctrl + P`.
 
-Dari terminal, `omarchy screenshot` membuka overlay yang sama, dan anda boleh memilih mod permulaannya: `omarchy capture screenshot region`, `windows`, `fullscreen`, atau `scroll`. Argumen kedua `copy` atau `save` menghantar tangkapan itu terus ke destinasi berkenaan. Untuk mengedit sebelum output, gunakan `omarchy screenshot --editor=overlay` untuk editor skrin penuh atau `omarchy screenshot --editor=window` untuk tetingkap berasingan.
+Dari terminal, `sigmaos screenshot` membuka overlay yang sama, dan anda boleh memilih mod permulaannya: `sigmaos capture screenshot region`, `windows`, `fullscreen`, atau `scroll`. Argumen kedua `copy` atau `save` menghantar tangkapan itu terus ke destinasi berkenaan. Untuk mengedit sebelum output, gunakan `sigmaos screenshot --editor=overlay` untuk editor skrin penuh atau `sigmaos screenshot --editor=window` untuk tetingkap berasingan.
 
 ### Memandu pemilih dari papan kekunci
 
@@ -41,9 +41,9 @@ Ikatan ini hanya wujud semasa Omasnap dibuka, jadi ia tidak boleh bertembung den
 
 ## Rakaman skrin
 
-`Alt + Print Screen` membuka _Trigger > Capture > Screenrecord_, yang bertanya apa yang anda mahu pada runut bunyi: tiada audio, audio desktop, desktop tambah mikrofon, atau desktop tambah mikrofon tambah webcam. Yang terakhir itu hanya muncul jika anda memang mempunyai kamera yang dipasang. Pilih satu dan pemilih rakaman Omarchy membolehkan anda menyeret rantau atau mengklik tetingkap atau monitor.
+`Alt + Print Screen` membuka _Trigger > Capture > Screenrecord_, yang bertanya apa yang anda mahu pada runut bunyi: tiada audio, audio desktop, desktop tambah mikrofon, atau desktop tambah mikrofon tambah webcam. Yang terakhir itu hanya muncul jika anda memang mempunyai kamera yang dipasang. Pilih satu dan pemilih rakaman SigmaOS membolehkan anda menyeret rantau atau mengklik tetingkap atau monitor.
 
-Rakaman berjalan pada gpu-screen-recorder, yang mengekod pada GPU pada 60fps dan berundur kepada CPU jika terpaksa; pada GPU yang tidak disokongnya, seperti Apple Silicon, Omarchy merakam dengan wf-recorder sebaliknya. Hasilnya ialah MP4 dalam `~/Videos`, dinamakan `screenrecording-2026-08-13_14-22-05.mp4`. Tetapkan `OMARCHY_SCREENRECORD_DIR` untuk mengubahnya — tetapi ambil perhatian bahawa tidak seperti direktori tangkapan skrin, direktori ini mesti sudah wujud, atau rakaman enggan bermula.
+Rakaman berjalan pada gpu-screen-recorder, yang mengekod pada GPU pada 60fps dan berundur kepada CPU jika terpaksa; pada GPU yang tidak disokongnya, seperti Apple Silicon, SigmaOS merakam dengan wf-recorder sebaliknya. Hasilnya ialah MP4 dalam `~/Videos`, dinamakan `screenrecording-2026-08-13_14-22-05.mp4`. Tetapkan `SIGMAOS_SCREENRECORD_DIR` untuk mengubahnya — tetapi ambil perhatian bahawa tidak seperti direktori tangkapan skrin, direktori ini mesti sudah wujud, atau rakaman enggan bermula.
 
 Semasa anda merakam, penunjuk kecil muncul di bar. Klik penunjuk itu untuk berhenti. Anda juga boleh berhenti dengan `Alt + Print Screen` sekali lagi, atau dengan entri _Stop Screenrecording_ di bawah _Trigger > Capture > Screenrecord_, yang hanya muncul semasa sesuatu memang sedang dirakam.
 
@@ -60,7 +60,7 @@ Apabila anda merakam dengan webcam, kamera muncul sebagai tetingkap potret yang 
 
 Ada tiga saiz — kecil, sederhana, dan besar — dan kekunci pintas melangkah antaranya. Sederhana ialah lalai. Saiz itu berkadar dengan rakaman, jadi kamera mengambil bahagian bingkai yang sama sama ada anda merakam monitor 1080p atau monitor 6K. Dan jika anda merakam rantau dan bukannya keseluruhan paparan, overlay itu berlabuh pada sudut rantau berkenaan dan bukannya sudut monitor, jadi ia kekal di dalam tangkapan.
 
-Anda juga boleh memanggilnya terus dengan `omarchy-capture-webcam-resize small`, atau `reset` untuk kembali kepada sederhana.
+Anda juga boleh memanggilnya terus dengan `sigmaos-capture-webcam-resize small`, atau `reset` untuk kembali kepada sederhana.
 
 ## Teks, kod QR, dan warna
 
@@ -76,7 +76,7 @@ Rakaman skrin 4K atau HEIC mentah dari telefon anda selalunya terlalu besar untu
 
 Gambar pergi ke jpg atau png pada tinggi, sederhana, atau rendah, yang menghadkan lebar pada 3160, 2160, dan 1080 piksel. Video pergi ke mp4 atau gif beranimasi pada 4k, 1080p, atau 720p. Fail yang ditukar ditulis di sebelah fail asal dengan resolusi dalam namanya — `demo-1080p.mp4` — dan laluannya disalin ke papan keratan sebagai URI fail, jadi anda boleh menampalnya terus ke dalam aplikasi yang menerima jatuhan fail.
 
-Ia juga berfungsi dari terminal, jika anda sudah tahu apa yang anda mahu: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Ada juga `omarchy transcode ascii`, yang menukar imej menjadi seni ASCII — yang itu kebanyakannya untuk [penjenamaan](41-branding.md).
+Ia juga berfungsi dari terminal, jika anda sudah tahu apa yang anda mahu: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Ada juga `sigmaos transcode ascii`, yang menukar imej menjadi seni ASCII — yang itu kebanyakannya untuk [penjenamaan](41-branding.md).
 
 ## Menghantarnya ke suatu tempat
 

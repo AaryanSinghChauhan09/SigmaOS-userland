@@ -1,14 +1,14 @@
 # De bovenbalk
 
-De strook langs de bovenkant van je scherm is de Omarchy-balk. Het is geen vastgeboute statusbalk, maar onderdeel van de Omarchy-shell, het ene langlopende Quickshell-proces dat ook het menu, de meldingen, de OSD-pop-ups en het vergrendelscherm tekent. Daarom stemt hij perfect af met al het andere en daarom opent een paneel meteen in plaats van een nieuwe app te starten.
+De strook langs de bovenkant van je scherm is de SigmaOS-balk. Het is geen vastgeboute statusbalk, maar onderdeel van de SigmaOS-shell, het ene langlopende Quickshell-proces dat ook het menu, de meldingen, de OSD-pop-ups en het vergrendelscherm tekent. Daarom stemt hij perfect af met al het andere en daarom opent een paneel meteen in plaats van een nieuwe app te starten.
 
 Het is ook het enige onderdeel van de desktop dat altijd op het scherm staat, dus het loont om te weten wat al die kleine tekens doen.
 
 ## Wat er standaard op staat
 
-De balk heeft drie secties. Links zit het Omarchy-logo (de menustarter) en de werkruimte-indicatoren. In het midden krijg je de statusindicatoren, de klok, Elsewhen (een wereldklok), het weer en een Omarchy-updatebadge. Rechts: het systeemvak, de toetsenbordindeling (wanneer meer dan één indeling of invoermethode is geconfigureerd), agents, bluetooth, netwerk, audio, beeldscherm en stroom.
+De balk heeft drie secties. Links zit het SigmaOS-logo (de menustarter) en de werkruimte-indicatoren. In het midden krijg je de statusindicatoren, de klok, Elsewhen (een wereldklok), het weer en een SigmaOS-updatebadge. Rechts: het systeemvak, de toetsenbordindeling (wanneer meer dan één indeling of invoermethode is geconfigureerd), agents, bluetooth, netwerk, audio, beeldscherm en stroom.
 
-Een paar daarvan verschijnen alleen wanneer ze iets te zeggen hebben. De toetsenbordindeling verschijnt alleen als je meer dan één indeling of invoermethode hebt geconfigureerd. De updatebadge verschijnt alleen wanneer er een Omarchy-update op je wacht.
+Een paar daarvan verschijnen alleen wanneer ze iets te zeggen hebben. De toetsenbordindeling verschijnt alleen als je meer dan één indeling of invoermethode hebt geconfigureerd. De updatebadge verschijnt alleen wanneer er een SigmaOS-update op je wacht.
 
 ## Overal op klikken
 
@@ -16,7 +16,7 @@ Bijna elke widget doet iets bij links klikken, rechts klikken en met de middelst
 
 | Widget | Links | Rechts | Midden / scrollen |
 | --- | --- | --- | --- |
-| Menu | Omarchy-menu | Nieuwe terminal | — |
+| Menu | SigmaOS-menu | Nieuwe terminal | — |
 | Werkruimtes | Focus die werkruimte op deze monitor | — | Scrollen: volgende/vorige werkruimte |
 | Klok | Agenda-pop-up | Blader door de labelindelingen | Midden: tijdzonekiezer |
 | Wereldklok | Wereldklokpaneel | Vernieuwen | Midden: vernieuwen |
@@ -30,7 +30,7 @@ Bijna elke widget doet iets bij links klikken, rechts klikken en met de middelst
 | Media | Afspelen/pauzeren | Pop-up met coverafbeelding | Midden: volgende · scrollen: vorige/volgende |
 | Agents | Agents-paneel | Start je agent | Midden: vernieuw gebruik |
 | Systeemvak | Beweeg eroverheen om de lade te tonen | Rechts op de chevron om te beheren | — |
-| Omarchy-update | Voer de update uit | — | — |
+| SigmaOS-update | Voer de update uit | — | — |
 
 Niet alles in die tabel staat standaard op je balk. De mediawidget (MPRIS nu spelend, met een scrollend nummer en artiest) en de microfoonwidget zijn beide ingebouwd maar standaard uit — voeg ze toe als je ze wilt, zoals hieronder beschreven.
 
@@ -68,7 +68,7 @@ Elk paneel accepteert ook het toetsenbord naast de muis: pijlen bewegen, Return 
 
 Twee extra widgets verschijnen alleen op de balk zodra je de bijpassende service installeert vanuit **Installeren → Service**, en beide zijn het waard om te kennen omdat ze meer doen dan status rapporteren.
 
-Het **Tailscale**-paneel verbindt en verbreekt het tailnet, wisselt tussen accounts en kiest een exit node (je eigen machines en Mullvad-regio's komen beide in die lijst voor). Het bladert ook door je machines — en met één geselecteerd stuurt `s` bestanden ernaartoe via Taildrop, wat de snelste manier is om een bestand naar je telefoon of een andere laptop te verplaatsen. `c` kopieert het IP van de machine, `n` de naam ervan en `d` de volledige DNS-naam ervan. Er staat ook een verzendknop op elke machinerij, als je liever klikt. Hetzelfde vanuit de terminal is `omarchy tailscale send <machine> [file...]`.
+Het **Tailscale**-paneel verbindt en verbreekt het tailnet, wisselt tussen accounts en kiest een exit node (je eigen machines en Mullvad-regio's komen beide in die lijst voor). Het bladert ook door je machines — en met één geselecteerd stuurt `s` bestanden ernaartoe via Taildrop, wat de snelste manier is om een bestand naar je telefoon of een andere laptop te verplaatsen. `c` kopieert het IP van de machine, `n` de naam ervan en `d` de volledige DNS-naam ervan. Er staat ook een verzendknop op elke machinerij, als je liever klikt. Hetzelfde vanuit de terminal is `sigmaos tailscale send <machine> [file...]`.
 
 Het **Dropbox**-paneel handelt de login af, toont hoeveel opslag je hebt gebruikt en somt recent gesynchroniseerde bestanden op.
 
@@ -95,19 +95,19 @@ Als je liever uit een menu kiest, heeft **Uiterlijk → Menubalk** de positie, e
 Dezelfde dingen hebben commando's, wat je wilt voor een [dotfiles](31-dotfiles.md)-opzet:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Om een widget helemaal toe te voegen of te verwijderen, gebruik je de plugin-commando's. `omarchy plugin list` drukt elke widget af die de shell kent, met zijn id, en daarna:
+Om een widget helemaal toe te voegen of te verwijderen, gebruik je de plugin-commando's. `sigmaos plugin list` drukt elke widget af die de shell kent, met zijn id, en daarna:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## De balk verbergen
@@ -116,7 +116,7 @@ omarchy plugin disable omarchy.weather
 
 ## Het configbestand
 
-Alles wordt opgeslagen in `~/.config/omarchy/shell.json`, onder de `bar`-sleutel. Hier is een ingekorte versie:
+Alles wordt opgeslagen in `~/.config/sigmaos/shell.json`, onder de `bar`-sleutel. Hier is een ingekorte versie:
 
 ```json
 {
@@ -125,20 +125,20 @@ Alles wordt opgeslagen in `~/.config/omarchy/shell.json`, onder de `bar`-sleutel
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Elke widget is één item in één van de vijf layout-arrays, en zijn instellingen staan inline op dat item — er is geen apart instellingenbestand en geen `config`-subobject. De `format`, `formatAlt` (waar rechts klikken naartoe doorloopt) en `verticalFormat` van de klok wonen allemaal precies daar op `{ "id": "omarchy.clock" }`.
+Elke widget is één item in één van de vijf layout-arrays, en zijn instellingen staan inline op dat item — er is geen apart instellingenbestand en geen `config`-subobject. De `format`, `formatAlt` (waar rechts klikken naartoe doorloopt) en `verticalFormat` van de klok wonen allemaal precies daar op `{ "id": "sigmaos.clock" }`.
 
 `center` is de doos in het midden van de balk: alles erin wordt als één groep gecentreerd op het scherm. `centerBegin` en `centerEnd` hangen aan weerszijden van de doos, en zo blijft de klok precies in het midden, zelfs als het weer en de updatebadge komen en gaan. Zet meer dan één widget in `center` en ze worden samen gecentreerd; laat het leeg en `centerBegin` en `centerEnd` komen samen in het midden van de balk.
 
-Eén regel die het waard is om te internaliseren: **zodra je je eigen `shell.json` hebt, is die canoniek**. Tot je iets aanpast, leest de shell het standaardbestand van Omarchy. Op het moment dat je een widget sleept, `omarchy bar` uitvoert of het bestand zelf bewerkt, is hij van jou — er is geen diepe samenvoeging, dus nieuwe standaardwidgets in toekomstige Omarchy-releases verschijnen niet automatisch op je balk. `omarchy bar defaults` zet de meegeleverde layout terug wanneer je een schone lei wilt.
+Eén regel die het waard is om te internaliseren: **zodra je je eigen `shell.json` hebt, is die canoniek**. Tot je iets aanpast, leest de shell het standaardbestand van SigmaOS. Op het moment dat je een widget sleept, `sigmaos bar` uitvoert of het bestand zelf bewerkt, is hij van jou — er is geen diepe samenvoeging, dus nieuwe standaardwidgets in toekomstige SigmaOS-releases verschijnen niet automatisch op je balk. `sigmaos bar defaults` zet de meegeleverde layout terug wanneer je een schone lei wilt.
 
 Hetzelfde bestand bevat ook je idle-timings op het hoogste niveau, buiten de `bar`-sleutel: `idle.screensaver` en `idle.lock`, beide in seconden sinds je idle bent gegaan. Dus de standaard screensaver treedt in werking bij 150 seconden en de vergrendeling bij 300.

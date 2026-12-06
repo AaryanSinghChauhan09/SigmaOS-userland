@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Update Omarchy and system packages
-# omarchy:alias=omarchy up
-# omarchy:args=[-y]
-# omarchy:examples=omarchy update | omarchy update -y
-# omarchy:requires-sudo=true
+# sigmaos:summary=Update SigmaOS and system packages
+# sigmaos:alias=sigmaos up
+# sigmaos:args=[-y]
+# sigmaos:examples=sigmaos update | sigmaos update -y
+# sigmaos:requires-sudo=true
 
 set -e
 
@@ -20,7 +20,7 @@ authorize_update() {
 
   local update_pid=$$
   (
-    [[ -z ${OMARCHY_UPDATE_LOCK_FD:-} ]] || exec {OMARCHY_UPDATE_LOCK_FD}>&-
+    [[ -z ${SIGMAOS_UPDATE_LOCK_FD:-} ]] || exec {SIGMAOS_UPDATE_LOCK_FD}>&-
     sleep_pid=""
     trap - EXIT HUP INT
     trap '[[ -z $sleep_pid ]] || kill "$sleep_pid" 2>/dev/null; exit 0' TERM
@@ -48,12 +48,12 @@ cleanup_update() {
   trap - EXIT HUP INT TERM
   end_update_authorization
   if (( update_stay_awake_stopped == 0 )); then
-    omarchy-update-stay-awake stop || status=1
+    sigmaos-update-stay-awake stop || status=1
   fi
   exit "$status"
 }
 
-if [[ -z ${OMARCHY_UPDATE_LOGGED:-} ]]; then
+if [[ -z ${SIGMAOS_UPDATE_LOGGED:-} ]]; then
   # Keep an untrapped shell as the PTY session leader. If script disappears,
   # its hangup must reach the foreground prompt, not wait on our signal traps.
   # script uses SHELL to interpret this Bash command; restore the caller's
@@ -64,102 +64,102 @@ if [[ -z ${OMARCHY_UPDATE_LOGGED:-} ]]; then
     script_command='unset SHELL; '
   fi
   script_command+="$(printf '%q ' "$0" "$@"); exit \$?"
-  exec env OMARCHY_UPDATE_LOGGED=1 SHELL=/usr/bin/bash script -qefc "$script_command" "/tmp/omarchy-update.log"
+  exec env SIGMAOS_UPDATE_LOGGED=1 SHELL=/usr/bin/bash script -qefc "$script_command" "/tmp/sigmaos-update.log"
 fi
 
-if ! omarchy-update-lock held; then
-  exec omarchy-update-lock run "$0" "$@"
+if ! sigmaos-update-lock held; then
+  exec sigmaos-update-lock run "$0" "$@"
 fi
 
-trap 'echo ""; echo -e "\033[0;31m$(omarchy-i18n update.failed)\n\n$(omarchy-i18n update.failedReview)\n\n$(omarchy-i18n update.failedHelp https://omarchy.org/discord)\033[0m"' ERR
+trap 'echo ""; echo -e "\033[0;31m$(sigmaos-i18n update.failed)\n\n$(sigmaos-i18n update.failedReview)\n\n$(sigmaos-i18n update.failedHelp https://omarchy.org/discord)\033[0m"' ERR
 trap cleanup_update EXIT
 trap 'exit 129' HUP
 trap 'exit 130' INT
 trap 'exit 143' TERM
 
-omarchy-update-requires-free-space
+sigmaos-update-requires-free-space
 
 # -y skips the start confirmation and, unless the caller set
-# OMARCHY_UPDATE_UNATTENDED itself, suppresses Omarchy confirmation prompts;
+# SIGMAOS_UPDATE_UNATTENDED itself, suppresses SigmaOS confirmation prompts;
 # sudo authorization is still required. Interactive review steps report and
 # move on instead of waiting.
-[[ ${1:-} != "-y" ]] || export OMARCHY_UPDATE_UNATTENDED=${OMARCHY_UPDATE_UNATTENDED:-1}
+[[ ${1:-} != "-y" ]] || export SIGMAOS_UPDATE_UNATTENDED=${SIGMAOS_UPDATE_UNATTENDED:-1}
 
-if [[ ${1:-} == "-y" ]] || omarchy-update-confirm; then
+if [[ ${1:-} == "-y" ]] || sigmaos-update-confirm; then
   authorize_update
 
   # Before the snapshot: the cache is on the snapshotted subvolume, so pruning
   # after it frees nothing until that snapshot ages out.
-  omarchy-update-pkg-prune
+  sigmaos-update-pkg-prune
 
   # 127 means Snapper is deliberately absent. Any other failure already said
   # what went wrong, and a missing snapshot is not worth blocking an update
   # over, but it must not pass for one either.
-  omarchy-snapshot create || (($? == 127)) ||
-    echo -e "\e[33m$(omarchy-i18n update.noSnapshot)\e[0m" >&2
+  sigmaos-snapshot create || (($? == 127)) ||
+    echo -e "\e[33m$(sigmaos-i18n update.noSnapshot)\e[0m" >&2
 
-  omarchy-update-stay-awake start
+  sigmaos-update-stay-awake start
 
   # Preserve the established development-checkout update ordering.
-  omarchy-update-dev
-  omarchy-update-keyring
+  sigmaos-update-dev
+  sigmaos-update-keyring
 
   # Migrations ship with the packages installed here and are written against
   # them, so everything below waits on this finishing. An upgrade that stopped
   # takes the update with it rather than migrating against what is still on disk.
-  omarchy-update-system-pkgs
+  sigmaos-update-system-pkgs
 
   # Migrations call the shell over IPC, so give them one running current code.
-  if omarchy-migrate --pending >/dev/null; then
-    omarchy-restart-shell || true
+  if sigmaos-migrate --pending >/dev/null; then
+    sigmaos-restart-shell || true
   fi
-  omarchy-migrate
-  omarchy-update-orphan-pkgs -y
+  sigmaos-migrate
+  sigmaos-update-orphan-pkgs -y
 
-  omarchy-update-analyze-logs
+  sigmaos-update-analyze-logs
 
   # The dev checkout was fast-forwarded and the full upgrade went through, so
-  # there is no Omarchy update left to show. Rechecking would download every
+  # there is no SigmaOS update left to show. Rechecking would download every
   # sync database again and refetch the checkout only to hear the same.
-  omarchy-done mark first-update
-  omarchy-shell -q omarchy.system-update clear
+  sigmaos-done mark first-update
+  sigmaos-shell -q sigmaos.system-update clear
 
   # Service restart helpers can need sudo. The reboot-only phase below
   # performs no privileged work.
-  omarchy-update-restart --services-only
+  sigmaos-update-restart --services-only
 
-  omarchy-hook post-update
+  sigmaos-hook post-update
   # Optional tool downloads must not skip boot verification or the reboot
   # prompt after system packages have already been upgraded.
   mise_updated=1
-  omarchy-update-mise || mise_updated=0
+  sigmaos-update-mise || mise_updated=0
 
   # AUR packages build against the upgraded system, so they go after it, and
   # share the update's one authorization like every step before them.
-  omarchy-update-aur-pkgs
+  sigmaos-update-aur-pkgs
 
   # The last sudo-capable step: the boot files every package step left, AUR
   # packages' initramfs rebuilds included, must be shown to boot the updated
   # system. Until it passes, the update neither finishes nor offers a reboot.
   boot_verified=1
-  omarchy-update-boot || boot_verified=0
+  sigmaos-update-boot || boot_verified=0
   end_update_authorization
 
   # The sleep inhibitor covers AUR builds, hooks and mise as well. Release it
   # before offering a reboot: a confirmed reboot can terminate this
   # process before its EXIT trap gets a chance to remove the persistent Stay
   # Awake marker.
-  omarchy-update-stay-awake stop
+  sigmaos-update-stay-awake stop
   update_stay_awake_stopped=1
 
   if (( mise_updated == 0 )); then
-    echo -e "\e[33m\n$(omarchy-i18n update.miseFailed "'omarchy update mise'")\e[0m" >&2
+    echo -e "\e[33m\n$(sigmaos-i18n update.miseFailed "'sigmaos update mise'")\e[0m" >&2
   fi
 
   if (( boot_verified )); then
-    "$OMARCHY_PATH/bin/omarchy-update-restart" --reboot-only
+    "$SIGMAOS_PATH/bin/sigmaos-update-restart" --reboot-only
   else
-    echo -e "\e[31m\n$(omarchy-i18n update.bootUnverified "omarchy update")\e[0m" >&2
+    echo -e "\e[31m\n$(sigmaos-i18n update.bootUnverified "sigmaos update")\e[0m" >&2
     exit 1
   fi
 fi

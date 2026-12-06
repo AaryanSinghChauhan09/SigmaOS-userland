@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# omarchy:summary=Toggle mirroring theme changes to and from your herdr machines
+# sigmaos:summary=Toggle mirroring theme changes to and from your herdr machines
 
-omarchy-toggle herdr-theme-sync
+sigmaos-toggle herdr-theme-sync
 
-if omarchy-toggle-enabled herdr-theme-sync; then
-  omarchy-notification-send -g 󰸌 "$(omarchy-i18n themeSync.enabled)"
+if sigmaos-toggle-enabled herdr-theme-sync; then
+  sigmaos-notification-send -g 󰸌 "$(sigmaos-i18n themeSync.enabled)"
 else
-  omarchy-notification-send -g 󰸌 "$(omarchy-i18n themeSync.disabled)"
+  sigmaos-notification-send -g 󰸌 "$(sigmaos-i18n themeSync.disabled)"
 fi

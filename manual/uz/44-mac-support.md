@@ -1,10 +1,10 @@
 # Mac qo‘llab-quvvatlash
 
-## Apple Silicon uchun Omarchy
+## Apple Silicon uchun SigmaOS
 
-Apple Silicon uchun Omarchy — bu Omacom’ning rasmiy yechimi bo‘lib, birinchi marta Omarchy 4.5 bilan chiqarilgan. U macOS yoniga o‘rnatiladi va Mac’ingiz ishga tushganda ikkisidan birini tanlaysiz.
+Apple Silicon uchun SigmaOS — bu Omacom’ning rasmiy yechimi bo‘lib, birinchi marta SigmaOS 4.5 bilan chiqarilgan. U macOS yoniga o‘rnatiladi va Mac’ingiz ishga tushganda ikkisidan birini tanlaysiz.
 
-Omarchy Mac haqida xabar oldingizmi? [Omarchy Mac’dan kelish](#coming-from-omarchy-mac) bo‘limiga o‘ting.
+SigmaOS Mac haqida xabar oldingizmi? [SigmaOS Mac’dan kelish](#coming-from-sigmaos-mac) bo‘limiga o‘ting.
 
 U quyidagi Mac’larda ishlaydi:
 
@@ -20,39 +20,39 @@ U quyidagi Mac’larda ishlaydi:
 
 M4 va undan yangiroq Mac’lar hali qo‘llab-quvvatlanmaydi. M4 qo‘llab-quvvatlovi edge kanalida sinovdan o‘tmoqda va keyingi navbatda keladi. O‘rnatuvchi hech narsani o‘zgartirishidan oldin Mac’ingizni tekshiradi.
 
-Har qanday Apple Silicon Mac’da, jumladan M4 va undan yangiroqlarida ham, Omarchy’ni [Try Omarchy](https://github.com/omacom/try-omarchy) bilan virtual mashinada ishga tushirishingiz mumkin.
+Har qanday Apple Silicon Mac’da, jumladan M4 va undan yangiroqlarida ham, SigmaOS’ni [Try SigmaOS](https://github.com/omacom/try-sigmaos) bilan virtual mashinada ishga tushirishingiz mumkin.
 
 ### Nimalar kerak
 
 - macOS 15 Sequoia yoki undan yangiroq versiya va administrator hisobi
-- Omarchy uchun bo‘sh disk joyi. O‘rnatuvchi o‘lcham taklif qiladi va uni o‘zgartirishga imkon beradi.
+- SigmaOS uchun bo‘sh disk joyi. O‘rnatuvchi o‘lcham taklif qiladi va uni o‘zgartirishga imkon beradi.
 - Mac’ingizning zaxira nusxasi, quvvat va internet aloqasi. O‘rnatish bir necha gigabayt yuklab oladi.
 
 ### O‘rnatish
 
-Siz macOS’dan o‘rnatasiz. Omarchy Installer’ni [Homebrew](https://brew.sh) bilan o‘rnating:
+Siz macOS’dan o‘rnatasiz. SigmaOS Installer’ni [Homebrew](https://brew.sh) bilan o‘rnating:
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Yoki eng yangi Omarchy Installer’ni uning [relizlar sahifasi](https://github.com/omacom/omarchy-mac-installer/releases)dan yuklab olib, oching.
+Yoki eng yangi SigmaOS Installer’ni uning [relizlar sahifasi](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases)dan yuklab olib, oching.
 
-O‘rnatuvchi Mac’ingizni tekshiradi, sizga rejani ko‘rsatadi va macOS bo‘limini kichraytirish orqali Omarchy uchun joy ajratadi. macOS diskda qoladi va USB disk kerak emas. Birinchi bosqich tugagach, u sizni macOS Recovery’da sozlashni yakunlash bo‘yicha yo‘naltiradi: o‘chiring, "Loading startup options" yozuvi paydo bo‘lguncha quvvat tugmasini bosib turing, Omarchy’ni tanlang va qadamlarni bajaring.
+O‘rnatuvchi Mac’ingizni tekshiradi, sizga rejani ko‘rsatadi va macOS bo‘limini kichraytirish orqali SigmaOS uchun joy ajratadi. macOS diskda qoladi va USB disk kerak emas. Birinchi bosqich tugagach, u sizni macOS Recovery’da sozlashni yakunlash bo‘yicha yo‘naltiradi: o‘chiring, "Loading startup options" yozuvi paydo bo‘lguncha quvvat tugmasini bosib turing, SigmaOS’ni tanlang va qadamlarni bajaring.
 
-Birinchi ishga tushishda Omarchy diskini shifrlaydigan parol so‘raydi. Tiklash kaliti yo‘q: parolni unutsangiz, Omarchy fayllaringizni tiklab bo‘lmaydi.
+Birinchi ishga tushishda SigmaOS diskini shifrlaydigan parol so‘raydi. Tiklash kaliti yo‘q: parolni unutsangiz, SigmaOS fayllaringizni tiklab bo‘lmaydi.
 
-Keyinroq Omarchy va macOS o‘rtasida almashish uchun o‘chiring, so‘ng ishga tushirish variantlari paydo bo‘lguncha quvvat tugmasini bosib turing va bittasini tanlang.
+Keyinroq SigmaOS va macOS o‘rtasida almashish uchun o‘chiring, so‘ng ishga tushirish variantlari paydo bo‘lguncha quvvat tugmasini bosib turing va bittasini tanlang.
 
-### Omarchy Mac’dan kelish
+### SigmaOS Mac’dan kelish
 
-Omarchy Mac endi Apple Silicon uchun Omarchy tarkibiga kiradi va uni ishlatgan har bir Mac qo‘llab-quvvatlanadi. Joriy o‘rnatmangiz ishlashda davom etadi va uning tizim paketlari hali ham yangilanadi, lekin u boshqa Omarchy yangilanishlarini olmaydi. Muddat yo‘q va joyida yangilash ham yo‘q: siz zaxira nusxasini yaratasiz, eski o‘rnatmani olib tashlaysiz, yangidan o‘rnatasiz va tiklaysiz. 2–5-qadamlar macOS’da amalga oshiriladi, shuning uchun qayta ishga tushirishdan oldin bu sahifani telefoningizda oching.
+SigmaOS Mac endi Apple Silicon uchun SigmaOS tarkibiga kiradi va uni ishlatgan har bir Mac qo‘llab-quvvatlanadi. Joriy o‘rnatmangiz ishlashda davom etadi va uning tizim paketlari hali ham yangilanadi, lekin u boshqa SigmaOS yangilanishlarini olmaydi. Muddat yo‘q va joyida yangilash ham yo‘q: siz zaxira nusxasini yaratasiz, eski o‘rnatmani olib tashlaysiz, yangidan o‘rnatasiz va tiklaysiz. 2–5-qadamlar macOS’da amalga oshiriladi, shuning uchun qayta ishga tushirishdan oldin bu sahifani telefoningizda oching.
 
-1. **Omarchy’dan, Mac’dan tashqariga zaxira nusxasini yarating.** Eski o‘rnatmani olib tashlash uni o‘chirib tashlaydi va macOS Omarchy diskini o‘qiy olmaydi. Uy papkangizni tashqi diskka yoki boshqa kompyuterga nusxalang, jumladan SSH va GPG kalitlarini, brauzer profillarini va push qilinmagan ishlarni ham. Paketlar ro‘yxatingizni `pacman -Qqe > ~/packages.txt` bilan saqlang. macOS’ning ham zaxira nusxasini yarating, chunki olib tashlash ham, o‘rnatish ham uning diskini qayta o‘lchamlaydi.
+1. **SigmaOS’dan, Mac’dan tashqariga zaxira nusxasini yarating.** Eski o‘rnatmani olib tashlash uni o‘chirib tashlaydi va macOS SigmaOS diskini o‘qiy olmaydi. Uy papkangizni tashqi diskka yoki boshqa kompyuterga nusxalang, jumladan SSH va GPG kalitlarini, brauzer profillarini va push qilinmagan ishlarni ham. Paketlar ro‘yxatingizni `pacman -Qqe > ~/packages.txt` bilan saqlang. macOS’ning ham zaxira nusxasini yarating, chunki olib tashlash ham, o‘rnatish ham uning diskini qayta o‘lchamlaydi.
 2. **Mac’ingizni macOS’da ishga tushiring.** O‘chiring, ishga tushirish variantlari paydo bo‘lguncha quvvat tugmasini bosib turing va macOS’ni tanlang.
-3. **Omarchy Installer’ni o‘rnating** — [O‘rnatish](#installing) bo‘limida ko‘rsatilganidek.
-4. **Eski o‘rnatmani olib tashlang.** Omarchy Installer’ni oching va Installation > Remove Omarchy’ni tanlang. U nimalarni o‘chirishini ko‘rsatadi va joyni macOS’ga qaytaradi. Agar u o‘rnatmangizni tanimasa, diskni o‘zgartirmasdan to‘xtaydi. Bo‘limlarni qo‘lda o‘chirish o‘rniga [Discord](https://discord.gg/tXFUdasqhY)da yordam so‘rang, bu macOS’ni o‘chirib tashlashi mumkin.
-5. **Apple Silicon uchun Omarchy’ni o‘rnating** — o‘rnatuvchi bilan.
+3. **SigmaOS Installer’ni o‘rnating** — [O‘rnatish](#installing) bo‘limida ko‘rsatilganidek.
+4. **Eski o‘rnatmani olib tashlang.** SigmaOS Installer’ni oching va Installation > Remove SigmaOS’ni tanlang. U nimalarni o‘chirishini ko‘rsatadi va joyni macOS’ga qaytaradi. Agar u o‘rnatmangizni tanimasa, diskni o‘zgartirmasdan to‘xtaydi. Bo‘limlarni qo‘lda o‘chirish o‘rniga [Discord](https://discord.gg/tXFUdasqhY)da yordam so‘rang, bu macOS’ni o‘chirib tashlashi mumkin.
+5. **Apple Silicon uchun SigmaOS’ni o‘rnating** — o‘rnatuvchi bilan.
 6. **Fayllaringizni tiklang.** Barcha `~/.config` ni yangi standart sozlamalar ustiga nusxalash o‘rniga sozlamalaringizni birma-bir qaytaring, chunki eski sozlamalar ularni bekor qilishi mumkin.
 
 ### Bilish foydali
@@ -60,17 +60,17 @@ Omarchy Mac endi Apple Silicon uchun Omarchy tarkibiga kiradi va uni ishlatgan h
 - M1 va M2 MacBook’larda qopqoqni ochish yoki quvvat tugmasini bosish orqali uyqudan uyg‘oting.
 - Savollar yoki muammolar: [Discord](https://discord.gg/tXFUdasqhY)imizda so‘rang.
 
-[O‘rnatuvchining README](https://github.com/omacom/omarchy-mac-installer#readme)si reliz kanallarini, o‘rnatuvchini yangilashni va Omarchy’ni olib tashlashni qamrab oladi.
+[O‘rnatuvchining README](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme)si reliz kanallarini, o‘rnatuvchini yangilashni va SigmaOS’ni olib tashlashni qamrab oladi.
 
 ## Intel Mac’lar
 
-Oddiy testda biz 2019-yilgi MacBook Pro’ga shunchaki Omarchy o‘rnatish orqali 36% unumdorlik o‘sishiga erisha oldik.
+Oddiy testda biz 2019-yilgi MacBook Pro’ga shunchaki SigmaOS o‘rnatish orqali 36% unumdorlik o‘sishiga erisha oldik.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Mac’ga Omarchy o‘rnatish
+### Mac’ga SigmaOS o‘rnatish
 
-Omarchy hozirda **yagona** OS sifatida o‘rnatilishni qo‘llab-quvvatlaydi. O‘rnatish paytida disk tozalanadi va MacOS endi yuklanadigan bo‘lmaydi.
+SigmaOS hozirda **yagona** OS sifatida o‘rnatilishni qo‘llab-quvvatlaydi. O‘rnatish paytida disk tozalanadi va MacOS endi yuklanadigan bo‘lmaydi.
 
 Xohlasangiz, uni keyinroq Internet Recovery orqali tiklashingiz mumkin.
 
@@ -99,13 +99,13 @@ O‘rnatuvchi Mac uskunasini aniqlaydi va kerakli tuzatishlarni avtomatik qo‘l
 
 ### Ma’lum cheklovlar
 
-Jamiyat a’zolari bu qiyinchiliklarga yechimlar ustida doimiy ishlamoqda, shuning uchun agar bular siz uchun muammo bo‘lsa, [Discord](https://discord.gg/tXFUdasqhY)imizdagi #omarchy-on-other kanaliga qo‘shiling va ularni hal qilishning dolzarb usullari bor-yo‘qligini ko‘ring.
+Jamiyat a’zolari bu qiyinchiliklarga yechimlar ustida doimiy ishlamoqda, shuning uchun agar bular siz uchun muammo bo‘lsa, [Discord](https://discord.gg/tXFUdasqhY)imizdagi #sigmaos-on-other kanaliga qo‘shiling va ularni hal qilishning dolzarb usullari bor-yo‘qligini ko‘ring.
 
 #### FaceTime HD Camera
 
 Kamera drayveri, agar Mac qishki uyquga ketayotganda yuklangan bo‘lsa, mashinani osib qo‘yadi, shuning uchun u avval tushiriladi. Ilova kamerani ochib turgan paytda uni tushirib bo‘lmaydi, shuning uchun qishki uyqu ilova nomi ko‘rsatilgan bildirishnoma bilan bekor qilinadi: uni yoping va yana qishki uyquga o‘tkazing. Bunga batareya kritik darajada bo‘lganda avtomatik qishki uyquga o‘tish ham, shuningdek uyquga ketishidan oldin rad etiladigan suspend-then-hibernate ham kiradi. Oddiy uyqu, kamera ochiq bo‘lganda, bildirishnomasiz drayverning o‘zi tomonidan rad etiladi.
 
-Kameraning proshivkasi Apple’dan yuklab olinadi, shuning uchun kamera faqat Mac onlayn bo‘lgandan keyin ishlaydi. Yuklab olish ishga tushishda boshlanadi va muammo tarmoqda bo‘lsa, har 15 daqiqada qayta urinib ko‘riladi; agar Apple fayli o‘zgargan bo‘lsa, u to‘xtaydi va Omarchy yangilanishini kutadi. Agar kamera paydo bo‘lmasa, `journalctl -u facetimehd-firmware-fetcher` nima uchunligini aytadi, `sudo systemctl restart facetimehd-firmware-fetcher` yana urinib ko‘radi va agar yuklab olish tugagan bo‘lsa-yu, lekin kamera hali ham bo‘lmasa, qayta ishga tushirish drayverni yuklaydi.
+Kameraning proshivkasi Apple’dan yuklab olinadi, shuning uchun kamera faqat Mac onlayn bo‘lgandan keyin ishlaydi. Yuklab olish ishga tushishda boshlanadi va muammo tarmoqda bo‘lsa, har 15 daqiqada qayta urinib ko‘riladi; agar Apple fayli o‘zgargan bo‘lsa, u to‘xtaydi va SigmaOS yangilanishini kutadi. Agar kamera paydo bo‘lmasa, `journalctl -u facetimehd-firmware-fetcher` nima uchunligini aytadi, `sudo systemctl restart facetimehd-firmware-fetcher` yana urinib ko‘radi va agar yuklab olish tugagan bo‘lsa-yu, lekin kamera hali ham bo‘lmasa, qayta ishga tushirish drayverni yuklaydi.
 
 #### T1 chipli qurilmalar
 
@@ -150,4 +150,4 @@ Ushbu modellarda o‘rnatuvchi avtomatik ravishda tuzatilgan `linux-t2` yadrosin
 - Yorqinlik boshqaruvi hech qanday ta’sir ko‘rsatmaydi
 - Uyqu mashinani osib qo‘yadi; uni faqat quvvatni o‘chirib-yoqish tiklaydi
 
-Ushbu model uchun jamiyat patcheri displey, ovoz va yorqinlikni tuzatadi: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Ushbu model uchun jamiyat patcheri displey, ovoz va yorqinlikni tuzatadi: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

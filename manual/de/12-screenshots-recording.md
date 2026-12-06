@@ -22,7 +22,7 @@ Der Editor für Anmerkungen kann Pfeile, Linien, Formen, Hervorhebungen, nummeri
 
 Gespeicherte Screenshots landen standardmäßig in `~/Pictures/Screenshots`, mit einem Namen wie `screenshot-2026-08-13_14-22-05-firefox.png`. Setze `OMASNAP_SCREENSHOT_DIR`, um ein anderes Verzeichnis zu verwenden — siehe [die FAQ](46-faq.md), wo Sitzungs-Umgebungsvariablen hingehören. Omasnap erstellt das Verzeichnis, wenn es den ersten Schnappschuss speichert. Setze `[output] autosave = false` in `~/.config/omasnap/omasnap.conf`, um das automatische Speichern zu deaktivieren; Aufnahmen werden dann nur kopiert und 7 Sekunden lang in einer Vorschau gezeigt, die du mit ihrer Pin-Schaltfläche oder `Ctrl + P` auf dem Bildschirm halten kannst.
 
-Vom Terminal aus öffnet `omarchy screenshot` dasselbe Overlay, und du kannst seinen Startmodus wählen: `omarchy capture screenshot region`, `windows`, `fullscreen` oder `scroll`. Ein zweites Argument `copy` oder `save` schickt den Schnappschuss direkt an dieses Ziel. Um vor der Ausgabe zu bearbeiten, verwende `omarchy screenshot --editor=overlay` für einen Editor im Vollbild oder `omarchy screenshot --editor=window` für ein separates Fenster.
+Vom Terminal aus öffnet `sigmaos screenshot` dasselbe Overlay, und du kannst seinen Startmodus wählen: `sigmaos capture screenshot region`, `windows`, `fullscreen` oder `scroll`. Ein zweites Argument `copy` oder `save` schickt den Schnappschuss direkt an dieses Ziel. Um vor der Ausgabe zu bearbeiten, verwende `sigmaos screenshot --editor=overlay` für einen Editor im Vollbild oder `sigmaos screenshot --editor=window` für ein separates Fenster.
 
 ### Die Auswahl per Tastatur steuern
 
@@ -41,9 +41,9 @@ Diese Tastenkombinationen existieren nur, solange Omasnap geöffnet ist, also k�
 
 ## Bildschirmaufnahme
 
-`Alt + Print Screen` öffnet _Auslöser > Aufnahme > Bildschirmaufnahme_, wo du gefragt wirst, was auf der Tonspur sein soll: kein Audio, Desktop-Audio, Desktop plus Mikrofon oder Desktop plus Mikrofon plus Webcam. Die letzte Option taucht nur auf, wenn du tatsächlich eine Kamera angeschlossen hast. Wähle eine aus, und die Aufnahmeauswahl von Omarchy lässt dich einen Bereich aufziehen oder auf ein Fenster oder einen Monitor klicken.
+`Alt + Print Screen` öffnet _Auslöser > Aufnahme > Bildschirmaufnahme_, wo du gefragt wirst, was auf der Tonspur sein soll: kein Audio, Desktop-Audio, Desktop plus Mikrofon oder Desktop plus Mikrofon plus Webcam. Die letzte Option taucht nur auf, wenn du tatsächlich eine Kamera angeschlossen hast. Wähle eine aus, und die Aufnahmeauswahl von SigmaOS lässt dich einen Bereich aufziehen oder auf ein Fenster oder einen Monitor klicken.
 
-Die Aufnahme läuft mit gpu-screen-recorder, der auf der GPU mit 60fps kodiert und notfalls auf die CPU zurückfällt; auf GPUs, die er nicht unterstützt, wie die von Apple Silicon, nimmt Omarchy stattdessen mit wf-recorder auf. Das Ergebnis ist eine MP4 in `~/Videos` mit einem Namen wie `screenrecording-2026-08-13_14-22-05.mp4`. Setze `OMARCHY_SCREENRECORD_DIR`, um das zu ändern — aber beachte, dass dieses Verzeichnis, anders als das Screenshot-Verzeichnis, bereits existieren muss, sonst weigert sich die Aufnahme zu starten.
+Die Aufnahme läuft mit gpu-screen-recorder, der auf der GPU mit 60fps kodiert und notfalls auf die CPU zurückfällt; auf GPUs, die er nicht unterstützt, wie die von Apple Silicon, nimmt SigmaOS stattdessen mit wf-recorder auf. Das Ergebnis ist eine MP4 in `~/Videos` mit einem Namen wie `screenrecording-2026-08-13_14-22-05.mp4`. Setze `SIGMAOS_SCREENRECORD_DIR`, um das zu ändern — aber beachte, dass dieses Verzeichnis, anders als das Screenshot-Verzeichnis, bereits existieren muss, sonst weigert sich die Aufnahme zu starten.
 
 Während du aufnimmst, erscheint eine kleine Anzeige in der Leiste. Klicke darauf, um zu stoppen. Du kannst auch erneut mit `Alt + Print Screen` stoppen oder mit dem Eintrag _Bildschirmaufnahme stoppen_ unter _Auslöser > Aufnahme > Bildschirmaufnahme_, der nur erscheint, solange tatsächlich etwas aufnimmt.
 
@@ -60,7 +60,7 @@ Wenn du mit einer Webcam aufnimmst, erscheint die Kamera als angeheftetes, zuges
 
 Es gibt drei Größen — klein, mittel und groß — und die Tastenkombinationen schalten zwischen ihnen durch. Mittel ist die Standardeinstellung. Sie sind proportional zur Aufnahme, sodass die Kamera denselben Anteil des Bildes einnimmt, egal ob du einen 1080p-Monitor oder einen 6K-Monitor aufnimmst. Und wenn du einen Bereich statt einer ganzen Anzeige aufgenommen hast, verankert sich das Overlay an der Ecke dieses Bereichs statt an der des Monitors, sodass es innerhalb des Schnappschusses bleibt.
 
-Du kannst es auch direkt mit `omarchy-capture-webcam-resize small` aufrufen, oder mit `reset`, um zu mittel zurückzukehren.
+Du kannst es auch direkt mit `sigmaos-capture-webcam-resize small` aufrufen, oder mit `reset`, um zu mittel zurückzukehren.
 
 ## Text, QR-Codes und Farben
 
@@ -76,7 +76,7 @@ Eine 4K-Bildschirmaufnahme oder ein rohes HEIC von deinem Telefon ist oft zu gro
 
 Bilder werden zu jpg oder png in hoch, mittel oder niedrig, was die Breite auf 3160, 2160 und 1080 Pixel begrenzt. Videos werden zu mp4 oder einem animierten gif in 4k, 1080p oder 720p. Die konvertierte Datei wird neben das Original geschrieben, mit der Auflösung im Namen — `demo-1080p.mp4` — und der Pfad wird als Datei-URI in die Zwischenablage kopiert, sodass du sie direkt in eine App einfügen kannst, die Datei-Drops annimmt.
 
-Es funktioniert auch vom Terminal aus, wenn du schon weißt, was du willst: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Es gibt auch `omarchy transcode ascii`, das ein Bild in ASCII-Kunst verwandelt — das ist hauptsächlich für [Branding](41-branding.md).
+Es funktioniert auch vom Terminal aus, wenn du schon weißt, was du willst: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Es gibt auch `sigmaos transcode ascii`, das ein Bild in ASCII-Kunst verwandelt — das ist hauptsächlich für [Branding](41-branding.md).
 
 ## Irgendwohin senden
 

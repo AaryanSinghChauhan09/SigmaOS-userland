@@ -1,14 +1,14 @@
 # A felső sáv
 
-A képernyő tetején végigfutó sáv az Omarchy sáv. Nem egy rácsavarozott állapotsáv, hanem az Omarchy shell része, annak az egyetlen, hosszan futó Quickshell-folyamatnak a része, amely a menüt, az értesítéseket, az OSD felugró ablakokat és a zárolási képernyőt is rajzolja. Ezért illeszkedik tökéletesen minden máshoz, és ezért nyílik meg egy panel azonnal, új alkalmazás indítása helyett.
+A képernyő tetején végigfutó sáv az SigmaOS sáv. Nem egy rácsavarozott állapotsáv, hanem az SigmaOS shell része, annak az egyetlen, hosszan futó Quickshell-folyamatnak a része, amely a menüt, az értesítéseket, az OSD felugró ablakokat és a zárolási képernyőt is rajzolja. Ezért illeszkedik tökéletesen minden máshoz, és ezért nyílik meg egy panel azonnal, új alkalmazás indítása helyett.
 
 Ez az asztal egyetlen olyan része is, amely mindig a képernyőn van, ezért érdemes tudni, mit csinál az a sok kis jel.
 
 ## Mi van rajta alapértelmezetten
 
-A sávnak három szakasza van. Bal oldalt ül az Omarchy logó (a menüindító) és a munkaterület-jelzők. Középen kapod az állapotjelzőket, az órát, az Elsewhen nevű világórát, az időjárást és egy Omarchy frissítési jelvényt. Jobb oldalt: a rendszertálca, a billentyűzetkiosztás (amikor egynél több kiosztás vagy beviteli mód van konfigurálva), az ágensek, a bluetooth, a hálózat, a hang, a kijelző és a tápellátás.
+A sávnak három szakasza van. Bal oldalt ül az SigmaOS logó (a menüindító) és a munkaterület-jelzők. Középen kapod az állapotjelzőket, az órát, az Elsewhen nevű világórát, az időjárást és egy SigmaOS frissítési jelvényt. Jobb oldalt: a rendszertálca, a billentyűzetkiosztás (amikor egynél több kiosztás vagy beviteli mód van konfigurálva), az ágensek, a bluetooth, a hálózat, a hang, a kijelző és a tápellátás.
 
-Ezek közül néhány csak akkor jelenik meg, amikor mondanivalója van. A billentyűzetkiosztás csak akkor jelenik meg, ha egynél több kiosztást vagy beviteli módot konfiguráltál. A frissítési jelvény csak akkor jelenik meg, amikor Omarchy frissítés vár rád.
+Ezek közül néhány csak akkor jelenik meg, amikor mondanivalója van. A billentyűzetkiosztás csak akkor jelenik meg, ha egynél több kiosztást vagy beviteli módot konfiguráltál. A frissítési jelvény csak akkor jelenik meg, amikor SigmaOS frissítés vár rád.
 
 ## Kattintgatás
 
@@ -16,7 +16,7 @@ Szinte minden widget csinál valamit bal, jobb és középső kattintásra, és 
 
 | Widget | Bal | Jobb | Középső / görgetés |
 | --- | --- | --- | --- |
-| Menü | Omarchy menü | Új terminál | — |
+| Menü | SigmaOS menü | Új terminál | — |
 | Munkaterületek | Fókusz az adott munkaterületre ezen a monitoron | — | Görgetés: következő/előző munkaterület |
 | Óra | Naptár felugró ablak | A címkeformátum váltása | Középső: időzóna-választó |
 | Világóra | Világóra panel | Frissítés | Középső: frissítés |
@@ -30,7 +30,7 @@ Szinte minden widget csinál valamit bal, jobb és középső kattintásra, és 
 | Média | Lejátszás/szünet | Borítókép felugró ablak | Középső: következő · görgetés: előző/következő |
 | Ágensek | Ágensek panel | Az ágensed indítása | Középső: használat frissítése |
 | Tálca | Vidd fölé az egeret a fiók felfedéséhez | Jobb kattintás a chevronon a kezeléshez | — |
-| Omarchy frissítés | A frissítés futtatása | — | — |
+| SigmaOS frissítés | A frissítés futtatása | — | — |
 
 Nem minden van abból a táblázatból alapból a sávodon. A média widget (MPRIS most játszott, görgetődő számmal és előadóval) és a mikrofon widget is be van építve, de alapértelmezetten ki van kapcsolva — add hozzá őket, ha akarod, az alábbiakban leírtak szerint.
 
@@ -68,7 +68,7 @@ A `Super + Ctrl + 1-9` a jobb szakaszban balról jobbra számolja a paneleket, k
 
 Két további widget csak akkor jelenik meg a sávon, miután telepítetted a hozzá tartozó szolgáltatást a **Telepítés → Szolgáltatás** menüpontból, és mindkettőt érdemes ismerni, mert többet tesznek annál, mint hogy állapotot jelentenek.
 
-A **Tailscale** panel csatlakoztat és leválaszt a tailnetről, fiókok között vált, és kilépési csomópontot választ (a saját gépeid és a Mullvad régiók is megjelennek azon a listán). Böngészi a gépeidet is — és ha egy ki van választva, az `s` fájlokat küld rá Taildrop segítségével, ami a leggyorsabb módja egy fájl telefonodra vagy másik laptopodra juttatásának. A `c` a gép IP-címét másolja, az `n` a nevét, a `d` pedig a teljes DNS-nevét. Minden gépsoron van küldés gomb is, ha inkább kattintanál. Ugyanez a terminálból: `omarchy tailscale send <machine> [file...]`.
+A **Tailscale** panel csatlakoztat és leválaszt a tailnetről, fiókok között vált, és kilépési csomópontot választ (a saját gépeid és a Mullvad régiók is megjelennek azon a listán). Böngészi a gépeidet is — és ha egy ki van választva, az `s` fájlokat küld rá Taildrop segítségével, ami a leggyorsabb módja egy fájl telefonodra vagy másik laptopodra juttatásának. A `c` a gép IP-címét másolja, az `n` a nevét, a `d` pedig a teljes DNS-nevét. Minden gépsoron van küldés gomb is, ha inkább kattintanál. Ugyanez a terminálból: `sigmaos tailscale send <machine> [file...]`.
 
 A **Dropbox** panel kezeli a bejelentkezést, mutatja, mennyi tárhelyet használtál, és felsorolja a nemrég szinkronizált fájlokat.
 
@@ -95,19 +95,19 @@ Ha inkább menüből választanál, a **Megjelenés → Menüsáv** menüpontban
 Ugyanezeknek vannak parancsaik, ami az, amit egy [dotfiles](31-dotfiles.md) beállításhoz akarsz:
 
 ```bash
-omarchy bar position bottom
-omarchy bar background glassy  # opaque, glassy, none, or cycle
-omarchy bar move omarchy.weather --section centerBegin --index 0
-omarchy bar move omarchy.bluetooth --section tray  # into the tray's drawer
-omarchy bar set omarchy.clock format "HH:mm"
-omarchy bar defaults          # back to the shipped layout
+sigmaos bar position bottom
+sigmaos bar background glassy  # opaque, glassy, none, or cycle
+sigmaos bar move sigmaos.weather --section centerBegin --index 0
+sigmaos bar move sigmaos.bluetooth --section tray  # into the tray's drawer
+sigmaos bar set sigmaos.clock format "HH:mm"
+sigmaos bar defaults          # back to the shipped layout
 ```
 
-Egy widget teljes hozzáadásához vagy eltávolításához használd a plugin parancsokat. Az `omarchy plugin list` kiír minden widgetet, amelyet a shell ismer, az azonosítójával együtt, és utána:
+Egy widget teljes hozzáadásához vagy eltávolításához használd a plugin parancsokat. Az `sigmaos plugin list` kiír minden widgetet, amelyet a shell ismer, az azonosítójával együtt, és utána:
 
 ```bash
-omarchy plugin enable omarchy.media --section centerEnd
-omarchy plugin disable omarchy.weather
+sigmaos plugin enable sigmaos.media --section centerEnd
+sigmaos plugin disable sigmaos.weather
 ```
 
 ## A sáv elrejtése
@@ -116,7 +116,7 @@ A `Super + Shift + Space` kikapcsolja és visszakapcsolja a sávot a shell leöl
 
 ## A konfigurációs fájl
 
-Mindez a `~/.config/omarchy/shell.json` fájlban tárolódik, a `bar` kulcs alatt. Íme egy rövidített változat:
+Mindez a `~/.config/sigmaos/shell.json` fájlban tárolódik, a `bar` kulcs alatt. Íme egy rövidített változat:
 
 ```json
 {
@@ -125,20 +125,20 @@ Mindez a `~/.config/omarchy/shell.json` fájlban tárolódik, a `bar` kulcs alat
     "position": "top",
     "background": "opaque",
     "layout": {
-      "left": [{ "id": "omarchy.menu" }, { "id": "omarchy.workspaces" }],
-      "centerBegin": [{ "id": "omarchy.indicators" }],
-      "center": [{ "id": "omarchy.clock", "format": "HH:mm" }],
-      "centerEnd": [{ "id": "omarchy.weather" }],
-      "right": [{ "id": "omarchy.audio" }, { "id": "omarchy.power" }]
+      "left": [{ "id": "sigmaos.menu" }, { "id": "sigmaos.workspaces" }],
+      "centerBegin": [{ "id": "sigmaos.indicators" }],
+      "center": [{ "id": "sigmaos.clock", "format": "HH:mm" }],
+      "centerEnd": [{ "id": "sigmaos.weather" }],
+      "right": [{ "id": "sigmaos.audio" }, { "id": "sigmaos.power" }]
     }
   }
 }
 ```
 
-Minden widget egy bejegyzés az öt elrendezési tömb egyikében, és a beállításai soron belül, azon a bejegyzésen ülnek — nincs külön beállításfájl és nincs `config` alobjektum. Az óra `format`, `formatAlt` (amire a jobb kattintás vált) és `verticalFormat` értékei mind ott élnek a `{ "id": "omarchy.clock" }` bejegyzésen.
+Minden widget egy bejegyzés az öt elrendezési tömb egyikében, és a beállításai soron belül, azon a bejegyzésen ülnek — nincs külön beállításfájl és nincs `config` alobjektum. Az óra `format`, `formatAlt` (amire a jobb kattintás vált) és `verticalFormat` értékei mind ott élnek a `{ "id": "sigmaos.clock" }` bejegyzésen.
 
 A `center` a doboz a sáv közepén: minden, ami benne van, egy csoportként a képernyő közepére kerül. A `centerBegin` és a `centerEnd` a doboz két oldalához lóg, így marad az óra hajszálpontosan középen, miközben az időjárás és a frissítési jelvény jön és megy. Tégy egynél több widgetet a `center` mezőbe, és együtt kerülnek középre; hagyd üresen, és a `centerBegin` és a `centerEnd` a sáv közepén találkozik.
 
-Egy szabály, amelyet érdemes magadévá tenni: **ha egyszer megvan a saját `shell.json` fájlod, az a mérvadó**. Amíg semmit nem szabtál testre, a shell az Omarchy alapértelmezett fájlját olvassa. Abban a pillanatban, amikor elhúzol egy widgetet, futtatod az `omarchy bar` parancsot, vagy magad szerkeszted a fájlt, a tiéd lesz — nincs mély összefésülés, így a jövőbeli Omarchy kiadások új alapértelmezett widgetjei nem jelennek meg automatikusan a sávodon. Az `omarchy bar defaults` bármikor visszaállítja a szállított elrendezést, amikor tiszta lappal akarsz indulni.
+Egy szabály, amelyet érdemes magadévá tenni: **ha egyszer megvan a saját `shell.json` fájlod, az a mérvadó**. Amíg semmit nem szabtál testre, a shell az SigmaOS alapértelmezett fájlját olvassa. Abban a pillanatban, amikor elhúzol egy widgetet, futtatod az `sigmaos bar` parancsot, vagy magad szerkeszted a fájlt, a tiéd lesz — nincs mély összefésülés, így a jövőbeli SigmaOS kiadások új alapértelmezett widgetjei nem jelennek meg automatikusan a sávodon. Az `sigmaos bar defaults` bármikor visszaállítja a szállított elrendezést, amikor tiszta lappal akarsz indulni.
 
 Ugyanez a fájl tartja az üresjárati időzítéseidet is a legfelső szinten, a `bar` kulcson kívül: az `idle.screensaver` és az `idle.lock`, mindkettő másodpercekben azóta, hogy üresjáratba mentél. Így az alapértelmezett képernyővédő 150 másodpercnél kapcsol be, a zárolás pedig 300-nál.

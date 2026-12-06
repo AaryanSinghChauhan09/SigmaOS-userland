@@ -1,8 +1,8 @@
 # Teme
 
-Omarchy vine cu douăzeci și trei de teme frumoase. Poți alege dintre ele din _Aspect > Temă_ în Meniul Omarchy (`Super + Space`) sau poți sări direct la selectorul de teme cu `Super + Ctrl + T`.
+SigmaOS vine cu douăzeci și trei de teme frumoase. Poți alege dintre ele din _Aspect > Temă_ în Meniul SigmaOS (`Super + Space`) sau poți sări direct la selectorul de teme cu `Super + Ctrl + T`.
 
-Fiecare temă stilizează desktopul, terminalul, neovim, ecranul de activitate (btop), browserul tău (Chrome, Chromium, Edge sau Brave) și întregul shell Omarchy: bara de sus, meniul, notificările, OSD-ul și ecranul de blocare. (Pentru Obsidian, trebuie să selectezi manual tema Omarchy din _Aspect > Teme_ în interiorul aplicației).
+Fiecare temă stilizează desktopul, terminalul, neovim, ecranul de activitate (btop), browserul tău (Chrome, Chromium, Edge sau Brave) și întregul shell SigmaOS: bara de sus, meniul, notificările, OSD-ul și ecranul de blocare. (Pentru Obsidian, trebuie să selectezi manual tema SigmaOS din _Aspect > Teme_ în interiorul aplicației).
 
 Temele au un set de imagini de fundal între care poți alege cu `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Pictogramele din lansatorul de aplicații și din dock sunt desenate în culoril
 - _Arcade_ desenează aceleași aplicații ca pixel art pe 8 biți, cum ar face-o o consolă de jocuri veche.
 - _Original_ afișează fiecare aplicație cu pictograma pe care i-a dat-o creatorul ei.
 
-Poți instala un set de pictograme creat de altcineva din _Instalare > Stil > Pictograme_ (sau cu `omarchy icons install <git url>`) și îl poți elimina din nou din _Eliminare > Pictograme_. _Actualizare > Pictograme suplimentare_ aduce cea mai recentă versiune a seturilor pe care le ai instalate.
+Poți instala un set de pictograme creat de altcineva din _Instalare > Stil > Pictograme_ (sau cu `sigmaos icons install <git url>`) și îl poți elimina din nou din _Eliminare > Pictograme_. _Actualizare > Pictograme suplimentare_ aduce cea mai recentă versiune a seturilor pe care le ai instalate.
 
-Ca să-ți creezi propriul set, pune-ți pictogramele în `~/.config/omarchy/icons/<name>/`, câte un fișier pentru fiecare aplicație, numit după linia `Icon=` din fișierul `.desktop` al aplicației. Un fișier care se termină în `.svg` este afișat ca atare. Un fișier care se termină în `.svg.tpl` este desenat în culorile temei: scrie `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` sau `{{ icon_shadow }}` acolo unde merge o culoare. Setul implicit din `/usr/share/omarchy/icons/papercraft/` este un bun punct de plecare. Adaugă un fișier `preview.png` ca să-ți afișezi setul în selector; fără el, Omarchy desenează o previzualizare din pictogramele tale. Ca să schimbi o singură pictogramă din setul implicit, pune versiunea ta în `~/.config/omarchy/icons/papercraft/`.
+Ca să-ți creezi propriul set, pune-ți pictogramele în `~/.config/sigmaos/icons/<name>/`, câte un fișier pentru fiecare aplicație, numit după linia `Icon=` din fișierul `.desktop` al aplicației. Un fișier care se termină în `.svg` este afișat ca atare. Un fișier care se termină în `.svg.tpl` este desenat în culorile temei: scrie `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` sau `{{ icon_shadow }}` acolo unde merge o culoare. Setul implicit din `/usr/share/sigmaos/icons/papercraft/` este un bun punct de plecare. Adaugă un fișier `preview.png` ca să-ți afișezi setul în selector; fără el, SigmaOS desenează o previzualizare din pictogramele tale. Ca să schimbi o singură pictogramă din setul implicit, pune versiunea ta în `~/.config/sigmaos/icons/papercraft/`.
 
 ### Deblocări
 

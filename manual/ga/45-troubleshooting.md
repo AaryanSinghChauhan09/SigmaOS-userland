@@ -2,23 +2,23 @@
 
 ### Bhris mé mo chóras le nuashonrú!
 
-Bain triail as ar dtús [do chóras a aisrolladh](47-system-snapshots.md) go dtí an leagan roimh do nuashonrú is déanaí. Mura n-oibríonn sin, úsáid `omarchy-debug` chun do fhadhb a roinnt ar #omarchy-help sa Discord. Agus má theipeann ar gach rud, is féidir leat na cumraíochtaí agus na pacáistí réamhshocraithe a athshuiteáil le `omarchy-reinstall`.
+Bain triail as ar dtús [do chóras a aisrolladh](47-system-snapshots.md) go dtí an leagan roimh do nuashonrú is déanaí. Mura n-oibríonn sin, úsáid `sigmaos-debug` chun do fhadhb a roinnt ar #sigmaos-help sa Discord. Agus má theipeann ar gach rud, is féidir leat na cumraíochtaí agus na pacáistí réamhshocraithe a athshuiteáil le `sigmaos-reinstall`.
 
 ### Cén fáth a bhfuil roinnt aipeanna chomh mór sin ar mo thaispeáint?
 
-Measann Omarchy go bhfuil taispeáint ardtaifigh 2x agat, mar sin socraíonn sé `GDK_SCALE` go 2 go dtí go roghnaíonn tú scála sa phainéal monatóra. Má tá tú ar thaispeáint 1x agus má thagann aipeanna GTK nó X11 amach rómhór, roghnaigh 1x di sa phainéal monatóra, nó cuir `hl.env("GDK_SCALE", "1")` le `~/.config/hypr/monitors.lua` (agus ansin atosaigh aon aip atá rómhór). Féach [an lámhleabhar ar mhonatóirí](33-monitors.md).
+Measann SigmaOS go bhfuil taispeáint ardtaifigh 2x agat, mar sin socraíonn sé `GDK_SCALE` go 2 go dtí go roghnaíonn tú scála sa phainéal monatóra. Má tá tú ar thaispeáint 1x agus má thagann aipeanna GTK nó X11 amach rómhór, roghnaigh 1x di sa phainéal monatóra, nó cuir `hl.env("GDK_SCALE", "1")` le `~/.config/hypr/monitors.lua` (agus ansin atosaigh aon aip atá rómhór). Féach [an lámhleabhar ar mhonatóirí](33-monitors.md).
 
 I gcás Spotify, is féidir leat `Ctrl + Minus` a úsáid chun an comhéadan úsáideora a chrapadh (agus `Ctrl + Plus` chun é a dhéanamh níos mó).
 
 ### Cén fáth ar stop gach ceangal eochrach Super agam ag obair?
 
-Ar roinnt ríomhairí glúine ASUS ROG agus TUF, is corda é `Fn + Super` atá éasca gan a thabhairt faoi deara a scoránaíonn glas firmware ar eochair Windows (atá ceaptha don chearrbhachas ionas nach bhfágfaidh tú cluiche de thaisme). Ní insíonn aon rud ar an scáileán duit gur tharla sé. Fad atá an glas ar siúl, ní astaíonn Super aon rud ar chor ar bith — mar sin stopann gach ceangal Omarchy a úsáideann Super, agus tá cuma air gur bhris Hyprland.
+Ar roinnt ríomhairí glúine ASUS ROG agus TUF, is corda é `Fn + Super` atá éasca gan a thabhairt faoi deara a scoránaíonn glas firmware ar eochair Windows (atá ceaptha don chearrbhachas ionas nach bhfágfaidh tú cluiche de thaisme). Ní insíonn aon rud ar an scáileán duit gur tharla sé. Fad atá an glas ar siúl, ní astaíonn Super aon rud ar chor ar bith — mar sin stopann gach ceangal SigmaOS a úsáideann Super, agus tá cuma air gur bhris Hyprland.
 
 Brúigh `Fn + Super` uair amháin sula dtosaíonn tú ag tochailt i `~/.config/hypr/`, agus mura dtugann sin Super ar ais, brúigh arís é ionas nach bhfágfaidh tú an glas ar siúl. Ní Fn-lock é seo, nach n-athraíonn ach an méid a dhéanann an tsraith eochracha F.
 
 ### Stop mo Wi-Fi, Bluetooth, fuaim, nó ceap tadhaill ag obair go tobann
 
-Sula ndéanann tú atosaigh, bain triail as an fochóras atá ciontach a atosú as féin. Tá Wi-Fi, Bluetooth, Audio, agus Trackpad in _Update > Hardware_ i roghchlár Omarchy, agus réitíonn athlódáil ceann acu formhór na gcásanna “d'oibrigh sé cúig nóiméad ó shin” — seit chinn Bluetooth nach n-athcheanglóidh, ceap tadhaill a d'éag tar éis fionraí, fuaim a d'imigh nuair a dhíphlugáil tú monatóir.
+Sula ndéanann tú atosaigh, bain triail as an fochóras atá ciontach a atosú as féin. Tá Wi-Fi, Bluetooth, Audio, agus Trackpad in _Update > Hardware_ i roghchlár SigmaOS, agus réitíonn athlódáil ceann acu formhór na gcásanna “d'oibrigh sé cúig nóiméad ó shin” — seit chinn Bluetooth nach n-athcheanglóidh, ceap tadhaill a d'éag tar éis fionraí, fuaim a d'imigh nuair a dhíphlugáil tú monatóir.
 
 ### Cén fáth nach bhfuil mo challairí seachtracha ag seinm?
 
@@ -26,7 +26,7 @@ Is dócha mar nach bhfuil siad socraithe mar an príomh-aschur. Cliceáil ar an 
 
 ### Fuaimníonn callairí mo ríomhaire glúine aisteach
 
-Ar roinnt ríomhairí glúine, cuireann Omarchy tiúnadh callaire i bhfeidhm go huathoibríoch a cheartaíonn freagairt minicíochta na gcallairí ionsuite. Insíonn `omarchy audio tuning status` duit an bhfuil ceann gníomhach ar do mheaisín, agus múchann `omarchy audio tuning off` é más fearr leat na callairí a chloisteáil amh.
+Ar roinnt ríomhairí glúine, cuireann SigmaOS tiúnadh callaire i bhfeidhm go huathoibríoch a cheartaíonn freagairt minicíochta na gcallairí ionsuite. Insíonn `sigmaos audio tuning status` duit an bhfuil ceann gníomhach ar do mheaisín, agus múchann `sigmaos audio tuning off` é más fearr leat na callairí a chloisteáil amh.
 
 ### Cén fáth nach féidir liom logáil isteach nó sudo a úsáid le mo phasfhocal?
 

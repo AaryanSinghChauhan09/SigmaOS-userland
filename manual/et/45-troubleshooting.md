@@ -2,23 +2,23 @@
 
 ### Rikkusin värskendusega oma süsteemi ära!
 
-Esmalt proovi [oma süsteem tagasi keerata](47-system-snapshots.md) versioonile enne hiljutist värskendust. Kui see ei toimi, kasuta käsku `omarchy-debug`, et jagada oma probleemi Discordis kanalis #omarchy-help. Ja kui kõik muu ebaõnnestub, saad vaikekonfiguratsioonid ja paketid uuesti installida käsuga `omarchy-reinstall`.
+Esmalt proovi [oma süsteem tagasi keerata](47-system-snapshots.md) versioonile enne hiljutist värskendust. Kui see ei toimi, kasuta käsku `sigmaos-debug`, et jagada oma probleemi Discordis kanalis #sigmaos-help. Ja kui kõik muu ebaõnnestub, saad vaikekonfiguratsioonid ja paketid uuesti installida käsuga `sigmaos-reinstall`.
 
 ### Miks on mõned rakendused minu ekraanil nii suured?
 
-Omarchy eeldab 2x kõrge eraldusvõimega ekraani, seega määrab see `GDK_SCALE` väärtuseks 2, kuni valid kuvari paneelil skaala. Kui kasutad 1x ekraani ja GTK või X11 rakendused tulevad liiga suured, vali selle jaoks kuvari paneelil 1x või lisa faili `~/.config/hypr/monitors.lua` `hl.env("GDK_SCALE", "1")` (ja seejärel taaskäivita iga liiga suur rakendus). Vaata [kuvarite kasutusjuhendit](33-monitors.md).
+SigmaOS eeldab 2x kõrge eraldusvõimega ekraani, seega määrab see `GDK_SCALE` väärtuseks 2, kuni valid kuvari paneelil skaala. Kui kasutad 1x ekraani ja GTK või X11 rakendused tulevad liiga suured, vali selle jaoks kuvari paneelil 1x või lisa faili `~/.config/hypr/monitors.lua` `hl.env("GDK_SCALE", "1")` (ja seejärel taaskäivita iga liiga suur rakendus). Vaata [kuvarite kasutusjuhendit](33-monitors.md).
 
 Spotify puhul saad kasutajaliidest vähendada klahvidega `Ctrl + Minus` (ja suurendada klahvidega `Ctrl + Plus`).
 
 ### Miks lakkasid kõik minu Super-klahvi otseteed töötamast?
 
-Mõnel ASUS ROG ja TUF sülearvutil on `Fn + Super` kergesti märkamatu klahvikombinatsioon, mis lülitab sisse/välja püsivara Windowsi klahvi lukustuse (mõeldud mängimiseks, et sa kogemata mängust ei lahkuks). Ekraanil miski ei anna sulle teada, et see juhtus. Kui lukustus on sisse lülitatud, ei väljasta Super üldse midagi — seega iga Omarchy otsetee, mis kasutab Super-klahvi, lihtsalt lakkab töötamast ja tundub, et Hyprland läks katki.
+Mõnel ASUS ROG ja TUF sülearvutil on `Fn + Super` kergesti märkamatu klahvikombinatsioon, mis lülitab sisse/välja püsivara Windowsi klahvi lukustuse (mõeldud mängimiseks, et sa kogemata mängust ei lahkuks). Ekraanil miski ei anna sulle teada, et see juhtus. Kui lukustus on sisse lülitatud, ei väljasta Super üldse midagi — seega iga SigmaOS otsetee, mis kasutab Super-klahvi, lihtsalt lakkab töötamast ja tundub, et Hyprland läks katki.
 
 Vajuta üks kord `Fn + Super`, enne kui hakkad kaustas `~/.config/hypr/` kaevama, ja kui see Super-klahvi tagasi ei too, vajuta seda uuesti, et sa lukustust sisse ei jätaks. See ei ole Fn-lock, mis muudab ainult seda, mida F-klahvide rida teeb.
 
 ### Minu Wi-Fi, Bluetooth, heli või puuteplaat lakkas lihtsalt töötamast
 
-Enne taaskäivitamist proovi probleemne alamsüsteem eraldi taaskäivitada. Omarchy menüüs on _Update > Hardware_ all Wi-Fi, Bluetooth, Audio ja Trackpad ning ühe neist uuesti laadimine lahendab enamiku olukordadest „see töötas viis minutit tagasi“ — Bluetooth-peakomplekt, mis ei taha uuesti ühenduda, puuteplaat, mis lakkas pärast peatamist töötamast, heli, mis kadus, kui kuvari lahti ühendasid.
+Enne taaskäivitamist proovi probleemne alamsüsteem eraldi taaskäivitada. SigmaOS menüüs on _Update > Hardware_ all Wi-Fi, Bluetooth, Audio ja Trackpad ning ühe neist uuesti laadimine lahendab enamiku olukordadest „see töötas viis minutit tagasi“ — Bluetooth-peakomplekt, mis ei taha uuesti ühenduda, puuteplaat, mis lakkas pärast peatamist töötamast, heli, mis kadus, kui kuvari lahti ühendasid.
 
 ### Miks minu välised kõlarid ei mängi?
 
@@ -26,7 +26,7 @@ Tõenäoliselt seetõttu, et need ei ole määratud peamiseks väljundiks. Klõp
 
 ### Minu sülearvuti kõlarid kõlavad imelikult
 
-Mõnel sülearvutil rakendab Omarchy automaatselt kõlarite häälestuse, mis korrigeerib sisseehitatud kõlarite sageduskarakteristikut. `omarchy audio tuning status` ütleb sulle, kas sinu masinal on üks aktiivne, ja `omarchy audio tuning off` lülitab selle välja, kui eelistad kõlareid kuulata töötlemata kujul.
+Mõnel sülearvutil rakendab SigmaOS automaatselt kõlarite häälestuse, mis korrigeerib sisseehitatud kõlarite sageduskarakteristikut. `sigmaos audio tuning status` ütleb sulle, kas sinu masinal on üks aktiivne, ja `sigmaos audio tuning off` lülitab selle välja, kui eelistad kõlareid kuulata töötlemata kujul.
 
 ### Miks ma ei saa oma parooliga sisse logida ega sudo't kasutada?
 

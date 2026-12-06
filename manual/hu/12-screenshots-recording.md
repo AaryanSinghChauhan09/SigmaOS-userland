@@ -22,7 +22,7 @@ A feliratozó szerkesztővel nyilakat, vonalakat, alakzatokat, kiemeléseket, sz
 
 A mentett képernyőképek alapértelmezés szerint a `~/Pictures/Screenshots` mappába kerülnek, olyan névvel, mint például a `screenshot-2026-08-13_14-22-05-firefox.png`. Másik könyvtár használatához állítsd be az `OMASNAP_SCREENSHOT_DIR` változót — lásd [a GYIK-et](46-faq.md) arról, hová kell tenni a munkamenet környezeti változóit. Az Omasnap létrehozza a könyvtárat, amikor elmenti az első felvételt. Az automatikus mentés kikapcsolásához állítsd be a `[output] autosave = false` értéket a `~/.config/omasnap/omasnap.conf` fájlban; a felvételek ezután csak a vágólapra kerülnek, és 7 másodpercig megjelennek egy előnézetben, amelyet a rögzítés gombjával vagy a `Ctrl + P` kombinációval tarthatsz a képernyőn.
 
-Terminálból az `omarchy screenshot` ugyanazt a felületet nyitja meg, és kiválaszthatod a kezdő módját: `omarchy capture screenshot region`, `windows`, `fullscreen` vagy `scroll`. A `copy` vagy `save` második argumentum egyenesen az adott célra küldi a képet. Ha a kiadás előtt szerkeszteni szeretnéd, használd az `omarchy screenshot --editor=overlay` parancsot teljes képernyős szerkesztőhöz, vagy az `omarchy screenshot --editor=window` parancsot külön ablakhoz.
+Terminálból az `sigmaos screenshot` ugyanazt a felületet nyitja meg, és kiválaszthatod a kezdő módját: `sigmaos capture screenshot region`, `windows`, `fullscreen` vagy `scroll`. A `copy` vagy `save` második argumentum egyenesen az adott célra küldi a képet. Ha a kiadás előtt szerkeszteni szeretnéd, használd az `sigmaos screenshot --editor=overlay` parancsot teljes képernyős szerkesztőhöz, vagy az `sigmaos screenshot --editor=window` parancsot külön ablakhoz.
 
 ### A választó kezelése billentyűzetről
 
@@ -41,9 +41,9 @@ Ezek a billentyű-hozzárendelések csak addig léteznek, amíg az Omasnap nyitv
 
 ## Képernyőfelvétel
 
-Az `Alt + Print Screen` megnyitja a _Trigger > Capture > Screenrecord_ menüt, amely megkérdezi, mit szeretnél a hangsávra: semmilyen hangot, asztali hangot, asztali hangot és mikrofont, vagy asztali hangot, mikrofont és webkamerát. Ez az utolsó csak akkor jelenik meg, ha ténylegesen van csatlakoztatott kamerád. Válassz ki egyet, és az Omarchy felvételválasztója lehetővé teszi, hogy elhúzz egy területet, vagy rákattints egy ablakra vagy monitorra.
+Az `Alt + Print Screen` megnyitja a _Trigger > Capture > Screenrecord_ menüt, amely megkérdezi, mit szeretnél a hangsávra: semmilyen hangot, asztali hangot, asztali hangot és mikrofont, vagy asztali hangot, mikrofont és webkamerát. Ez az utolsó csak akkor jelenik meg, ha ténylegesen van csatlakoztatott kamerád. Válassz ki egyet, és az SigmaOS felvételválasztója lehetővé teszi, hogy elhúzz egy területet, vagy rákattints egy ablakra vagy monitorra.
 
-A felvétel a gpu-screen-recorder programon fut, amely a GPU-n kódol 60fps sebességgel, és ha muszáj, visszaesik a CPU-ra; azokon a GPU-kon, amelyeket nem támogat, például az Apple Silicon esetében, az Omarchy helyette a wf-recorder programmal rögzít. Az eredmény egy MP4 a `~/Videos` mappában, `screenrecording-2026-08-13_14-22-05.mp4` névvel. Ennek megváltoztatásához állítsd be az `OMARCHY_SCREENRECORD_DIR` változót — de vedd figyelembe, hogy a képernyőkép-könyvtárral ellentétben ennek már léteznie kell, különben a felvétel nem hajlandó elindulni.
+A felvétel a gpu-screen-recorder programon fut, amely a GPU-n kódol 60fps sebességgel, és ha muszáj, visszaesik a CPU-ra; azokon a GPU-kon, amelyeket nem támogat, például az Apple Silicon esetében, az SigmaOS helyette a wf-recorder programmal rögzít. Az eredmény egy MP4 a `~/Videos` mappában, `screenrecording-2026-08-13_14-22-05.mp4` névvel. Ennek megváltoztatásához állítsd be az `SIGMAOS_SCREENRECORD_DIR` változót — de vedd figyelembe, hogy a képernyőkép-könyvtárral ellentétben ennek már léteznie kell, különben a felvétel nem hajlandó elindulni.
 
 Amíg rögzítesz, egy kis jelző jelenik meg a sávban. Kattints rá a leállításhoz. Leállíthatod az `Alt + Print Screen` ismételt megnyomásával is, vagy a _Trigger > Capture > Screenrecord_ alatt található _Stop Screenrecording_ bejegyzéssel, amely csak akkor jelenik meg, amikor ténylegesen zajlik felvétel.
 
@@ -60,7 +60,7 @@ Amikor webkamerával rögzítesz, a kamera rögzített, körbevágott, álló ab
 
 Három méret létezik — kicsi, közepes és nagy —, és a gyorsbillentyűk lépegetnek közöttük. A közepes az alapértelmezett. A méretek arányosak a felvétellel, így a kamera a képkockának ugyanakkora hányadát foglalja el, akár 1080p monitort, akár 6K monitort rögzítesz. Ha pedig teljes képernyő helyett területet rögzítettél, az átfedés annak a területnek a sarkához igazodik a monitor sarka helyett, így a felvételen belül marad.
 
-Közvetlenül is meghívhatod az `omarchy-capture-webcam-resize small` paranccsal, vagy a `reset` argumentummal visszatérhetsz a közepes mérethez.
+Közvetlenül is meghívhatod az `sigmaos-capture-webcam-resize small` paranccsal, vagy a `reset` argumentummal visszatérhetsz a közepes mérethez.
 
 ## Szöveg, QR-kódok és színek
 
@@ -76,7 +76,7 @@ Egy 4K képernyőfelvétel vagy a telefonodról származó nyers HEIC gyakran t�
 
 A képek jpg vagy png formátumba kerülnek magas, közepes vagy alacsony beállítással, amelyek a szélességet 3160, 2160, illetve 1080 pixelben maximalizálják. A videók mp4 vagy animált gif formátumba kerülnek 4k, 1080p vagy 720p felbontásban. Az átalakított fájl az eredeti mellé íródik, a felbontással a nevében — `demo-1080p.mp4` —, és az elérési útja fájl-URI-ként a vágólapra másolódik, így közvetlenül beillesztheted egy olyan alkalmazásba, amely elfogadja a fájlok behúzását.
 
-Terminálból is működik, ha már tudod, mit akarsz: `omarchy transcode ~/Videos/demo.mov mp4 1080p`. Létezik az `omarchy transcode ascii` is, amely képet alakít ASCII-művészetté — az főleg [márkaépítéshez](41-branding.md) való.
+Terminálból is működik, ha már tudod, mit akarsz: `sigmaos transcode ~/Videos/demo.mov mp4 1080p`. Létezik az `sigmaos transcode ascii` is, amely képet alakít ASCII-művészetté — az főleg [márkaépítéshez](41-branding.md) való.
 
 ## Elküldés valahová
 

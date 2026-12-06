@@ -1,8 +1,8 @@
 # 常见调整
 
-这是对 Omarchy 设置进行的一些常见定制。要知道，系统更新有时可能需要将某些配置恢复到原始状态。如果发生这种情况，你的更改不会丢失，而是会被放入原始文件旁边的一个 `.bak.<timestamp>` 文件中。
+这是对 SigmaOS 设置进行的一些常见定制。要知道，系统更新有时可能需要将某些配置恢复到原始状态。如果发生这种情况，你的更改不会丢失，而是会被放入原始文件旁边的一个 `.bak.<timestamp>` 文件中。
 
-如果你搞砸了，你可以通过 Omarchy 菜单中的 _Update > Config_ 将单个配置恢复到其原始设置。如果你_真的_把一切都搞砸了，你可以通过 `omarchy reinstall configs` 重置所有配置，或者用 `omarchy reinstall` 重新安装每一个默认软件包和配置。
+如果你搞砸了，你可以通过 SigmaOS 菜单中的 _Update > Config_ 将单个配置恢复到其原始设置。如果你_真的_把一切都搞砸了，你可以通过 `sigmaos reinstall configs` 重置所有配置，或者用 `sigmaos reinstall` 重新安装每一个默认软件包和配置。
 
 ### 始终显示所有托盘图标
 
@@ -10,7 +10,7 @@
 
 ### 圆角窗口边角
 
-Omarchy 的默认设计是方角，但如果你想让它柔和一点，在 Omarchy 菜单中选择 _Appearance > Windows > Window Corners > Rounded Corners_，或者运行 `omarchy hyprland corners rounded`。_Theme Corners_ 会恢复为主题所使用的任何样式。要选择你自己的半径，请保持在 _Theme Corners_（`omarchy hyprland corners theme`）上，因为 Rounded 和 Sharp 会在你的配置之后加载并覆盖它，然后取消 `~/.config/hypr/looknfeel.lua` 中 rounding 的注释：
+SigmaOS 的默认设计是方角，但如果你想让它柔和一点，在 SigmaOS 菜单中选择 _Appearance > Windows > Window Corners > Rounded Corners_，或者运行 `sigmaos hyprland corners rounded`。_Theme Corners_ 会恢复为主题所使用的任何样式。要选择你自己的半径，请保持在 _Theme Corners_（`sigmaos hyprland corners theme`）上，因为 Rounded 和 Sharp 会在你的配置之后加载并覆盖它，然后取消 `~/.config/hypr/looknfeel.lua` 中 rounding 的注释：
 
 ```
 hl.config({

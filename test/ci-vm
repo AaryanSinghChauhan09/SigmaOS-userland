@@ -1,14 +1,14 @@
 #!/bin/bash
 
-# Runs ./test/all on a real Omarchy install: a throwaway copy of an installed
+# Runs ./test/all on a real SigmaOS install: a throwaway copy of an installed
 # VM image, booted for this run, the checkouts copied in, the tests run in the
 # desktop session as the logged-in user. Nothing is left behind.
 #
 #   test/ci-vm <image_dir> <sources_dir> <out_dir>
 #
 #   image_dir    base.qcow2 with vmlinuz, initrd and cmdline beside it: a VM
-#                image omarchy-iso publishes, and its unpacked/ files
-#   sources_dir  holds omarchy/ (what is tested) and omarchy-pkgs/
+#                image sigmaos-iso publishes, and its unpacked/ files
+#   sources_dir  holds sigmaos/ (what is tested) and sigmaos-pkgs/
 #   out_dir      gets run.log (every test file's output, whole) and the boot analysis
 #
 # Env: SMP (default 4), MEM (default 8G), VM_STATE_DIR (where the run's disk
@@ -28,20 +28,20 @@ ssh_vm() {
   ssh -i "$state/id_ed25519" -p "$port" -o BatchMode=yes -o IdentitiesOnly=yes \
     -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
     -o ConnectTimeout="${CONNECT_TIMEOUT:-5}" -o LogLevel=ERROR \
-    -o ControlMaster=auto -o ControlPath="$state/ssh.sock" -o ControlPersist=600 omarchy@127.0.0.1 "$@"
+    -o ControlMaster=auto -o ControlPath="$state/ssh.sock" -o ControlPersist=600 sigmaos@127.0.0.1 "$@"
 }
 seconds() { echo $(( SECONDS - started )); }
 # Every test file's log. test/shell prints them into run.log only once all
 # files have finished, so after a hang these are the only output there is.
 pull_shell_logs() {
-  ssh_vm 'mkdir -p ~/shell-logs && find /tmp -maxdepth 1 -name "omarchy-test-shell.*" -newer ~/started -exec cp -r {} ~/shell-logs/ \; && tar cf - -C ~ shell-logs' |
+  ssh_vm 'mkdir -p ~/shell-logs && find /tmp -maxdepth 1 -name "sigmaos-test-shell.*" -newer ~/started -exec cp -r {} ~/shell-logs/ \; && tar cf - -C ~ shell-logs' |
     tar xf - --no-same-owner -C "$out" || true
 }
 # test/shell prints each file's output only once every file has finished, so
 # meanwhile report from its log directory, where each file leaves a .code file
 # the moment it ends: how many are done, and which have failed so far.
 shell_progress() {
-  ssh_vm 'total=$(( $(ls ~/src/omarchy/test/shell.d/*-test.sh | wc -l) - 1 ))
+  ssh_vm 'total=$(( $(ls ~/src/sigmaos/test/shell.d/*-test.sh | wc -l) - 1 ))
     dir=$(sed -n "/^==> test\/shell\$/,\$ s/^Logging every file to //p" ~/run.log | head -n 1)
     if [[ -n $dir ]]; then
       finished=$(find "$dir" -maxdepth 1 -name "*.code" | wc -l)
@@ -57,7 +57,7 @@ pull_kernel_log() {
   grep -E 'invoked oom-killer|Out of memory: Killed process|systemd-oomd.*Killed' "$out/kernel.txt" | sed 's/^/test\/ci-vm: /' || true
 }
 cleanup() {
-  ssh -o ControlPath="$state/ssh.sock" -O exit omarchy@127.0.0.1 2>/dev/null || true
+  ssh -o ControlPath="$state/ssh.sock" -O exit sigmaos@127.0.0.1 2>/dev/null || true
   if [[ -f $state/qemu.pid ]]; then
     kill "$(cat "$state/qemu.pid")" 2>/dev/null || true
   fi
@@ -68,7 +68,7 @@ trap cleanup EXIT
 # A key made for this run only, handed in through the firmware tables as a
 # systemd credential: the image holds no key, and no run can reuse another's.
 ssh-keygen -q -t ed25519 -N '' -C ci-vm -f "$state/id_ed25519"
-keys=$(printf 'd /home/omarchy/.ssh 0700 omarchy omarchy -\nf+ /home/omarchy/.ssh/authorized_keys 0600 omarchy omarchy - %s\n' \
+keys=$(printf 'd /home/sigmaos/.ssh 0700 sigmaos sigmaos -\nf+ /home/sigmaos/.ssh/authorized_keys 0600 sigmaos sigmaos - %s\n' \
   "$(cat "$state/id_ed25519.pub")" | base64 -w0)
 
 qemu-img create -qf qcow2 -b "$(realpath "$image/base.qcow2")" -F qcow2 "$state/run.qcow2"
@@ -96,7 +96,7 @@ until CONNECT_TIMEOUT=1 ssh_vm true 2>/dev/null; do
 done
 echo "test/ci-vm: SSH after $(seconds) s"
 
-(cd "$sources" && tar cf - --exclude=.git/objects/pack/tmp_* omarchy omarchy-pkgs) |
+(cd "$sources" && tar cf - --exclude=.git/objects/pack/tmp_* sigmaos sigmaos-pkgs) |
   ssh_vm 'mkdir -p ~/src && tar xf - -C ~/src'
 
 # The tests keep the environment they start with, so wait for the session to
@@ -111,23 +111,23 @@ until ssh_vm 'systemctl --user show-environment | grep -q ^HYPRLAND_INSTANCE_SIG
 done
 echo "test/ci-vm: sources copied and desktop up after $(seconds) s"
 
-# Nobody touches this machine, and after a few minutes without input Omarchy
+# Nobody touches this machine, and after a few minutes without input SigmaOS
 # turns the screen off. The tests that read the screen then read black.
-if ! ssh_vm 'systemd-run --user --quiet --collect --wait omarchy-toggle-idle stay-awake' >/dev/null; then
+if ! ssh_vm 'systemd-run --user --quiet --collect --wait sigmaos-toggle-idle stay-awake' >/dev/null; then
   echo "test/ci-vm: could not keep the session awake" >&2
   exit 1
 fi
 
-# From the user manager: what an Omarchy terminal sees, with default signals.
-# A session whose OMARCHY_PATH is this checkout, with its bin/ first as
+# From the user manager: what an SigmaOS terminal sees, with default signals.
+# A session whose SIGMAOS_PATH is this checkout, with its bin/ first as
 # default/bash/env-bootstrap puts it: the tests call commands by name, and the
-# commands read their files from OMARCHY_PATH. The installed release has
+# commands read their files from SIGMAOS_PATH. The installed release has
 # neither the commands nor the files added since.
 # The exit status goes to a file of its own, renamed into place whole: the
 # tests print lines like "rc=0" themselves, so the log cannot carry it.
-command='export OMARCHY_PATH=~/src/omarchy PATH=~/src/omarchy/bin:$PATH; cd ~/src/omarchy && date +%s.%N >~/started && ./test/all >~/run.log 2>&1; echo "$?" >~/rc.next && mv ~/rc.next ~/rc'
+command='export SIGMAOS_PATH=~/src/sigmaos PATH=~/src/sigmaos/bin:$PATH; cd ~/src/sigmaos && date +%s.%N >~/started && ./test/all >~/run.log 2>&1; echo "$?" >~/rc.next && mv ~/rc.next ~/rc'
 ssh_vm "systemd-run --user --quiet --collect --same-dir \
-  -E OMARCHY_PKGS_PATH=\$HOME/src/omarchy-pkgs bash -c $(printf %q "$command")"
+  -E SIGMAOS_PKGS_PATH=\$HOME/src/sigmaos-pkgs bash -c $(printf %q "$command")"
 last_report="" next_report=0
 until ssh_vm '[[ -s ~/rc ]]' 2>/dev/null; do
   if (( $(seconds) >= ${CI_VM_TIMEOUT:-1500} )); then
@@ -159,7 +159,7 @@ if [[ $rc != "0" ]]; then
   (print_failure_logs "$out") || true
 fi
 ssh_vm 'systemd-analyze; systemd-analyze blame | head -25' >"$out/boot.txt" 2>&1 || true
-ssh_vm 'echo "source tree: $(cd ~/src/omarchy && git status --porcelain | wc -l) changed files"'
+ssh_vm 'echo "source tree: $(cd ~/src/sigmaos && git status --porcelain | wc -l) changed files"'
 pull_kernel_log
 
 sed -n '/^Skipped checks in/,$p' "$out/run.log"

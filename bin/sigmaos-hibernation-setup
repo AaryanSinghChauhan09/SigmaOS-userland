@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# omarchy:summary=Set up hibernation with swap and boot resume configuration
-# omarchy:requires-sudo=true
-# omarchy:args=[--force] [--no-rebuild] [--experimental]
+# sigmaos:summary=Set up hibernation with swap and boot resume configuration
+# sigmaos:requires-sudo=true
+# sigmaos:args=[--force] [--no-rebuild] [--experimental]
 
 FORCE=false
 NO_REBUILD=false
@@ -16,12 +16,12 @@ for arg in "$@"; do
 done
 
 # Resume is Limine-oriented and hibernate is unreliable on Asahi.
-if omarchy-hw-aarch64-apple; then
+if sigmaos-hw-aarch64-apple; then
   echo "Skipping hibernation setup (not supported on Apple Silicon)"
   exit 0
 fi
 
-if omarchy-sleep-disabled; then
+if sigmaos-sleep-disabled; then
   echo "Hibernation is turned off on this machine" >&2
   exit 0
 fi
@@ -34,15 +34,15 @@ fi
 # When --no-rebuild is set, the caller is responsible for the UKI rebuild
 # (e.g. running before limine-mkinitcpio-hook is installed during initial
 # install), so we only require limine-mkinitcpio when we'd invoke it ourselves.
-if ! $NO_REBUILD && omarchy-cmd-missing limine-mkinitcpio; then
+if ! $NO_REBUILD && sigmaos-cmd-missing limine-mkinitcpio; then
   echo "Skipping hibernation setup (requires Limine bootloader)"
   exit 0
 fi
 
-MKINITCPIO_CONF="/etc/mkinitcpio.conf.d/omarchy_resume.conf"
+MKINITCPIO_CONF="/etc/mkinitcpio.conf.d/sigmaos_resume.conf"
 SWAP_FILE="/swap/swapfile"
 RESUME_DROP_IN="/etc/limine-entry-tool.d/resume.conf"
-RESUME_REBUILD_PENDING="/var/lib/omarchy/hibernation-resume-rebuild"
+RESUME_REBUILD_PENDING="/var/lib/sigmaos/hibernation-resume-rebuild"
 
 # On the ARM computers hibernation is still being brought up: on most models the
 # machine resets when it resumes and the session is lost. So the installer does
@@ -55,8 +55,8 @@ arm_set_up_before() {
   [[ -f $MKINITCPIO_CONF ]] || grep -Fq "$SWAP_FILE" /etc/fstab 2>/dev/null
 }
 
-if omarchy-hw-aarch64 && ! $EXPERIMENTAL && ! arm_set_up_before; then
-  echo "Skipping hibernation setup (still experimental on ARM computers; omarchy-hibernation-setup --experimental sets it up)"
+if sigmaos-hw-aarch64 && ! $EXPERIMENTAL && ! arm_set_up_before; then
+  echo "Skipping hibernation setup (still experimental on ARM computers; sigmaos-hibernation-setup --experimental sets it up)"
   exit 0
 fi
 
@@ -66,7 +66,7 @@ install_root_file() {
   local mode="$3"
   local stage
 
-  stage=$(sudo /usr/bin/mktemp -- "${destination%/*}/.${destination##*/}.omarchy.XXXXXX") || return 1
+  stage=$(sudo /usr/bin/mktemp -- "${destination%/*}/.${destination##*/}.sigmaos.XXXXXX") || return 1
   safe_stage_path "$stage" "$destination" || return 1
 
   if sudo /usr/bin/install -m "$mode" -o root -g root -T "$source" "$stage" &&
@@ -83,7 +83,7 @@ safe_stage_path() {
   local destination="$2"
   local prefix suffix
 
-  prefix="${destination%/*}/.${destination##*/}.omarchy."
+  prefix="${destination%/*}/.${destination##*/}.sigmaos."
   [[ $stage == "$prefix"* ]] || return 1
   suffix=${stage#"$prefix"}
   [[ $suffix =~ ^[[:alnum:]]{6}$ ]]
@@ -151,7 +151,7 @@ rebuild_renamed_resume_device() {
   fi
 
   rm -f "$log"
-  echo "Could not rebuild the boot image with the renamed resume device; run omarchy-hibernation-setup again once that is fixed" >&2
+  echo "Could not rebuild the boot image with the renamed resume device; run sigmaos-hibernation-setup again once that is fixed" >&2
   return 1
 }
 
@@ -215,7 +215,7 @@ fi
 # Ensure keyboard backlight doesn't prevent sleep
 # Install this before writing the resume marker so a failed install remains
 # retryable through the normal setup command.
-if ! install_root_file "$OMARCHY_PATH/default/systemd/system-sleep/keyboard-backlight" \
+if ! install_root_file "$SIGMAOS_PATH/default/systemd/system-sleep/keyboard-backlight" \
   /usr/lib/systemd/system-sleep/keyboard-backlight 0755; then
   echo "Could not install the keyboard-backlight system-sleep hook" >&2
   exit 1
@@ -262,5 +262,5 @@ if ! $NO_REBUILD; then
 fi
 
 if ! $FORCE && ! $NO_REBUILD && gum confirm "Reboot to enable hibernation?"; then
-  omarchy-system reboot
+  sigmaos-system reboot
 fi

@@ -1,8 +1,8 @@
 # Ajustos comuns
 
-Aquesta és una col·lecció d'ajustos habituals per a la configuració d'Omarchy. Tingues en compte que de tant en tant pot ser necessari que les actualitzacions del sistema restaurin determinades configuracions al seu estat original. Si això passa, els teus canvis no es perdran, sinó que es desaran en un fitxer `.bak.<timestamp>` al costat de l'original.
+Aquesta és una col·lecció d'ajustos habituals per a la configuració d'SigmaOS. Tingues en compte que de tant en tant pot ser necessari que les actualitzacions del sistema restaurin determinades configuracions al seu estat original. Si això passa, els teus canvis no es perdran, sinó que es desaran en un fitxer `.bak.<timestamp>` al costat de l'original.
 
-Si espatlles alguna cosa, pots restaurar configuracions individuals a la seva configuració original mitjançant _Actualització > Configuració_ al menú d'Omarchy. Si _realment_ ho espatlles tot, pots restablir totes les configuracions mitjançant `omarchy reinstall configs`, o reinstal·lar tots els paquets i configuracions per defecte amb `omarchy reinstall`.
+Si espatlles alguna cosa, pots restaurar configuracions individuals a la seva configuració original mitjançant _Actualització > Configuració_ al menú d'SigmaOS. Si _realment_ ho espatlles tot, pots restablir totes les configuracions mitjançant `sigmaos reinstall configs`, o reinstal·lar tots els paquets i configuracions per defecte amb `sigmaos reinstall`.
 
 ### Mostra sempre totes les icones de la safata
 
@@ -10,7 +10,7 @@ Per defecte, les icones de la safata, com Dropbox, 1password o Steam, s'amaguen 
 
 ### Cantonades de finestra arrodonides
 
-El disseny per defecte d'Omarchy és de cantonades quadrades, però si t'agrada suavitzar-lo una mica, tria _Aparença > Finestres > Cantonades de finestra > Cantonades arrodonides_ al menú d'Omarchy, o executa `omarchy hyprland corners rounded`. _Cantonades del tema_ torna a les que utilitzi el tema. Per triar el teu propi radi, mantén _Cantonades del tema_ (`omarchy hyprland corners theme`), ja que Arrodonides i Rectes es carreguen després de la teva configuració i la sobreescriuen, i descomenta l'arrodoniment a `~/.config/hypr/looknfeel.lua`:
+El disseny per defecte d'SigmaOS és de cantonades quadrades, però si t'agrada suavitzar-lo una mica, tria _Aparença > Finestres > Cantonades de finestra > Cantonades arrodonides_ al menú d'SigmaOS, o executa `sigmaos hyprland corners rounded`. _Cantonades del tema_ torna a les que utilitzi el tema. Per triar el teu propi radi, mantén _Cantonades del tema_ (`sigmaos hyprland corners theme`), ja que Arrodonides i Rectes es carreguen després de la teva configuració i la sobreescriuen, i descomenta l'arrodoniment a `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

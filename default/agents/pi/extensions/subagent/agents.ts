@@ -1,7 +1,7 @@
 /**
  * Agent discovery and configuration
  *
- * Adapted from pi's examples/extensions/subagent. Omarchy's own agents ship
+ * Adapted from pi's examples/extensions/subagent. SigmaOS's own agents ship
  * in the package's agents/ folder and load beneath the user's
  * (~/.pi/agent/agents) and the project's (.pi/agents), so either can replace
  * one by giving theirs the same name.

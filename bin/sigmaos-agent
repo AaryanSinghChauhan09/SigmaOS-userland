@@ -1,8 +1,8 @@
 #!/bin/bash
 
-# omarchy:summary=Launch the default coding agent in a terminal
-# omarchy:args=[--inline] [--pick] [--or-webapp <url>] [--local-model <recipe>] [--agent <id>] [--provider <fireworks|openrouter|deepseek|minimax|synthetic|zai>] [--app-id=<app-id>]
-# omarchy:examples=omarchy agent | omarchy agent --inline | omarchy agent --agent codex | omarchy agent --provider fireworks
+# sigmaos:summary=Launch the default coding agent in a terminal
+# sigmaos:args=[--inline] [--pick] [--or-webapp <url>] [--local-model <recipe>] [--agent <id>] [--provider <fireworks|openrouter|deepseek|minimax|synthetic|zai>] [--app-id=<app-id>]
+# sigmaos:examples=sigmaos agent | sigmaos agent --inline | sigmaos agent --agent codex | sigmaos agent --provider fireworks
 
 inline=false
 pick=false
@@ -11,11 +11,11 @@ use_local=false
 local_model=""
 agent_override=""
 provider=""
-app_id="org.omarchy.agent"
+app_id="org.sigmaos.agent"
 launch_args=("$@")
 
 # Flags only. A bare prompt would shadow the subcommands under this group, so
-# prompts go through omarchy-agent-prompt, which passes one here as --prompt.
+# prompts go through sigmaos-agent-prompt, which passes one here as --prompt.
 while (($#)); do
   case "$1" in
     --inline)
@@ -57,7 +57,7 @@ while (($#)); do
       ;;
     *)
       echo "Unexpected argument: $1" >&2
-      echo "To pass a prompt: omarchy agent prompt \"$*\"" >&2
+      echo "To pass a prompt: sigmaos agent prompt \"$*\"" >&2
       exit 1
       ;;
   esac
@@ -71,12 +71,12 @@ done
 # button on each subscription opens the harness made for it, Codex for OpenAI.
 if [[ -n $agent_override ]]; then
   agent=$agent_override
-  if omarchy-cmd-missing "$agent"; then
-    omarchy-notification-send "$(omarchy-i18n agents.harnessMissing "$agent")" "$(omarchy-i18n agents.harnessMissingBody "$agent")"
+  if sigmaos-cmd-missing "$agent"; then
+    sigmaos-notification-send "$(sigmaos-i18n agents.harnessMissing "$agent")" "$(sigmaos-i18n agents.harnessMissingBody "$agent")"
     exit 1
   fi
 else
-  agent=$(omarchy-default-agent)
+  agent=$(sigmaos-default-agent)
 fi
 
 # --provider opens a pay-as-you-go provider with no harness of its own
@@ -93,9 +93,9 @@ if [[ $agent == "local" ]]; then
   agent=pi
   # The model the default pins, unless it's since been removed from this
   # machine; a paired machine's is that machine's to answer for.
-  pinned=$(cat "$HOME/.config/omarchy/defaults/local-model" 2>/dev/null)
+  pinned=$(cat "$HOME/.config/sigmaos/defaults/local-model" 2>/dev/null)
   if [[ -z $local_model && -n $pinned ]]; then
-    if [[ $pinned == */* ]] || omarchy-models status --json 2>/dev/null | jq -e --arg recipe "$pinned" '.models[$recipe]' >/dev/null; then
+    if [[ $pinned == */* ]] || sigmaos-models status --json 2>/dev/null | jq -e --arg recipe "$pinned" '.models[$recipe]' >/dev/null; then
       local_model=$pinned
     fi
   fi
@@ -103,11 +103,11 @@ elif [[ $use_local == "true" ]]; then
   agent=pi
 fi
 
-# Omarchy ships without a default, so there is nothing to launch until one is
+# SigmaOS ships without a default, so there is nothing to launch until one is
 # picked. --pick offers the choice instead of the error, which is what the
 # keybinding wants: a keypress that opens nothing explains nothing.
 if [[ -z $agent && -n $or_webapp ]]; then
-  exec omarchy-launch-webapp "$or_webapp"
+  exec sigmaos-launch-webapp "$or_webapp"
 elif [[ -z $agent ]]; then
   if [[ $pick == "true" ]]; then
     # The agents panel sets one up, and its agent is started from there, so a
@@ -115,18 +115,18 @@ elif [[ -z $agent ]]; then
     # to paste into it.
     if [[ -n ${prompt:-} ]]; then
       printf '%s' "$prompt" | wl-copy
-      omarchy-notification-send -g 󰅇 "$(omarchy-i18n agents.chooseForPrompt)" "$(omarchy-i18n agents.promptOnClipboardBody)"
+      sigmaos-notification-send -g 󰅇 "$(sigmaos-i18n agents.chooseForPrompt)" "$(sigmaos-i18n agents.promptOnClipboardBody)"
     fi
-    exec omarchy-shell omarchy.agents open
+    exec sigmaos-shell sigmaos.agents open
   fi
-  echo "Choose default agent with: omarchy default agent <name>" >&2
+  echo "Choose default agent with: sigmaos default agent <name>" >&2
   exit 1
 fi
 
 # OpenClaw's launcher sets OpenClaw up when the package became the seed before
 # this user's OpenClaw moved, so with the package a missing command is its to fix.
-if omarchy-cmd-missing "$agent" && ! { [[ $agent == "openclaw" ]] && omarchy-pkg-present openclaw; }; then
-  echo "$agent is not installed. Choose an installed agent with: omarchy default agent <name>" >&2
+if sigmaos-cmd-missing "$agent" && ! { [[ $agent == "openclaw" ]] && sigmaos-pkg-present openclaw; }; then
+  echo "$agent is not installed. Choose an installed agent with: sigmaos default agent <name>" >&2
   exit 1
 fi
 
@@ -167,7 +167,7 @@ openclaw)
   # start while the gateway owns the state directory). It has no permission
   # prompts to skip, and --message seeds the session while keeping it
   # interactive.
-  command=(omarchy-launch-openclaw --tui)
+  command=(sigmaos-launch-openclaw --tui)
   [[ -n ${prompt:-} ]] && command+=(--message "$prompt")
   ;;
 codex)
@@ -282,28 +282,28 @@ esac
 
 # A model that is set up but not running, as one opened from its launcher may
 # be, is started first, in the terminal the agent will have: loading takes a
-# minute or so, and omarchy-models-warmup puts on a show for it there. So
+# minute or so, and sigmaos-models-warmup puts on a show for it there. So
 # a launch from outside a terminal reruns itself inside one. A model on a
 # paired machine is that machine's to start.
 if [[ $use_local == "true" && $local_model != */* ]]; then
-  local_state=$(omarchy-models status --json 2>/dev/null | jq -r --arg recipe "$local_model" '
+  local_state=$(sigmaos-models status --json 2>/dev/null | jq -r --arg recipe "$local_model" '
     (if $recipe == "" then .last // "" else $recipe end) as $recipe
     | .models[$recipe] // empty | "\(.unit)/\(.sub_state)"' 2>/dev/null)
   if [[ -n $local_state && $local_state != "active/running" ]]; then
     if [[ $inline == "true" ]]; then
-      omarchy-models-warmup ${local_model:+"$local_model"} || exit 1
+      sigmaos-models-warmup ${local_model:+"$local_model"} || exit 1
     else
-      exec omarchy-launch-tui --app-id="$app_id" omarchy-agent --inline "${launch_args[@]}"
+      exec sigmaos-launch-tui --app-id="$app_id" sigmaos-agent --inline "${launch_args[@]}"
     fi
   fi
 fi
 
-# A local model points pi at the model `omarchy models use` runs, through a
-# launch-time overlay Omarchy owns, never by editing pi's own config.
+# A local model points pi at the model `sigmaos models use` runs, through a
+# launch-time overlay SigmaOS owns, never by editing pi's own config.
 if [[ $use_local == "true" ]]; then
-  mapfile -t overlay < <(omarchy-models overlay pi ${local_model:+"$local_model"})
+  mapfile -t overlay < <(sigmaos-models overlay pi ${local_model:+"$local_model"})
   if (( ${#overlay[@]} != 3 )); then
-    omarchy-notification-send -u critical "$(omarchy-i18n agents.localMissing)" "$(omarchy-i18n agents.localMissingBody)"
+    sigmaos-notification-send -u critical "$(sigmaos-i18n agents.localMissing)" "$(sigmaos-i18n agents.localMissingBody)"
     exit 1
   fi
   command+=(--extension "${overlay[0]}" --provider "${overlay[1]}" --model "${overlay[2]}")
@@ -325,7 +325,7 @@ if [[ -n $provider ]]; then
   provider_last=$(jq -r --arg provider "$provider_id" 'first(.recent[]? | select(.providerID == $provider) | .modelID) // empty' \
     "${XDG_STATE_HOME:-$HOME/.local/state}/opencode/model.json" 2>/dev/null)
 
-  provider_record="${XDG_STATE_HOME:-$HOME/.local/state}/omarchy/agents/usage/$provider.json"
+  provider_record="${XDG_STATE_HOME:-$HOME/.local/state}/sigmaos/agents/usage/$provider.json"
   provider_model=$(awk -v last="$provider_last" '
     FILENAME == ARGV[1] { used[++count] = $0; next }
     $0 == "" { next }
@@ -357,18 +357,18 @@ fi
 # agents panel or a crash report is not lost.
 if [[ -n ${prompt:-} && -n ${prompt_via_clipboard:-} ]]; then
   printf '%s' "$prompt" | wl-copy
-  omarchy-notification-send -g 󰅇 "$(omarchy-i18n agents.promptOnClipboard "$prompt_via_clipboard")" \
-    "$(omarchy-i18n agents.promptOnClipboardBody)"
+  sigmaos-notification-send -g 󰅇 "$(sigmaos-i18n agents.promptOnClipboard "$prompt_via_clipboard")" \
+    "$(sigmaos-i18n agents.promptOnClipboardBody)"
 fi
 
-# omarchy-mise-install's wrappers run `mise use` and `mise x`, current ones on
+# sigmaos-mise-install's wrappers run `mise use` and `mise x`, current ones on
 # lines of their own and older ones after an inline variable; either way
 # running one installs the tool it wraps. A symlink is the user's own install.
 mise_wrapper() {
   [[ ! -L $1 ]] && head -c 4096 "$1" | grep -qaE 'mise (use|x) '
 }
 
-# The user's own install in ~/.local/bin, which omarchy-default-agent counts as
+# The user's own install in ~/.local/bin, which sigmaos-default-agent counts as
 # installed, still wins over mise's lazy shim earlier on PATH, which would
 # install and run mise's copy instead. Once mise has installed its own, a
 # terminal runs that one, so the launcher does too. OpenClaw's command runs its
@@ -394,13 +394,13 @@ grok) home_env="GROK_HOME" ;;
 *) home_env="" ;;
 esac
 if [[ -n $home_env ]]; then
-  account_pin="OMARCHY_AGENT_${agent^^}_HOME"
+  account_pin="SIGMAOS_AGENT_${agent^^}_HOME"
   if [[ -v $account_pin && ${!home_env:-} == "${!account_pin}" ]]; then
     unset "$home_env"
   fi
   unset "$account_pin"
   if [[ -z ${!home_env:-} ]]; then
-    home=$(omarchy-agent-account-home "$agent")
+    home=$(sigmaos-agent-account-home "$agent")
     account_env=(env -u "$home_env" "$account_pin=$home")
     [[ -n $home ]] && account_env+=("$home_env=$home")
     command=("${account_env[@]}" "${command[@]}")
@@ -410,7 +410,7 @@ fi
 if [[ $inline == "true" ]]; then
   exec "${command[@]}"
 else
-  # A fixed app-id rather than the default org.omarchy.<binary>, so every agent
+  # A fixed app-id rather than the default org.sigmaos.<binary>, so every agent
   # window shares one class for window rules and themes to single out.
-  exec omarchy-launch-tui --app-id="$app_id" "${command[@]}"
+  exec sigmaos-launch-tui --app-id="$app_id" "${command[@]}"
 fi

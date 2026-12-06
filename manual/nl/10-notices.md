@@ -10,7 +10,7 @@ Kaarten bieden wat ze bij zich hebben: _Code kopiëren_ voor verificatiecodes (b
 
 `Super + ,` sluit de nieuwste notificatie, of opent waar hij naar verwijst wanneer hij dat biedt, `Super + Alt + ,` sluit alleen de laatste, `Super + Shift + ,` sluit ze allemaal, en `Super + Shift + Alt + ,` opent de geschiedenis. Om ze zonder de muis te gebruiken, druk je op `Super + Ctrl + ,`. De nieuwste notificatie wordt geselecteerd en de knoppen worden genummerd: druk op een nummer om er een te gebruiken, `Enter` om op de notificatie te klikken, `↑` en `↓` om tussen notificaties te bewegen, `Delete` om er een te sluiten, en `Esc` om het toetsenbord terug te geven. Hij laat ook vanzelf los na een paar seconden zonder activiteit.
 
-Het dempen van notificaties houdt ze tegen, behalve Omarchy's eigen bevestigingen, noodmeldingen en verificatiecodes, waar je net om vroeg. Zet de laatste paar weer op het scherm, tegengehouden of niet, met `Super + Shift + Alt + ,`. De geschiedenis wordt een dag bewaard.
+Het dempen van notificaties houdt ze tegen, behalve SigmaOS's eigen bevestigingen, noodmeldingen en verificatiecodes, waar je net om vroeg. Zet de laatste paar weer op het scherm, tegengehouden of niet, met `Super + Shift + Alt + ,`. De geschiedenis wordt een dag bewaard.
 
 ## Sneltoetsmeldingen
 
@@ -26,7 +26,7 @@ Het dempen van notificaties houdt ze tegen, behalve Omarchy's eigen bevestiginge
 
  ![notice-weather](images/notice-weather.webp)
 
-De locatie wordt gedetecteerd op basis van je IP-adres, wat meestal dichtbij genoeg is, maar niet altijd. Je kunt hem vastzetten met `omarchy weather location --set Malibu`, of er exact over zijn door coördinaten toe te voegen: `omarchy weather location --set Malibu 34.0259,-118.7798`. Voer `omarchy weather location` afzonderlijk uit om te zien waar hij denkt dat je bent, en `--clear` om terug te gaan naar automatische detectie.
+De locatie wordt gedetecteerd op basis van je IP-adres, wat meestal dichtbij genoeg is, maar niet altijd. Je kunt hem vastzetten met `sigmaos weather location --set Malibu`, of er exact over zijn door coördinaten toe te voegen: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Voer `sigmaos weather location` afzonderlijk uit om te zien waar hij denkt dat je bent, en `--clear` om terug te gaan naar automatische detectie.
 
 ### Batterij
 

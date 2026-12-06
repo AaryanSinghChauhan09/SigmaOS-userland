@@ -6,7 +6,7 @@
 
 עכשיו, את Neovim אפשר בעיקרון להגדיר בלי סוף. אם אתם באמת רוצים להשתגע, אתם יכולים ליצור תצורת Neovim משלכם מאפס. יש קורס מצוין של [Typecraft על הגדרת Neovim מאפס](https://www.youtube.com/watch?v=zHTeCSVAFNY). ו[גם ל-ThePrimeagen יש אחד](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-אבל Omarchy מגיעה עם מערך Neovim שלם — חבילת `omarchy-nvim` — שכוונן באהבה כדי להציג את המיטב של מה שאפשר ישר מהקופסה. בלי שתצטרכו לכתוב אפילו שורת תצורה אחת! הוא בנוי על [LazyVim](https://www.lazyvim.org/), הפצה של תוספים ותצורות ל-Neovim. זה מדהים.
+אבל SigmaOS מגיעה עם מערך Neovim שלם — חבילת `sigmaos-nvim` — שכוונן באהבה כדי להציג את המיטב של מה שאפשר ישר מהקופסה. בלי שתצטרכו לכתוב אפילו שורת תצורה אחת! הוא בנוי על [LazyVim](https://www.lazyvim.org/), הפצה של תוספים ותצורות ל-Neovim. זה מדהים.
 
 ## יסודות LazyVim
 

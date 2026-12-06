@@ -9,7 +9,7 @@ hl.config({
   input = {
     -- Use multiple keyboard layouts and switch between them with Left Alt + Right Alt
     kb_layout = "us,fr",
-    kb_options = "omarchy:shift_caps_compose,grp:alts_toggle",
+    kb_options = "sigmaos:shift_caps_compose,grp:alts_toggle",
   },
 })
 ```
@@ -21,14 +21,14 @@ Bilah akan otomatis menampilkan tata letak keyboard Anda saat ini setelah Anda m
 Klik kanan jam di bilah untuk bergantian melalui format yang umum, termasuk format 12-jam. Anda juga bisa mengatur formatnya langsung:
 
 ```
-omarchy bar set omarchy.clock format "dddd h:mm AP"
+sigmaos bar set sigmaos.clock format "dddd h:mm AP"
 ```
 
 Ini akan menampilkan Minggu 10:55 AM.
 
 ### Bagaimana cara mengubah zona waktu saya?
 
-Jalankan _Setup > Region > Timezone_ di menu Omarchy dan pilih dari daftar. Jika zona waktunya sudah benar tetapi jamnya sendiri sudah bergeser, _Update > Time_ memulai ulang sinkronisasi waktu untuk Anda.
+Jalankan _Setup > Region > Timezone_ di menu SigmaOS dan pilih dari daftar. Jika zona waktunya sudah benar tetapi jamnya sendiri sudah bergeser, _Update > Time_ memulai ulang sinkronisasi waktu untuk Anda.
 
 ### Bagaimana cara mengubah DNS saya, membagikan Wi-Fi saya, atau memeriksa kecepatan koneksi saya?
 
@@ -36,7 +36,7 @@ Semua itu ada di [jaringan](35-networking.md).
 
 ### Bagaimana cara memeriksa seberapa cepat disk saya?
 
-_Trigger > Speed Test > Disk Speed Test_ mengukur kecepatan baca dan tulis langsung di drive Anda, atau `omarchy disk speedtest` dari terminal.
+_Trigger > Speed Test > Disk Speed Test_ mengukur kecepatan baca dan tulis langsung di drive Anda, atau `sigmaos disk speedtest` dari terminal.
 
 ### Bagaimana cara menambahkan printer?
 
@@ -56,15 +56,15 @@ Tangkapan layar yang disimpan masuk ke `~/Pictures/Screenshots` secara default. 
 export OMASNAP_SCREENSHOT_DIR="$HOME/Pictures/Captures"
 ```
 
-Anda bisa melakukan hal yang sama untuk rekaman layar menggunakan `OMARCHY_SCREENRECORD_DIR`.
+Anda bisa melakukan hal yang sama untuk rekaman layar menggunakan `SIGMAOS_SCREENRECORD_DIR`.
 
-Omasnap membuat direktori tangkapan layarnya secara otomatis. Buat direktori rekaman layar sendiri, lalu mulai ulang Omarchy agar salah satu perubahan lingkungan itu berlaku.
+Omasnap membuat direktori tangkapan layarnya secara otomatis. Buat direktori rekaman layar sendiri, lalu mulai ulang SigmaOS agar salah satu perubahan lingkungan itu berlaku.
 
 ### Bagaimana cara membuat speaker + webcam berfungsi di Apple Studio Display saya?
 
 Anda mungkin mengira semuanya akan langsung bekerja hanya dengan mencolokkan USB C, tetapi sayangnya tidak begitu. Solusi yang saya temukan agar ini bekerja dengan andal adalah menggunakan [kabel WJESOG DisplayPort + USB-A => USB-C](https://www.amazon.com/WJESOG-DisplayPort-Adapter-Converter-Thunderbolt/dp/B0BNX7MS6N/). Setelah itu speaker dan webcam bekerja dengan sempurna.
 
-Ingat bahwa Anda memiliki kontrol kecerahan bawaan di Omarchy untuk Apple Displays (baik Studio maupun XDR) menggunakan tombol kecerahan keyboard biasa.
+Ingat bahwa Anda memiliki kontrol kecerahan bawaan di SigmaOS untuk Apple Displays (baik Studio maupun XDR) menggunakan tombol kecerahan keyboard biasa.
 
 ### Bagaimana cara menyingkirkan semua perangkat lunak tambahan?
 
@@ -72,7 +72,7 @@ Jika Anda tidak menginginkan program seperti Obsidian atau LibreOffice atau pera
 
 Jalankan _Remove > Package_ untuk melihat setiap paket yang terpasang. Lalu Anda bisa memilih paket apa pun yang ingin Anda hapus dengan tab, dan mulai menghapus semua yang telah Anda pilih dengan return.
 
-Dan Anda bisa menggunakan _Remove > Web App_ dari menu Omarchy untuk menghapus aplikasi web prainstal yang tidak Anda inginkan.
+Dan Anda bisa menggunakan _Remove > Web App_ dari menu SigmaOS untuk menghapus aplikasi web prainstal yang tidak Anda inginkan.
 
 Atau jalankan _Remove > Preinstalls_ untuk menyapu bersih semua tambahan prainstal — aplikasi web, TUIs, dan aplikasi opsional — sekaligus. Hotkey yang meluncurkannya ikut hilang bersama mereka, jadi Anda hanya menyisakan deretan binding yang bersih untuk diisi dengan binding Anda sendiri di `~/.config/hypr/bindings.lua`.
 

@@ -2,10 +2,10 @@
 Version=1.0
 Name=Kimi
 Comment=Start Kimi in a terminal
-Exec=omarchy-agent --agent kimi --app-id=org.omarchy.kimi
-Icon=omarchy-agent-kimi
-StartupWMClass=org.omarchy.kimi
+Exec=sigmaos-agent --agent kimi --app-id=org.sigmaos.kimi
+Icon=sigmaos-agent-kimi
+StartupWMClass=org.sigmaos.kimi
 Terminal=false
 Type=Application
 Categories=Development;
-X-Omarchy-Dock-Click=new
+X-SigmaOS-Dock-Click=new

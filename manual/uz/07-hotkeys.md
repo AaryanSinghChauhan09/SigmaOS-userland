@@ -8,7 +8,7 @@ Har bir tezkor tugma o‘z modifikatorlari bilan belgilanadigan tekislikda joyla
 
 | Tekislik | U yerda nimalar joylashadi | Misollar |
 | --- | --- | --- |
-| `Super + key` | Tizim: oynalar, ish maydonlari, tartiblar va asosiy menyular | `Super + Space` Omarchy menyusi, `Super + W` oynani yopish, `Super + F` to‘liq ekran |
+| `Super + key` | Tizim: oynalar, ish maydonlari, tartiblar va asosiy menyular | `Super + Space` SigmaOS menyusi, `Super + W` oynani yopish, `Super + F` to‘liq ekran |
 | `Super + Shift + key` | Ilovalar | `Super + Shift + B` brauzer, `Super + Shift + E` elektron pochta, `Super + Shift + N` muharrir |
 | `Super + Ctrl + key` | Panellar va tizim menyulari | `Super + Ctrl + A` audio, `Super + Ctrl + N` tarmoq, `Super + Ctrl + C` tasvirga olish menyusi |
 | `Super + Ctrl + Alt + key` | Tezkor amallar va xabarnomalar | `Super + Ctrl + Alt + T` vaqtni ko‘rsatish, `Super + Ctrl + Alt + B` batareya, `Super + Ctrl + Alt + C` skrinshot |
@@ -34,7 +34,7 @@ Agar standart variant sizga mos kelmasa (masalan, Windows dagidek skrinshotlar u
 
 | Tezkor tugma | Vazifasi |
 | ----------------------- | --------------------- |
-| `Super + Space` | Omarchy menyusi (ilovalar va qolgan hamma narsa) |
+| `Super + Space` | SigmaOS menyusi (ilovalar va qolgan hamma narsa) |
 | `Super + Alt + Space` | Ilovalar panjarasi |
 | `Super + Escape` | Tizim menyusi (to‘xtatib turish, qayta ishga tushirish va boshqalar) |
 | `Super + Ctrl + L` | Kompyuterni qulflash |
@@ -123,7 +123,7 @@ O‘lcham o‘zgartirish tezkor tugmalari klaviaturada bosilgan belgilardan qat�
 | `Super + Ctrl + .` | Mediani transkod qilish |
 | `Super + Shift + Ctrl + A` | Standart agentingizni ishga tushirish |
 | `Power` key | Tizim menyusi |
-| `Super + Shift + Copilot` key | Omarchy menyusi |
+| `Super + Shift + Copilot` key | SigmaOS menyusi |
 
 ## Sozlamalar
 
@@ -189,7 +189,7 @@ Bog‘lamalarni `~/.config/hypr/bindings.lua` da o‘zgartiring/qo‘shing.
 | `Super + V` | Qo‘yish |
 | `Super + Ctrl + V` | Almashuv buferi menejeri |
 
-Odatda Linux da terminalda copy'n'paste qilish uchun `Ctrl + Shift + C/V`, boshqa hamma joyda esa buni qilish uchun `Ctrl + C/V` kerak bo‘ladi. Omarchy ning ushbu birlashtirilgan almashuv buferi tezkor tugmalari hamma joyda ishlaydi.
+Odatda Linux da terminalda copy'n'paste qilish uchun `Ctrl + Shift + C/V`, boshqa hamma joyda esa buni qilish uchun `Ctrl + C/V` kerak bo‘ladi. SigmaOS ning ushbu birlashtirilgan almashuv buferi tezkor tugmalari hamma joyda ishlaydi.
 
 ## Tasvirga olish
 
@@ -211,7 +211,7 @@ Odatda Linux da terminalda copy'n'paste qilish uchun `Ctrl + Shift + C/V`, boshq
 
 Ekran yozuvlarida tezkor tugma avval qaysi audioni xohlashingizni so‘raydi, keyin yozishni boshlaydi. To‘xtatish uchun uni yana bosing. Tafsilotlar uchun [skrinshotlar va yozib olish](12-screenshots-recording.md) ga qarang.
 
-Barcha tasvirga olish variantlari Omarchy menyusidagi (`Super + Space`) _Trigger > Capture_ ostida ham mavjud.
+Barcha tasvirga olish variantlari SigmaOS menyusidagi (`Super + Space`) _Trigger > Capture_ ostida ham mavjud.
 
 ## Bildirishnomalar
 
@@ -233,9 +233,9 @@ Barcha tasvirga olish variantlari Omarchy menyusidagi (`Super + Space`) _Trigger
 | `Super + Backspace` | Oynada shaffoflikni yoqish/o‘chirish |
 | `Super + Ctrl + Backspace` | Bitta oynali kvadrat formatni yoqish/o‘chirish |
 
-Qo‘shimcha fon rasmlari `~/.config/omarchy/backgrounds/<theme name>` da joylashgan. Omarchy menyusidagi _Install > Style > Background_ orqali ham mavjud.
+Qo‘shimcha fon rasmlari `~/.config/sigmaos/backgrounds/<theme name>` da joylashgan. SigmaOS menyusidagi _Install > Style > Background_ orqali ham mavjud.
 
-Barcha uslub variantlari Omarchy menyusidagi (`Super + Space`) _Appearance_ ostida ham mavjud.
+Barcha uslub variantlari SigmaOS menyusidagi (`Super + Space`) _Appearance_ ostida ham mavjud.
 
 ## Almashtirgichlar
 
@@ -336,7 +336,7 @@ Bu funksiyalarni Tmux sessiyasi ichida ishga tushirish kerak.
 
 ## Ghostty Terminal
 
-Ghostty terminali Omarchy menyusi orqali _Install > Terminal_ yordamida o‘rnatiladi.
+Ghostty terminali SigmaOS menyusi orqali _Install > Terminal_ yordamida o‘rnatiladi.
 
 | Tezkor tugma | Vazifasi |
 | ----------------------- | --------------------- |
@@ -427,4 +427,4 @@ To‘liq emoji tanlagichni ko‘rsatish uchun `Super + Ctrl + E` ni ishlatishing
 | `Shift + CapsLock Space N` | Ismingiz (sozlashda kiritilganidek) |
 | `Shift + CapsLock Space E` | Elektron pochtangiz (sozlashda kiritilganidek) |
 
-`~/.XCompose` ni tahrirlash orqali o‘zingiznikidan ko‘proq qo‘shishingiz mumkin, keyin o‘zgarishlar qabul qilinishi uchun terminalda `omarchy restart xcompose` ni ishga tushiring.
+`~/.XCompose` ni tahrirlash orqali o‘zingiznikidan ko‘proq qo‘shishingiz mumkin, keyin o‘zgarishlar qabul qilinishi uchun terminalda `sigmaos restart xcompose` ni ishga tushiring.

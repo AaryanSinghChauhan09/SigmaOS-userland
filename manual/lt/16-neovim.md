@@ -6,7 +6,7 @@ Jei vim stiliaus redagavimas tau visiškai naujas, rekomenduoju pažiūrėti [Th
 
 Dabar Neovim galima konfigūruoti praktiškai be galo. Jei tikrai nori išprotėti, gali susikurti savo Neovim konfigūraciją nuo nulio. Yra puikus [Typecraft kursas apie Neovim nustatymą nuo nulio](https://www.youtube.com/watch?v=zHTeCSVAFNY). Ir [ThePrimeagen taip pat turi vieną](https://www.youtube.com/watch?v=w7i4amO_zaE).
 
-Tačiau Omarchy pateikiama su pilna Neovim sąranka — `omarchy-nvim` paketu — kuri su meile suderinta taip, kad iškart parodytų geriausia, kas įmanoma, be jokio papildomo darbo. Tau nereikės parašyti nė vienos konfigūracijos eilutės! Ji sukurta ant [LazyVim](https://www.lazyvim.org/) — Neovim papildinių ir konfigūracijų distribucijos. Ji nuostabi.
+Tačiau SigmaOS pateikiama su pilna Neovim sąranka — `sigmaos-nvim` paketu — kuri su meile suderinta taip, kad iškart parodytų geriausia, kas įmanoma, be jokio papildomo darbo. Tau nereikės parašyti nė vienos konfigūracijos eilutės! Ji sukurta ant [LazyVim](https://www.lazyvim.org/) — Neovim papildinių ir konfigūracijų distribucijos. Ji nuostabi.
 
 ## LazyVim pagrindai
 

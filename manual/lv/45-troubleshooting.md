@@ -2,23 +2,23 @@
 
 ### Es salauzu savu sistēmu ar atjauninājumu!
 
-Vispirms mēģini [atgriezt sistēmu](47-system-snapshots.md) uz versiju pirms pēdējā atjauninājuma. Ja tas nelīdz, izmanto `omarchy-debug`, lai dalītos ar savu problēmu #omarchy-help kanālā Discord. Un ja nekas no tā nelīdz, tu vari atkārtoti instalēt noklusējuma konfigurācijas un pakotnes, izmantojot `omarchy-reinstall`.
+Vispirms mēģini [atgriezt sistēmu](47-system-snapshots.md) uz versiju pirms pēdējā atjauninājuma. Ja tas nelīdz, izmanto `sigmaos-debug`, lai dalītos ar savu problēmu #sigmaos-help kanālā Discord. Un ja nekas no tā nelīdz, tu vari atkārtoti instalēt noklusējuma konfigurācijas un pakotnes, izmantojot `sigmaos-reinstall`.
 
 ### Kāpēc dažas lietotnes manā displejā ir tik lielas?
 
-Omarchy pieņem, ka tev ir 2x augstas izšķirtspējas displejs, tāpēc tas iestata `GDK_SCALE` uz 2, līdz tu monitora panelī izvēlies mērogu. Ja tev ir 1x displejs un GTK vai X11 lietotnes iznāk pārāk lielas, monitora panelī izvēlies tam 1x vai pievieno `hl.env("GDK_SCALE", "1")` failam `~/.config/hypr/monitors.lua` (un pēc tam restartē visas lietotnes, kas ir pārāk lielas). Skaties [rokasgrāmatu par monitoriem](33-monitors.md).
+SigmaOS pieņem, ka tev ir 2x augstas izšķirtspējas displejs, tāpēc tas iestata `GDK_SCALE` uz 2, līdz tu monitora panelī izvēlies mērogu. Ja tev ir 1x displejs un GTK vai X11 lietotnes iznāk pārāk lielas, monitora panelī izvēlies tam 1x vai pievieno `hl.env("GDK_SCALE", "1")` failam `~/.config/hypr/monitors.lua` (un pēc tam restartē visas lietotnes, kas ir pārāk lielas). Skaties [rokasgrāmatu par monitoriem](33-monitors.md).
 
 Spotify gadījumā tu vari izmantot `Ctrl + Minus`, lai samazinātu saskarni (un `Ctrl + Plus`, lai to palielinātu).
 
 ### Kāpēc visas manas Super taustiņa kombinācijas pārstāja darboties?
 
-Dažos ASUS ROG un TUF klēpjdatoros `Fn + Super` ir viegli nepamanāma taustiņu kombinācija, kas pārslēdz aparātprogrammatūras Windows taustiņa bloķēšanu (paredzēta spēlēm, lai tu nejauši neizietu no spēles). Nekas ekrānā par to neliecina. Kamēr bloķēšana ir ieslēgta, Super neizdod vispār neko — tāpēc katra Omarchy kombinācija, kas izmanto Super, vienkārši pārstāj darboties, un izskatās, ka Hyprland ir salūzis.
+Dažos ASUS ROG un TUF klēpjdatoros `Fn + Super` ir viegli nepamanāma taustiņu kombinācija, kas pārslēdz aparātprogrammatūras Windows taustiņa bloķēšanu (paredzēta spēlēm, lai tu nejauši neizietu no spēles). Nekas ekrānā par to neliecina. Kamēr bloķēšana ir ieslēgta, Super neizdod vispār neko — tāpēc katra SigmaOS kombinācija, kas izmanto Super, vienkārši pārstāj darboties, un izskatās, ka Hyprland ir salūzis.
 
 Nospied `Fn + Super` vienu reizi, pirms sāc rakties `~/.config/hypr/`, un ja tas neatgriež Super darbību, nospied to vēlreiz, lai neatstātu bloķēšanu ieslēgtu. Tā nav Fn-lock, kas maina tikai to, ko dara F taustiņu rinda.
 
 ### Mans Wi-Fi, Bluetooth, audio vai skārienpaliktnis vienkārši pārstāja darboties
 
-Pirms pārstartē datoru, mēģini atsevišķi restartēt vainīgo apakšsistēmu. Omarchy izvēlnē _Update > Hardware_ ir Wi-Fi, Bluetooth, Audio un Trackpad, un vienas no tām pārlādēšana atrisina lielāko daļu situāciju "pirms piecām minūtēm vēl strādāja" — Bluetooth austiņas, kas negrib atkal savienoties, skārienpaliktnis, kas pēc miega režīma kļuva nedzīvs, skaņa, kas pazuda, kad atvienoji monitoru.
+Pirms pārstartē datoru, mēģini atsevišķi restartēt vainīgo apakšsistēmu. SigmaOS izvēlnē _Update > Hardware_ ir Wi-Fi, Bluetooth, Audio un Trackpad, un vienas no tām pārlādēšana atrisina lielāko daļu situāciju "pirms piecām minūtēm vēl strādāja" — Bluetooth austiņas, kas negrib atkal savienoties, skārienpaliktnis, kas pēc miega režīma kļuva nedzīvs, skaņa, kas pazuda, kad atvienoji monitoru.
 
 ### Kāpēc mani ārējie skaļruņi nespēlē?
 
@@ -26,7 +26,7 @@ Iespējams, tāpēc, ka tie nav iestatīti kā galvenā izeja. Noklikšķini uz 
 
 ### Mani klēpjdatora skaļruņi skan nepareizi
 
-Dažos klēpjdatoros Omarchy automātiski piemēro skaļruņu regulējumu, kas koriģē iebūvēto skaļruņu frekvenču raksturlīkni. `omarchy audio tuning status` parāda, vai tavā datorā kāds ir aktīvs, un `omarchy audio tuning off` to izslēdz, ja labāk gribi dzirdēt skaļruņus neapstrādātus.
+Dažos klēpjdatoros SigmaOS automātiski piemēro skaļruņu regulējumu, kas koriģē iebūvēto skaļruņu frekvenču raksturlīkni. `sigmaos audio tuning status` parāda, vai tavā datorā kāds ir aktīvs, un `sigmaos audio tuning off` to izslēdz, ja labāk gribi dzirdēt skaļruņus neapstrādātus.
 
 ### Kāpēc es nevaru pieteikties vai izmantot sudo ar savu paroli?
 

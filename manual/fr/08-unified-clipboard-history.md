@@ -2,7 +2,7 @@
 
 Sous Linux, il faut habituellement `Ctrl + Shift + C/V` pour copier-coller dans le terminal et `Ctrl + C/V` pour le faire partout ailleurs. C'est difficile à adopter pour quiconque n'est pas né et n'a pas grandi sous Linux ! Le passage de super à ctrl l'est tout autant, si vous venez du Mac.
 
-Omarchy s'attaque aux deux problèmes avec des raccourcis de presse-papiers unifiés qui fonctionnent (presque) partout. Les voici :
+SigmaOS s'attaque aux deux problèmes avec des raccourcis de presse-papiers unifiés qui fonctionnent (presque) partout. Les voici :
 
 | Hotkey | Command |
 | ------- | ----------- |
@@ -18,7 +18,7 @@ Utilisez `Super + A`, puis `Super + C` pour tout copier dans un champ de texte a
 
 ### Historique du presse-papiers
 
-L'historique du presse-papiers est fourni par le shell Omarchy et fonctionne à la fois pour le texte et pour les images. Vous le déclenchez avec `Super + Ctrl + V` et vous sélectionnez votre entrée avec Entrée, ce qui la colle directement dans l'appli où vous étiez. Utilisez `Shift + Return` pour la copier seulement dans le presse-papiers, `Alt + Return` pour l'ouvrir, `Delete` pour la retirer de l'historique, et `Shift + Delete` pour effacer tout l'historique.
+L'historique du presse-papiers est fourni par le shell SigmaOS et fonctionne à la fois pour le texte et pour les images. Vous le déclenchez avec `Super + Ctrl + V` et vous sélectionnez votre entrée avec Entrée, ce qui la colle directement dans l'appli où vous étiez. Utilisez `Shift + Return` pour la copier seulement dans le presse-papiers, `Alt + Return` pour l'ouvrir, `Delete` pour la retirer de l'historique, et `Shift + Delete` pour effacer tout l'historique.
 
  ![clipboard-history](images/clipboard-history.webp)
 

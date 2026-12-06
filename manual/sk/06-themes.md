@@ -1,8 +1,8 @@
 # Témy
 
-Omarchy prichádza s dvadsiatimi tromi krásnymi témami. Môžete si medzi nimi vybrať cez _Vzhľad > Téma_ v Omarchy Menu (`Super + Space`) alebo prejsť priamo do výberu tém pomocou `Super + Ctrl + T`.
+SigmaOS prichádza s dvadsiatimi tromi krásnymi témami. Môžete si medzi nimi vybrať cez _Vzhľad > Téma_ v SigmaOS Menu (`Super + Space`) alebo prejsť priamo do výberu tém pomocou `Super + Ctrl + T`.
 
-Každá téma upravuje štýl pracovnej plochy, terminálu, neovim, obrazovky aktivity (btop), vášho prehliadača (Chrome, Chromium, Edge alebo Brave) a celého prostredia Omarchy: horného panela, menu, notifikácií, OSD a zamknutej obrazovky. (V prípade Obsidianu musíte tému Omarchy vybrať ručne cez _Vzhľad > Témy_ priamo v aplikácii).
+Každá téma upravuje štýl pracovnej plochy, terminálu, neovim, obrazovky aktivity (btop), vášho prehliadača (Chrome, Chromium, Edge alebo Brave) a celého prostredia SigmaOS: horného panela, menu, notifikácií, OSD a zamknutej obrazovky. (V prípade Obsidianu musíte tému SigmaOS vybrať ručne cez _Vzhľad > Témy_ priamo v aplikácii).
 
 Témy majú sadu obrázkov na pozadie, medzi ktorými si môžete vyberať pomocou `Super + Ctrl + W`.
 
@@ -85,9 +85,9 @@ Ikony v spúšťači aplikácií a v doku sú nakreslené vo farbách vašej té
 - _Arcade_ kreslí tie isté aplikácie ako 8-bitový pixel art, ako by to robila stará herná konzola.
 - _Original_ zobrazuje každú aplikáciu s ikonou, ktorú jej dal jej tvorca.
 
-Sadu ikon, ktorú vytvoril niekto iný, môžete nainštalovať cez _Inštalácia > Štýl > Ikony_ (alebo `omarchy icons install <git url>`) a znova ju odstrániť v časti _Odstrániť > Ikony_. _Aktualizácia > Extra ikony_ stiahne najnovšiu verziu sád, ktoré máte nainštalované.
+Sadu ikon, ktorú vytvoril niekto iný, môžete nainštalovať cez _Inštalácia > Štýl > Ikony_ (alebo `sigmaos icons install <git url>`) a znova ju odstrániť v časti _Odstrániť > Ikony_. _Aktualizácia > Extra ikony_ stiahne najnovšiu verziu sád, ktoré máte nainštalované.
 
-Ak si chcete vytvoriť vlastnú, umiestnite svoje ikony do `~/.config/omarchy/icons/<name>/`, jeden súbor pre každú aplikáciu, pomenovaný podľa riadku `Icon=` v súbore `.desktop` danej aplikácie. Súbor končiaci na `.svg` sa zobrazí tak, ako je. Súbor končiaci na `.svg.tpl` sa nakreslí vo farbách témy: napíšte `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` alebo `{{ icon_shadow }}` tam, kam patrí farba. Predvolená sada v `/usr/share/omarchy/icons/papercraft/` je dobrým miestom, odkiaľ začať. Pridajte `preview.png`, aby sa vaša sada zobrazila vo výbere; bez neho Omarchy nakreslí ukážku z vašich ikon. Ak chcete zmeniť jednu ikonu predvolenej sady, umiestnite svoju verziu do `~/.config/omarchy/icons/papercraft/`.
+Ak si chcete vytvoriť vlastnú, umiestnite svoje ikony do `~/.config/sigmaos/icons/<name>/`, jeden súbor pre každú aplikáciu, pomenovaný podľa riadku `Icon=` v súbore `.desktop` danej aplikácie. Súbor končiaci na `.svg` sa zobrazí tak, ako je. Súbor končiaci na `.svg.tpl` sa nakreslí vo farbách témy: napíšte `{{ icon_main }}`, `{{ icon_mark }}`, `{{ icon_paper }}`, `{{ icon_body }}`, `{{ icon_edge }}`, `{{ icon_ink }}` alebo `{{ icon_shadow }}` tam, kam patrí farba. Predvolená sada v `/usr/share/sigmaos/icons/papercraft/` je dobrým miestom, odkiaľ začať. Pridajte `preview.png`, aby sa vaša sada zobrazila vo výbere; bez neho SigmaOS nakreslí ukážku z vašich ikon. Ak chcete zmeniť jednu ikonu predvolenej sady, umiestnite svoju verziu do `~/.config/sigmaos/icons/papercraft/`.
 
 ### Odomknutia
 

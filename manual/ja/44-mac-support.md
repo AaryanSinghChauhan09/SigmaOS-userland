@@ -1,10 +1,10 @@
 # Mac サポート
 
-## Apple Silicon 向け Omarchy
+## Apple Silicon 向け SigmaOS
 
-Apple Silicon 向け Omarchy は Omacom の公式ソリューションで、Omarchy 4.5 で初めてリリースされました。macOS の隣にインストールされ、Mac の起動時にどちらかを選択します。
+Apple Silicon 向け SigmaOS は Omacom の公式ソリューションで、SigmaOS 4.5 で初めてリリースされました。macOS の隣にインストールされ、Mac の起動時にどちらかを選択します。
 
-Omarchy Mac に関する通知を受け取りましたか？[Omarchy Mac から移行する場合](#coming-from-omarchy-mac)をご覧ください。
+SigmaOS Mac に関する通知を受け取りましたか？[SigmaOS Mac から移行する場合](#coming-from-sigmaos-mac)をご覧ください。
 
 以下の Mac で動作します：
 
@@ -20,39 +20,39 @@ Omarchy Mac に関する通知を受け取りましたか？[Omarchy Mac から�
 
 M4 以降の Mac はまだサポートされていません。M4 のサポートは edge チャンネルでテスト中であり、次に提供されます。インストーラーは何かを変更する前に Mac をチェックします。
 
-M4 以降を含むすべての Apple Silicon Mac では、[Try Omarchy](https://github.com/omacom/try-omarchy)を使って仮想マシンで Omarchy を実行できます。
+M4 以降を含むすべての Apple Silicon Mac では、[Try SigmaOS](https://github.com/omacom/try-sigmaos)を使って仮想マシンで SigmaOS を実行できます。
 
 ### 必要なもの
 
 - macOS 15 Sequoia 以降、および管理者アカウント
-- Omarchy 用の空きディスク容量。インストーラーがサイズを提案し、変更できます。
+- SigmaOS 用の空きディスク容量。インストーラーがサイズを提案し、変更できます。
 - Mac のバックアップ、電源、インターネット接続。インストールでは数ギガバイトをダウンロードします。
 
 ### インストール
 
-macOS からインストールします。[Homebrew](https://brew.sh)で Omarchy Installer をインストールします：
+macOS からインストールします。[Homebrew](https://brew.sh)で SigmaOS Installer をインストールします：
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-または、[リリースページ](https://github.com/omacom/omarchy-mac-installer/releases)から最新の Omarchy Installer をダウンロードして開きます。
+または、[リリースページ](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases)から最新の SigmaOS Installer をダウンロードして開きます。
 
-インストーラーは Mac をチェックし、計画を表示し、macOS パーティションを縮小して Omarchy 用のスペースを確保します。macOS はディスクに残り、USB ドライブは不要です。第1段階が完了すると、macOS Recovery でセットアップを完了する手順を案内します：シャットダウンし、「起動オプションを読み込み中」と表示されるまで電源ボタンを長押しし、Omarchy を選択して手順に従います。
+インストーラーは Mac をチェックし、計画を表示し、macOS パーティションを縮小して SigmaOS 用のスペースを確保します。macOS はディスクに残り、USB ドライブは不要です。第1段階が完了すると、macOS Recovery でセットアップを完了する手順を案内します：シャットダウンし、「起動オプションを読み込み中」と表示されるまで電源ボタンを長押しし、SigmaOS を選択して手順に従います。
 
-初回起動時に、Omarchy はディスクを暗号化するパスワードを求めます。リカバリキーはありません：パスワードを忘れると、Omarchy ファイルは復旧できません。
+初回起動時に、SigmaOS はディスクを暗号化するパスワードを求めます。リカバリキーはありません：パスワードを忘れると、SigmaOS ファイルは復旧できません。
 
-後で Omarchy と macOS を切り替えるには、シャットダウンし、起動オプションが表示されるまで電源ボタンを長押しして、どちらかを選択します。
+後で SigmaOS と macOS を切り替えるには、シャットダウンし、起動オプションが表示されるまで電源ボタンを長押しして、どちらかを選択します。
 
-### Omarchy Mac から移行する場合
+### SigmaOS Mac から移行する場合
 
-Omarchy Mac は現在 Apple Silicon 向け Omarchy の一部となっており、それを実行していたすべての Mac がサポートされています。現在のインストールは動作し続け、そのシステムパッケージも更新されますが、Omarchy の更新はもう提供されません。期限もインプレースアップグレードもありません：バックアップし、古いインストールを削除し、新規インストールして、復元します。ステップ2から5は macOS で行うため、再起動する前にこのページをスマートフォンで開いてください。
+SigmaOS Mac は現在 Apple Silicon 向け SigmaOS の一部となっており、それを実行していたすべての Mac がサポートされています。現在のインストールは動作し続け、そのシステムパッケージも更新されますが、SigmaOS の更新はもう提供されません。期限もインプレースアップグレードもありません：バックアップし、古いインストールを削除し、新規インストールして、復元します。ステップ2から5は macOS で行うため、再起動する前にこのページをスマートフォンで開いてください。
 
-1. **Omarchy から、Mac の外にバックアップします。** 古いインストールを削除すると消去され、macOS は Omarchy ディスクを読み取れません。ホームフォルダーを外付けドライブまたは別のコンピューターにコピーしてください。SSH キーと GPG キー、ブラウザープロファイル、プッシュしていない作業も含めます。`pacman -Qqe > ~/packages.txt` でパッケージリストを保存します。削除とインストールのどちらもディスクのサイズを変更するため、macOS もバックアップしてください。
+1. **SigmaOS から、Mac の外にバックアップします。** 古いインストールを削除すると消去され、macOS は SigmaOS ディスクを読み取れません。ホームフォルダーを外付けドライブまたは別のコンピューターにコピーしてください。SSH キーと GPG キー、ブラウザープロファイル、プッシュしていない作業も含めます。`pacman -Qqe > ~/packages.txt` でパッケージリストを保存します。削除とインストールのどちらもディスクのサイズを変更するため、macOS もバックアップしてください。
 2. **Mac を macOS で起動します。** シャットダウンし、起動オプションが表示されるまで電源ボタンを長押しし、macOS を選択します。
-3. **Omarchy Installer をインストールします。** [インストール](#installing)で示した手順に従ってください。
-4. **古いインストールを削除します。** Omarchy Installer を開き、Installation > Remove Omarchy を選択します。削除される内容が表示され、スペースが macOS に返されます。インストールを認識できない場合は、ディスクを変更せずに停止します。手動でパーティションを削除すると macOS を消去する恐れがあるため、そうするのではなく [Discord](https://discord.gg/tXFUdasqhY) で助けを求めてください。
-5. **Apple Silicon 向け Omarchy をインストールします。** インストーラーを使用します。
+3. **SigmaOS Installer をインストールします。** [インストール](#installing)で示した手順に従ってください。
+4. **古いインストールを削除します。** SigmaOS Installer を開き、Installation > Remove SigmaOS を選択します。削除される内容が表示され、スペースが macOS に返されます。インストールを認識できない場合は、ディスクを変更せずに停止します。手動でパーティションを削除すると macOS を消去する恐れがあるため、そうするのではなく [Discord](https://discord.gg/tXFUdasqhY) で助けを求めてください。
+5. **Apple Silicon 向け SigmaOS をインストールします。** インストーラーを使用します。
 6. **ファイルを復元します。** 古い設定が新しいデフォルトを上書きする可能性があるため、`~/.config` 全体をコピーするのではなく、設定を少しずつ戻してください。
 
 ### 知っておくとよいこと
@@ -60,17 +60,17 @@ Omarchy Mac は現在 Apple Silicon 向け Omarchy の一部となっており�
 - M1 および M2 MacBook では、蓋を開けるか電源ボタンを押してスリープから復帰します。
 - 質問や問題がある場合：[Discord](https://discord.gg/tXFUdasqhY) でお問い合わせください。
 
-[インストーラーの README](https://github.com/omacom/omarchy-mac-installer#readme) では、リリースチャンネル、インストーラーの更新、Omarchy の削除について説明しています。
+[インストーラーの README](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) では、リリースチャンネル、インストーラーの更新、SigmaOS の削除について説明しています。
 
 ## Intel Mac
 
-簡単なテストでは、2019年製 MacBook Pro に Omarchy をインストールするだけで36%のパフォーマンス向上を達成できました。
+簡単なテストでは、2019年製 MacBook Pro に SigmaOS をインストールするだけで36%のパフォーマンス向上を達成できました。
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Mac への Omarchy のインストール
+### Mac への SigmaOS のインストール
 
-Omarchy は現時点では**唯一**の OS としてインストールされることのみをサポートしています。インストール中にドライブは消去され、MacOS は起動できなくなります。
+SigmaOS は現時点では**唯一**の OS としてインストールされることのみをサポートしています。インストール中にドライブは消去され、MacOS は起動できなくなります。
 
 後で Internet Recovery 経由で復元することはできます。
 
@@ -99,13 +99,13 @@ Omarchy は現時点では**唯一**の OS としてインストールされる�
 
 ### 既知の制限事項
 
-コミュニティのメンバーはこれらの課題の解決策に常に取り組んでいます。これらが問題になる場合は、[Discord](https://discord.gg/tXFUdasqhY) の #omarchy-on-other に参加し、解決するための最新の方法がないか確認してください。
+コミュニティのメンバーはこれらの課題の解決策に常に取り組んでいます。これらが問題になる場合は、[Discord](https://discord.gg/tXFUdasqhY) の #sigmaos-on-other に参加し、解決するための最新の方法がないか確認してください。
 
 #### FaceTime HD カメラ
 
 カメラドライバーは、Mac がハイバネーションする際に読み込まれているとマシンをハングさせるため、先にアンロードされます。アプリがカメラを開いている間はアンロードできないため、ハイバネーションはそのアプリ名を示す通知とともにキャンセルされます：アプリを閉じて再度ハイバネーションしてください。これには、バッテリー残量が危機的になった際の自動ハイバネーション、およびサスペンドしてからハイバネーションする動作も含まれます。これはサスペンドする前に拒否されます。通常のサスペンドは、カメラが開いている間、通知なしでドライバー自体によって拒否されます。
 
-カメラのファームウェアは Apple からダウンロードされるため、カメラは Mac がオンラインになって初めて動作します。ダウンロードは起動時に開始され、ネットワークに問題がある間は15分ごとに再試行されます。Apple のファイルが変更されている場合は停止し、Omarchy の更新を待ちます。カメラが表示されない場合は、`journalctl -u facetimehd-firmware-fetcher` が理由を示し、`sudo systemctl restart facetimehd-firmware-fetcher` が再試行し、ダウンロードが完了したのにカメラがまだ表示されない場合は再起動するとドライバーが読み込まれます。
+カメラのファームウェアは Apple からダウンロードされるため、カメラは Mac がオンラインになって初めて動作します。ダウンロードは起動時に開始され、ネットワークに問題がある間は15分ごとに再試行されます。Apple のファイルが変更されている場合は停止し、SigmaOS の更新を待ちます。カメラが表示されない場合は、`journalctl -u facetimehd-firmware-fetcher` が理由を示し、`sudo systemctl restart facetimehd-firmware-fetcher` が再試行し、ダウンロードが完了したのにカメラがまだ表示されない場合は再起動するとドライバーが読み込まれます。
 
 #### T1 チップ搭載デバイス
 
@@ -150,4 +150,4 @@ Apple T2 Security Chip は2017年に導入されました。T2 チップは、20
 - 輝度コントロールが効きません
 - スリープするとマシンがハングします。電源を入れ直すことでのみ復旧します
 
-このモデル向けのコミュニティ製パッチャーがディスプレイ、サウンド、輝度を修正します：[omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3)
+このモデル向けのコミュニティ製パッチャーがディスプレイ、サウンド、輝度を修正します：[sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3)

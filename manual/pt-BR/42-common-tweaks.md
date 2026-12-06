@@ -1,8 +1,8 @@
 # Ajustes comuns
 
-Esta é uma coleção de personalizações comuns para a configuração do Omarchy. Saiba que, ocasionalmente, pode ser necessário que as atualizações do sistema restaurem determinadas configurações à sua condição original. Se isso acontecer, suas alterações não serão perdidas, mas colocadas em um arquivo `.bak.<timestamp>` ao lado do original.
+Esta é uma coleção de personalizações comuns para a configuração do SigmaOS. Saiba que, ocasionalmente, pode ser necessário que as atualizações do sistema restaurem determinadas configurações à sua condição original. Se isso acontecer, suas alterações não serão perdidas, mas colocadas em um arquivo `.bak.<timestamp>` ao lado do original.
 
-Se você fizer besteira, pode restaurar configurações individuais à sua configuração original em _Update > Config_ no menu do Omarchy. Se você _realmente_ estragar tudo, pode redefinir todas as configurações com `omarchy reinstall configs`, ou reinstalar todos os pacotes e configurações padrão com `omarchy reinstall`.
+Se você fizer besteira, pode restaurar configurações individuais à sua configuração original em _Update > Config_ no menu do SigmaOS. Se você _realmente_ estragar tudo, pode redefinir todas as configurações com `sigmaos reinstall configs`, ou reinstalar todos os pacotes e configurações padrão com `sigmaos reinstall`.
 
 ### Mostrar todos os ícones da bandeja o tempo todo
 
@@ -10,7 +10,7 @@ Por padrão, os ícones da bandeja, como Dropbox, 1password ou Steam, ficam ocul
 
 ### Cantos arredondados das janelas
 
-O design padrão do Omarchy é de cantos retos, mas se você quiser suavizar um pouco isso, escolha _Appearance > Windows > Window Corners > Rounded Corners_ no menu do Omarchy, ou execute `omarchy hyprland corners rounded`. _Theme Corners_ volta para o que o tema usa. Para escolher seu próprio raio, permaneça em _Theme Corners_ (`omarchy hyprland corners theme`), já que Rounded e Sharp são carregados depois da sua configuração e a substituem, e descomente o arredondamento em `~/.config/hypr/looknfeel.lua`:
+O design padrão do SigmaOS é de cantos retos, mas se você quiser suavizar um pouco isso, escolha _Appearance > Windows > Window Corners > Rounded Corners_ no menu do SigmaOS, ou execute `sigmaos hyprland corners rounded`. _Theme Corners_ volta para o que o tema usa. Para escolher seu próprio raio, permaneça em _Theme Corners_ (`sigmaos hyprland corners theme`), já que Rounded e Sharp são carregados depois da sua configuração e a substituem, e descomente o arredondamento em `~/.config/hypr/looknfeel.lua`:
 
 ```
 hl.config({

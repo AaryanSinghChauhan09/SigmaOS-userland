@@ -2,23 +2,23 @@
 
 ### Ég rústaði kerfinu mínu með uppfærslu!
 
-Reyndu fyrst að [færa kerfið aftur](47-system-snapshots.md) í útgáfuna fyrir nýlegu uppfærsluna. Ef það virkar ekki skaltu nota `omarchy-debug` til að deila vandamálinu þínu á #omarchy-help á Discord. Og ef allt það bregst geturðu sett sjálfgefnar stillingar og pakka upp aftur með `omarchy-reinstall`.
+Reyndu fyrst að [færa kerfið aftur](47-system-snapshots.md) í útgáfuna fyrir nýlegu uppfærsluna. Ef það virkar ekki skaltu nota `sigmaos-debug` til að deila vandamálinu þínu á #sigmaos-help á Discord. Og ef allt það bregst geturðu sett sjálfgefnar stillingar og pakka upp aftur með `sigmaos-reinstall`.
 
 ### Af hverju eru sum forrit svona stór á skjánum mínum?
 
-Omarchy gerir ráð fyrir 2x háupplausnarskjá, svo það setur `GDK_SCALE` á 2 þangað til þú velur kvarða í skjáborðinu fyrir skjái. Ef þú ert á 1x skjá og GTK eða X11 forrit verða of stór skaltu velja 1x fyrir hann í skjáborðinu fyrir skjái, eða bæta `hl.env("GDK_SCALE", "1")` við `~/.config/hypr/monitors.lua` (og endurræsa svo öll forrit sem eru of stór). Sjá [handbókina um skjái](33-monitors.md).
+SigmaOS gerir ráð fyrir 2x háupplausnarskjá, svo það setur `GDK_SCALE` á 2 þangað til þú velur kvarða í skjáborðinu fyrir skjái. Ef þú ert á 1x skjá og GTK eða X11 forrit verða of stór skaltu velja 1x fyrir hann í skjáborðinu fyrir skjái, eða bæta `hl.env("GDK_SCALE", "1")` við `~/.config/hypr/monitors.lua` (og endurræsa svo öll forrit sem eru of stór). Sjá [handbókina um skjái](33-monitors.md).
 
 Fyrir Spotify geturðu notað `Ctrl + Minus` til að minnka viðmótið (og `Ctrl + Plus` til að stækka það).
 
 ### Af hverju hættu allar Super-lyklabindingarnar mínar að virka?
 
-Á sumum ASUS ROG og TUF fartölvum er `Fn + Super` auðgleymanleg lyklasamsetning sem kveikir og slekkur á Windows-lyklalæsingu í fastbúnaði (ætluð til leikjaspilunar svo þú farir ekki úr leik fyrir slysni). Ekkert á skjánum segir þér að það hafi gerst. Á meðan læsingin er á sendir Super alls ekkert frá sér — svo allar Omarchy-bindingar sem nota Super hætta bara að virka, og það lítur út fyrir að Hyprland hafi brotnað.
+Á sumum ASUS ROG og TUF fartölvum er `Fn + Super` auðgleymanleg lyklasamsetning sem kveikir og slekkur á Windows-lyklalæsingu í fastbúnaði (ætluð til leikjaspilunar svo þú farir ekki úr leik fyrir slysni). Ekkert á skjánum segir þér að það hafi gerst. Á meðan læsingin er á sendir Super alls ekkert frá sér — svo allar SigmaOS-bindingar sem nota Super hætta bara að virka, og það lítur út fyrir að Hyprland hafi brotnað.
 
 Ýttu einu sinni á `Fn + Super` áður en þú ferð að grafa í `~/.config/hypr/`, og ef það færir Super ekki aftur skaltu ýta einu sinni enn svo þú skiljir læsinguna ekki eftir á. Þetta er ekki Fn-læsing, sem breytir bara því hvað F-lyklaröðin gerir.
 
 ### Wi-Fi, Bluetooth, hljóðið eða snertiplattinn minn hætti bara að virka
 
-Áður en þú endurræsir skaltu reyna að endurræsa viðkomandi undirkerfi út af fyrir sig. _Update > Hardware_ í Omarchy-valmyndinni er með Wi-Fi, Bluetooth, Audio og Trackpad, og að endurhlaða einu af því leysir meirihluta tilvika þar sem „þetta virkaði fyrir fimm mínútum“ — Bluetooth-heyrnartól sem neita að tengjast aftur, snertiplatti sem dó eftir hvíld, hljóð sem hvarf þegar þú tókst skjá úr sambandi.
+Áður en þú endurræsir skaltu reyna að endurræsa viðkomandi undirkerfi út af fyrir sig. _Update > Hardware_ í SigmaOS-valmyndinni er með Wi-Fi, Bluetooth, Audio og Trackpad, og að endurhlaða einu af því leysir meirihluta tilvika þar sem „þetta virkaði fyrir fimm mínútum“ — Bluetooth-heyrnartól sem neita að tengjast aftur, snertiplatti sem dó eftir hvíld, hljóð sem hvarf þegar þú tókst skjá úr sambandi.
 
 ### Af hverju spila ytri hátalararnir mínir ekki?
 
@@ -26,7 +26,7 @@ Líklega vegna þess að þeir eru ekki stilltir sem aðalúttak. Smelltu á há
 
 ### Hátalarar fartölvunnar minnar hljóma undarlega
 
-Á sumum fartölvum beitir Omarchy sjálfkrafa hátalarastillingu sem leiðréttir tíðnisvörun innbyggðu hátalaranna. `omarchy audio tuning status` segir þér hvort ein sé virk á vélinni þinni, og `omarchy audio tuning off` slekkur á henni ef þú vilt frekar heyra hátalarana óbreytta.
+Á sumum fartölvum beitir SigmaOS sjálfkrafa hátalarastillingu sem leiðréttir tíðnisvörun innbyggðu hátalaranna. `sigmaos audio tuning status` segir þér hvort ein sé virk á vélinni þinni, og `sigmaos audio tuning off` slekkur á henni ef þú vilt frekar heyra hátalarana óbreytta.
 
 ### Af hverju get ég ekki skráð mig inn eða notað sudo með lykilorðinu mínu?
 

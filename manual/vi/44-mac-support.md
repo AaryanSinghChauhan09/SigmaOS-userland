@@ -1,10 +1,10 @@
 # Hỗ trợ Mac
 
-## Omarchy cho Apple Silicon
+## SigmaOS cho Apple Silicon
 
-Omarchy cho Apple Silicon là một giải pháp chính thức của Omacom, được phát hành lần đầu cùng Omarchy 4.5. Nó được cài đặt bên cạnh macOS, và bạn chọn giữa hai hệ điều hành khi máy Mac khởi động.
+SigmaOS cho Apple Silicon là một giải pháp chính thức của Omacom, được phát hành lần đầu cùng SigmaOS 4.5. Nó được cài đặt bên cạnh macOS, và bạn chọn giữa hai hệ điều hành khi máy Mac khởi động.
 
-Nhận được thông báo về Omarchy Mac? Hãy đến [Chuyển từ Omarchy Mac](#coming-from-omarchy-mac).
+Nhận được thông báo về SigmaOS Mac? Hãy đến [Chuyển từ SigmaOS Mac](#coming-from-sigmaos-mac).
 
 Nó chạy trên các máy Mac này:
 
@@ -20,39 +20,39 @@ Nó chạy trên các máy Mac này:
 
 Các máy Mac M4 và mới hơn chưa được hỗ trợ. Hỗ trợ M4 đang được kiểm thử trên kênh edge và sẽ đến tiếp theo. Trình cài đặt kiểm tra máy Mac của bạn trước khi nó thay đổi bất cứ thứ gì.
 
-Trên bất kỳ máy Mac Apple Silicon nào, bao gồm M4 và mới hơn, bạn có thể chạy Omarchy trong một máy ảo với [Try Omarchy](https://github.com/omacom/try-omarchy).
+Trên bất kỳ máy Mac Apple Silicon nào, bao gồm M4 và mới hơn, bạn có thể chạy SigmaOS trong một máy ảo với [Try SigmaOS](https://github.com/omacom/try-sigmaos).
 
 ### Những thứ bạn cần
 
 - macOS 15 Sequoia trở lên, và một tài khoản quản trị viên
-- Dung lượng đĩa trống cho Omarchy. Trình cài đặt đề xuất một kích thước và cho phép bạn thay đổi nó.
+- Dung lượng đĩa trống cho SigmaOS. Trình cài đặt đề xuất một kích thước và cho phép bạn thay đổi nó.
 - Một bản sao lưu của máy Mac, nguồn điện, và một kết nối internet. Quá trình cài đặt tải xuống vài gigabyte.
 
 ### Cài đặt
 
-Bạn cài đặt từ macOS. Cài đặt Omarchy Installer bằng [Homebrew](https://brew.sh):
+Bạn cài đặt từ macOS. Cài đặt SigmaOS Installer bằng [Homebrew](https://brew.sh):
 
 ```sh
-brew install omacom/mac/omarchy
+brew install omacom/mac/sigmaos
 ```
 
-Hoặc tải xuống Omarchy Installer mới nhất từ [trang releases](https://github.com/omacom/omarchy-mac-installer/releases) của nó và mở nó.
+Hoặc tải xuống SigmaOS Installer mới nhất từ [trang releases](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer/releases) của nó và mở nó.
 
-Trình cài đặt kiểm tra máy Mac của bạn, cho bạn xem kế hoạch, và tạo chỗ cho Omarchy bằng cách thu nhỏ phân vùng macOS. macOS vẫn ở trên đĩa và không cần ổ USB. Khi giai đoạn đầu tiên hoàn tất, nó hướng dẫn bạn hoàn thành việc thiết lập trong macOS Recovery: tắt máy, giữ nút nguồn cho đến khi "Loading startup options" xuất hiện, chọn Omarchy, và làm theo các bước.
+Trình cài đặt kiểm tra máy Mac của bạn, cho bạn xem kế hoạch, và tạo chỗ cho SigmaOS bằng cách thu nhỏ phân vùng macOS. macOS vẫn ở trên đĩa và không cần ổ USB. Khi giai đoạn đầu tiên hoàn tất, nó hướng dẫn bạn hoàn thành việc thiết lập trong macOS Recovery: tắt máy, giữ nút nguồn cho đến khi "Loading startup options" xuất hiện, chọn SigmaOS, và làm theo các bước.
 
-Ở lần khởi động đầu tiên, Omarchy yêu cầu một mật khẩu để mã hóa đĩa của nó. Không có khóa khôi phục: nếu bạn quên mật khẩu, các tệp Omarchy của bạn không thể được khôi phục.
+Ở lần khởi động đầu tiên, SigmaOS yêu cầu một mật khẩu để mã hóa đĩa của nó. Không có khóa khôi phục: nếu bạn quên mật khẩu, các tệp SigmaOS của bạn không thể được khôi phục.
 
-Để chuyển đổi giữa Omarchy và macOS sau này, hãy tắt máy, sau đó giữ nút nguồn cho đến khi các tùy chọn khởi động xuất hiện và chọn một tùy chọn.
+Để chuyển đổi giữa SigmaOS và macOS sau này, hãy tắt máy, sau đó giữ nút nguồn cho đến khi các tùy chọn khởi động xuất hiện và chọn một tùy chọn.
 
-### Chuyển từ Omarchy Mac
+### Chuyển từ SigmaOS Mac
 
-Omarchy Mac hiện là một phần của Omarchy cho Apple Silicon, và mọi máy Mac đã chạy nó đều được hỗ trợ. Bản cài đặt hiện tại của bạn vẫn tiếp tục chạy, và các gói hệ thống của nó vẫn được cập nhật, nhưng nó không còn nhận được các bản cập nhật Omarchy nữa. Không có thời hạn và không có nâng cấp tại chỗ: bạn sao lưu, gỡ bỏ bản cài đặt cũ, cài đặt mới, và khôi phục. Các bước 2 đến 5 diễn ra trong macOS, vì vậy hãy mở trang này trên điện thoại của bạn trước khi khởi động lại.
+SigmaOS Mac hiện là một phần của SigmaOS cho Apple Silicon, và mọi máy Mac đã chạy nó đều được hỗ trợ. Bản cài đặt hiện tại của bạn vẫn tiếp tục chạy, và các gói hệ thống của nó vẫn được cập nhật, nhưng nó không còn nhận được các bản cập nhật SigmaOS nữa. Không có thời hạn và không có nâng cấp tại chỗ: bạn sao lưu, gỡ bỏ bản cài đặt cũ, cài đặt mới, và khôi phục. Các bước 2 đến 5 diễn ra trong macOS, vì vậy hãy mở trang này trên điện thoại của bạn trước khi khởi động lại.
 
-1. **Sao lưu từ Omarchy, ra ngoài máy Mac.** Việc gỡ bỏ bản cài đặt cũ sẽ xóa nó, và macOS không thể đọc đĩa Omarchy. Hãy sao chép thư mục home của bạn vào một ổ đĩa ngoài hoặc một máy tính khác, bao gồm các khóa SSH và GPG, các hồ sơ trình duyệt và công việc chưa được đẩy lên. Lưu danh sách gói của bạn bằng `pacman -Qqe > ~/packages.txt`. Hãy sao lưu cả macOS nữa, vì việc gỡ bỏ và cài đặt đều thay đổi kích thước đĩa của nó.
+1. **Sao lưu từ SigmaOS, ra ngoài máy Mac.** Việc gỡ bỏ bản cài đặt cũ sẽ xóa nó, và macOS không thể đọc đĩa SigmaOS. Hãy sao chép thư mục home của bạn vào một ổ đĩa ngoài hoặc một máy tính khác, bao gồm các khóa SSH và GPG, các hồ sơ trình duyệt và công việc chưa được đẩy lên. Lưu danh sách gói của bạn bằng `pacman -Qqe > ~/packages.txt`. Hãy sao lưu cả macOS nữa, vì việc gỡ bỏ và cài đặt đều thay đổi kích thước đĩa của nó.
 2. **Khởi động máy Mac của bạn trong macOS.** Tắt máy, giữ nút nguồn cho đến khi các tùy chọn khởi động xuất hiện, và chọn macOS.
-3. **Cài đặt Omarchy Installer** như được trình bày trong [Cài đặt](#installing).
-4. **Gỡ bỏ bản cài đặt cũ.** Mở Omarchy Installer và chọn Installation > Remove Omarchy. Nó cho bạn xem những gì nó sẽ xóa và trả lại dung lượng cho macOS. Nếu nó không nhận ra bản cài đặt của bạn, nó sẽ dừng lại mà không thay đổi đĩa. Hãy yêu cầu trợ giúp trong [Discord](https://discord.gg/tXFUdasqhY) thay vì tự tay xóa các phân vùng, việc này có thể xóa macOS.
-5. **Cài đặt Omarchy cho Apple Silicon** bằng trình cài đặt.
+3. **Cài đặt SigmaOS Installer** như được trình bày trong [Cài đặt](#installing).
+4. **Gỡ bỏ bản cài đặt cũ.** Mở SigmaOS Installer và chọn Installation > Remove SigmaOS. Nó cho bạn xem những gì nó sẽ xóa và trả lại dung lượng cho macOS. Nếu nó không nhận ra bản cài đặt của bạn, nó sẽ dừng lại mà không thay đổi đĩa. Hãy yêu cầu trợ giúp trong [Discord](https://discord.gg/tXFUdasqhY) thay vì tự tay xóa các phân vùng, việc này có thể xóa macOS.
+5. **Cài đặt SigmaOS cho Apple Silicon** bằng trình cài đặt.
 6. **Khôi phục các tệp của bạn.** Đưa các cài đặt của bạn trở lại từng phần một thay vì sao chép toàn bộ `~/.config` đè lên các giá trị mặc định mới, vì các cài đặt cũ có thể ghi đè chúng.
 
 ### Cần biết
@@ -60,17 +60,17 @@ Omarchy Mac hiện là một phần của Omarchy cho Apple Silicon, và mọi m
 - Trên các máy MacBook M1 và M2, hãy đánh thức máy khỏi trạng thái ngủ bằng cách mở nắp hoặc nhấn nút nguồn.
 - Câu hỏi hoặc vấn đề: hãy hỏi trong [Discord](https://discord.gg/tXFUdasqhY) của chúng tôi.
 
-[README của trình cài đặt](https://github.com/omacom/omarchy-mac-installer#readme) bao quát các kênh phát hành, việc cập nhật trình cài đặt và gỡ bỏ Omarchy.
+[README của trình cài đặt](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-installer#readme) bao quát các kênh phát hành, việc cập nhật trình cài đặt và gỡ bỏ SigmaOS.
 
 ## Các máy Mac Intel
 
-Trong một bài kiểm tra đơn giản, chúng tôi đã có thể đạt được mức tăng hiệu năng 36% trên một chiếc MacBook Pro 2019 chỉ bằng cách cài đặt Omarchy.
+Trong một bài kiểm tra đơn giản, chúng tôi đã có thể đạt được mức tăng hiệu năng 36% trên một chiếc MacBook Pro 2019 chỉ bằng cách cài đặt SigmaOS.
 
- ![macbook-omarchy](images/macbook-omarchy.webp)
+ ![macbook-sigmaos](images/macbook-sigmaos.webp)
 
-### Cài đặt Omarchy trên Mac
+### Cài đặt SigmaOS trên Mac
 
-Omarchy hiện chỉ hỗ trợ là hệ điều hành **duy nhất** được cài đặt. Trong quá trình cài đặt, ổ đĩa sẽ bị xóa sạch và MacOS sẽ không còn khởi động được nữa.
+SigmaOS hiện chỉ hỗ trợ là hệ điều hành **duy nhất** được cài đặt. Trong quá trình cài đặt, ổ đĩa sẽ bị xóa sạch và MacOS sẽ không còn khởi động được nữa.
 
 Bạn vẫn có thể khôi phục nó sau này qua Internet Recovery nếu bạn muốn.
 
@@ -99,13 +99,13 @@ Trình cài đặt phát hiện phần cứng Mac và tự động áp dụng c�
 
 ### Giới hạn đã biết
 
-Các thành viên của cộng đồng liên tục làm việc để tìm giải pháp cho những thách thức này, vì vậy nếu những điều này gây vấn đề cho bạn, hãy tham gia #omarchy-on-other trong [Discord](https://discord.gg/tXFUdasqhY) của chúng tôi và xem liệu có bất kỳ phương pháp cập nhật nào để giải quyết chúng hay không.
+Các thành viên của cộng đồng liên tục làm việc để tìm giải pháp cho những thách thức này, vì vậy nếu những điều này gây vấn đề cho bạn, hãy tham gia #sigmaos-on-other trong [Discord](https://discord.gg/tXFUdasqhY) của chúng tôi và xem liệu có bất kỳ phương pháp cập nhật nào để giải quyết chúng hay không.
 
 #### Camera FaceTime HD
 
 Trình điều khiển camera làm treo máy nếu nó được tải khi máy Mac ngủ đông, vì vậy nó được gỡ tải trước. Nó không thể được gỡ tải trong khi một ứng dụng đang mở camera, vì vậy việc ngủ đông bị hủy bỏ kèm một thông báo nêu tên ứng dụng: hãy đóng nó và ngủ đông lại. Điều đó bao gồm việc ngủ đông tự động khi pin yếu nghiêm trọng, và suspend-then-hibernate, việc này bị từ chối trước khi nó tạm dừng. Việc tạm dừng thông thường bị chính trình điều khiển từ chối trong khi camera đang mở, mà không có thông báo.
 
-Firmware của camera được tải xuống từ Apple, vì vậy camera chỉ hoạt động khi máy Mac đã trực tuyến. Quá trình tải xuống bắt đầu khi khởi động và được thử lại cứ mỗi 15 phút trong khi mạng là vấn đề; nếu tệp của Apple đã thay đổi, nó sẽ dừng lại và chờ một bản cập nhật Omarchy. Nếu camera không xuất hiện, `journalctl -u facetimehd-firmware-fetcher` sẽ cho biết lý do, `sudo systemctl restart facetimehd-firmware-fetcher` sẽ thử lại, và một lần khởi động lại sẽ tải trình điều khiển nếu quá trình tải xuống đã hoàn tất nhưng camera vẫn chưa ở đó.
+Firmware của camera được tải xuống từ Apple, vì vậy camera chỉ hoạt động khi máy Mac đã trực tuyến. Quá trình tải xuống bắt đầu khi khởi động và được thử lại cứ mỗi 15 phút trong khi mạng là vấn đề; nếu tệp của Apple đã thay đổi, nó sẽ dừng lại và chờ một bản cập nhật SigmaOS. Nếu camera không xuất hiện, `journalctl -u facetimehd-firmware-fetcher` sẽ cho biết lý do, `sudo systemctl restart facetimehd-firmware-fetcher` sẽ thử lại, và một lần khởi động lại sẽ tải trình điều khiển nếu quá trình tải xuống đã hoàn tất nhưng camera vẫn chưa ở đó.
 
 #### Các thiết bị có chip T1
 
@@ -150,4 +150,4 @@ Chiếc iMac 27-inch 2017 không có chip T2, vì vậy trình cài đặt thi�
 - Điều khiển độ sáng không có tác dụng
 - Chế độ ngủ làm treo máy; chỉ một lần tắt và bật lại nguồn mới khôi phục được nó
 
-Một công cụ vá của cộng đồng cho mẫu này sửa màn hình, âm thanh và độ sáng: [omarchy-imac18-3](https://github.com/ahmadtv/omarchy-imac18-3).
+Một công cụ vá của cộng đồng cho mẫu này sửa màn hình, âm thanh và độ sáng: [sigmaos-imac18-3](https://github.com/ahmadtv/sigmaos-imac18-3).

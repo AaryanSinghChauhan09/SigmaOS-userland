@@ -1,10 +1,10 @@
 #!/bin/bash
 
-# omarchy:summary=Show or set window corners: theme, sharp, or rounded
-# omarchy:args=[theme|sharp|rounded]
-# omarchy:examples=omarchy hyprland corners | omarchy hyprland corners rounded
+# sigmaos:summary=Show or set window corners: theme, sharp, or rounded
+# sigmaos:args=[theme|sharp|rounded]
+# sigmaos:examples=sigmaos hyprland corners | sigmaos hyprland corners rounded
 
-TOGGLES_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/omarchy/toggles/hypr"
+TOGGLES_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/sigmaos/toggles/hypr"
 
 # Sharp and rounded are toggle files loaded after every theme, so they override
 # the corners of whichever theme is current. Theme removes both.
@@ -20,24 +20,24 @@ if (( $# == 0 )); then
 fi
 
 case $1 in
-  theme) LABEL=$(omarchy-i18n corners.followTheme) ;;
-  sharp) LABEL=$(omarchy-i18n corners.sharp) ;;
-  rounded) LABEL=$(omarchy-i18n corners.rounded) ;;
+  theme) LABEL=$(sigmaos-i18n corners.followTheme) ;;
+  sharp) LABEL=$(sigmaos-i18n corners.sharp) ;;
+  rounded) LABEL=$(sigmaos-i18n corners.rounded) ;;
   *)
-    echo "Usage: omarchy-hyprland-corners [theme|sharp|rounded]" >&2
+    echo "Usage: sigmaos-hyprland-corners [theme|sharp|rounded]" >&2
     exit 1
     ;;
 esac
 
 # Save the new choice before dropping the old one, so a failed save keeps it.
 if [[ $1 != "theme" ]]; then
-  mkdir -p "$TOGGLES_DIR" && cp "$OMARCHY_PATH/default/hypr/toggles/corners-$1.lua" "$TOGGLES_DIR/corners-$1.lua" || exit 1
+  mkdir -p "$TOGGLES_DIR" && cp "$SIGMAOS_PATH/default/hypr/toggles/corners-$1.lua" "$TOGGLES_DIR/corners-$1.lua" || exit 1
 fi
 for mode in sharp rounded; do
   [[ $mode == "$1" ]] || rm -f "$TOGGLES_DIR/corners-$mode.lua" || exit 1
 done
 
-omarchy-restart-hyprctl
+sigmaos-restart-hyprctl
 # T3 Code reads the new rounding from Hyprland, so it follows after the reload.
-omarchy-theme-set-t3code || true
-omarchy-notification-send -g 󰘇 "$LABEL"
+sigmaos-theme-set-t3code || true
+sigmaos-notification-send -g 󰘇 "$LABEL"
