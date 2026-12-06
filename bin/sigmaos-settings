@@ -1,0 +1,182 @@
+#!/bin/bash
+
+# omarchy:summary=System settings: theme, sound, brightness, network, power
+# omarchy:group=system
+# omarchy:args=[--theme <name>|--nightlight|--volume <raise|lower|mute-toggle|+N|-N>|--brightness <+N%|-N%|N%|off|on>|--bluetooth <on|off|toggle>|--power <profile>]
+# omarchy:examples=sigmaos-settings | sigmaos-settings --theme catppuccin | sigmaos-settings --brightness 50%
+
+set -euo pipefail
+
+ASSUME_YES=0
+ACTIONS=()
+
+usage() {
+  cat <<'USAGE'
+Usage: sigmaos-settings [action] [value] [--yes]
+
+Interactive settings hub (gum TUI) with panes for:
+  Appearance — theme picker, nightlight toggle
+  Sound      — volume raise/lower/mute
+  Brightness — percent or off/on
+  Network    — status, Wi-Fi connect via nmcli
+  Bluetooth  — power on/off
+  Power      — power-saver/balanced/performance profile
+  Updates    — launch sigmaos-updater
+
+Non-interactive actions:
+  --theme <name>                    Apply a theme (sigmaos-theme-set)
+  --nightlight                      Toggle nightlight
+  --volume <arg>                    sigmaos-audio-output-volume arg
+  --brightness <arg>                sigmaos-brightness-display arg
+  --bluetooth <on|off|toggle>       sigmaos-bluetooth-power arg
+  --power <profile>                 sigmaos-powerprofiles-set profile
+  -h, --help                        Show this help
+USAGE
+}
+
+while (($#)); do
+  case "$1" in
+    --theme) ACTIONS+=("theme:${2:-}"); shift 2 ;;
+    --nightlight) ACTIONS+=("nightlight"); shift ;;
+    --volume) ACTIONS+=("volume:${2:-}"); shift 2 ;;
+    --brightness) ACTIONS+=("brightness:${2:-}"); shift 2 ;;
+    --bluetooth) ACTIONS+=("bluetooth:${2:-}"); shift 2 ;;
+    --power) ACTIONS+=("power:${2:-}"); shift 2 ;;
+    --yes|-y) ASSUME_YES=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+need_gum() {
+  command -v gum >/dev/null 2>&1 || {
+    echo "sigmaos-settings: gum is required for the interactive UI" >&2
+    exit 127
+  }
+}
+
+do_theme() {
+  local name=${1:-}
+  if [[ -z $name ]]; then
+    need_gum
+    local -a themes=()
+    mapfile -t themes < <(sigmaos-theme-list 2>/dev/null | sort)
+    ((${#themes[@]})) || { echo "No themes found." >&2; exit 1; }
+    name=$(gum choose --header "Theme (current: $(sigmaos-theme-current 2>/dev/null || echo unknown))" "${themes[@]}" </dev/tty) || exit 0
+    [[ -n $name ]] || exit 0
+  fi
+  sigmaos-theme-set "$name"
+  echo "Theme set to $name"
+}
+
+do_volume() {
+  local arg=${1:-}
+  if [[ -z $arg ]]; then
+    need_gum
+    arg=$(gum choose --header "Volume" raise lower mute-toggle </dev/tty) || exit 0
+    [[ -n $arg ]] || exit 0
+  fi
+  sigmaos-audio-output-volume "$arg"
+}
+
+do_brightness() {
+  local arg=${1:-}
+  if [[ -z $arg ]]; then
+    need_gum
+    arg=$(gum choose --header "Brightness" "+10%" "-10%" "25%" "50%" "75%" "100%" off on </dev/tty) || exit 0
+    [[ -n $arg ]] || exit 0
+  fi
+  sigmaos-brightness-display "$arg"
+}
+
+do_bluetooth() {
+  local arg=${1:-}
+  if [[ -z $arg ]]; then
+    need_gum
+    arg=$(gum choose --header "Bluetooth (is-on: $(sigmaos-bluetooth-power is-on 2>/dev/null || echo unknown))" on off toggle </dev/tty) || exit 0
+    [[ -n $arg ]] || exit 0
+  fi
+  sigmaos-bluetooth-power "$arg"
+}
+
+do_power() {
+  local profile=${1:-}
+  if [[ -z $profile ]]; then
+    need_gum
+    profile=$(gum choose --header "Power profile" power-saver balanced performance </dev/tty) || exit 0
+    [[ -n $profile ]] || exit 0
+  fi
+  sigmaos-powerprofiles-set "$profile"
+}
+
+do_nightlight() {
+  sigmaos-toggle-nightlight
+}
+
+do_network() {
+  need_gum
+  while :; do
+    choice=$(gum choose \
+      --header "Network — $(sigmaos-network-status 2>/dev/null | head -1 || echo unknown)" \
+      "Show status" \
+      "Connect to Wi-Fi (nmcli)" \
+      "Back" </dev/tty) || return 0
+    case "$choice" in
+      "Show status") sigmaos-network-status --verbose </dev/tty | gum write --header "Network status" </dev/tty || true ;;
+      "Connect to Wi-Fi (nmcli)")
+        command -v nmcli >/dev/null 2>&1 || { echo "nmcli not installed."; continue; }
+        ssid=$(gum input --prompt "Wi-Fi SSID: " </dev/tty) || continue
+        [[ -n $ssid ]] || continue
+        nmcli device wifi connect "$ssid" </dev/tty || true
+        ;;
+      *) return 0 ;;
+    esac
+  done
+}
+
+interactive() {
+  need_gum
+  while :; do
+    choice=$(gum choose \
+      --header "Settings" \
+      "Appearance (theme, nightlight)" \
+      "Sound (volume)" \
+      "Brightness" \
+      "Network" \
+      "Bluetooth" \
+      "Power profile" \
+      "Updates (sigmaos-updater)" \
+      "Quit" </dev/tty) || exit 0
+    case "$choice" in
+      "Appearance (theme, nightlight)")
+        sub=$(gum choose --header "Appearance" "Theme" "Nightlight" "Back" </dev/tty) || continue
+        case "$sub" in
+          "Theme") do_theme "" ;;
+          "Nightlight") do_nightlight ;;
+        esac
+        ;;
+      "Sound (volume)") do_volume "" ;;
+      "Brightness") do_brightness "" ;;
+      "Network") do_network ;;
+      "Bluetooth") do_bluetooth "" ;;
+      "Power profile") do_power "" ;;
+      "Updates (sigmaos-updater)") sigmaos-updater </dev/tty || true ;;
+      *) exit 0 ;;
+    esac
+  done
+}
+
+for entry in ${ACTIONS[@]+"${ACTIONS[@]}"}; do
+  action=${entry%%:*}
+  target=${entry#*:}
+  [[ $target == "$action" ]] && target=""
+  case "$action" in
+    theme) do_theme "$target" ;;
+    volume) do_volume "$target" ;;
+    brightness) do_brightness "$target" ;;
+    bluetooth) do_bluetooth "$target" ;;
+    power) do_power "$target" ;;
+    nightlight) do_nightlight ;;
+  esac
+done
+((${#ACTIONS[@]})) || interactive
