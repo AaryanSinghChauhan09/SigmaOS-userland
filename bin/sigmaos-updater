@@ -10,7 +10,7 @@ set -euo pipefail
 
 PACMAN="${SIGMAOS_UPDATER_PM:-sudo pacman}"
 ASSUME_YES=0
-ACTION="check"
+ACTION=""
 
 usage() {
   cat <<'USAGE'
@@ -20,6 +20,7 @@ Manjaro-style update manager (gum TUI):
   --check     Print pending update count and list (non-interactive)
   --update    Run the system update now
   --refresh   Sync package databases, then show pending updates
+  --status    One-line status for tray/statusline widgets (no TTY needed)
   Interactive (no flag): menu with update count, pending list, refresh
 
 Environment:
@@ -33,6 +34,7 @@ while (($#)); do
     --check) ACTION=check; shift ;;
     --update) ACTION=update; shift ;;
     --refresh) ACTION=refresh; shift ;;
+    --status) ACTION=status; shift ;;
     --yes|-y) ASSUME_YES=1; shift ;;
     -h|--help) usage; exit 0 ;;
     *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
@@ -93,6 +95,14 @@ case "$ACTION" in
     ;;
   update)
     run_update
+    ;;
+  status)
+    count=$(pending_count)
+    if (( count > 0 )); then
+      echo "$count"
+    else
+      echo "up-to-date"
+    fi
     ;;
   "")
     need_gum
