@@ -1,0 +1,137 @@
+#!/bin/bash
+
+# omarchy:summary=Manage kernels: pick the default, install new ones
+# omarchy:group=system
+# omarchy:args=[--list|--set <kernel>|--install <pkg>] [--yes]
+# omarchy:examples=sigmaos-kernel-manager | sigmaos-kernel-manager --set linux-lts | sigmaos-kernel-manager --install linux-zen
+# omarchy:requires-sudo=true
+
+set -euo pipefail
+
+KERNEL_CMD="${SIGMAOS_KERNEL_CMD:-sigmaos-kernel}"
+PACMAN="${SIGMAOS_KERNEL_PM:-sudo pacman}"
+ASSUME_YES=0
+ACTION=""
+TARGET=""
+
+usage() {
+  cat <<'USAGE'
+Usage: sigmaos-kernel-manager [--list|--set <kernel>|--install <pkg>] [--yes]
+
+Interactive kernel manager (gum TUI):
+  Set default   — choose among installed kernels (sigmaos-kernel set)
+  Install       — choose a kernel package from the repos or type one
+  List          — show installed kernels and the current default
+
+Flags:
+  --list           Non-interactive: print installed kernels + default
+  --set <kernel>   Non-interactive: set the default boot kernel
+  --install <pkg>  Non-interactive: install a kernel package
+  --yes, -y        Skip confirmation prompts
+  -h, --help       Show this help
+USAGE
+}
+
+while (($#)); do
+  case "$1" in
+    --list) ACTION=list; shift ;;
+    --set) ACTION=set; TARGET="${2:-}"; [[ -n $TARGET ]] || { echo "--set requires a kernel name" >&2; exit 2; }; shift 2 ;;
+    --install) ACTION=install; TARGET="${2:-}"; [[ -n $TARGET ]] || { echo "--install requires a package name" >&2; exit 2; }; shift 2 ;;
+    --yes|-y) ASSUME_YES=1; shift ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
+  esac
+done
+
+need_gum() {
+  command -v gum >/dev/null 2>&1 || {
+    echo "sigmaos-kernel-manager: gum is required for the interactive UI" >&2
+    exit 127
+  }
+}
+
+installed() { "$KERNEL_CMD" list 2>/dev/null | sort -u; }
+default_kernel() { "$KERNEL_CMD" get 2>/dev/null || true; }
+
+# Kernel-looking packages in the configured repos: name + " (installed)".
+repo_kernels() {
+  pacman -Ss --color never '^linux' 2>/dev/null \
+    | awk '/^[^ ]+\/linux/ {print $1}' \
+    | sed 's|.*/||' \
+    | sort -u || true
+}
+
+do_list() {
+  echo "Installed kernels:"
+  installed | sed 's/^/  /'
+  echo "Default: $(default_kernel)"
+}
+
+authorize() {
+  sudo -v || exit 1
+}
+
+do_set() {
+  local kernel=$1
+  if [[ -z $kernel ]]; then
+    need_gum
+    authorize
+    local -a choices=()
+    mapfile -t choices < <(installed)
+    ((${#choices[@]})) || { echo "No kernels installed." >&2; exit 1; }
+    kernel=$(gum choose --header "Boot kernel (default: $(default_kernel))" "${choices[@]}" </dev/tty) || exit 0
+    [[ -n $kernel ]] || exit 0
+  fi
+  if (( ASSUME_YES )) || gum confirm "Set default boot kernel to $kernel?" </dev/tty; then
+    "$KERNEL_CMD" set "$kernel"
+    echo "Default kernel set to $kernel. Reboot to boot it (or it applies next boot)."
+  fi
+}
+
+do_install() {
+  local pkg=$1
+  if [[ -z $pkg ]]; then
+    need_gum
+    authorize
+    local -a choices=()
+    mapfile -t choices < <(repo_kernels)
+    ((${#choices[@]})) || { echo "No kernel packages found in repos." >&2; exit 1; }
+    pkg=$(gum choose --header "Install kernel package" "${choices[@]}" </dev/tty) || exit 0
+    [[ -n $pkg ]] || exit 0
+  fi
+  case "$pkg" in
+    linux|linux-*|*-kernel|*-kmod) ;;
+    *) echo "sigmaos-kernel-manager: '$pkg' does not look like a kernel package" >&2; exit 2 ;;
+  esac
+  if (( ASSUME_YES )) || gum confirm "Install $pkg?" </dev/tty; then
+    if [[ -t 0 && -e /dev/tty ]] && command -v gum >/dev/null 2>&1; then
+      gum spin --title "Installing $pkg" -- $PACMAN -S --needed --noconfirm "$pkg" </dev/tty
+    else
+      $PACMAN -S --needed --noconfirm "$pkg"
+    fi
+    echo "Installed $pkg. It joins the boot menu; set it default with: $0 --set ${pkg#linux-}"
+  fi
+}
+
+case "$ACTION" in
+  list) do_list ;;
+  set) do_set "$TARGET" ;;
+  install) do_install "$TARGET" ;;
+  "")
+    need_gum
+    while :; do
+      choice=$(gum choose \
+        --header "Kernel manager — default: $(default_kernel)" \
+        "Set default kernel" \
+        "Install kernel package" \
+        "List installed kernels" \
+        "Quit" </dev/tty) || exit 0
+      case "$choice" in
+        "Set default kernel") do_set "" ;;
+        "Install kernel package") do_install "" ;;
+        "List installed kernels") do_list ;;
+        *) exit 0 ;;
+      esac
+    done
+    ;;
+esac
