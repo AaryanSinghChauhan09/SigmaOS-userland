@@ -16,7 +16,7 @@ name: Sync translations
 # review instead.
 on:
   push:
-    branches: [quattro]
+    branches: [quattro, main]
     paths:
       - 'default/i18n/en/**'
       - 'default/sigmaos/sigmaos-menu.jsonc'
