@@ -45,6 +45,7 @@ jobs:
       locales: ${{ steps.pending.outputs.locales }}
       extract: ${{ steps.pending.outputs.extract }}
       has_work: ${{ steps.pending.outputs.has_work }}
+      muse: ${{ steps.pending.outputs.muse }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -52,6 +53,8 @@ jobs:
           persist-credentials: false
       - name: Find pending translations and embedded English
         id: pending
+        env:
+          MUSE_API_KEY: ${{ secrets.MUSE_API_KEY }}
         run: |
           python3 scripts/i18n-sync.py pending > "$RUNNER_TEMP/pending.json"
           python3 scripts/i18n-sync.py extract-scan > "$RUNNER_TEMP/scan.json"
@@ -68,15 +71,20 @@ jobs:
               locales = sorted(code for code in registry if code != 'en')
           else:
               locales = pending['locales']
+          muse = bool(os.environ.get('MUSE_API_KEY'))
+          if not muse:
+              print('::notice::MUSE_API_KEY is not set; translation sync is skipped until the secret is added.')
+          has_work = bool(locales or extract) and muse
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               out.write(f"locales={json.dumps(locales)}\n")
               out.write(f"extract={'true' if extract else 'false'}\n")
-              out.write(f"has_work={'true' if locales or extract else 'false'}\n")
+              out.write(f"has_work={'true' if has_work else 'false'}\n")
+              out.write(f"muse={'true' if muse else 'false'}\n")
           PY
 
   extract:
     needs: prepare
-    if: needs.prepare.outputs.extract == 'true'
+    if: needs.prepare.outputs.extract == 'true' && needs.prepare.outputs.muse == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     permissions:
@@ -144,7 +152,7 @@ jobs:
   # require()s shell JavaScript, so nothing that runs here may hold a token.
   validate-extract:
     needs: [prepare, extract]
-    if: needs.prepare.outputs.extract == 'true'
+    if: needs.prepare.outputs.extract == 'true' && needs.extract.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
