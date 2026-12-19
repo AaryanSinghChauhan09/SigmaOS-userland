@@ -1,6 +1,6 @@
 ---
 name: sigmaos-userland-maintenance
-description: Maintain SigmaOS-userland (sigmaos): SigmaOS sigmaos-userland component
+description: "Maintain SigmaOS-userland (sigmaos): SigmaOS sigmaos-userland component"
 ---
 
 # SigmaOS-userland Maintenance & Parity Skill
