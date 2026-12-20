@@ -1,4 +1,4 @@
-# Task Guides
+# AGENTS.md — SigmaOS-userland
 
 Deeper instructions for specific kinds of work live in `agents/skills/`. Read the
 matching guide before starting:
