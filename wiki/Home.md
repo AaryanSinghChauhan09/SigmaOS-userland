@@ -1,6 +1,6 @@
 # SigmaOS-userland
 
-SigmaOS sigmaos-userland component
+SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived).
 
 ## Overview
 
