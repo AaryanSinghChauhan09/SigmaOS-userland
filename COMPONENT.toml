@@ -4,7 +4,7 @@ kind = "component"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 id = "sigmaos-userland"
-description = "SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived)"
+description = "SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution"
 
 [component.metadata]
 category = "sigmaos"
