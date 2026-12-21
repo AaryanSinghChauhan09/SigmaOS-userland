@@ -1,9 +1,9 @@
-# Omarchy Icon Font
+# SigmaOS Icon Font
 
 Read this before adding a branded glyph to `default/fonts/sigmaos/sigmaos.ttf`.
 
-The Omarchy icon font is a small private-use font carrying the marks Nerd
-Fonts does not have: the Omarchy logo and the agent and app brand marks. The
+The SigmaOS icon font is a small private-use font carrying the marks Nerd
+Fonts does not have: the SigmaOS logo and the agent and app brand marks. The
 menu draws one by naming the font on an entry:
 
 ```jsonc
