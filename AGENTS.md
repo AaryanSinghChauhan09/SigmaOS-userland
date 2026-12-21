@@ -95,7 +95,7 @@ The experience should be the same on every platform. When a package or feature i
 
 # Privileged Commands
 
-- Follow the "Privilege Escalation" section of `default/agents/skills/omarchy/SKILL.md`. It draws the
+- Follow the "Privilege Escalation" section of `default/agents/skills/sigmaos/SKILL.md`. It draws the
   `sudo`/`pkexec` line by whether the caller has a terminal to enter a password in, and the repo's
   own scripts follow it.
 
