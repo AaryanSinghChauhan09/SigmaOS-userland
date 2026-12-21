@@ -10,3 +10,6 @@ description = "SigmaOS userland — the user-space layer of the sovereign, audit
 category = "sigmaos"
 branch = "main"
 docs = "github-wiki"
+
+[maturity]
+status = "implemented"
