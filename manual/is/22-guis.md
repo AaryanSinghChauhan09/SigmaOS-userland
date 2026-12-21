@@ -24,7 +24,7 @@ Obsidian býður einnig upp á [greidda viðbót fyrir samstillingu](https://obs
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) er eigið, dauðeinfalt Markdown-ritforrit SigmaOS. Engar geymslur, engar viðbætur, bara þú og orðin.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) er eigið, dauðeinfalt Markdown-ritforrit SigmaOS. Engar geymslur, engar viðbætur, bara þú og orðin.
 
 Þú ræsir Omawrite með `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Eldveggur SigmaOS er lokaður sjálfgefið nema fyrir port LocalSend, svo þetta
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) er eigið, dauðeinfalt kynningarforrit SigmaOS. Glærusafnið þitt er ein Markdown-skrá með myndum og myndböndum við hliðina: skrifaðu hverja glæru undir lifandi forskoðun, dragðu glærurnar í röð og kynntu síðan í fullum skjá eða flyttu út í PDF og PowerPoint. Það tekur meira að segja upp SigmaOS-þemað þitt.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) er eigið, dauðeinfalt kynningarforrit SigmaOS. Glærusafnið þitt er ein Markdown-skrá með myndum og myndböndum við hliðina: skrifaðu hverja glæru undir lifandi forskoðun, dragðu glærurnar í röð og kynntu síðan í fullum skjá eða flyttu út í PDF og PowerPoint. Það tekur meira að segja upp SigmaOS-þemað þitt.
 
 Þú ræsir Hype í gegnum forritavalið (`Super + Space`). Ýttu á `?` inni í því til að sjá alla flýtilykla.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) er eigið, dauðeinfalt tól SigmaOS til að undirrita PDF-skjöl og fylla þau út. Settu vistaða undirskriftina þína, texta og dagsetningu dagsins í dag hvar sem er á síðu og vistaðu síðan undirritað afrit við hlið frumritsins. Sjá [Að fylla út PDF-skjöl](27-filling-out-pdfs.md) til að sjá hvernig.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) er eigið, dauðeinfalt tól SigmaOS til að undirrita PDF-skjöl og fylla þau út. Settu vistaða undirskriftina þína, texta og dagsetningu dagsins í dag hvar sem er á síðu og vistaðu síðan undirritað afrit við hlið frumritsins. Sjá [Að fylla út PDF-skjöl](27-filling-out-pdfs.md) til að sjá hvernig.
 
 Þú ræsir Signed í gegnum forritavalið (`Super + Space`), eða opnar PDF-skjal með því úr skráastjóranum.
 
@@ -95,7 +95,7 @@ Leikirnir sem þú gerir með agenti birtast hér líka: veldu _Make something c
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) er eigið, dauðeinfalt myndaskoðara- og margmiðlunarspilaraforrit SigmaOS: einn gluggi fyrir ljósmyndirnar þínar, myndbönd og tónlist. Opnaðu ljósmynd og örvalyklarnir færa þig í gegnum afganginn af möppunni hennar, `N` og `P` gera það fyrir hvað sem er og `Ctrl + M` sýnir alla möppuna sem rist. Það sýnir líka HEIC, AVIF og JPEG XL ljósmyndir og heldur áfram þar sem þú hættir í öllu löngu.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) er eigið, dauðeinfalt myndaskoðara- og margmiðlunarspilaraforrit SigmaOS: einn gluggi fyrir ljósmyndirnar þínar, myndbönd og tónlist. Opnaðu ljósmynd og örvalyklarnir færa þig í gegnum afganginn af möppunni hennar, `N` og `P` gera það fyrir hvað sem er og `Ctrl + M` sýnir alla möppuna sem rist. Það sýnir líka HEIC, AVIF og JPEG XL ljósmyndir og heldur áfram þar sem þú hættir í öllu löngu.
 
 Ýttu á `F` fyrir fullan skjá, `E` til að breyta mynd í Omasnap eða klippa til myndband í Omacut, `Ctrl + P` til að prenta mynd og `Delete` til að færa skrá í Trash (`Ctrl + Z` færir hana til baka). Ýttu á `?` inni í því til að sjá alla flýtilykla.
 
@@ -103,13 +103,13 @@ Leikirnir sem þú gerir með agenti birtast hér líka: veldu _Make something c
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) er eigið, dauðeinfalt myndbandaklippitól SigmaOS. Þegar allt sem þú þarft er að klippa byrjunina og endann af búti, slær það því við að ræsa fullan myndbandaritil.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) er eigið, dauðeinfalt myndbandaklippitól SigmaOS. Þegar allt sem þú þarft er að klippa byrjunina og endann af búti, slær það því við að ræsa fullan myndbandaritil.
 
 Þú ræsir Omacut í gegnum forritavalið (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) er eigið, dauðeinfalt vefmyndavélaupptökutól SigmaOS. Veldu myndavélina þína og hljóðnemann einu sinni, ýttu síðan á `Space` til að taka upp og aftur til að gera hlé og halda áfram sömu töku. Það tekur alltaf upp í hæstu upplausn myndavélarinnar þinnar, með lifandi hljóðnemamæli svo þú getir athugað hljóðstigin áður en þú byrjar.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) er eigið, dauðeinfalt vefmyndavélaupptökutól SigmaOS. Veldu myndavélina þína og hljóðnemann einu sinni, ýttu síðan á `Space` til að taka upp og aftur til að gera hlé og halda áfram sömu töku. Það tekur alltaf upp í hæstu upplausn myndavélarinnar þinnar, með lifandi hljóðnemamæli svo þú getir athugað hljóðstigin áður en þú byrjar.
 
 Stöðvaðu tökuna og hún opnast strax í innbyggðum ritli. Tvísmelltu á bút til að skipta honum, dragðu handföngin til að klippa hvern hluta til og fjarlægðu hlutana sem þú vilt ekki. Vistaðu hann síðan sem MP4. Upprunalega upptakan þín er geymd þar til þú hendir henni, svo þú getur alltaf komið til baka og klippt hana öðruvísi.
 

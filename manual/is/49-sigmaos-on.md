@@ -6,7 +6,7 @@ SigmaOS fyrir Apple Silicon keyrir á M1, M2 og M3 Mac-tölvum og setur upp við
 
 ### Prófaðu SigmaOS á Mac
 
-[Prófaðu SigmaOS](https://github.com/omacom/try-sigmaos) keyrir SigmaOS í sýndarvél á hvaða Apple Silicon Mac sem er með macOS 15 eða nýrra, án þess að þurfa að skipta diski eða setja neitt upp við hliðina á macOS.
+[Prófaðu SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) keyrir SigmaOS í sýndarvél á hvaða Apple Silicon Mac sem er með macOS 15 eða nýrra, án þess að þurfa að skipta diski eða setja neitt upp við hliðina á macOS.
 
 ### VirtualBox
 

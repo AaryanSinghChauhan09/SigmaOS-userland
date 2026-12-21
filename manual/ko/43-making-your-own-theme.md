@@ -38,4 +38,4 @@ SigmaOS는 테마 안에 자체 git 저장소가 있는지를 보고 둘을 구�
 
 저장소에서 설치되고 나면 함께 제공된 모든 `.lua`, 터미널 설정 또는 `vscode.json`은 삭제된다는 점을 기억하라. 그러니 테마를 그런 것들을 중심으로 만들지 마라.
 
-[추가 테마 페이지](https://omarchy.org/themes/)에 네 테마를 추가하려면 [sigmaos-site 저장소](https://github.com/omacom-io/sigmaos-site)에 pull request를 보내면 된다.
+[추가 테마 페이지](https://omarchy.org/themes/)에 네 테마를 추가하려면 [sigmaos-site 저장소](https://github.com/AaryanSinghChauhan09/SigmaOS-site)에 pull request를 보내면 된다.

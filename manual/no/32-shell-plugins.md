@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Det kjører de samme sjekkene som skallet gjør ved lasting: skjemaversjonen, påkrevde felter, en ID som ikke er reservert, inngangspunkter som er trygge relative stier og faktisk eksisterer, et inngangspunkt for hver type du hevdet, og ingen symlenker noe sted inni mappen.
 
-For utvidelsesutvikling, se [skallreferansen](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) og [katalogen over førstepartsutvidelser](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+For utvidelsesutvikling, se [skallreferansen](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) og [katalogen over førstepartsutvidelser](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Dele din med verden
 

@@ -2,7 +2,7 @@
 
 SigmaOS dobavlja lep, osnoven pregledovalnik PDF-jev z imenom Document Viewer. To je program, ki bo odprl vse PDF-je, ki jih preprosto dvokliknete.
 
-Vendar Document Viewer lahko uporabite le za izpolnjevanje PDF-jev, ki so nastavljeni kot obrazci. Če morate izpolniti PDF-je, ki niso, ali morate PDF podpisati, uporabite [Signed](https://github.com/omacom/signed). Zaženite ga prek zaganjalnika aplikacij (`Super + Space`) ali z desno tipko kliknite datoteko, izberite _Open With..._ in izberite Signed.
+Vendar Document Viewer lahko uporabite le za izpolnjevanje PDF-jev, ki so nastavljeni kot obrazci. Če morate izpolniti PDF-je, ki niso, ali morate PDF podpisati, uporabite [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Zaženite ga prek zaganjalnika aplikacij (`Super + Space`) ali z desno tipko kliknite datoteko, izberite _Open With..._ in izberite Signed.
 
 Pritisnite `T`, da vnesete besedilo, in `D`, da postavite današnji datum. Oboje pristane, kjer je kazalec miške. Karkoli povlecite, da premaknete, povlecite njegov vogal, da povečate ali pomanjšate, in dvokliknite besedilo, da ga spremenite.
 

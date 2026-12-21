@@ -6,7 +6,7 @@ Apple Silicon-க்கான SigmaOS, M1, M2 மற்றும் M3 Macகள
 
 ### Mac-இல் SigmaOS-ஐ முயற்சி செய்து பாருங்கள்
 
-[SigmaOS-ஐ முயற்சி செய்யுங்கள்](https://github.com/omacom/try-sigmaos) என்பது, macOS 15 அல்லது அதற்குப் பிந்தைய பதிப்பு உள்ள எந்த Apple Silicon Mac-இலும் SigmaOS-ஐ ஒரு மெய்நிகர் இயந்திரத்தில் இயக்கும்; partition செய்யவோ macOS-க்கு அருகில் எதையும் நிறுவவோ தேவையில்லை.
+[SigmaOS-ஐ முயற்சி செய்யுங்கள்](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) என்பது, macOS 15 அல்லது அதற்குப் பிந்தைய பதிப்பு உள்ள எந்த Apple Silicon Mac-இலும் SigmaOS-ஐ ஒரு மெய்நிகர் இயந்திரத்தில் இயக்கும்; partition செய்யவோ macOS-க்கு அருகில் எதையும் நிறுவவோ தேவையில்லை.
 
 ### VirtualBox
 

@@ -24,7 +24,7 @@ Sinisimulan mo ang Obsidian gamit ang `Super + Shift + O`. Para magamit ang them
 
 ## Omawrite
 
-Ang [Omawrite](https://github.com/omacom-io/omawrite) ay ang sariling napakasimpleng Markdown writing app ng SigmaOS. Walang vaults, walang plugins, ikaw lang at ang mga salita.
+Ang [Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) ay ang sariling napakasimpleng Markdown writing app ng SigmaOS. Walang vaults, walang plugins, ikaw lang at ang mga salita.
 
 Sinisimulan mo ang Omawrite gamit ang `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Sinisimulan mo ang LibreOffice sa pamamagitan ng application launcher (`Super + 
 
 ## Hype
 
-Ang [Hype](https://github.com/omacom/hype) ay ang sariling napakasimpleng presentation app ng SigmaOS. Ang deck mo ay isang solong Markdown file na katabi ang mga image at video nito: isulat ang bawat slide sa ibaba ng isang live preview, i-drag ang mga slide sa pagkakasunod-sunod, pagkatapos ay mag-present nang fullscreen o mag-export sa PDF at PowerPoint. Kinukuha pa nito ang SigmaOS theme mo.
+Ang [Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) ay ang sariling napakasimpleng presentation app ng SigmaOS. Ang deck mo ay isang solong Markdown file na katabi ang mga image at video nito: isulat ang bawat slide sa ibaba ng isang live preview, i-drag ang mga slide sa pagkakasunod-sunod, pagkatapos ay mag-present nang fullscreen o mag-export sa PDF at PowerPoint. Kinukuha pa nito ang SigmaOS theme mo.
 
 Sinisimulan mo ang Hype sa pamamagitan ng application launcher (`Super + Space`). Pindutin ang `?` sa loob nito para makita ang bawat shortcut.
 
 ## Signed
 
-Ang [Signed](https://github.com/omacom/signed) ay ang sariling napakasimpleng paraan ng SigmaOS para pumirma ng mga PDF at punan ang mga ito. Ilagay ang na-save mong signature, text, at petsa ngayon kahit saan sa isang page, pagkatapos ay mag-save ng signed copy sa tabi ng orihinal. Tingnan ang [Pagpupuno ng mga PDF](27-filling-out-pdfs.md) para sa kung paano.
+Ang [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) ay ang sariling napakasimpleng paraan ng SigmaOS para pumirma ng mga PDF at punan ang mga ito. Ilagay ang na-save mong signature, text, at petsa ngayon kahit saan sa isang page, pagkatapos ay mag-save ng signed copy sa tabi ng orihinal. Tingnan ang [Pagpupuno ng mga PDF](27-filling-out-pdfs.md) para sa kung paano.
 
 Sinisimulan mo ang Signed sa pamamagitan ng application launcher (`Super + Space`), o magbukas ng PDF gamit ito mula sa file manager.
 
@@ -95,7 +95,7 @@ Sinisimulan mo ang Signal gamit ang `Super + Shift + G`. Hindi ito bahagi ng bas
 
 ## Omaview
 
-Ang [Omaview](https://github.com/omacom/omaview) ay ang sariling napakasimpleng picture viewer at media player ng SigmaOS: isang window para sa mga photo, video, at musika mo. Magbukas ng isang photo at hahakbang ang mga arrow key sa natitira sa folder nito, ginagawa ito ng `N` at `P` para sa anuman, at ipinapakita ng `Ctrl + M` ang buong folder bilang isang grid. Ipinapakita rin nito ang mga HEIC, AVIF, at JPEG XL photo, at nagpapatuloy kung saan ka tumigil sa anumang mahaba.
+Ang [Omaview](https://github.com/AaryanSinghChauhan09/omaview) ay ang sariling napakasimpleng picture viewer at media player ng SigmaOS: isang window para sa mga photo, video, at musika mo. Magbukas ng isang photo at hahakbang ang mga arrow key sa natitira sa folder nito, ginagawa ito ng `N` at `P` para sa anuman, at ipinapakita ng `Ctrl + M` ang buong folder bilang isang grid. Ipinapakita rin nito ang mga HEIC, AVIF, at JPEG XL photo, at nagpapatuloy kung saan ka tumigil sa anumang mahaba.
 
 Pindutin ang `F` para sa fullscreen, `E` para mag-edit ng larawan sa Omasnap o mag-trim ng video sa Omacut, `Ctrl + P` para mag-print ng larawan, at `Delete` para ilipat ang isang file sa Trash (ibinabalik ito ng `Ctrl + Z`). Pindutin ang `?` sa loob nito para makita ang bawat shortcut.
 
@@ -103,13 +103,13 @@ Sinisimulan mo ang Omaview bilang _Media Viewer_ sa pamamagitan ng application l
 
 ## Omacut
 
-Ang [Omacut](https://github.com/omacom-io/omacut) ay ang sariling napakasimpleng video trimmer ng SigmaOS. Kapag ang kailangan mo lang ay putulin ang simula at dulo ng isang clip, tinatalo nito ang pagbukas ng isang buong video editor.
+Ang [Omacut](https://github.com/AaryanSinghChauhan09/omacut) ay ang sariling napakasimpleng video trimmer ng SigmaOS. Kapag ang kailangan mo lang ay putulin ang simula at dulo ng isang clip, tinatalo nito ang pagbukas ng isang buong video editor.
 
 Sinisimulan mo ang Omacut sa pamamagitan ng application launcher (`Super + Space`).
 
 ## Monologue
 
-Ang [Monologue](https://github.com/omacom/monologue) ay ang sariling napakasimpleng webcam recorder ng SigmaOS. Piliin ang camera at microphone mo nang isang beses, pagkatapos ay pindutin ang `Space` para mag-record, at muli para mag-pause at magpatuloy sa parehong take. Palagi itong nagre-record sa pinakamataas na resolution ng camera mo, na may live microphone meter para ma-check mo ang levels mo bago ka magsimula.
+Ang [Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) ay ang sariling napakasimpleng webcam recorder ng SigmaOS. Piliin ang camera at microphone mo nang isang beses, pagkatapos ay pindutin ang `Space` para mag-record, at muli para mag-pause at magpatuloy sa parehong take. Palagi itong nagre-record sa pinakamataas na resolution ng camera mo, na may live microphone meter para ma-check mo ang levels mo bago ka magsimula.
 
 Itigil ang take at magbubukas ito kaagad sa isang built-in editor. I-double-click ang isang clip para hatiin ito, i-drag ang mga handle para i-trim ang bawat piraso, at alisin ang mga bahaging hindi mo gusto. Pagkatapos ay i-save ito bilang MP4. Pinapanatili ang orihinal mong recording hanggang sa itapon mo ito, kaya maaari kang laging bumalik at putulin ito nang iba.
 

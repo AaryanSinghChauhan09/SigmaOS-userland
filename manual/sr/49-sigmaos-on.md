@@ -6,7 +6,7 @@ SigmaOS за Apple Silicon ради на M1, M2 и M3 Mac рачунарима �
 
 ### Испробајте SigmaOS на Mac-у
 
-[Try SigmaOS](https://github.com/omacom/try-sigmaos) покреће SigmaOS у виртуелној машини на било ком Apple Silicon Mac рачунару са macOS 15 или новијим, без икаквог партиционисања или инсталирања поред macOS-а.
+[Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) покреће SigmaOS у виртуелној машини на било ком Apple Silicon Mac рачунару са macOS 15 или новијим, без икаквог партиционисања или инсталирања поред macOS-а.
 
 ### VirtualBox
 

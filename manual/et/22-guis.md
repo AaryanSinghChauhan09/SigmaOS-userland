@@ -24,7 +24,7 @@ Obsidiani käivitad klahvikombinatsiooniga `Super + Shift + O`. Teema sünkrooni
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) on SigmaOS enda ülilihtne Markdownis kirjutamise rakendus. Ei mingeid hoidlaid, ei mingeid pistikprogramme, ainult sina ja sõnad.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) on SigmaOS enda ülilihtne Markdownis kirjutamise rakendus. Ei mingeid hoidlaid, ei mingeid pistikprogramme, ainult sina ja sõnad.
 
 Omawrite käivitad klahvikombinatsiooniga `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ LibreOffice käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) on SigmaOS enda ülilihtne esitlusrakendus. Sinu esitlus on üks Markdowni fail koos selle kõrval olevate piltide ja videotega: kirjuta iga slaid reaalajas eelvaate alla, lohista slaidid õigesse järjekorda, seejärel esitle täisekraanil või ekspordi PDF-i ja PowerPointi. See võtab isegi sinu SigmaOS teema üle.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) on SigmaOS enda ülilihtne esitlusrakendus. Sinu esitlus on üks Markdowni fail koos selle kõrval olevate piltide ja videotega: kirjuta iga slaid reaalajas eelvaate alla, lohista slaidid õigesse järjekorda, seejärel esitle täisekraanil või ekspordi PDF-i ja PowerPointi. See võtab isegi sinu SigmaOS teema üle.
 
 Hype käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`). Kõigi kiirklahvide nägemiseks vajuta selle sees `?`.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) on SigmaOS enda ülilihtne viis PDF-ide allkirjastamiseks ja täitmiseks. Pane oma salvestatud allkiri, tekst ja tänane kuupäev lehel suvalisse kohta, seejärel salvesta allkirjastatud koopia originaali kõrvale. Kuidas seda teha, vaata jaotisest [PDF-ide täitmine](27-filling-out-pdfs.md).
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) on SigmaOS enda ülilihtne viis PDF-ide allkirjastamiseks ja täitmiseks. Pane oma salvestatud allkiri, tekst ja tänane kuupäev lehel suvalisse kohta, seejärel salvesta allkirjastatud koopia originaali kõrvale. Kuidas seda teha, vaata jaotisest [PDF-ide täitmine](27-filling-out-pdfs.md).
 
 Signed käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`) või ava sellega PDF failihaldurist.
 
@@ -95,7 +95,7 @@ Signal käivitad klahvikombinatsiooniga `Super + Shift + G`. See ei kuulu põhip
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) on SigmaOS enda ülilihtne pildivaataja ja meediamängija: üks aken sinu fotode, videote ja muusika jaoks. Ava foto ja nooleklahvid liiguvad läbi ülejäänud kausta, `N` ja `P` teevad seda kõige puhul ning `Ctrl + M` näitab tervet kausta ruudustikuna. See näitab ka HEIC, AVIF ja JPEG XL fotosid ning jätkab kõiges pikemas sealt, kus pooleli jäid.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) on SigmaOS enda ülilihtne pildivaataja ja meediamängija: üks aken sinu fotode, videote ja muusika jaoks. Ava foto ja nooleklahvid liiguvad läbi ülejäänud kausta, `N` ja `P` teevad seda kõige puhul ning `Ctrl + M` näitab tervet kausta ruudustikuna. See näitab ka HEIC, AVIF ja JPEG XL fotosid ning jätkab kõiges pikemas sealt, kus pooleli jäid.
 
 Vajuta `F` täisekraani jaoks, `E` pildi muutmiseks Omasnap rakenduses või video lõikamiseks Omacut rakenduses, `Ctrl + P` pildi printimiseks ja `Delete` faili prügikasti teisaldamiseks (`Ctrl + Z` toob selle tagasi). Kõigi kiirklahvide nägemiseks vajuta selle sees `?`.
 
@@ -103,13 +103,13 @@ Omaview käivitad rakenduste käivitusprogrammi kaudu nimega _Media Viewer_ (`Su
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) on SigmaOS enda ülilihtne videolõikur. Kui sul on vaja ainult klipi algus ja lõpp ära lõigata, on see parem, kui täiemahulise videoredaktori käivitamine.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) on SigmaOS enda ülilihtne videolõikur. Kui sul on vaja ainult klipi algus ja lõpp ära lõigata, on see parem, kui täiemahulise videoredaktori käivitamine.
 
 Omacut käivitad rakenduste käivitusprogrammi kaudu (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) on SigmaOS enda ülilihtne veebikaamera salvestaja. Vali üks kord oma kaamera ja mikrofon, seejärel vajuta salvestamiseks `Space` ja sama võtte peatamiseks ja jätkamiseks vajuta seda uuesti. See salvestab alati sinu kaamera kõrgeima eraldusvõimega, koos reaalajas mikrofoni mõõturiga, et saaksid enne alustamist oma tasemeid kontrollida.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) on SigmaOS enda ülilihtne veebikaamera salvestaja. Vali üks kord oma kaamera ja mikrofon, seejärel vajuta salvestamiseks `Space` ja sama võtte peatamiseks ja jätkamiseks vajuta seda uuesti. See salvestab alati sinu kaamera kõrgeima eraldusvõimega, koos reaalajas mikrofoni mõõturiga, et saaksid enne alustamist oma tasemeid kontrollida.
 
 Peata võte ja see avaneb kohe sisseehitatud redaktoris. Tee klipil selle poolitamiseks topeltklõps, lohista käepidemeid iga tüki lõikamiseks ja eemalda osad, mida sa ei taha. Seejärel salvesta see MP4-na. Sinu algne salvestus säilitatakse, kuni sa selle ära viskad, nii et saad alati tagasi tulla ja seda teisiti lõigata.
 

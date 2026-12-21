@@ -2,7 +2,7 @@
 
 SigmaOS සහ ඔබේ පැකේජ යාවත්කාලීනව පවත්වා ගනු ලබන්නේ SigmaOS මෙනුවේ (`Super + Space`) _Update > SigmaOS_ හරහාය.
 
-SigmaOS, [SigmaOS පැකේජ ගබඩාව](https://github.com/omacom-io/sigmaos-pkgs) වෙතින් සාමාන්‍ය pacman පැකේජ ලෙසම ස්ථාපනය කර ඇති බැවින්, යාවත්කාලීනයක් මඟින් [නවතම SigmaOS නිකුතුව](https://github.com/omacom/omarchy/releases) ස්ථාපනය කරයි, ඔබේ පද්ධතිය නවතම තත්ත්වය සමඟ සමමුහුර්ත කිරීමට බලාපොරොත්තුවෙන් ඇති ඕනෑම සංක්‍රමණයක් ධාවනය කරයි, සහ [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) සහ [AUR](https://aur.mirror.sigmaos.org/) වෙතින් සියලුම පද්ධති පැකේජ යාවත්කාලීන කරයි (ඔබ යම් AUR පැකේජ ස්ථාපනය කර ඇත්නම්).
+SigmaOS, [SigmaOS පැකේජ ගබඩාව](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) වෙතින් සාමාන්‍ය pacman පැකේජ ලෙසම ස්ථාපනය කර ඇති බැවින්, යාවත්කාලීනයක් මඟින් [නවතම SigmaOS නිකුතුව](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases) ස්ථාපනය කරයි, ඔබේ පද්ධතිය නවතම තත්ත්වය සමඟ සමමුහුර්ත කිරීමට බලාපොරොත්තුවෙන් ඇති ඕනෑම සංක්‍රමණයක් ධාවනය කරයි, සහ [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) සහ [AUR](https://aur.mirror.sigmaos.org/) වෙතින් සියලුම පද්ධති පැකේජ යාවත්කාලීන කරයි (ඔබ යම් AUR පැකේජ ස්ථාපනය කර ඇත්නම්).
 
 නව නිකුතු නිකුත් කළ විට, ඔබේ ඔරලෝසුවට දකුණු පසින් රවුම් ඊතල අයිකනයක් දිස් වේ. එය ක්ලික් කරන්න, යාවත්කාලීන කිරීමේ ක්‍රියාවලිය ආරම්භ වේ.
 
@@ -10,7 +10,7 @@ SigmaOS, [SigmaOS පැකේජ ගබඩාව](https://github.com/omacom-io/
 
 ### නාලිකා හතරක්
 
-SigmaOS නාලිකා හතරක් ඔස්සේ යාවත්කාලීන වේ: stable, RC, edge, සහ dev. නව ස්ථාපනයන් ආරම්භ වන්නේ [නිල නිකුතු](https://github.com/omacom/omarchy/releases/) අනුගමනය කරන stable නාලිකාවෙනි, එසේම නවතම තත්ත්වයට වඩා මාසයක් පසුපසින් ධාවනය වන [stable SigmaOS Arch mirror](https://github.com/omacom-io/sigmaos-mirror) එක ද සමඟිනි, එවිට වින්‍යාස වෙනස්කම් අවශ්‍ය වන නව නොගැළපීම් කිසිවක් මිනිසුන්ට ගැටලු ඇති කිරීමට පෙර අපට හඳුනා ගත හැක.
+SigmaOS නාලිකා හතරක් ඔස්සේ යාවත්කාලීන වේ: stable, RC, edge, සහ dev. නව ස්ථාපනයන් ආරම්භ වන්නේ [නිල නිකුතු](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) අනුගමනය කරන stable නාලිකාවෙනි, එසේම නවතම තත්ත්වයට වඩා මාසයක් පසුපසින් ධාවනය වන [stable SigmaOS Arch mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) එක ද සමඟිනි, එවිට වින්‍යාස වෙනස්කම් අවශ්‍ය වන නව නොගැළපීම් කිසිවක් මිනිසුන්ට ගැටලු ඇති කිරීමට පෙර අපට හඳුනා ගත හැක.
 
 නමුත් එම විය හැකි ගැටලු හඳුනා ගැනීමට උදව් කිරීමට ඔබ කැමති නම්, ඔබට edge නාලිකාවෙන් ධාවනය විය හැක. එවිට ඔබේ SigmaOS පැකේජ නවතම සංවර්ධන ගොඩනැගීම් අනුගමනය කරමින් පවතිනු ඇති අතර, Arch පැකේජ ලබා ගත හැකි වූ වහාම ඒවායේ නවතම අනුවාද වෙත යාවත්කාලීන වීමට ඔබට ඉඩ සලසයි. ඔබ Linux පිළිබඳ පළපුරුදු අයෙකු නම් සහ ගැටලු ඇති පද්ධතියක් යථා තත්ත්වයට පත් කරන ආකාරය දන්නේ නම් පමණක් ඔබ මෙය කළ යුතුය.
 

@@ -38,4 +38,4 @@ SigmaOS 會依據主題內部是否有自己的 git 儲存庫來區分這兩者�
 
 請記住，一旦它從儲存庫安裝，它隨附的任何 `.lua`、終端機設定或 `vscode.json` 都會被捨棄，所以不要把主題建立在那些東西上。
 
-你可以透過向 [sigmaos-site 儲存庫](https://github.com/omacom-io/sigmaos-site) 送出 pull request，把你的主題加入[額外主題頁面](https://omarchy.org/themes/)。
+你可以透過向 [sigmaos-site 儲存庫](https://github.com/AaryanSinghChauhan09/SigmaOS-site) 送出 pull request，把你的主題加入[額外主題頁面](https://omarchy.org/themes/)。

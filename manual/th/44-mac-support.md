@@ -20,7 +20,7 @@ SigmaOS สำหรับ Apple Silicon เป็นโซลูชันอย
 
 Mac รุ่น M4 และใหม่กว่ายังไม่ได้รับการรองรับ การรองรับ M4 กำลังทดสอบอยู่ในช่อง edge และจะตามมาเป็นลำดับถัดไป โปรแกรมติดตั้งจะตรวจสอบ Mac ของคุณก่อนที่จะเปลี่ยนแปลงอะไร
 
-บน Mac ที่ใช้ Apple Silicon ทุกรุ่น รวมถึง M4 และใหม่กว่า คุณสามารถเรียกใช้ SigmaOS ใน virtual machine ได้ด้วย [Try SigmaOS](https://github.com/omacom/try-sigmaos)
+บน Mac ที่ใช้ Apple Silicon ทุกรุ่น รวมถึง M4 และใหม่กว่า คุณสามารถเรียกใช้ SigmaOS ใน virtual machine ได้ด้วย [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm)
 
 ### สิ่งที่คุณต้องมี
 

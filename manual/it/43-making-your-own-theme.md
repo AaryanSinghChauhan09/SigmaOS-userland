@@ -38,4 +38,4 @@ Quel `[themename]` rimanente diventa il nome della directory del tema, quindi de
 
 Ricorda che, una volta installato da un repo, qualsiasi `.lua`, configurazione del terminale o `vscode.json` che include viene rimosso, quindi non costruire il tema attorno a quelli.
 
-Puoi far aggiungere il tuo tema alla [pagina dei temi extra](https://omarchy.org/themes/) inviando una pull request al [repo sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Puoi far aggiungere il tuo tema alla [pagina dei temi extra](https://omarchy.org/themes/) inviando una pull request al [repo sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

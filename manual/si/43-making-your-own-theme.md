@@ -38,4 +38,4 @@ SigmaOS මෙම දෙක එකිනෙකින් වෙන්කර හ�
 
 මතක තබාගන්න, එය repo එකකින් ස්ථාපනය කළ පසු, එය සමඟ එන ඕනෑම `.lua`, terminal config එකක් හෝ `vscode.json` එකක් ඉවත් කරනු ලැබේ, එබැවින් එම දෑ වටා තේමාව ගොඩනගන්න එපා.
 
-[sigmaos-site repo එක](https://github.com/omacom-io/sigmaos-site) වෙත pull request එකක් යැවීමෙන් ඔබට ඔබේ තේමාව [අමතර තේමා පිටුව](https://omarchy.org/themes/) වෙත එක් කරගැනීමට හැකිවනු ඇත.
+[sigmaos-site repo එක](https://github.com/AaryanSinghChauhan09/SigmaOS-site) වෙත pull request එකක් යැවීමෙන් ඔබට ඔබේ තේමාව [අමතර තේමා පිටුව](https://omarchy.org/themes/) වෙත එක් කරගැනීමට හැකිවනු ඇත.

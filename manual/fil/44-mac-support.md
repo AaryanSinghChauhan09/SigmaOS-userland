@@ -20,7 +20,7 @@ Gumagana ito sa mga Mac na ito:
 
 Hindi pa sinusuportahan ang mga Mac na M4 at mas bago. Kasalukuyang sinusubok ang suporta para sa M4 sa edge channel at susunod na ito. Sinusuri ng installer ang iyong Mac bago ito may baguhin sa anuman.
 
-Sa anumang Apple Silicon Mac, kasama ang M4 at mas bago, maaari mong patakbuhin ang SigmaOS sa isang virtual machine gamit ang [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Sa anumang Apple Silicon Mac, kasama ang M4 at mas bago, maaari mong patakbuhin ang SigmaOS sa isang virtual machine gamit ang [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Ano ang kailangan mo
 

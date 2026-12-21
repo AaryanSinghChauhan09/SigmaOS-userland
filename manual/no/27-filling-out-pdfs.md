@@ -2,7 +2,7 @@
 
 SigmaOS leveres med en fin, enkel PDF-viser kalt Dokumentviser. Dette er programmet som åpner alle PDF-er du dobbeltklikker på.
 
-Men du kan bare bruke Dokumentviser til å fylle ut PDF-er som er satt opp som skjemaer. Hvis du må fylle ut PDF-er som ikke er det, eller du må signere en PDF, bruk [Signed](https://github.com/omacom/signed). Start den via appstarteren (`Super + Space`), eller høyreklikk filen, velg _Åpne med …_ og velg Signed.
+Men du kan bare bruke Dokumentviser til å fylle ut PDF-er som er satt opp som skjemaer. Hvis du må fylle ut PDF-er som ikke er det, eller du må signere en PDF, bruk [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Start den via appstarteren (`Super + Space`), eller høyreklikk filen, velg _Åpne med …_ og velg Signed.
 
 Trykk `T` for å skrive tekst og `D` for å sette inn dagens dato. Begge lander der musepekeren er. Dra hva som helst for å flytte det, dra i hjørnet for å gjøre det større eller mindre, og dobbeltklikk tekst for å endre den.
 

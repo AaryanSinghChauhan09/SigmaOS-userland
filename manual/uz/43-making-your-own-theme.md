@@ -38,4 +38,4 @@ Qoldiq `[themename]` mavzuning katalog nomiga aylanadi, shuning uchun u SigmaOS 
 
 Esda tuting, repozitoriyadan o'rnatilgandan keyin u olib keladigan har qanday `.lua`, terminal konfiguratsiyasi yoki `vscode.json` tashlab yuboriladi, shuning uchun mavzuni shular atrofida qurmang.
 
-Mavzungizni [sigmaos-site repozitoriyasiga](https://github.com/omacom-io/sigmaos-site) pull request yuborish orqali [qo'shimcha mavzular sahifasiga](https://omarchy.org/themes/) qo'shtirishingiz mumkin.
+Mavzungizni [sigmaos-site repozitoriyasiga](https://github.com/AaryanSinghChauhan09/SigmaOS-site) pull request yuborish orqali [qo'shimcha mavzular sahifasiga](https://omarchy.org/themes/) qo'shtirishingiz mumkin.

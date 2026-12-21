@@ -8,11 +8,11 @@ safety-first install/rollback, explicit hardware support, predictable updates.
 Upstream manual source remains in `manual/`. See `SIGMAOS_FORK.md` for the
 fork policy.
 
-## The Omarchy Manual
+## The SigmaOS Manual
 
 The manual lives in [`manual/`](manual/), which is its authoritative source.
 
-- [Welcome to Omarchy!](manual/01-welcome-to-sigmaos.md)
+- [Welcome to SigmaOS!](manual/01-welcome-to-sigmaos.md)
 
 **The Basics**
 

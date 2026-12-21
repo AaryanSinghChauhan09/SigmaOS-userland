@@ -38,4 +38,4 @@ SigmaOS は、テーマの中に独自の git リポジトリがあるかどう�
 
 リポジトリからインストールされると、同梱されているあらゆる `.lua`、ターミナル設定、または `vscode.json` は削除されることを覚えておいてください。ですから、テーマをそれらを中心に構築しないでください。
 
-[sigmaos-site リポジトリ](https://github.com/omacom-io/sigmaos-site) にプルリクエストを送ることで、自分のテーマを[追加テーマのページ](https://omarchy.org/themes/)に追加してもらえます。
+[sigmaos-site リポジトリ](https://github.com/AaryanSinghChauhan09/SigmaOS-site) にプルリクエストを送ることで、自分のテーマを[追加テーマのページ](https://omarchy.org/themes/)に追加してもらえます。

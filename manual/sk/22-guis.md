@@ -24,7 +24,7 @@ Obsidian spustíte pomocou `Super + Shift + O`. Ak chcete používať synchroniz
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) je vlastná úplne jednoduchá aplikácia SigmaOS na písanie v Markdowne. Žiadne trezory, žiadne doplnky, len vy a slová.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) je vlastná úplne jednoduchá aplikácia SigmaOS na písanie v Markdowne. Žiadne trezory, žiadne doplnky, len vy a slová.
 
 Omawrite spustíte pomocou `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ LibreOffice spustíte cez spúšťač aplikácií (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) je vlastná úplne jednoduchá prezentačná aplikácia SigmaOS. Vaša prezentácia je jeden súbor Markdown s obrázkami a videami vedľa neho: každú snímku píšete pod živým náhľadom, snímky presúvate ťahaním do požadovaného poradia a potom prezentujete na celú obrazovku alebo exportujete do PDF a PowerPointu. Dokonca prevezme aj vašu tému SigmaOS.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) je vlastná úplne jednoduchá prezentačná aplikácia SigmaOS. Vaša prezentácia je jeden súbor Markdown s obrázkami a videami vedľa neho: každú snímku píšete pod živým náhľadom, snímky presúvate ťahaním do požadovaného poradia a potom prezentujete na celú obrazovku alebo exportujete do PDF a PowerPointu. Dokonca prevezme aj vašu tému SigmaOS.
 
 Hype spustíte cez spúšťač aplikácií (`Super + Space`). Stlačením `?` v ňom zobrazíte všetky skratky.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) je vlastný úplne jednoduchý spôsob SigmaOS, ako podpisovať PDF súbory a vypĺňať ich. Umiestnite svoj uložený podpis, text a dnešný dátum kamkoľvek na stránku a potom uložte podpísanú kópiu vedľa originálu. Ako na to, nájdete v časti [Vypĺňanie PDF súborov](27-filling-out-pdfs.md).
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) je vlastný úplne jednoduchý spôsob SigmaOS, ako podpisovať PDF súbory a vypĺňať ich. Umiestnite svoj uložený podpis, text a dnešný dátum kamkoľvek na stránku a potom uložte podpísanú kópiu vedľa originálu. Ako na to, nájdete v časti [Vypĺňanie PDF súborov](27-filling-out-pdfs.md).
 
 Signed spustíte cez spúšťač aplikácií (`Super + Space`) alebo s ním otvorte PDF súbor zo správcu súborov.
 
@@ -95,7 +95,7 @@ Signal spustíte pomocou `Super + Shift + G`. Nie je súčasťou základnej inš
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) je vlastný úplne jednoduchý prehliadač obrázkov a prehrávač médií SigmaOS: jedno okno pre vaše fotografie, videá a hudbu. Otvorte fotografiu a klávesmi so šípkami prechádzajte zvyškom jej priečinka, `N` a `P` to robia pre čokoľvek a `Ctrl + M` zobrazí celý priečinok ako mriežku. Zobrazuje aj fotografie HEIC, AVIF a JPEG XL a v čomkoľvek dlhom pokračuje tam, kde ste prestali.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) je vlastný úplne jednoduchý prehliadač obrázkov a prehrávač médií SigmaOS: jedno okno pre vaše fotografie, videá a hudbu. Otvorte fotografiu a klávesmi so šípkami prechádzajte zvyškom jej priečinka, `N` a `P` to robia pre čokoľvek a `Ctrl + M` zobrazí celý priečinok ako mriežku. Zobrazuje aj fotografie HEIC, AVIF a JPEG XL a v čomkoľvek dlhom pokračuje tam, kde ste prestali.
 
 Stlačte `F` pre celú obrazovku, `E` na úpravu obrázka v Omasnap alebo orezanie videa v Omacut, `Ctrl + P` na tlač obrázka a `Delete` na presunutie súboru do koša (`Ctrl + Z` ho vráti späť). Stlačením `?` v ňom zobrazíte všetky skratky.
 
@@ -103,13 +103,13 @@ Omaview spustíte ako _Media Viewer_ cez spúšťač aplikácií (`Super + Space
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) je vlastný úplne jednoduchý strihač videa SigmaOS. Keď potrebujete len odrezať začiatok a koniec klipu, je to lepšie než spúšťať plnohodnotný editor videa.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) je vlastný úplne jednoduchý strihač videa SigmaOS. Keď potrebujete len odrezať začiatok a koniec klipu, je to lepšie než spúšťať plnohodnotný editor videa.
 
 Omacut spustíte cez spúšťač aplikácií (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) je vlastný úplne jednoduchý záznamník z webkamery SigmaOS. Raz si vyberte kameru a mikrofón, potom stlačte `Space` na nahrávanie a znova na pozastavenie a pokračovanie toho istého záberu. Vždy nahráva v najvyššom rozlíšení vašej kamery, so živým ukazovateľom mikrofónu, aby ste si pred začatím mohli skontrolovať úrovne.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) je vlastný úplne jednoduchý záznamník z webkamery SigmaOS. Raz si vyberte kameru a mikrofón, potom stlačte `Space` na nahrávanie a znova na pozastavenie a pokračovanie toho istého záberu. Vždy nahráva v najvyššom rozlíšení vašej kamery, so živým ukazovateľom mikrofónu, aby ste si pred začatím mohli skontrolovať úrovne.
 
 Zastavte záber a hneď sa otvorí vo vstavanom editore. Dvojitým kliknutím klip rozdelíte, ťahaním úchytov orezáte každý kúsok a odstránite časti, ktoré nechcete. Potom ho uložte ako MP4. Vaša pôvodná nahrávka zostane zachovaná, kým ju nezahodíte, takže sa k nej môžete vždy vrátiť a zostrihať ju inak.
 

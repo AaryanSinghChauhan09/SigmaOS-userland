@@ -38,4 +38,4 @@ Hilo `[themename]` lililobaki huwa jina la saraka ya mandhari, kwa hiyo lazima l
 
 Kumbuka kwamba mara tu inapokuwa imesakinishwa kutoka kwenye repo, faili yoyote ya `.lua`, usanidi wa terminal au `vscode.json` inayokuja nayo huondolewa, kwa hiyo usiijenge mandhari kuzunguka hizo.
 
-Unaweza kuifanya mandhari yako iongezwe kwenye [ukurasa wa mandhari za ziada](https://omarchy.org/themes/) kwa kutuma pull request kwenye [repo ya sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Unaweza kuifanya mandhari yako iongezwe kwenye [ukurasa wa mandhari za ziada](https://omarchy.org/themes/) kwa kutuma pull request kwenye [repo ya sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

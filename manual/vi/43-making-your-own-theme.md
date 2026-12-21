@@ -38,4 +38,4 @@ Phần `[themename]` còn lại đó trở thành tên thư mục của theme, v
 
 Hãy nhớ rằng một khi nó được cài đặt từ một repo, bất kỳ `.lua`, cấu hình terminal hoặc `vscode.json` nào mà nó đi kèm đều bị loại bỏ, vì vậy đừng xây dựng theme xoay quanh những thứ đó.
 
-Bạn có thể đưa theme của mình vào [trang các theme bổ sung](https://omarchy.org/themes/) bằng cách gửi một pull request tới [repo sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Bạn có thể đưa theme của mình vào [trang các theme bổ sung](https://omarchy.org/themes/) bằng cách gửi một pull request tới [repo sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

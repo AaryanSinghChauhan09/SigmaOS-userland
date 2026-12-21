@@ -2,7 +2,7 @@
 
 SigmaOS とあなたのパッケージは、SigmaOS メニュー（`Super + Space`）の _Update > SigmaOS_ から最新の状態に保てます。
 
-SigmaOS 自体は [SigmaOS パッケージリポジトリ](https://github.com/omacom-io/sigmaos-pkgs) から通常の pacman パッケージとしてインストールされるので、アップデートでは [最新の SigmaOS リリース](https://github.com/omacom/omarchy/releases) がインストールされ、あなたのシステムを最新に同期するために保留中の移行がすべて実行され、[SigmaOS Arch ミラー](https://github.com/omacom-io/sigmaos-mirror) と [AUR](https://aur.mirror.sigmaos.org/) からすべてのシステムパッケージがアップデートされます（AUR パッケージをインストールしている場合）。
+SigmaOS 自体は [SigmaOS パッケージリポジトリ](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) から通常の pacman パッケージとしてインストールされるので、アップデートでは [最新の SigmaOS リリース](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases) がインストールされ、あなたのシステムを最新に同期するために保留中の移行がすべて実行され、[SigmaOS Arch ミラー](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) と [AUR](https://aur.mirror.sigmaos.org/) からすべてのシステムパッケージがアップデートされます（AUR パッケージをインストールしている場合）。
 
 新しいリリースが出ると、時計の右側に円形の矢印アイコンが表示されます。それをクリックすれば、アップデート処理が始まります。
 
@@ -10,7 +10,7 @@ SigmaOS 自体は [SigmaOS パッケージリポジトリ](https://github.com/om
 
 ### 4つのチャンネル
 
-SigmaOS は stable、RC、edge、dev という4つのチャンネルでアップデートされます。新規インストールは stable チャンネルから始まります。これは [公式リリース](https://github.com/omacom/omarchy/releases/) に追従し、最新から1か月遅れで運用されている [stable な SigmaOS Arch ミラー](https://github.com/omacom-io/sigmaos-mirror) も使います。そのため、設定変更が必要な新しい非互換性が、人々に問題を引き起こす前に把握できます。
+SigmaOS は stable、RC、edge、dev という4つのチャンネルでアップデートされます。新規インストールは stable チャンネルから始まります。これは [公式リリース](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) に追従し、最新から1か月遅れで運用されている [stable な SigmaOS Arch ミラー](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) も使います。そのため、設定変更が必要な新しい非互換性が、人々に問題を引き起こす前に把握できます。
 
 しかし、そうした潜在的な問題を見つけるのに協力したいなら、edge チャンネルで運用できます。そうすれば、SigmaOS パッケージは最新の開発ビルドに追従し続け、最新の Arch パッケージが利用可能になったらすぐにアップデートできます。Linux の経験があり、問題が起きたシステムを復旧する方法を知っている場合にだけ、これを行ってください。
 

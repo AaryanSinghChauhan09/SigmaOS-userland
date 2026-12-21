@@ -2,7 +2,7 @@
 
 SigmaOS และแพ็กเกจของคุณจะได้รับการดูแลให้ทันสมัยอยู่เสมอผ่าน _อัปเดต > SigmaOS_ ในเมนู SigmaOS (`Super + Space`)
 
-ตัว SigmaOS เองติดตั้งเป็นแพ็กเกจ pacman ตามปกติจาก [ที่เก็บแพ็กเกจ SigmaOS](https://github.com/omacom-io/sigmaos-pkgs) ดังนั้นการอัปเดตจะติดตั้ง [รุ่นล่าสุดของ SigmaOS](https://github.com/omacom/omarchy/releases) เรียกใช้การย้ายข้อมูลที่ค้างอยู่ทั้งหมดเพื่อให้ระบบของคุณซิงค์กับรุ่นล่าสุด และอัปเดตแพ็กเกจระบบทั้งหมดจาก [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) และ [AUR](https://aur.mirror.sigmaos.org/) (หากคุณติดตั้งแพ็กเกจจาก AUR ไว้)
+ตัว SigmaOS เองติดตั้งเป็นแพ็กเกจ pacman ตามปกติจาก [ที่เก็บแพ็กเกจ SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) ดังนั้นการอัปเดตจะติดตั้ง [รุ่นล่าสุดของ SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases) เรียกใช้การย้ายข้อมูลที่ค้างอยู่ทั้งหมดเพื่อให้ระบบของคุณซิงค์กับรุ่นล่าสุด และอัปเดตแพ็กเกจระบบทั้งหมดจาก [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) และ [AUR](https://aur.mirror.sigmaos.org/) (หากคุณติดตั้งแพ็กเกจจาก AUR ไว้)
 
 เมื่อมีรุ่นใหม่ออกมา ไอคอนลูกศรวงกลมจะปรากฏทางด้านขวาของนาฬิกาของคุณ คลิกที่ไอคอนนั้นแล้วกระบวนการอัปเดตจะเริ่มขึ้น
 
@@ -10,7 +10,7 @@ SigmaOS และแพ็กเกจของคุณจะได้รับ
 
 ### สี่ช่องทาง
 
-SigmaOS อัปเดตผ่านสี่ช่องทาง ได้แก่ stable, RC, edge และ dev การติดตั้งใหม่จะเริ่มต้นที่ช่องทาง stable ซึ่งติดตาม [รุ่นที่เผยแพร่อย่างเป็นทางการ](https://github.com/omacom/omarchy/releases/) รวมถึง [SigmaOS Arch mirror แบบ stable](https://github.com/omacom-io/sigmaos-mirror) ที่ตามหลังรุ่นล่าสุดอยู่หนึ่งเดือน เพื่อให้เราจับปัญหาความเข้ากันไม่ได้ใหม่ ๆ ที่ต้องปรับการกำหนดค่าได้ก่อนที่จะสร้างปัญหาให้กับผู้ใช้
+SigmaOS อัปเดตผ่านสี่ช่องทาง ได้แก่ stable, RC, edge และ dev การติดตั้งใหม่จะเริ่มต้นที่ช่องทาง stable ซึ่งติดตาม [รุ่นที่เผยแพร่อย่างเป็นทางการ](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) รวมถึง [SigmaOS Arch mirror แบบ stable](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ที่ตามหลังรุ่นล่าสุดอยู่หนึ่งเดือน เพื่อให้เราจับปัญหาความเข้ากันไม่ได้ใหม่ ๆ ที่ต้องปรับการกำหนดค่าได้ก่อนที่จะสร้างปัญหาให้กับผู้ใช้
 
 แต่ถ้าคุณอยากช่วยตรวจหาปัญหาที่อาจเกิดขึ้นเหล่านั้น คุณสามารถใช้ช่องทาง edge ได้ ช่องทางนี้จะทำให้แพ็กเกจ SigmaOS ของคุณติดตามรุ่นพัฒนาล่าสุด และให้คุณอัปเดตไปใช้แพ็กเกจ Arch ล่าสุดทันทีที่มีให้ใช้ คุณควรทำเช่นนี้ก็ต่อเมื่อคุณมีประสบการณ์กับ Linux และรู้วิธีแก้ไขระบบที่มีปัญหา
 

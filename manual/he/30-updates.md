@@ -2,7 +2,7 @@
 
 SigmaOS והחבילות שלך נשמרים מעודכנים דרך _Update > SigmaOS_ בתפריט SigmaOS (`Super + Space`).
 
-SigmaOS עצמה מותקנת כחבילות pacman רגילות מ-[מאגר החבילות של SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), כך שעדכון מתקין את [המהדורה האחרונה של SigmaOS](https://github.com/omacom/omarchy/releases), מריץ כל מיגרציה ממתינה כדי לסנכרן את המערכת שלך עם הגרסה האחרונה, ומעדכן את כל חבילות המערכת מ-[מראת ה-Arch של SigmaOS](https://github.com/omacom-io/sigmaos-mirror) ומ-[AUR](https://aur.mirror.sigmaos.org/) (אם התקנת חבילות AUR כלשהן).
+SigmaOS עצמה מותקנת כחבילות pacman רגילות מ-[מאגר החבילות של SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), כך שעדכון מתקין את [המהדורה האחרונה של SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), מריץ כל מיגרציה ממתינה כדי לסנכרן את המערכת שלך עם הגרסה האחרונה, ומעדכן את כל חבילות המערכת מ-[מראת ה-Arch של SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ומ-[AUR](https://aur.mirror.sigmaos.org/) (אם התקנת חבילות AUR כלשהן).
 
 כשמתפרסמות מהדורות חדשות, יופיע סמל של חץ במעגל מימין לשעון שלך. לחץ עליו ותהליך העדכון יתחיל.
 
@@ -10,7 +10,7 @@ SigmaOS עצמה מותקנת כחבילות pacman רגילות מ-[מאגר ה
 
 ### ארבעה ערוצים
 
-SigmaOS מתעדכנת בארבעה ערוצים: stable, RC, edge ו-dev. התקנות חדשות מתחילות בערוץ stable, שעוקב אחר [המהדורות הרשמיות](https://github.com/omacom/omarchy/releases/), וגם אחר [מראת ה-Arch היציבה של SigmaOS](https://github.com/omacom-io/sigmaos-mirror) שרצה חודש אחד מאחורי הגרסה האחרונה, כדי שנוכל לתפוס אי-התאמות חדשות שדורשות שינויי תצורה לפני שהן גורמות בעיות לאנשים.
+SigmaOS מתעדכנת בארבעה ערוצים: stable, RC, edge ו-dev. התקנות חדשות מתחילות בערוץ stable, שעוקב אחר [המהדורות הרשמיות](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), וגם אחר [מראת ה-Arch היציבה של SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) שרצה חודש אחד מאחורי הגרסה האחרונה, כדי שנוכל לתפוס אי-התאמות חדשות שדורשות שינויי תצורה לפני שהן גורמות בעיות לאנשים.
 
 אבל אם תרצה לעזור לאתר את הבעיות הפוטנציאליות האלה, תוכל לרוץ על ערוץ edge. זה ישאיר את חבילות SigmaOS שלך עוקבות אחר גרסאות הבנייה האחרונות לפיתוח, ויאפשר לך להתעדכן לחבילות Arch האחרונות ברגע שהן זמינות. כדאי לעשות זאת רק אם אתה מנוסה ב-Linux, ויודע איך לשחזר מערכת שיש לה בעיות.
 

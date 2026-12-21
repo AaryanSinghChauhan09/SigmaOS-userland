@@ -2,7 +2,7 @@
 
 SigmaOS, Document Viewer adlı hoş, temel bir PDF görüntüleyiciyle birlikte gelir. Bu, çift tıkladığınız tüm PDF'leri açacak programdır.
 
-Ancak Document Viewer'ı yalnızca form olarak ayarlanmış PDF'leri doldurmak için kullanabilirsiniz. Ayarlanmamış PDF'leri doldurmanız gerekiyorsa veya bir PDF imzalamanız gerekiyorsa [Signed](https://github.com/omacom/signed) uygulamasını kullanın. Onu uygulama başlatıcı (`Super + Space`) aracılığıyla başlatın veya dosyaya sağ tıklayıp _Open With..._ seçeneğini seçin ve Signed'ı seçin.
+Ancak Document Viewer'ı yalnızca form olarak ayarlanmış PDF'leri doldurmak için kullanabilirsiniz. Ayarlanmamış PDF'leri doldurmanız gerekiyorsa veya bir PDF imzalamanız gerekiyorsa [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) uygulamasını kullanın. Onu uygulama başlatıcı (`Super + Space`) aracılığıyla başlatın veya dosyaya sağ tıklayıp _Open With..._ seçeneğini seçin ve Signed'ı seçin.
 
 Metin yazmak için `T` ve bugünün tarihini koymak için `D` tuşuna basın. Her ikisi de fare işaretçinizin olduğu yere düşer. Bir şeyi taşımak için sürükleyin, büyütmek veya küçültmek için köşesini sürükleyin ve metni değiştirmek için çift tıklayın.
 

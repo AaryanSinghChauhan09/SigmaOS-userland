@@ -6,7 +6,7 @@ O SigmaOS para Apple Silicon roda em Macs M1, M2 e M3 e é instalado ao lado do 
 
 ### Experimente o SigmaOS em um Mac
 
-[Experimente o SigmaOS](https://github.com/omacom/try-sigmaos) executa o SigmaOS em uma máquina virtual em qualquer Mac com Apple Silicon com macOS 15 ou mais recente, sem nada para particionar ou instalar ao lado do macOS.
+[Experimente o SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) executa o SigmaOS em uma máquina virtual em qualquer Mac com Apple Silicon com macOS 15 ou mais recente, sem nada para particionar ou instalar ao lado do macOS.
 
 ### VirtualBox
 

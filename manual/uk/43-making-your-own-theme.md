@@ -38,4 +38,4 @@ SigmaOS розрізняє ці два випадки за тим, чи має �
 
 Пам'ятайте, що після встановлення з репозиторію будь-який `.lua`, конфігурацію термінала чи `vscode.json`, які вона постачає, буде відкинуто, тож не будуйте тему навколо них.
 
-Ви можете додати свою тему на [сторінку додаткових тем](https://omarchy.org/themes/), надіславши pull request до [репозиторію sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Ви можете додати свою тему на [сторінку додаткових тем](https://omarchy.org/themes/), надіславши pull request до [репозиторію sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

@@ -6,7 +6,7 @@ Apple Silicon සඳහා වූ SigmaOS, M1, M2 සහ M3 Macs මත ධා�
 
 ### Mac එකක SigmaOS උත්සාහ කර බලන්න
 
-[Try SigmaOS](https://github.com/omacom/try-sigmaos) macOS 15 හෝ ඊට නව ඕනෑම Apple Silicon Mac එකක අථත්‍ය යන්ත්‍රයක් තුළ SigmaOS ධාවනය කරයි, කොටස් කිරීමට හෝ macOS අසල ස්ථාපනය කිරීමට කිසිවක් අවශ්‍ය නොවේ.
+[Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) macOS 15 හෝ ඊට නව ඕනෑම Apple Silicon Mac එකක අථත්‍ය යන්ත්‍රයක් තුළ SigmaOS ධාවනය කරයි, කොටස් කිරීමට හෝ macOS අසල ස්ථාපනය කිරීමට කිසිවක් අවශ්‍ය නොවේ.
 
 ### VirtualBox
 

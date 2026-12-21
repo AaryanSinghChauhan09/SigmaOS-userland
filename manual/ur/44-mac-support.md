@@ -20,7 +20,7 @@ SigmaOS Mac کے بارے میں کوئی نوٹس ملا ہے؟ [SigmaOS Mac س
 
 M4 اور اس سے نئے Macs ابھی سپورٹ نہیں کیے جاتے۔ M4 سپورٹ edge channel پر جانچی جا رہی ہے اور اگلی آئے گی۔ انسٹالر کسی بھی چیز میں تبدیلی کرنے سے پہلے آپ کے Mac کی جانچ کرتا ہے۔
 
-کسی بھی Apple Silicon Mac پر، بشمول M4 اور اس سے نئے، آپ [Try SigmaOS](https://github.com/omacom/try-sigmaos) کے ساتھ ایک ورچوئل مشین میں SigmaOS چلا سکتے ہیں۔
+کسی بھی Apple Silicon Mac پر، بشمول M4 اور اس سے نئے، آپ [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) کے ساتھ ایک ورچوئل مشین میں SigmaOS چلا سکتے ہیں۔
 
 ### آپ کو کیا چاہیے
 

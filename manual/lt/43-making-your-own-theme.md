@@ -38,4 +38,4 @@ Tas likęs `[themename]` tampa temos katalogo pavadinimu, todėl jis turi būti 
 
 Atminkite, kad kai ji įdiegiama iš saugyklos, bet koks `.lua`, terminalo konfigūracija ar `vscode.json`, kuriuos ji pateikia, pašalinami, todėl nestatykite temos ant jų.
 
-Galite įtraukti savo temą į [papildomų temų puslapį](https://omarchy.org/themes/) išsiųsdami pull request į [sigmaos-site saugyklą](https://github.com/omacom-io/sigmaos-site).
+Galite įtraukti savo temą į [papildomų temų puslapį](https://omarchy.org/themes/) išsiųsdami pull request į [sigmaos-site saugyklą](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

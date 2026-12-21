@@ -20,7 +20,7 @@ Ia berjalan pada Mac berikut:
 
 Mac M4 dan yang lebih baharu belum disokong lagi. Sokongan M4 sedang diuji pada saluran edge dan akan menyusul. Pemasang akan menyemak Mac anda sebelum ia mengubah apa-apa.
 
-Pada mana-mana Mac Apple Silicon, termasuk M4 dan yang lebih baharu, anda boleh menjalankan SigmaOS dalam mesin maya dengan [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Pada mana-mana Mac Apple Silicon, termasuk M4 dan yang lebih baharu, anda boleh menjalankan SigmaOS dalam mesin maya dengan [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Apa yang anda perlukan
 

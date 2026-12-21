@@ -38,4 +38,4 @@ Tento zbývající `[themename]` se stane názvem adresáře motivu, takže mus�
 
 Pamatujte, že jakmile je nainstalován z repozitáře, jakékoli `.lua`, konfigurace terminálu nebo `vscode.json`, které obsahuje, bude vyřazeno, takže na nich motiv nestavte.
 
-Svůj motiv můžete nechat přidat na [stránku s dalšími motivy](https://omarchy.org/themes/) zasláním pull requestu do [repozitáře sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Svůj motiv můžete nechat přidat na [stránku s dalšími motivy](https://omarchy.org/themes/) zasláním pull requestu do [repozitáře sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

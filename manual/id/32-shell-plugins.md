@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Itu menjalankan pemeriksaan yang sama yang dilakukan shell saat pemuatan: versi skema, bidang yang diperlukan, id yang tidak dicadangkan, titik masuk yang merupakan jalur relatif aman dan benar-benar ada, titik masuk untuk setiap jenis yang kamu klaim, dan tidak ada symlink di mana pun di dalam folder.
 
-Untuk pengembangan plugin, lihat [referensi shell](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) dan [katalog plugin pihak pertama](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Untuk pengembangan plugin, lihat [referensi shell](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) dan [katalog plugin pihak pertama](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Membagikan milikmu dengan dunia
 

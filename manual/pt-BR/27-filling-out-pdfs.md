@@ -2,7 +2,7 @@
 
 O SigmaOS vem com um visualizador de PDFs agradável e básico chamado Visualizador de Documentos. É esse o programa que abrirá qualquer PDF em que você simplesmente clicar duas vezes.
 
-Mas você só pode usar o Visualizador de Documentos para preencher PDFs que tiverem sido configurados como formulários. Se você precisar preencher PDFs que não tiverem, ou se precisar assinar um PDF, use o [Signed](https://github.com/omacom/signed). Inicie-o pelo inicializador de aplicativos (`Super + Space`), ou clique com o botão direito no arquivo, selecione _Abrir com..._ e escolha o Signed.
+Mas você só pode usar o Visualizador de Documentos para preencher PDFs que tiverem sido configurados como formulários. Se você precisar preencher PDFs que não tiverem, ou se precisar assinar um PDF, use o [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Inicie-o pelo inicializador de aplicativos (`Super + Space`), ou clique com o botão direito no arquivo, selecione _Abrir com..._ e escolha o Signed.
 
 Pressione `T` para digitar texto e `D` para colocar a data de hoje. Os dois vão parar onde o ponteiro do mouse estiver. Arraste qualquer coisa para movê-la, arraste seu canto para deixá-la maior ou menor e clique duas vezes no texto para alterá-lo.
 

@@ -6,7 +6,7 @@ SigmaOS برای Apple Silicon روی مک‌های M1, M2 و M3 اجرا می�
 
 ### SigmaOS را روی مک امتحان کنید
 
-[SigmaOS را امتحان کنید](https://github.com/omacom/try-sigmaos) SigmaOS را در یک ماشین مجازی روی هر مک Apple Silicon با macOS 15 یا جدیدتر اجرا می‌کند، بدون اینکه لازم باشد چیزی را پارتیشن‌بندی کنید یا در کنار macOS نصب کنید.
+[SigmaOS را امتحان کنید](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) SigmaOS را در یک ماشین مجازی روی هر مک Apple Silicon با macOS 15 یا جدیدتر اجرا می‌کند، بدون اینکه لازم باشد چیزی را پارتیشن‌بندی کنید یا در کنار macOS نصب کنید.
 
 ### VirtualBox
 

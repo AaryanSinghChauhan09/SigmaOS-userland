@@ -20,7 +20,7 @@ SigmaOS Mac에 대한 안내를 받았는가? [SigmaOS Mac에서 오기](#coming
 
 M4 및 그보다 새로운 Mac은 아직 지원되지 않는다. M4 지원은 edge 채널에서 테스트 중이며 다음으로 제공된다. 설치 프로그램은 아무것도 변경하기 전에 Mac을 검사한다.
 
-M4 및 그보다 새로운 모델을 포함해 모든 Apple Silicon Mac에서 [Try SigmaOS](https://github.com/omacom/try-sigmaos)를 사용해 가상 머신으로 SigmaOS를 실행할 수 있다.
+M4 및 그보다 새로운 모델을 포함해 모든 Apple Silicon Mac에서 [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm)를 사용해 가상 머신으로 SigmaOS를 실행할 수 있다.
 
 ### 필요한 것
 

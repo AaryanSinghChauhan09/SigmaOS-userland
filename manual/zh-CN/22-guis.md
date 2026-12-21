@@ -24,7 +24,7 @@ Obsidian 还提供了一个[用于同步的商业附加服务](https://obsidian.
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) 是 SigmaOS 自家的极简 Markdown 写作应用。没有库，没有插件，只有你和文字。
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) 是 SigmaOS 自家的极简 Markdown 写作应用。没有库，没有插件，只有你和文字。
 
 你用 `Super + Shift + W` 启动 Omawrite。
 
@@ -65,13 +65,13 @@ SigmaOS 的防火墙默认关闭，只有 LocalSend 的端口例外，所以在�
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) 是 SigmaOS 自家的极简演示应用。你的幻灯片就是一个单独的 Markdown 文件，图片和视频放在它旁边：在实时预览下方编写每一张幻灯片，拖动幻灯片排序，然后全屏演示或导出为 PDF 和 PowerPoint。它甚至会采用你的 SigmaOS 主题。
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) 是 SigmaOS 自家的极简演示应用。你的幻灯片就是一个单独的 Markdown 文件，图片和视频放在它旁边：在实时预览下方编写每一张幻灯片，拖动幻灯片排序，然后全屏演示或导出为 PDF 和 PowerPoint。它甚至会采用你的 SigmaOS 主题。
 
 你通过应用启动器（`Super + Space`）启动 Hype。在其中按 `?` 可查看所有快捷键。
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) 是 SigmaOS 自家的极简 PDF 签名和填写工具。将你保存的签名、文本和今天的日期放在页面上的任意位置，然后在原文件旁边保存一份已签名的副本。如何操作参见[填写 PDF](27-filling-out-pdfs.md)。
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) 是 SigmaOS 自家的极简 PDF 签名和填写工具。将你保存的签名、文本和今天的日期放在页面上的任意位置，然后在原文件旁边保存一份已签名的副本。如何操作参见[填写 PDF](27-filling-out-pdfs.md)。
 
 你通过应用启动器（`Super + Space`）启动 Signed，或从文件管理器用它打开 PDF。
 
@@ -95,7 +95,7 @@ Game Vibes 位于应用启动器（`Super + Space`）中，是 SigmaOS 的小游
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) 是 SigmaOS 自家的极简图片查看器和媒体播放器：一个窗口就能查看你的照片、视频和音乐。打开一张照片后，方向键可浏览其所在文件夹的其余内容，`N` 和 `P` 可对任何内容执行相同操作，`Ctrl + M` 则将整个文件夹显示为网格。它也能显示 HEIC、AVIF 和 JPEG XL 照片，并能在任何长内容中从上次中断的地方继续。
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) 是 SigmaOS 自家的极简图片查看器和媒体播放器：一个窗口就能查看你的照片、视频和音乐。打开一张照片后，方向键可浏览其所在文件夹的其余内容，`N` 和 `P` 可对任何内容执行相同操作，`Ctrl + M` 则将整个文件夹显示为网格。它也能显示 HEIC、AVIF 和 JPEG XL 照片，并能在任何长内容中从上次中断的地方继续。
 
 按 `F` 全屏，按 `E` 在 Omasnap 中编辑图片或在 Omacut 中修剪视频，按 `Ctrl + P` 打印图片，按 `Delete` 将文件移到回收站（按 `Ctrl + Z` 可将其恢复）。在其中按 `?` 可查看所有快捷键。
 
@@ -103,13 +103,13 @@ Game Vibes 位于应用启动器（`Super + Space`）中，是 SigmaOS 的小游
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) 是 SigmaOS 自家的极简视频修剪器。当你只需要剪掉片段的开头和结尾时，它比启动完整的视频编辑器强多了。
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) 是 SigmaOS 自家的极简视频修剪器。当你只需要剪掉片段的开头和结尾时，它比启动完整的视频编辑器强多了。
 
 你通过应用启动器（`Super + Space`）启动 Omacut。
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) 是 SigmaOS 自家的极简网络摄像头录像器。一次性选好你的摄像头和麦克风，然后按 `Space` 录制，再次按下即可暂停并继续同一次录制。它始终以你摄像头的最高分辨率录制，并配有实时麦克风电平表，让你在开始前检查音量。
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) 是 SigmaOS 自家的极简网络摄像头录像器。一次性选好你的摄像头和麦克风，然后按 `Space` 录制，再次按下即可暂停并继续同一次录制。它始终以你摄像头的最高分辨率录制，并配有实时麦克风电平表，让你在开始前检查音量。
 
 停止录制后，它会立即在内置编辑器中打开。双击片段可将其拆分，拖动手柄修剪每一部分，并删除你不需要的部分。然后将其保存为 MP4。你的原始录像会保留，直到你丢弃它，所以你随时可以回来以不同的方式剪辑。
 

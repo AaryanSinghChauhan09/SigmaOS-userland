@@ -38,4 +38,4 @@
 
 ஒரு repo இலிருந்து நிறுவப்பட்ட பிறகு, அது வழங்கும் எந்த `.lua`, terminal உள்ளமைவு அல்லது `vscode.json` நீக்கப்படும் என்பதை நினைவில் கொள்ளுங்கள், எனவே தீமை அவற்றைச் சுற்றிக் கட்டமைக்காதீர்கள்.
 
-[sigmaos-site repo](https://github.com/omacom-io/sigmaos-site) க்கு ஒரு pull request அனுப்புவதன் மூலம் உங்கள் தீமை [கூடுதல் தீம்கள் பக்கத்தில்](https://omarchy.org/themes/) சேர்க்கலாம்.
+[sigmaos-site repo](https://github.com/AaryanSinghChauhan09/SigmaOS-site) க்கு ஒரு pull request அனுப்புவதன் மூலம் உங்கள் தீமை [கூடுதல் தீம்கள் பக்கத்தில்](https://omarchy.org/themes/) சேர்க்கலாம்.

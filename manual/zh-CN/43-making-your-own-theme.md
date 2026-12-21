@@ -38,4 +38,4 @@ SigmaOS 通过主题内部是否带有自己的 git 仓库来区分这两种情�
 
 请记住，一旦主题从仓库安装，它附带的任何 `.lua`、终端配置或 `vscode.json` 都会被丢掉，所以不要围绕这些文件来构建主题。
 
-你可以通过向 [sigmaos-site 仓库](https://github.com/omacom-io/sigmaos-site) 发送 pull request，把你的主题添加到[额外主题页面](https://omarchy.org/themes/)。
+你可以通过向 [sigmaos-site 仓库](https://github.com/AaryanSinghChauhan09/SigmaOS-site) 发送 pull request，把你的主题添加到[额外主题页面](https://omarchy.org/themes/)。

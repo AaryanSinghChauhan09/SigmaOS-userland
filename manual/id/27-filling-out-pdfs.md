@@ -2,7 +2,7 @@
 
 SigmaOS dilengkapi dengan penampil PDF dasar yang bagus bernama Document Viewer. Ini adalah program yang akan membuka PDF apa pun yang kamu klik dua kali.
 
-Tetapi kamu hanya dapat menggunakan Document Viewer untuk mengisi PDF yang telah disiapkan sebagai formulir. Jika kamu perlu mengisi PDF yang belum, atau kamu perlu menandatangani PDF, gunakan [Signed](https://github.com/omacom/signed). Mulai melalui peluncur aplikasi (`Super + Space`), atau klik kanan berkas, pilih _Open With..._, dan pilih Signed.
+Tetapi kamu hanya dapat menggunakan Document Viewer untuk mengisi PDF yang telah disiapkan sebagai formulir. Jika kamu perlu mengisi PDF yang belum, atau kamu perlu menandatangani PDF, gunakan [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Mulai melalui peluncur aplikasi (`Super + Space`), atau klik kanan berkas, pilih _Open With..._, dan pilih Signed.
 
 Tekan `T` untuk mengetik teks dan `D` untuk menaruh tanggal hari ini. Keduanya mendarat di tempat penunjuk mouse-mu berada. Seret apa pun untuk memindahkannya, seret sudutnya untuk membuatnya lebih besar atau lebih kecil, dan klik dua kali teks untuk mengubahnya.
 

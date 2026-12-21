@@ -24,7 +24,7 @@ Obsidian は `Super + Shift + O` で起動する。テーマの同期を使う�
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) は、SigmaOS 独自の非常にシンプルな Markdown 執筆アプリだ。ボルトもプラグインもなく、あなたと言葉だけがある。
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) は、SigmaOS 独自の非常にシンプルな Markdown 執筆アプリだ。ボルトもプラグインもなく、あなたと言葉だけがある。
 
 Omawrite は `Super + Shift + W` で起動する。
 
@@ -65,13 +65,13 @@ LibreOffice はアプリケーションランチャー（`Super + Space`）で�
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) は SigmaOS 独自の非常にシンプルなプレゼンテーションアプリだ。デッキは単一の Markdown ファイルで、その画像と動画はその隣にある：ライブプレビューの下に各スライドを書き、スライドをドラッグして並べ替え、フルスクリーンで発表するか、PDF と PowerPoint にエクスポートする。SigmaOS テーマも反映される。
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) は SigmaOS 独自の非常にシンプルなプレゼンテーションアプリだ。デッキは単一の Markdown ファイルで、その画像と動画はその隣にある：ライブプレビューの下に各スライドを書き、スライドをドラッグして並べ替え、フルスクリーンで発表するか、PDF と PowerPoint にエクスポートする。SigmaOS テーマも反映される。
 
 Hype はアプリケーションランチャー（`Super + Space`）で起動する。内部で `?` を押すとすべてのショートカットが見られる。
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) は SigmaOS 独自の非常にシンプルな PDF への署名と記入の方法だ。保存した署名、テキスト、今日の日付をページ上の任意の場所に配置し、署名済みのコピーを元のファイルの隣に保存する。方法については[PDFへの記入](27-filling-out-pdfs.md)を参照。
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) は SigmaOS 独自の非常にシンプルな PDF への署名と記入の方法だ。保存した署名、テキスト、今日の日付をページ上の任意の場所に配置し、署名済みのコピーを元のファイルの隣に保存する。方法については[PDFへの記入](27-filling-out-pdfs.md)を参照。
 
 Signed はアプリケーションランチャー（`Super + Space`）で起動するか、ファイルマネージャーから PDF をそれで開く。
 
@@ -95,7 +95,7 @@ Signal は `Super + Shift + G` で起動する。基本インストールには�
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) は SigmaOS 独自の非常にシンプルな画像ビューア兼メディアプレイヤーだ：写真、動画、音楽のための1つのウィンドウだ。写真を開くと矢印キーでそのフォルダの残りを順に進み、`N` と `P` は何でもそうし、`Ctrl + M` はフォルダ全体をグリッドとして表示する。HEIC、AVIF、JPEG XL の写真も表示し、長いものでは前回終了したところから再開する。
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) は SigmaOS 独自の非常にシンプルな画像ビューア兼メディアプレイヤーだ：写真、動画、音楽のための1つのウィンドウだ。写真を開くと矢印キーでそのフォルダの残りを順に進み、`N` と `P` は何でもそうし、`Ctrl + M` はフォルダ全体をグリッドとして表示する。HEIC、AVIF、JPEG XL の写真も表示し、長いものでは前回終了したところから再開する。
 
 `F` でフルスクリーン、`E` で写真を Omasnap で編集したり動画を Omacut でトリミングしたり、`Ctrl + P` で写真を印刷し、`Delete` でファイルをゴミ箱に移動する（`Ctrl + Z` で戻す）。内部で `?` を押すとすべてのショートカットが見られる。
 
@@ -103,13 +103,13 @@ Omaview はアプリケーションランチャー（`Super + Space`）で _Medi
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) は SigmaOS 独自の非常にシンプルな動画トリマーだ。クリップの最初と最後を切り取るだけでよいときは、本格的な動画エディタを起動するより優れている。
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) は SigmaOS 独自の非常にシンプルな動画トリマーだ。クリップの最初と最後を切り取るだけでよいときは、本格的な動画エディタを起動するより優れている。
 
 Omacut はアプリケーションランチャー（`Super + Space`）で起動する。
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) は SigmaOS 独自の非常にシンプルな Web カメラレコーダーだ。カメラとマイクを一度選択し、`Space` を押して録画し、もう一度押して同じテイクを一時停止したり再開したりする。常にカメラの最高解像度で録画し、ライブのマイクメーターがあるので開始前にレベルを確認できる。
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) は SigmaOS 独自の非常にシンプルな Web カメラレコーダーだ。カメラとマイクを一度選択し、`Space` を押して録画し、もう一度押して同じテイクを一時停止したり再開したりする。常にカメラの最高解像度で録画し、ライブのマイクメーターがあるので開始前にレベルを確認できる。
 
 テイクを停止すると、内蔵エディタですぐに開く。クリップをダブルクリックして分割し、ハンドルをドラッグして各部分をトリミングし、不要な部分を削除する。そして MP4 として保存する。元の録画は破棄するまで保持されるので、いつでも戻って別の切り取り方ができる。
 

@@ -24,7 +24,7 @@ Je start Obsidian met `Super + Shift + O`. Om themasynchronisatie te gebruiken, 
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) is SigmaOS's eigen doodsimpele Markdown-schrijfapp. Geen vaults, geen plugins, gewoon jij en de woorden.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) is SigmaOS's eigen doodsimpele Markdown-schrijfapp. Geen vaults, geen plugins, gewoon jij en de woorden.
 
 Je start Omawrite met `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Je start LibreOffice via de app-launcher (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) is SigmaOS's eigen doodsimpele presentatie-app. Je presentatie is één enkel Markdown-bestand met de afbeeldingen en video's ernaast: schrijf elke dia onder een live voorbeeld, sleep dia's in de juiste volgorde, en presenteer vervolgens op volledig scherm of exporteer naar PDF en PowerPoint. Hij neemt zelfs je SigmaOS-thema over.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) is SigmaOS's eigen doodsimpele presentatie-app. Je presentatie is één enkel Markdown-bestand met de afbeeldingen en video's ernaast: schrijf elke dia onder een live voorbeeld, sleep dia's in de juiste volgorde, en presenteer vervolgens op volledig scherm of exporteer naar PDF en PowerPoint. Hij neemt zelfs je SigmaOS-thema over.
 
 Je start Hype via de app-launcher (`Super + Space`). Druk erin op `?` om elke sneltoets te zien.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) is SigmaOS's eigen doodsimpele manier om PDF's te ondertekenen en in te vullen. Plaats je opgeslagen handtekening, tekst en de datum van vandaag waar je maar wilt op een pagina, en sla vervolgens een ondertekende kopie op naast het origineel. Zie [PDF's invullen](27-filling-out-pdfs.md) voor hoe dat werkt.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) is SigmaOS's eigen doodsimpele manier om PDF's te ondertekenen en in te vullen. Plaats je opgeslagen handtekening, tekst en de datum van vandaag waar je maar wilt op een pagina, en sla vervolgens een ondertekende kopie op naast het origineel. Zie [PDF's invullen](27-filling-out-pdfs.md) voor hoe dat werkt.
 
 Je start Signed via de app-launcher (`Super + Space`), of opent er een PDF mee vanuit het bestandsbeheer.
 
@@ -95,7 +95,7 @@ Je start Signal met `Super + Shift + G`. Het maakt geen deel uit van de basisins
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) is SigmaOS's eigen doodsimpele fotoviewer en mediaspeler: één venster voor je foto's, video's en muziek. Open een foto en de pijltjestoetsen stappen door de rest van de map, `N` en `P` doen dat voor alles, en `Ctrl + M` toont de hele map als raster. Hij toont ook HEIC-, AVIF- en JPEG XL-foto's, en pakt alles wat lang is weer op waar je gebleven was.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) is SigmaOS's eigen doodsimpele fotoviewer en mediaspeler: één venster voor je foto's, video's en muziek. Open een foto en de pijltjestoetsen stappen door de rest van de map, `N` en `P` doen dat voor alles, en `Ctrl + M` toont de hele map als raster. Hij toont ook HEIC-, AVIF- en JPEG XL-foto's, en pakt alles wat lang is weer op waar je gebleven was.
 
 Druk op `F` voor volledig scherm, `E` om een foto te bewerken in Omasnap of een video te trimmen in Omacut, `Ctrl + P` om een foto af te drukken, en `Delete` om een bestand naar de Trash te verplaatsen (`Ctrl + Z` haalt het terug). Druk erin op `?` om elke sneltoets te zien.
 
@@ -103,13 +103,13 @@ Je start Omaview als _Media Viewer_ via de app-launcher (`Super + Space`), of du
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) is SigmaOS's eigen doodsimpele videotrimmer. Als je alleen het begin en het einde van een clip hoeft af te knippen, verslaat hij het opstarten van een volledige video-editor.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) is SigmaOS's eigen doodsimpele videotrimmer. Als je alleen het begin en het einde van een clip hoeft af te knippen, verslaat hij het opstarten van een volledige video-editor.
 
 Je start Omacut via de app-launcher (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) is SigmaOS's eigen doodsimpele webcamrecorder. Kies één keer je camera en microfoon, druk vervolgens op `Space` om op te nemen, en nog een keer om dezelfde opname te pauzeren en te hervatten. Hij neemt altijd op in de hoogste resolutie van je camera, met een live microfoonmeter zodat je je niveaus kunt controleren voordat je begint.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) is SigmaOS's eigen doodsimpele webcamrecorder. Kies één keer je camera en microfoon, druk vervolgens op `Space` om op te nemen, en nog een keer om dezelfde opname te pauzeren en te hervatten. Hij neemt altijd op in de hoogste resolutie van je camera, met een live microfoonmeter zodat je je niveaus kunt controleren voordat je begint.
 
 Stop de opname en hij opent meteen in een ingebouwde editor. Dubbelklik op een clip om hem te splitsen, sleep aan de handgrepen om elk stuk te trimmen, en verwijder de delen die je niet wilt. Sla hem vervolgens op als MP4. Je originele opname blijft bewaard tot je hem weggooit, zodat je altijd kunt terugkomen en hem anders kunt knippen.
 

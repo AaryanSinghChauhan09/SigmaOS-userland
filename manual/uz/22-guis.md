@@ -24,7 +24,7 @@ Obsidian ni `Super + Shift + O` bilan ishga tushirasiz. Tema sinxronlashdan foyd
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) — SigmaOS ning oʻzining oʻta oddiy Markdown yozish ilovasi. Vaultlar yoʻq, plaginlar yoʻq, faqat siz va soʻzlar.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) — SigmaOS ning oʻzining oʻta oddiy Markdown yozish ilovasi. Vaultlar yoʻq, plaginlar yoʻq, faqat siz va soʻzlar.
 
 Omawrite ni `Super + Shift + W` bilan ishga tushirasiz.
 
@@ -65,13 +65,13 @@ LibreOffice ni ilovalarni ishga tushirgich (`Super + Space`) orqali ishga tushir
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) — SigmaOS ning oʻzining oʻta oddiy taqdimot ilovasi. Toʻplamingiz rasmlari va videolari yonida turgan bitta Markdown fayli: har bir slaydni jonli oldindan koʻrish ostida yozing, slaydlarni tartibga torting, keyin toʻliq ekranda taqdim eting yoki PDF va PowerPoint ga eksport qiling. U hatto SigmaOS temangizni ham oladi.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) — SigmaOS ning oʻzining oʻta oddiy taqdimot ilovasi. Toʻplamingiz rasmlari va videolari yonida turgan bitta Markdown fayli: har bir slaydni jonli oldindan koʻrish ostida yozing, slaydlarni tartibga torting, keyin toʻliq ekranda taqdim eting yoki PDF va PowerPoint ga eksport qiling. U hatto SigmaOS temangizni ham oladi.
 
 Hype ni ilovalarni ishga tushirgich (`Super + Space`) orqali ishga tushirasiz. Har bir qisqa tugmani koʻrish uchun uning ichida `?` bosing.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) — SigmaOS ning PDFlarni imzolash va ularni toʻldirishning oʻzining oʻta oddiy usuli. Saqlangan imzoingiz, matn va bugungi sanani sahifaning istalgan joyiga qoʻying, keyin asl nusxa yonida imzolangan nusxani saqlang. Qanday qilishni [PDFlarni toʻldirish](27-filling-out-pdfs.md) da koʻring.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) — SigmaOS ning PDFlarni imzolash va ularni toʻldirishning oʻzining oʻta oddiy usuli. Saqlangan imzoingiz, matn va bugungi sanani sahifaning istalgan joyiga qoʻying, keyin asl nusxa yonida imzolangan nusxani saqlang. Qanday qilishni [PDFlarni toʻldirish](27-filling-out-pdfs.md) da koʻring.
 
 Signed ni ilovalarni ishga tushirgich (`Super + Space`) orqali ishga tushirasiz yoki fayl menejeridan u bilan PDF ochasiz.
 
@@ -95,7 +95,7 @@ Signal ni `Super + Shift + G` bilan ishga tushirasiz. U asosiy oʻrnatishga kirm
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) — SigmaOS ning oʻzining oʻta oddiy rasm koʻruvchisi va media pleeri: fotosuratlaringiz, videolaringiz va musiqangiz uchun bitta oyna. Rasmni oching va strelka tugmalari uning papkasidagi qolganlari boʻylab qadamlaydi, `N` va `P` istalgan narsa uchun shuni qiladi va `Ctrl + M` butun papkani panjara sifatida koʻrsatadi. U HEIC, AVIF va JPEG XL fotosuratlarini ham koʻrsatadi va uzun narsalarda toʻxtagan joyingizdan davom etadi.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) — SigmaOS ning oʻzining oʻta oddiy rasm koʻruvchisi va media pleeri: fotosuratlaringiz, videolaringiz va musiqangiz uchun bitta oyna. Rasmni oching va strelka tugmalari uning papkasidagi qolganlari boʻylab qadamlaydi, `N` va `P` istalgan narsa uchun shuni qiladi va `Ctrl + M` butun papkani panjara sifatida koʻrsatadi. U HEIC, AVIF va JPEG XL fotosuratlarini ham koʻrsatadi va uzun narsalarda toʻxtagan joyingizdan davom etadi.
 
 Toʻliq ekran uchun `F` ni, rasmni Omasnap da tahrirlash yoki videoni Omacut da kesish uchun `E` ni, rasmni chop etish uchun `Ctrl + P` ni va faylni Trash ga koʻchirish uchun `Delete` ni bosing (`Ctrl + Z` uni qaytaradi). Har bir qisqa tugmani koʻrish uchun uning ichida `?` bosing.
 
@@ -103,13 +103,13 @@ Omaview ni ilovalarni ishga tushirgich (`Super + Space`) orqali _Media Viewer_ s
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) — SigmaOS ning oʻzining oʻta oddiy video kesuvchisi. Sizga kerak boʻlgan narsa faqat klipning boshi va oxirini kesish boʻlsa, u toʻliq video muharririni ishga tushirishdan ustun turadi.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) — SigmaOS ning oʻzining oʻta oddiy video kesuvchisi. Sizga kerak boʻlgan narsa faqat klipning boshi va oxirini kesish boʻlsa, u toʻliq video muharririni ishga tushirishdan ustun turadi.
 
 Omacut ni ilovalarni ishga tushirgich (`Super + Space`) orqali ishga tushirasiz.
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) — SigmaOS ning oʻzining oʻta oddiy veb-kamera yozuvchisi. Kamerangiz va mikrofoningizni bir marta tanlang, keyin yozish uchun `Space` bosing, yana bossangiz oʻsha yozuvni pauza qilib davom ettirasiz. U doim kamerangizning eng yuqori aniqligida yozadi, boshlashdan oldin darajangizni tekshirishingiz uchun jonli mikrofon oʻlchagichi bilan.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) — SigmaOS ning oʻzining oʻta oddiy veb-kamera yozuvchisi. Kamerangiz va mikrofoningizni bir marta tanlang, keyin yozish uchun `Space` bosing, yana bossangiz oʻsha yozuvni pauza qilib davom ettirasiz. U doim kamerangizning eng yuqori aniqligida yozadi, boshlashdan oldin darajangizni tekshirishingiz uchun jonli mikrofon oʻlchagichi bilan.
 
 Yozuvni toʻxtating va u darhol oʻrnatilgan muharrirda ochiladi. Klipni boʻlish uchun uni ikki marta bosing, har bir qismni kesish uchun tutqichlarni torting va kerak boʻlmagan qismlarni olib tashlang. Keyin uni MP4 sifatida saqlang. Asl yozuvingiz uni tashlab yuborguningizcha saqlanadi, shuning uchun doim qaytib uni boshqacha kesishingiz mumkin.
 

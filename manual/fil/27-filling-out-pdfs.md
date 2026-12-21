@@ -2,7 +2,7 @@
 
 May kasamang mahusay at basic na PDF viewer ang SigmaOS na tinatawag na Document Viewer. Ito ang program na magbubukas ng anumang PDF na i-double-click mo lang.
 
-Pero maaari mo lang gamitin ang Document Viewer para punan ang mga PDF na na-setup bilang mga form. Kung kailangan mong punan ang mga PDF na hindi pa, o kailangan mong pirmahan ang isang PDF, gamitin ang [Signed](https://github.com/omacom/signed). Simulan ito sa pamamagitan ng application launcher (`Super + Space`), o i-right-click ang file, piliin ang _Open With..._, at piliin ang Signed.
+Pero maaari mo lang gamitin ang Document Viewer para punan ang mga PDF na na-setup bilang mga form. Kung kailangan mong punan ang mga PDF na hindi pa, o kailangan mong pirmahan ang isang PDF, gamitin ang [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Simulan ito sa pamamagitan ng application launcher (`Super + Space`), o i-right-click ang file, piliin ang _Open With..._, at piliin ang Signed.
 
 Pindutin ang `T` para mag-type ng teksto at ang `D` para ilagay ang petsa ngayon. Parehong dumadating kung saan naroon ang mouse pointer mo. I-drag ang anumang bagay para ilipat ito, i-drag ang sulok nito para palakihin o paliitin ito, at i-double-click ang teksto para baguhin ito.
 

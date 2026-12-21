@@ -2,7 +2,7 @@
 
 SigmaOS og pakkene dine holdes oppdatert via _Oppdater > SigmaOS_ i SigmaOS-menyen (`Super + Space`).
 
-SigmaOS selv installeres som vanlige pacman-pakker fra [SigmaOS-pakkerepositoriet](https://github.com/omacom-io/sigmaos-pkgs), så en oppdatering installerer [den nyeste SigmaOS-utgivelsen](https://github.com/omacom/omarchy/releases), kjører eventuelle ventende migreringer for å få systemet ditt i synk med det nyeste, og oppdaterer alle systempakker fra [SigmaOS Arch-speilet](https://github.com/omacom-io/sigmaos-mirror) og [AUR](https://aur.mirror.sigmaos.org/) (hvis du har installert noen AUR-pakker).
+SigmaOS selv installeres som vanlige pacman-pakker fra [SigmaOS-pakkerepositoriet](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), så en oppdatering installerer [den nyeste SigmaOS-utgivelsen](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), kjører eventuelle ventende migreringer for å få systemet ditt i synk med det nyeste, og oppdaterer alle systempakker fra [SigmaOS Arch-speilet](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) og [AUR](https://aur.mirror.sigmaos.org/) (hvis du har installert noen AUR-pakker).
 
 Når nye utgivelser kommer, vises et sirkelpil-ikon til høyre for klokken din. Klikk på det, så starter oppdateringsprosessen.
 
@@ -10,7 +10,7 @@ Når nye utgivelser kommer, vises et sirkelpil-ikon til høyre for klokken din. 
 
 ### Fire kanaler
 
-SigmaOS oppdateres via fire kanaler: stable, RC, edge og dev. Nye installasjoner starter på stable-kanalen, som følger de [offisielle utgivelsene](https://github.com/omacom/omarchy/releases/), samt det [stabile SigmaOS Arch-speilet](https://github.com/omacom-io/sigmaos-mirror) som ligger én måned bak det nyeste, slik at vi kan fange opp eventuelle nye inkompatibiliteter som krever konfigurasjonsendringer før de skaper problemer for folk.
+SigmaOS oppdateres via fire kanaler: stable, RC, edge og dev. Nye installasjoner starter på stable-kanalen, som følger de [offisielle utgivelsene](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), samt det [stabile SigmaOS Arch-speilet](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) som ligger én måned bak det nyeste, slik at vi kan fange opp eventuelle nye inkompatibiliteter som krever konfigurasjonsendringer før de skaper problemer for folk.
 
 Men hvis du vil hjelpe til med å oppdage slike potensielle problemer, kan du kjøre på edge-kanalen. Da vil SigmaOS-pakkene dine følge de nyeste utviklingsbyggene, og du kan oppdatere til de nyeste Arch-pakkene så snart de er tilgjengelige. Du bør bare gjøre dette hvis du er erfaren med Linux og vet hvordan du gjenoppretter et system som har problemer.
 

@@ -24,7 +24,7 @@ Anda memulakan Obsidian dengan `Super + Shift + O`. Untuk menggunakan penyegerak
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) ialah aplikasi penulisan Markdown SigmaOS sendiri yang sangat ringkas. Tiada vault, tiada pemalam, hanya anda dan kata-kata.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) ialah aplikasi penulisan Markdown SigmaOS sendiri yang sangat ringkas. Tiada vault, tiada pemalam, hanya anda dan kata-kata.
 
 Anda memulakan Omawrite dengan `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Anda memulakan LibreOffice melalui pelancar aplikasi (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) ialah aplikasi persembahan SigmaOS sendiri yang sangat ringkas. Dek anda ialah satu fail Markdown dengan imej dan videonya di sebelahnya: tulis setiap slaid di bawah pratonton langsung, seret slaid mengikut susunan, kemudian bentangkan secara skrin penuh atau eksport ke PDF dan PowerPoint. Ia juga mengambil tema SigmaOS anda.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) ialah aplikasi persembahan SigmaOS sendiri yang sangat ringkas. Dek anda ialah satu fail Markdown dengan imej dan videonya di sebelahnya: tulis setiap slaid di bawah pratonton langsung, seret slaid mengikut susunan, kemudian bentangkan secara skrin penuh atau eksport ke PDF dan PowerPoint. Ia juga mengambil tema SigmaOS anda.
 
 Anda memulakan Hype melalui pelancar aplikasi (`Super + Space`). Tekan `?` di dalamnya untuk melihat setiap pintasan.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) ialah cara SigmaOS sendiri yang sangat ringkas untuk menandatangani PDF dan mengisinya. Letakkan tandatangan yang anda simpan, teks, dan tarikh hari ini di mana-mana pada halaman, kemudian simpan salinan yang ditandatangani di sebelah yang asal. Lihat [Mengisi PDF](27-filling-out-pdfs.md) untuk caranya.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) ialah cara SigmaOS sendiri yang sangat ringkas untuk menandatangani PDF dan mengisinya. Letakkan tandatangan yang anda simpan, teks, dan tarikh hari ini di mana-mana pada halaman, kemudian simpan salinan yang ditandatangani di sebelah yang asal. Lihat [Mengisi PDF](27-filling-out-pdfs.md) untuk caranya.
 
 Anda memulakan Signed melalui pelancar aplikasi (`Super + Space`), atau buka PDF dengannya daripada pengurus fail.
 
@@ -95,7 +95,7 @@ Anda memulakan Signal dengan `Super + Shift + G`. Ia bukan sebahagian daripada p
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) ialah pemapar gambar dan pemain media SigmaOS sendiri yang sangat ringkas: satu tetingkap untuk foto, video, dan muzik anda. Buka foto dan kekunci anak panah melangkah melalui foldernya yang selebihnya, `N` dan `P` melakukannya untuk apa sahaja, dan `Ctrl + M` menunjukkan keseluruhan folder sebagai grid. Ia juga menunjukkan foto HEIC, AVIF, dan JPEG XL, dan menyambung dari tempat anda berhenti dalam apa-apa yang panjang.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) ialah pemapar gambar dan pemain media SigmaOS sendiri yang sangat ringkas: satu tetingkap untuk foto, video, dan muzik anda. Buka foto dan kekunci anak panah melangkah melalui foldernya yang selebihnya, `N` dan `P` melakukannya untuk apa sahaja, dan `Ctrl + M` menunjukkan keseluruhan folder sebagai grid. Ia juga menunjukkan foto HEIC, AVIF, dan JPEG XL, dan menyambung dari tempat anda berhenti dalam apa-apa yang panjang.
 
 Tekan `F` untuk skrin penuh, `E` untuk menyunting gambar dalam Omasnap atau memangkas video dalam Omacut, `Ctrl + P` untuk mencetak gambar, dan `Delete` untuk mengalihkan fail ke Trash (`Ctrl + Z` mengembalikannya). Tekan `?` di dalamnya untuk melihat setiap pintasan.
 
@@ -103,13 +103,13 @@ Anda memulakan Omaview sebagai _Media Viewer_ melalui pelancar aplikasi (`Super 
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) ialah pemangkas video SigmaOS sendiri yang sangat ringkas. Apabila anda hanya perlu memotong permulaan dan penghujung klip, ia lebih baik daripada melancarkan editor video penuh.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) ialah pemangkas video SigmaOS sendiri yang sangat ringkas. Apabila anda hanya perlu memotong permulaan dan penghujung klip, ia lebih baik daripada melancarkan editor video penuh.
 
 Anda memulakan Omacut melalui pelancar aplikasi (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) ialah perakam webcam SigmaOS sendiri yang sangat ringkas. Pilih kamera dan mikrofon anda sekali, kemudian tekan `Space` untuk merakam, dan sekali lagi untuk menjeda dan menyambung rakaman yang sama. Ia sentiasa merakam pada resolusi tertinggi kamera anda, dengan meter mikrofon langsung supaya anda boleh memeriksa tahap anda sebelum bermula.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) ialah perakam webcam SigmaOS sendiri yang sangat ringkas. Pilih kamera dan mikrofon anda sekali, kemudian tekan `Space` untuk merakam, dan sekali lagi untuk menjeda dan menyambung rakaman yang sama. Ia sentiasa merakam pada resolusi tertinggi kamera anda, dengan meter mikrofon langsung supaya anda boleh memeriksa tahap anda sebelum bermula.
 
 Hentikan rakaman dan ia dibuka terus dalam editor terbina dalam. Klik dua kali klip untuk membahagikannya, seret pemegang untuk memangkas setiap bahagian, dan alih keluar bahagian yang anda tidak mahu. Kemudian simpan sebagai MP4. Rakaman asal anda disimpan sehingga anda membuangnya, jadi anda sentiasa boleh kembali dan memotongnya secara berbeza.
 

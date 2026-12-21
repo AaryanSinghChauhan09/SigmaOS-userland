@@ -38,4 +38,4 @@
 
 Να θυμάστε ότι μόλις εγκατασταθεί από ένα αποθετήριο, οποιοδήποτε `.lua`, ρύθμιση τερματικού ή `vscode.json` που περιλαμβάνει απορρίπτεται, οπότε μην χτίζετε το θέμα γύρω από αυτά.
 
-Μπορείτε να προσθέσετε το θέμα σας στη [σελίδα με τα επιπλέον θέματα](https://omarchy.org/themes/) στέλνοντας ένα pull request στο [αποθετήριο sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Μπορείτε να προσθέσετε το θέμα σας στη [σελίδα με τα επιπλέον θέματα](https://omarchy.org/themes/) στέλνοντας ένα pull request στο [αποθετήριο sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

@@ -6,7 +6,7 @@ SigmaOS cho Apple Silicon chạy trên các máy Mac M1, M2 và M3 và cài đ�
 
 ### Try SigmaOS trên máy Mac
 
-[Try SigmaOS](https://github.com/omacom/try-sigmaos) chạy SigmaOS trong một máy ảo trên bất kỳ máy Mac Apple Silicon nào dùng macOS 15 trở lên, mà không cần phân vùng hay cài đặt gì bên cạnh macOS.
+[Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) chạy SigmaOS trong một máy ảo trên bất kỳ máy Mac Apple Silicon nào dùng macOS 15 trở lên, mà không cần phân vùng hay cài đặt gì bên cạnh macOS.
 
 ### VirtualBox
 

@@ -38,4 +38,4 @@ Toto zvyšné `[themename]` sa stáva názvom adresára témy, takže musí byť
 
 Pamätajte, že keď sa téma nainštaluje z repozitára, akýkoľvek súbor `.lua`, konfigurácia terminálu alebo `vscode.json`, ktoré obsahuje, sa zahodí, takže tému nestavajte okolo nich.
 
-Svoju tému môžete pridať na [stránku s ďalšími témami](https://omarchy.org/themes/) odoslaním pull requestu do [repozitára sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Svoju tému môžete pridať na [stránku s ďalšími témami](https://omarchy.org/themes/) odoslaním pull requestu do [repozitára sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

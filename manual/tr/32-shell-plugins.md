@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Bu, kabuğun yükleme sırasında yaptığı aynı kontrolleri çalıştırır: şema sürümü, gerekli alanlar, ayrılmamış bir kimlik, güvenli göreli yollar olan ve gerçekten var olan giriş noktaları, talep ettiğiniz her tür için bir giriş noktası ve klasör içinde hiçbir sembolik bağ yok.
 
-Eklenti geliştirme için, [kabuk referansına](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) ve [birinci taraf eklenti kataloğuna](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md) bakın.
+Eklenti geliştirme için, [kabuk referansına](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) ve [birinci taraf eklenti kataloğuna](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md) bakın.
 
 ## Kendinizinkini dünyayla paylaşmak
 

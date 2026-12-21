@@ -20,7 +20,7 @@ Ia berjalan di Mac berikut ini:
 
 Mac M4 dan yang lebih baru belum didukung. Dukungan M4 sedang dalam pengujian di kanal edge dan akan hadir berikutnya. Penginstal memeriksa Mac Anda sebelum mengubah apa pun.
 
-Di Mac Apple Silicon mana pun, termasuk M4 dan yang lebih baru, Anda dapat menjalankan SigmaOS di mesin virtual dengan [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Di Mac Apple Silicon mana pun, termasuk M4 dan yang lebih baru, Anda dapat menjalankan SigmaOS di mesin virtual dengan [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Yang Anda butuhkan
 

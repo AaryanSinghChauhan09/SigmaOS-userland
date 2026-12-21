@@ -2,7 +2,7 @@
 
 SigmaOS ve amb un bonic visor bàsic de PDF anomenat Document Viewer. Aquest és el programa que obrirà qualsevol PDF en què facis doble clic.
 
-Però Document Viewer només es pot fer servir per emplenar PDF que s'han configurat com a formularis. Si necessites emplenar PDF que no ho estan, o necessites signar un PDF, fes servir [Signed](https://github.com/omacom/signed). Inicia'l des del llançador d'aplicacions (`Super + Space`), o fes clic amb el botó dret al fitxer, selecciona _Obre amb..._ i tria Signed.
+Però Document Viewer només es pot fer servir per emplenar PDF que s'han configurat com a formularis. Si necessites emplenar PDF que no ho estan, o necessites signar un PDF, fes servir [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Inicia'l des del llançador d'aplicacions (`Super + Space`), o fes clic amb el botó dret al fitxer, selecciona _Obre amb..._ i tria Signed.
 
 Prem `T` per escriure text i `D` per posar la data d'avui. Tots dos s'hi posen on sigui el punter del ratolí. Arrossega qualsevol cosa per moure-la, arrossega'n el cantó per fer-la més gran o més petita i fes doble clic al text per canviar-lo.
 

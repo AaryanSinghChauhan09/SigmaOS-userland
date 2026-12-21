@@ -20,7 +20,7 @@ SigmaOS برای Apple Silicon یک راه‌حل رسمی Omacom است که ا
 
 مک‌های M4 و جدیدتر هنوز پشتیبانی نمی‌شوند. پشتیبانی از M4 روی کانال edge در حال تست است و در ادامه می‌آید. نصب‌کننده قبل از اینکه چیزی را تغییر دهد مک‌تان را بررسی می‌کند.
 
-روی هر مک Apple Silicon، از جمله M4 و جدیدتر، می‌توانید SigmaOS را در یک ماشین مجازی با [Try SigmaOS](https://github.com/omacom/try-sigmaos) اجرا کنید.
+روی هر مک Apple Silicon، از جمله M4 و جدیدتر، می‌توانید SigmaOS را در یک ماشین مجازی با [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) اجرا کنید.
 
 ### آنچه نیاز دارید
 

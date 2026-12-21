@@ -38,4 +38,4 @@ Ta preostali `[themename]` postane ime imenika teme, zato mora biti takšno, ki 
 
 Ne pozabite, da je po namestitvi iz repozitorija vsaka datoteka `.lua`, konfiguracija terminala ali `vscode.json`, ki jo tema vsebuje, zavržena, zato teme ne gradite okoli teh datotek.
 
-Svojo temo lahko dodate na [stran z dodatnimi temami](https://omarchy.org/themes/), tako da pošljete pull request v [repozitorij sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Svojo temo lahko dodate na [stran z dodatnimi temami](https://omarchy.org/themes/), tako da pošljete pull request v [repozitorij sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

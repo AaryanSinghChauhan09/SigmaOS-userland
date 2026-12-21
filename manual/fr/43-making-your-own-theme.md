@@ -38,4 +38,4 @@ Ce `[themename]` restant devient le nom de répertoire du thème, il doit donc �
 
 N'oubliez pas qu'une fois installé depuis un dépôt, tout fichier `.lua`, toute configuration de terminal ou tout `vscode.json` qu'il contient est écarté, alors ne construisez pas le thème autour de ces éléments.
 
-Vous pouvez faire ajouter votre thème à [la page des thèmes supplémentaires](https://omarchy.org/themes/) en envoyant une pull request au [dépôt sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Vous pouvez faire ajouter votre thème à [la page des thèmes supplémentaires](https://omarchy.org/themes/) en envoyant une pull request au [dépôt sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

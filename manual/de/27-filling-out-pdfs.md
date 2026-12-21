@@ -2,7 +2,7 @@
 
 SigmaOS wird mit einem netten, einfachen PDF-Viewer namens Document Viewer ausgeliefert. Das ist das Programm, das alle PDFs öffnet, auf die du einfach doppelklickst.
 
-Aber mit Document Viewer kannst du nur PDFs ausfüllen, die als Formulare eingerichtet wurden. Wenn du PDFs ausfüllen musst, bei denen das nicht der Fall ist, oder ein PDF unterschreiben musst, verwende [Signed](https://github.com/omacom/signed). Starte es über den App-Launcher (`Super + Space`) oder klicke mit der rechten Maustaste auf die Datei, wähle _Öffnen mit..._ und wähle Signed.
+Aber mit Document Viewer kannst du nur PDFs ausfüllen, die als Formulare eingerichtet wurden. Wenn du PDFs ausfüllen musst, bei denen das nicht der Fall ist, oder ein PDF unterschreiben musst, verwende [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Starte es über den App-Launcher (`Super + Space`) oder klicke mit der rechten Maustaste auf die Datei, wähle _Öffnen mit..._ und wähle Signed.
 
 Drücke `T`, um Text einzugeben, und `D`, um das heutige Datum einzufügen. Beides landet dort, wo sich dein Mauszeiger befindet. Ziehe alles, um es zu bewegen, ziehe an seiner Ecke, um es größer oder kleiner zu machen, und doppelklicke Text, um ihn zu ändern.
 

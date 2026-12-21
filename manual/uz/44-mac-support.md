@@ -20,7 +20,7 @@ U quyidagi Mac’larda ishlaydi:
 
 M4 va undan yangiroq Mac’lar hali qo‘llab-quvvatlanmaydi. M4 qo‘llab-quvvatlovi edge kanalida sinovdan o‘tmoqda va keyingi navbatda keladi. O‘rnatuvchi hech narsani o‘zgartirishidan oldin Mac’ingizni tekshiradi.
 
-Har qanday Apple Silicon Mac’da, jumladan M4 va undan yangiroqlarida ham, SigmaOS’ni [Try SigmaOS](https://github.com/omacom/try-sigmaos) bilan virtual mashinada ishga tushirishingiz mumkin.
+Har qanday Apple Silicon Mac’da, jumladan M4 va undan yangiroqlarida ham, SigmaOS’ni [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) bilan virtual mashinada ishga tushirishingiz mumkin.
 
 ### Nimalar kerak
 

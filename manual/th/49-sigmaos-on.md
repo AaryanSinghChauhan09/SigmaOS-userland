@@ -6,7 +6,7 @@ SigmaOS สำหรับ Apple Silicon ทำงานบน Mac ที่ใ�
 
 ### ลองใช้ SigmaOS บน Mac
 
-[ลองใช้ SigmaOS](https://github.com/omacom/try-sigmaos) รัน SigmaOS ในเครื่องเสมือนบน Mac ที่ใช้ Apple Silicon เครื่องใดก็ได้ที่ใช้ macOS 15 หรือใหม่กว่า โดยไม่ต้องแบ่งพาร์ติชันหรือติดตั้งอะไรควบคู่ไปกับ macOS เลย
+[ลองใช้ SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) รัน SigmaOS ในเครื่องเสมือนบน Mac ที่ใช้ Apple Silicon เครื่องใดก็ได้ที่ใช้ macOS 15 หรือใหม่กว่า โดยไม่ต้องแบ่งพาร์ติชันหรือติดตั้งอะไรควบคู่ไปกับ macOS เลย
 
 ### VirtualBox
 

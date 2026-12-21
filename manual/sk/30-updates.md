@@ -2,7 +2,7 @@
 
 SigmaOS a svoje balíčky udržiavate aktuálne cez _Update > SigmaOS_ v ponuke SigmaOS (`Super + Space`).
 
-Samotné SigmaOS sa inštaluje ako bežné balíčky pacman z [SigmaOS Package Repository](https://github.com/omacom-io/sigmaos-pkgs), takže aktualizácia nainštaluje [najnovšie vydanie SigmaOS](https://github.com/omacom/omarchy/releases), spustí všetky čakajúce migrácie, aby bol váš systém zosúladený s najnovšou verziou, a aktualizuje všetky systémové balíčky z [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) a [AUR](https://aur.mirror.sigmaos.org/) (ak máte nainštalované nejaké balíčky z AUR).
+Samotné SigmaOS sa inštaluje ako bežné balíčky pacman z [SigmaOS Package Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), takže aktualizácia nainštaluje [najnovšie vydanie SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), spustí všetky čakajúce migrácie, aby bol váš systém zosúladený s najnovšou verziou, a aktualizuje všetky systémové balíčky z [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) a [AUR](https://aur.mirror.sigmaos.org/) (ak máte nainštalované nejaké balíčky z AUR).
 
 Keď vyjdú nové vydania, napravo od vašich hodín sa objaví ikona kruhovej šípky. Kliknite na ňu a proces aktualizácie sa spustí.
 
@@ -10,7 +10,7 @@ Keď vyjdú nové vydania, napravo od vašich hodín sa objaví ikona kruhovej �
 
 ### Štyri kanály
 
-SigmaOS sa aktualizuje v štyroch kanáloch: stable, RC, edge a dev. Nové inštalácie začínajú na kanáli stable, ktorý sleduje [oficiálne vydania](https://github.com/omacom/omarchy/releases/), ako aj [stable SigmaOS Arch mirror](https://github.com/omacom-io/sigmaos-mirror), ktorý beží s mesačným oneskorením za najnovším, aby sme mohli zachytiť všetky nové nekompatibility, ktoré si vyžadujú zmeny konfigurácie, skôr než ľuďom spôsobia problémy.
+SigmaOS sa aktualizuje v štyroch kanáloch: stable, RC, edge a dev. Nové inštalácie začínajú na kanáli stable, ktorý sleduje [oficiálne vydania](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), ako aj [stable SigmaOS Arch mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror), ktorý beží s mesačným oneskorením za najnovším, aby sme mohli zachytiť všetky nové nekompatibility, ktoré si vyžadujú zmeny konfigurácie, skôr než ľuďom spôsobia problémy.
 
 Ak by ste však chceli pomôcť odhaliť tieto potenciálne problémy, môžete bežať na kanáli edge. Vaše balíčky SigmaOS tak budú sledovať najnovšie vývojové zostavy a budete môcť aktualizovať na najnovšie balíčky Arch hneď, ako budú k dispozícii. Mali by ste to robiť iba vtedy, ak máte skúsenosti s Linuxom a viete, ako obnoviť systém, ktorý má problémy.
 

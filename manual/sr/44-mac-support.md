@@ -20,7 +20,7 @@ SigmaOS за Apple Silicon је званично Omacom решење, први �
 
 M4 и новији Mac рачунари још нису подржани. Подршка за M4 се тестира на edge каналу и стиже следећа. Инсталер проверава ваш Mac пре него што било шта промени.
 
-На било ком Apple Silicon Mac-у, укључујући M4 и новије, можете покренути SigmaOS у виртуелној машини помоћу [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+На било ком Apple Silicon Mac-у, укључујући M4 и новије, можете покренути SigmaOS у виртуелној машини помоћу [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Шта вам је потребно
 

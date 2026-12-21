@@ -20,7 +20,7 @@ SigmaOS Mac පිළිබඳ දැනුම්දීමක් ලැබුණ
 
 M4 සහ ඊට නව Mac තවම සහාය නොදක්වයි. M4 සහාය edge channel එකේ පරීක්ෂා කරමින් පවතින අතර ඊළඟට පැමිණේ. ස්ථාපකය කිසිවක් වෙනස් කිරීමට පෙර ඔබේ Mac එක පරීක්ෂා කරයි.
 
-M4 සහ ඊට නව ඒවා ඇතුළුව ඕනෑම Apple Silicon Mac එකක, [Try SigmaOS](https://github.com/omacom/try-sigmaos) සමඟ අතථ්‍ය යන්ත්‍රයක SigmaOS ධාවනය කළ හැකිය.
+M4 සහ ඊට නව ඒවා ඇතුළුව ඕනෑම Apple Silicon Mac එකක, [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) සමඟ අතථ්‍ය යන්ත්‍රයක SigmaOS ධාවනය කළ හැකිය.
 
 ### ඔබට අවශ්‍ය දේ
 

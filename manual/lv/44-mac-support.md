@@ -20,7 +20,7 @@ Tas darbojas šajos Mac datoros:
 
 M4 un jaunāki Mac datori vēl netiek atbalstīti. M4 atbalsts tiek testēts edge kanālā un būs nākamais. Instalētājs pārbauda jūsu Mac, pirms tas kaut ko maina.
 
-Jebkurā Apple Silicon Mac datorā, tostarp M4 un jaunākos, jūs varat palaist SigmaOS virtuālajā mašīnā ar [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Jebkurā Apple Silicon Mac datorā, tostarp M4 un jaunākos, jūs varat palaist SigmaOS virtuālajā mašīnā ar [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Kas jums nepieciešams
 

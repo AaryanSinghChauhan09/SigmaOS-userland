@@ -38,4 +38,4 @@ SigmaOS این دو را از این راه از هم تشخیص می‌دهد �
 
 یادتان باشد که وقتی تمی از یک مخزن نصب شد، هر `.lua`، پیکربندی ترمینال یا `vscode.json` که همراهش باشد حذف می‌شود، پس تم را دور آن‌ها نسازید.
 
-می‌توانید با فرستادن یک pull request به [مخزن sigmaos-site](https://github.com/omacom-io/sigmaos-site) تمتان را به [صفحه تم‌های اضافه](https://omarchy.org/themes/) اضافه کنید.
+می‌توانید با فرستادن یک pull request به [مخزن sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site) تمتان را به [صفحه تم‌های اضافه](https://omarchy.org/themes/) اضافه کنید.

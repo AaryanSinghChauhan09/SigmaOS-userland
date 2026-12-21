@@ -6,7 +6,7 @@ SigmaOS ya Apple Silicon inafanya kazi kwenye Mac za M1, M2 na M3 na inasakinish
 
 ### Jaribu SigmaOS kwenye Mac
 
-[Jaribu SigmaOS](https://github.com/omacom/try-sigmaos) inaendesha SigmaOS katika mashine pepe kwenye Mac yoyote ya Apple Silicon yenye macOS 15 au mpya zaidi, bila chochote cha kugawa au kusakinisha pamoja na macOS.
+[Jaribu SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) inaendesha SigmaOS katika mashine pepe kwenye Mac yoyote ya Apple Silicon yenye macOS 15 au mpya zaidi, bila chochote cha kugawa au kusakinisha pamoja na macOS.
 
 ### VirtualBox
 

@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Tým sa spustia tie isté kontroly, ktoré shell vykonáva pri načítavaní: verzia schémy, povinné polia, id, ktoré nie je vyhradené, vstupné body, ktoré sú bezpečnými relatívnymi cestami a skutočne existujú, vstupný bod pre každý druh, ktorý si deklaroval, a žiadne symbolické odkazy kdekoľvek vnútri priečinka.
 
-Informácie o vývoji pluginov nájdeš v [referencii shellu](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) a v [katalógu pluginov prvej strany](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Informácie o vývoji pluginov nájdeš v [referencii shellu](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) a v [katalógu pluginov prvej strany](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Zdieľanie svojho pluginu so svetom
 

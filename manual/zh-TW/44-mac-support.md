@@ -20,7 +20,7 @@
 
 尚未支援 M4 及更新的 Mac。M4 支援正在 edge 頻道測試中，接下來就會推出。安裝程式會在變更任何內容之前先檢查你的 Mac。
 
-在任何 Apple Silicon Mac 上，包括 M4 及更新的機型，你都可以使用 [Try SigmaOS](https://github.com/omacom/try-sigmaos) 在虛擬機器中運行 SigmaOS。
+在任何 Apple Silicon Mac 上，包括 M4 及更新的機型，你都可以使用 [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) 在虛擬機器中運行 SigmaOS。
 
 ### 你需要的東西
 

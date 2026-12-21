@@ -24,7 +24,7 @@ Você abre o Obsidian com `Super + Shift + O`. Para usar a sincronização de te
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) é o aplicativo de escrita em Markdown simplíssimo do próprio SigmaOS. Sem cofres, sem plugins, só você e as palavras.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) é o aplicativo de escrita em Markdown simplíssimo do próprio SigmaOS. Sem cofres, sem plugins, só você e as palavras.
 
 Você abre o Omawrite com `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Você abre o LibreOffice pelo iniciador de aplicativos (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) é o aplicativo de apresentações simplíssimo do próprio SigmaOS. Sua apresentação é um único arquivo Markdown com as imagens e os vídeos ao lado dele: escreva cada slide abaixo de uma prévia ao vivo, arraste os slides para colocá-los em ordem e depois apresente em tela cheia ou exporte para PDF e PowerPoint. Ele até adota o seu tema do SigmaOS.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) é o aplicativo de apresentações simplíssimo do próprio SigmaOS. Sua apresentação é um único arquivo Markdown com as imagens e os vídeos ao lado dele: escreva cada slide abaixo de uma prévia ao vivo, arraste os slides para colocá-los em ordem e depois apresente em tela cheia ou exporte para PDF e PowerPoint. Ele até adota o seu tema do SigmaOS.
 
 Você abre o Hype pelo iniciador de aplicativos (`Super + Space`). Aperte `?` dentro dele para ver todos os atalhos.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) é a maneira simplíssima do próprio SigmaOS de assinar PDFs e preenchê-los. Coloque sua assinatura salva, um texto e a data de hoje em qualquer lugar de uma página e depois salve uma cópia assinada ao lado do original. Veja [Preenchendo PDFs](27-filling-out-pdfs.md) para saber como.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) é a maneira simplíssima do próprio SigmaOS de assinar PDFs e preenchê-los. Coloque sua assinatura salva, um texto e a data de hoje em qualquer lugar de uma página e depois salve uma cópia assinada ao lado do original. Veja [Preenchendo PDFs](27-filling-out-pdfs.md) para saber como.
 
 Você abre o Signed pelo iniciador de aplicativos (`Super + Space`), ou abre um PDF com ele pelo gerenciador de arquivos.
 
@@ -95,7 +95,7 @@ Você abre o Signal com `Super + Shift + G`. Ele não faz parte da instalação 
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) é o visualizador de imagens e reprodutor de mídia simplíssimo do próprio SigmaOS: uma janela para suas fotos, vídeos e músicas. Abra uma foto e as teclas de seta percorrem o resto da pasta dela, `N` e `P` fazem isso para qualquer coisa, e `Ctrl + M` mostra a pasta inteira como uma grade. Ele também mostra fotos HEIC, AVIF e JPEG XL, e retoma de onde você parou em qualquer coisa longa.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) é o visualizador de imagens e reprodutor de mídia simplíssimo do próprio SigmaOS: uma janela para suas fotos, vídeos e músicas. Abra uma foto e as teclas de seta percorrem o resto da pasta dela, `N` e `P` fazem isso para qualquer coisa, e `Ctrl + M` mostra a pasta inteira como uma grade. Ele também mostra fotos HEIC, AVIF e JPEG XL, e retoma de onde você parou em qualquer coisa longa.
 
 Aperte `F` para tela cheia, `E` para editar uma imagem no Omasnap ou cortar um vídeo no Omacut, `Ctrl + P` para imprimir uma imagem e `Delete` para mover um arquivo para a Lixeira (`Ctrl + Z` traz ele de volta). Aperte `?` dentro dele para ver todos os atalhos.
 
@@ -103,13 +103,13 @@ Você abre o Omaview como _Media Viewer_ pelo iniciador de aplicativos (`Super +
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) é o cortador de vídeo simplíssimo do próprio SigmaOS. Quando tudo que você precisa é cortar o começo e o fim de um clipe, ele ganha de abrir um editor de vídeo completo.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) é o cortador de vídeo simplíssimo do próprio SigmaOS. Quando tudo que você precisa é cortar o começo e o fim de um clipe, ele ganha de abrir um editor de vídeo completo.
 
 Você abre o Omacut pelo iniciador de aplicativos (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) é o gravador de webcam simplíssimo do próprio SigmaOS. Escolha sua câmera e seu microfone uma vez, depois aperte `Space` para gravar, e de novo para pausar e retomar a mesma tomada. Ele sempre grava na resolução mais alta da sua câmera, com um medidor de microfone ao vivo para você verificar seus níveis antes de começar.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) é o gravador de webcam simplíssimo do próprio SigmaOS. Escolha sua câmera e seu microfone uma vez, depois aperte `Space` para gravar, e de novo para pausar e retomar a mesma tomada. Ele sempre grava na resolução mais alta da sua câmera, com um medidor de microfone ao vivo para você verificar seus níveis antes de começar.
 
 Pare a tomada e ela abre na hora em um editor integrado. Clique duas vezes em um clipe para dividi-lo, arraste as alças para cortar cada trecho e remova as partes que você não quer. Depois salve como um MP4. Sua gravação original é mantida até você descartá-la, então você sempre pode voltar e cortar de outro jeito.
 

@@ -38,4 +38,4 @@ SigmaOS দুটিকে আলাদা করে বুঝতে পার�
 
 মনে রাখো যে একবার এটি একটি রিপো থেকে ইনস্টল করা হলে, এটি যে কোনো `.lua`, টার্মিনাল কনফিগ বা `vscode.json` সরবরাহ করে তা বাদ দেওয়া হয়, তাই থিমটিকে সেগুলির ওপর ভিত্তি করে তৈরি করো না।
 
-তুমি [অতিরিক্ত থিমের পৃষ্ঠায়](https://omarchy.org/themes/) তোমার থিম যোগ করাতে পারো [sigmaos-site রিপোতে](https://github.com/omacom-io/sigmaos-site) একটি pull request পাঠিয়ে।
+তুমি [অতিরিক্ত থিমের পৃষ্ঠায়](https://omarchy.org/themes/) তোমার থিম যোগ করাতে পারো [sigmaos-site রিপোতে](https://github.com/AaryanSinghChauhan09/SigmaOS-site) একটি pull request পাঠিয়ে।

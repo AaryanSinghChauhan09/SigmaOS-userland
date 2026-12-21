@@ -20,7 +20,7 @@ Działa na tych Macach:
 
 Maki z M4 i nowsze nie są jeszcze obsługiwane. Obsługa M4 jest testowana na kanale edge i pojawi się jako następna. Instalator sprawdza Twojego Maca, zanim cokolwiek zmieni.
 
-Na dowolnym Macu z Apple Silicon, w tym z M4 i nowszym, możesz uruchomić SigmaOS w maszynie wirtualnej za pomocą [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Na dowolnym Macu z Apple Silicon, w tym z M4 i nowszym, możesz uruchomić SigmaOS w maszynie wirtualnej za pomocą [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Czego potrzebujesz
 

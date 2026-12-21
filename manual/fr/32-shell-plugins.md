@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Cela exécute les mêmes vérifications que le shell fait au chargement : la version du schéma, les champs requis, un id qui n'est pas réservé, des points d'entrée qui sont des chemins relatifs sûrs et qui existent réellement, un point d'entrée pour chaque type que vous avez revendiqué, et aucun lien symbolique nulle part dans le dossier.
 
-Pour le développement de plugins, voir la [référence du shell](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) et le [catalogue des plugins maison](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Pour le développement de plugins, voir la [référence du shell](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) et le [catalogue des plugins maison](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Partager les vôtres avec le monde
 

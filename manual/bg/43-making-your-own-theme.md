@@ -38,4 +38,4 @@ SigmaOS различава двете по това дали темата има
 
 Не забравяйте, че щом е инсталирана от хранилище, всеки `.lua`, конфигурация за терминал или `vscode.json`, които тя доставя, се изпуска, така че не изграждайте темата около тях.
 
-Можете да добавите темата си към [страницата с допълнителни теми](https://omarchy.org/themes/), като изпратите pull request към [хранилището sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Можете да добавите темата си към [страницата с допълнителни теми](https://omarchy.org/themes/), като изпратите pull request към [хранилището sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

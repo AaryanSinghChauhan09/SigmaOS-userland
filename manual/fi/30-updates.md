@@ -2,7 +2,7 @@
 
 SigmaOS ja pakettisi pysyvät ajan tasalla SigmaOS-valikon kohdasta _Päivitys > SigmaOS_ (`Super + Space`).
 
-SigmaOS itsessään asennetaan tavallisina pacman-paketteina [SigmaOS-pakettivarastosta](https://github.com/omacom-io/sigmaos-pkgs), joten päivitys asentaa [uusimman SigmaOS-julkaisun](https://github.com/omacom/omarchy/releases), suorittaa kaikki odottavat migraatiot järjestelmäsi synkronoimiseksi uusimman version kanssa ja päivittää kaikki järjestelmäpaketit [SigmaOS Arch Mirrorista](https://github.com/omacom-io/sigmaos-mirror) ja [AUR](https://aur.mirror.sigmaos.org/)ista (jos olet asentanut AUR-paketteja).
+SigmaOS itsessään asennetaan tavallisina pacman-paketteina [SigmaOS-pakettivarastosta](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), joten päivitys asentaa [uusimman SigmaOS-julkaisun](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), suorittaa kaikki odottavat migraatiot järjestelmäsi synkronoimiseksi uusimman version kanssa ja päivittää kaikki järjestelmäpaketit [SigmaOS Arch Mirrorista](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ja [AUR](https://aur.mirror.sigmaos.org/)ista (jos olet asentanut AUR-paketteja).
 
 Kun uusia julkaisuja ilmestyy, kellosi oikealle puolelle ilmestyy ympyränuolikuvake. Napsauta sitä, niin päivitysprosessi käynnistyy.
 
@@ -10,7 +10,7 @@ Kun uusia julkaisuja ilmestyy, kellosi oikealle puolelle ilmestyy ympyränuoliku
 
 ### Neljä kanavaa
 
-SigmaOSa päivitetään neljällä kanavalla: stable, RC, edge ja dev. Uudet asennukset alkavat stable-kanavalla, joka seuraa [virallisia julkaisuja](https://github.com/omacom/omarchy/releases/) sekä [vakaata SigmaOS Arch -peiliä](https://github.com/omacom-io/sigmaos-mirror), joka kulkee kuukauden uusimman perässä, jotta voimme havaita kaikki uudet yhteensopimattomuudet, jotka vaativat asetusmuutoksia, ennen kuin ne aiheuttavat ongelmia ihmisille.
+SigmaOSa päivitetään neljällä kanavalla: stable, RC, edge ja dev. Uudet asennukset alkavat stable-kanavalla, joka seuraa [virallisia julkaisuja](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) sekä [vakaata SigmaOS Arch -peiliä](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror), joka kulkee kuukauden uusimman perässä, jotta voimme havaita kaikki uudet yhteensopimattomuudet, jotka vaativat asetusmuutoksia, ennen kuin ne aiheuttavat ongelmia ihmisille.
 
 Mutta jos haluat auttaa havaitsemaan nämä mahdolliset ongelmat, voit käyttää edge-kanavaa. Se pitää SigmaOS-pakettisi seuraamassa uusimpia kehitysversioita ja antaa sinun päivittää uusimpiin Arch-paketteihin heti, kun ne ovat saatavilla. Tee näin vain, jos olet kokenut Linux-käyttäjä ja tiedät, miten ongelmiin joutunut järjestelmä palautetaan.
 

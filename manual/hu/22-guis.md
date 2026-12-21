@@ -24,7 +24,7 @@ Az Obsidiant a `Super + Shift + O` billentyűkombinációval indítod. A téma s
 
 ## Omawrite
 
-Az [Omawrite](https://github.com/omacom-io/omawrite) az SigmaOS saját, pofonegyszerű Markdown-író alkalmazása. Nincsenek vaultok, nincsenek bővítmények, csak te és a szavak.
+Az [Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) az SigmaOS saját, pofonegyszerű Markdown-író alkalmazása. Nincsenek vaultok, nincsenek bővítmények, csak te és a szavak.
 
 Az Omawrite-ot a `Super + Shift + W` billentyűkombinációval indítod.
 
@@ -65,13 +65,13 @@ A LibreOffice-t az alkalmazásindítón keresztül indítod (`Super + Space`).
 
 ## Hype
 
-A [Hype](https://github.com/omacom/hype) az SigmaOS saját, pofonegyszerű prezentációs alkalmazása. A prezentációd egyetlen Markdown-fájl, mellette a képeivel és videóival: minden diát élő előnézet alatt írsz meg, a diákat sorrendbe húzod, majd teljes képernyőn prezentálsz, vagy PDF-be és PowerPointba exportálsz. Még az SigmaOS-témádat is átveszi.
+A [Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) az SigmaOS saját, pofonegyszerű prezentációs alkalmazása. A prezentációd egyetlen Markdown-fájl, mellette a képeivel és videóival: minden diát élő előnézet alatt írsz meg, a diákat sorrendbe húzod, majd teljes képernyőn prezentálsz, vagy PDF-be és PowerPointba exportálsz. Még az SigmaOS-témádat is átveszi.
 
 A Hype-ot az alkalmazásindítón keresztül indítod (`Super + Space`). Nyomd meg a `?` billentyűt benne az összes billentyűparancs megtekintéséhez.
 
 ## Signed
 
-A [Signed](https://github.com/omacom/signed) az SigmaOS saját, pofonegyszerű módja PDF-ek aláírására és kitöltésére. Helyezd el a mentett aláírásodat, szöveget és a mai dátumot bárhová egy oldalon, majd ments egy aláírt példányt az eredeti mellé. A módját lásd itt: [PDF-ek kitöltése](27-filling-out-pdfs.md).
+A [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) az SigmaOS saját, pofonegyszerű módja PDF-ek aláírására és kitöltésére. Helyezd el a mentett aláírásodat, szöveget és a mai dátumot bárhová egy oldalon, majd ments egy aláírt példányt az eredeti mellé. A módját lásd itt: [PDF-ek kitöltése](27-filling-out-pdfs.md).
 
 A Signedet az alkalmazásindítón keresztül indítod (`Super + Space`), vagy megnyithatsz vele egy PDF-et a fájlkezelőből.
 
@@ -95,7 +95,7 @@ A Signalt a `Super + Shift + G` billentyűkombinációval indítod. Nem része a
 
 ## Omaview
 
-Az [Omaview](https://github.com/omacom/omaview) az SigmaOS saját, pofonegyszerű képmegjelenítője és médialejátszója: egyetlen ablak a fotóidhoz, videóidhoz és zenéidhez. Nyiss meg egy fotót, és a nyílbillentyűk léptetnek a mappája többi eleme között, az `N` és a `P` ugyanezt teszi bármivel, a `Ctrl + M` pedig az egész mappát rácsként mutatja. HEIC, AVIF és JPEG XL fotókat is megjelenít, és folytatja, ahol abbahagytad bármi hosszút.
+Az [Omaview](https://github.com/AaryanSinghChauhan09/omaview) az SigmaOS saját, pofonegyszerű képmegjelenítője és médialejátszója: egyetlen ablak a fotóidhoz, videóidhoz és zenéidhez. Nyiss meg egy fotót, és a nyílbillentyűk léptetnek a mappája többi eleme között, az `N` és a `P` ugyanezt teszi bármivel, a `Ctrl + M` pedig az egész mappát rácsként mutatja. HEIC, AVIF és JPEG XL fotókat is megjelenít, és folytatja, ahol abbahagytad bármi hosszút.
 
 Nyomd meg az `F` billentyűt a teljes képernyőhöz, az `E` billentyűt egy kép szerkesztéséhez az Omasnapben vagy egy videó vágásához az Omacutban, a `Ctrl + P` billentyűkombinációt egy kép nyomtatásához, a `Delete` billentyűt pedig egy fájl Kukába mozgatásához (a `Ctrl + Z` visszahozza). Nyomd meg a `?` billentyűt benne az összes billentyűparancs megtekintéséhez.
 
@@ -103,13 +103,13 @@ Az Omaview-t _Media Viewer_ néven indítod az alkalmazásindítón keresztül (
 
 ## Omacut
 
-Az [Omacut](https://github.com/omacom-io/omacut) az SigmaOS saját, pofonegyszerű videóvágója. Amikor csak egy klip elejét és végét kell levágnod, jobb, mint elindítani egy teljes videószerkesztőt.
+Az [Omacut](https://github.com/AaryanSinghChauhan09/omacut) az SigmaOS saját, pofonegyszerű videóvágója. Amikor csak egy klip elejét és végét kell levágnod, jobb, mint elindítani egy teljes videószerkesztőt.
 
 Az Omacutot az alkalmazásindítón keresztül indítod (`Super + Space`).
 
 ## Monologue
 
-A [Monologue](https://github.com/omacom/monologue) az SigmaOS saját, pofonegyszerű webkamerás felvevője. Válaszd ki egyszer a kamerádat és a mikrofonodat, majd nyomd meg a `Space` billentyűt a felvételhez, és újra a szüneteltetéshez és ugyanazon felvétel folytatásához. Mindig a kamerád legmagasabb felbontásában rögzít, élő mikrofonszintmérővel, hogy indulás előtt ellenőrizhesd a szinteket.
+A [Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) az SigmaOS saját, pofonegyszerű webkamerás felvevője. Válaszd ki egyszer a kamerádat és a mikrofonodat, majd nyomd meg a `Space` billentyűt a felvételhez, és újra a szüneteltetéshez és ugyanazon felvétel folytatásához. Mindig a kamerád legmagasabb felbontásában rögzít, élő mikrofonszintmérővel, hogy indulás előtt ellenőrizhesd a szinteket.
 
 Állítsd le a felvételt, és azonnal megnyílik egy beépített szerkesztőben. Kattints duplán egy klipre a felosztásához, húzd a fogantyúkat az egyes darabok vágásához, és távolítsd el azokat a részeket, amelyeket nem akarsz. Ezután mentsd el MP4-ként. Az eredeti felvételed megmarad, amíg el nem veted, így mindig visszatérhetsz és máshogy vághatod meg.
 

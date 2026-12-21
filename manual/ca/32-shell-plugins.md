@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Això executa les mateixes comprovacions que fa l'intèrpret en carregar: la versió de l'esquema, els camps obligatoris, un identificador que no sigui reservat, punts d'entrada que siguin rutes relatives segures i que existeixin de debò, un punt d'entrada per a cada mena que hagis reclamat i cap enllaç simbòlic enlloc dins de la carpeta.
 
-Per al desenvolupament de connectors, consulta la [referència de l'intèrpret](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) i el [catàleg de connectors oficials](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Per al desenvolupament de connectors, consulta la [referència de l'intèrpret](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) i el [catàleg de connectors oficials](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Compartir el teu amb el món
 

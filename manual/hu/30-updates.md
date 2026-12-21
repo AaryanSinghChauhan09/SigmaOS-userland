@@ -2,7 +2,7 @@
 
 Az SigmaOS és a csomagjaid az SigmaOS menüben (`Super + Space`) található _Update > SigmaOS_ ponttal tarthatók naprakészen.
 
-Az SigmaOS maga hagyományos pacman csomagokként települ az [SigmaOS Package Repository](https://github.com/omacom-io/sigmaos-pkgs) tárolóból, így egy frissítés telepíti [a legújabb SigmaOS kiadást](https://github.com/omacom/omarchy/releases), lefuttat minden függőben lévő migrációt, hogy a rendszered összhangba kerüljön a legújabbal, és frissíti az összes rendszer-csomagot az [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) tükörről és az [AUR](https://aur.mirror.sigmaos.org/) tárolóból (ha telepítettél bármilyen AUR csomagot).
+Az SigmaOS maga hagyományos pacman csomagokként települ az [SigmaOS Package Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) tárolóból, így egy frissítés telepíti [a legújabb SigmaOS kiadást](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), lefuttat minden függőben lévő migrációt, hogy a rendszered összhangba kerüljön a legújabbal, és frissíti az összes rendszer-csomagot az [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) tükörről és az [AUR](https://aur.mirror.sigmaos.org/) tárolóból (ha telepítettél bármilyen AUR csomagot).
 
 Amikor új kiadások jelennek meg, egy kör alakú nyíl ikon jelenik meg az órádtól jobbra. Kattints rá, és a frissítési folyamat elindul.
 
@@ -10,7 +10,7 @@ Amikor új kiadások jelennek meg, egy kör alakú nyíl ikon jelenik meg az ór
 
 ### Négy csatorna
 
-Az SigmaOS négy csatornán keresztül frissül: stable, RC, edge és dev. Az új telepítések a stable csatornán indulnak, amely a [hivatalos kiadásokat](https://github.com/omacom/omarchy/releases/) követi, valamint a [stable SigmaOS Arch mirror](https://github.com/omacom-io/sigmaos-mirror) tükröt, amely egy hónappal lemarad a legújabbtól, így még azelőtt elkaphatunk minden új inkompatibilitást, amely konfigurációs változtatásokat igényel, mielőtt problémát okozna az embereknek.
+Az SigmaOS négy csatornán keresztül frissül: stable, RC, edge és dev. Az új telepítések a stable csatornán indulnak, amely a [hivatalos kiadásokat](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) követi, valamint a [stable SigmaOS Arch mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) tükröt, amely egy hónappal lemarad a legújabbtól, így még azelőtt elkaphatunk minden új inkompatibilitást, amely konfigurációs változtatásokat igényel, mielőtt problémát okozna az embereknek.
 
 De ha szeretnél segíteni ezeknek a lehetséges problémáknak a kiszúrásában, futhatsz az edge csatornán. Ez az SigmaOS csomagjaidat a legújabb fejlesztői buildek követésén tartja, és lehetővé teszi, hogy a legújabb Arch csomagokra frissíts, amint elérhetővé válnak. Csak akkor tedd ezt, ha tapasztalt Linux-felhasználó vagy, és tudod, hogyan kell helyreállítani egy problémás rendszert.
 

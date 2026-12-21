@@ -2,7 +2,7 @@
 
 SigmaOS in tvoje pakete posodabljaš prek _Posodobitev > SigmaOS_ v meniju SigmaOS (`Super + Space`).
 
-Sam SigmaOS je nameščen kot običajni paketi pacman iz [repozitorija paketov SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), zato posodobitev namesti [najnovejšo izdajo SigmaOS](https://github.com/omacom/omarchy/releases), zažene vse čakajoče migracije, da tvoj sistem uskladi z najnovejšo različico, in posodobi vse sistemske pakete iz [zrcala SigmaOS Arch](https://github.com/omacom-io/sigmaos-mirror) in [AUR](https://aur.mirror.sigmaos.org/) (če si namestil kakšne pakete AUR).
+Sam SigmaOS je nameščen kot običajni paketi pacman iz [repozitorija paketov SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), zato posodobitev namesti [najnovejšo izdajo SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), zažene vse čakajoče migracije, da tvoj sistem uskladi z najnovejšo različico, in posodobi vse sistemske pakete iz [zrcala SigmaOS Arch](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) in [AUR](https://aur.mirror.sigmaos.org/) (če si namestil kakšne pakete AUR).
 
 Ko izidejo nove izdaje, se bo desno od tvoje ure prikazala ikona krožne puščice. Klikni jo in postopek posodobitve se bo začel.
 
@@ -10,7 +10,7 @@ Ko izidejo nove izdaje, se bo desno od tvoje ure prikazala ikona krožne pušči
 
 ### Štirje kanali
 
-SigmaOS se posodablja po štirih kanalih: stable, RC, edge in dev. Nove namestitve se začnejo na kanalu stable, ki sledi [uradnim izdajam](https://github.com/omacom/omarchy/releases/) ter [stabilnemu zrcalu SigmaOS Arch](https://github.com/omacom-io/sigmaos-mirror), ki za najnovejšo različico zaostaja en mesec, da lahko ujamemo morebitne nove nezdružljivosti, ki zahtevajo spremembe konfiguracije, preden ljudem povzročijo težave.
+SigmaOS se posodablja po štirih kanalih: stable, RC, edge in dev. Nove namestitve se začnejo na kanalu stable, ki sledi [uradnim izdajam](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) ter [stabilnemu zrcalu SigmaOS Arch](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror), ki za najnovejšo različico zaostaja en mesec, da lahko ujamemo morebitne nove nezdružljivosti, ki zahtevajo spremembe konfiguracije, preden ljudem povzročijo težave.
 
 Če pa želiš pomagati odkriti te morebitne težave, lahko uporabljaš kanal edge. Tako bodo tvoji paketi SigmaOS sledili najnovejšim razvojnim gradnjam, pakete Arch pa boš lahko posodobil na najnovejše takoj, ko bodo na voljo. To naredi le, če imaš izkušnje z Linuxom in znaš obnoviti sistem, ki ima težave.
 

@@ -6,7 +6,7 @@ Apple Silicon용 SigmaOS는 M1, M2, M3 Mac에서 실행되며 macOS 옆에 설�
 
 ### Mac에서 SigmaOS 체험하기
 
-[SigmaOS 체험하기](https://github.com/omacom/try-sigmaos)는 macOS 15 이상을 실행하는 모든 Apple Silicon Mac의 가상 머신에서 SigmaOS를 실행하므로, 파티션을 나누거나 macOS 옆에 설치할 필요가 없습니다.
+[SigmaOS 체험하기](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm)는 macOS 15 이상을 실행하는 모든 Apple Silicon Mac의 가상 머신에서 SigmaOS를 실행하므로, 파티션을 나누거나 macOS 옆에 설치할 필요가 없습니다.
 
 ### VirtualBox
 

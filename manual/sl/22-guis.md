@@ -24,7 +24,7 @@ Obsidian zaženeš s `Super + Shift + O`. Za uporabo sinhronizacije tem moraš v
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) je SigmaOSjeva lastna izjemno preprosta aplikacija za pisanje v Markdownu. Brez trezorjev, brez vtičnikov, samo ti in besede.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) je SigmaOSjeva lastna izjemno preprosta aplikacija za pisanje v Markdownu. Brez trezorjev, brez vtičnikov, samo ti in besede.
 
 Omawrite zaženeš s `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ LibreOffice zaženeš prek zaganjalnika aplikacij (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) je SigmaOSjeva lastna izjemno preprosta aplikacija za predstavitve. Tvoja predstavitev je ena sama datoteka Markdown, ob njej pa so njene slike in videi: vsak diapozitiv napiši pod predogledom v živo, diapozitive povleci v vrstni red, nato predstavljaj čez cel zaslon ali izvozi v PDF in PowerPoint. Prevzame celo tvojo temo SigmaOS.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) je SigmaOSjeva lastna izjemno preprosta aplikacija za predstavitve. Tvoja predstavitev je ena sama datoteka Markdown, ob njej pa so njene slike in videi: vsak diapozitiv napiši pod predogledom v živo, diapozitive povleci v vrstni red, nato predstavljaj čez cel zaslon ali izvozi v PDF in PowerPoint. Prevzame celo tvojo temo SigmaOS.
 
 Hype zaženeš prek zaganjalnika aplikacij (`Super + Space`). V njem pritisni `?`, da vidiš vse bližnjice.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) je SigmaOSjev lastni izjemno preprost način za podpisovanje dokumentov PDF in njihovo izpolnjevanje. Svoj shranjeni podpis, besedilo in današnji datum postavi kamor koli na stran, nato shrani podpisano kopijo ob izvirnik. Kako to gre, glej [Izpolnjevanje dokumentov PDF](27-filling-out-pdfs.md).
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) je SigmaOSjev lastni izjemno preprost način za podpisovanje dokumentov PDF in njihovo izpolnjevanje. Svoj shranjeni podpis, besedilo in današnji datum postavi kamor koli na stran, nato shrani podpisano kopijo ob izvirnik. Kako to gre, glej [Izpolnjevanje dokumentov PDF](27-filling-out-pdfs.md).
 
 Signed zaženeš prek zaganjalnika aplikacij (`Super + Space`) ali z njim odpreš PDF iz upravitelja datotek.
 
@@ -95,7 +95,7 @@ Signal zaženeš s `Super + Shift + G`. Ni del osnovne namestitve, zato ti bo Si
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) je SigmaOSjev lastni izjemno preprost pregledovalnik slik in predvajalnik medijev: eno okno za tvoje fotografije, videe in glasbo. Odpri fotografijo in puščične tipke te pomikajo po preostalih datotekah v njeni mapi, `N` in `P` to naredita za kar koli, `Ctrl + M` pa pokaže celotno mapo kot mrežo. Pokaže tudi fotografije HEIC, AVIF in JPEG XL ter nadaljuje tam, kjer si končal pri čem dolgem.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) je SigmaOSjev lastni izjemno preprost pregledovalnik slik in predvajalnik medijev: eno okno za tvoje fotografije, videe in glasbo. Odpri fotografijo in puščične tipke te pomikajo po preostalih datotekah v njeni mapi, `N` in `P` to naredita za kar koli, `Ctrl + M` pa pokaže celotno mapo kot mrežo. Pokaže tudi fotografije HEIC, AVIF in JPEG XL ter nadaljuje tam, kjer si končal pri čem dolgem.
 
 Pritisni `F` za celozaslonski način, `E` za urejanje slike v Omasnap ali obrezovanje videa v Omacut, `Ctrl + P` za tiskanje slike in `Delete`, da datoteko premakneš v Trash (`Ctrl + Z` jo vrne nazaj). V njem pritisni `?`, da vidiš vse bližnjice.
 
@@ -103,13 +103,13 @@ Omaview zaženeš kot _Media Viewer_ prek zaganjalnika aplikacij (`Super + Space
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) je SigmaOSjev lastni izjemno preprost obrezovalnik videov. Kadar potrebuješ le odrezati začetek in konec posnetka, premaga zaganjanje polnega urejevalnika videov.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) je SigmaOSjev lastni izjemno preprost obrezovalnik videov. Kadar potrebuješ le odrezati začetek in konec posnetka, premaga zaganjanje polnega urejevalnika videov.
 
 Omacut zaženeš prek zaganjalnika aplikacij (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) je SigmaOSjev lastni izjemno preprost snemalnik s spletno kamero. Enkrat izberi kamero in mikrofon, nato pritisni `Space` za snemanje in znova za premor ter nadaljevanje istega posnetka. Vedno snema v najvišji ločljivosti tvoje kamere, z merilnikom mikrofona v živo, da lahko pred začetkom preveriš svoje ravni.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) je SigmaOSjev lastni izjemno preprost snemalnik s spletno kamero. Enkrat izberi kamero in mikrofon, nato pritisni `Space` za snemanje in znova za premor ter nadaljevanje istega posnetka. Vedno snema v najvišji ločljivosti tvoje kamere, z merilnikom mikrofona v živo, da lahko pred začetkom preveriš svoje ravni.
 
 Ustavi posnetek in takoj se odpre v vgrajenem urejevalniku. Dvoklikni posnetek, da ga razdeliš, povleci ročice, da obrežeš vsak kos, in odstrani dele, ki jih nočeš. Nato ga shrani kot MP4. Tvoj izvirni posnetek se hrani, dokler ga ne zavržeš, zato se lahko vedno vrneš in ga odrežeš drugače.
 

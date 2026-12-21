@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Se ajaa samat tarkistukset, jotka shell tekee latausaikana: skeemaversion, vaaditut kentät, id:n, joka ei ole varattu, aloituspisteet, jotka ovat turvallisia suhteellisia polkuja ja oikeasti olemassa, aloituspisteen jokaiselle lajille, jonka väitit, eikä symbolisia linkkejä missään kansion sisällä.
 
-Lisäosakehitykseen katso [shell-viite](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) ja [ensimmäisen osapuolen lisäosaluettelo](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Lisäosakehitykseen katso [shell-viite](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) ja [ensimmäisen osapuolen lisäosaluettelo](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Omasi jakaminen maailmalle
 

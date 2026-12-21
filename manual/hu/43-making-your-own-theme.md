@@ -38,4 +38,4 @@ Ez a megmaradó `[themename]` lesz a téma könyvtárneve, így olyannak kell le
 
 Ne feledd, hogy amint repóból telepítik, minden `.lua` fájl, terminálkonfiguráció vagy `vscode.json`, amelyet a téma magával hoz, el lesz dobva, ezért ne ezek köré építsd a témát.
 
-Felveheted a témádat [az extra témák oldalára](https://omarchy.org/themes/), ha pull requestet küldesz [az sigmaos-site repóba](https://github.com/omacom-io/sigmaos-site).
+Felveheted a témádat [az extra témák oldalára](https://omarchy.org/themes/), ha pull requestet küldesz [az sigmaos-site repóba](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

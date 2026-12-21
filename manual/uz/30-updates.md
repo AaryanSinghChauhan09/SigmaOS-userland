@@ -2,7 +2,7 @@
 
 SigmaOS va paketlaringiz SigmaOS menyusidagi _Yangilash > SigmaOS_ (`Super + Space`) orqali yangilab turiladi.
 
-SigmaOS ning o'zi [SigmaOS paketlar ombori](https://github.com/omacom-io/sigmaos-pkgs) dan oddiy pacman paketlari sifatida o'rnatiladi, shuning uchun yangilanish [eng so'nggi SigmaOS relizi](https://github.com/omacom/omarchy/releases) ni o'rnatadi, tizimingizni eng so'nggisi bilan sinxron holatga keltirish uchun kutilayotgan barcha migratsiyalarni ishga tushiradi va [SigmaOS Arch oynasi](https://github.com/omacom-io/sigmaos-mirror) hamda [AUR](https://aur.mirror.sigmaos.org/) dan barcha tizim paketlarini yangilaydi (agar biron-bir AUR paketlarini o'rnatgan bo'lsangiz).
+SigmaOS ning o'zi [SigmaOS paketlar ombori](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) dan oddiy pacman paketlari sifatida o'rnatiladi, shuning uchun yangilanish [eng so'nggi SigmaOS relizi](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases) ni o'rnatadi, tizimingizni eng so'nggisi bilan sinxron holatga keltirish uchun kutilayotgan barcha migratsiyalarni ishga tushiradi va [SigmaOS Arch oynasi](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) hamda [AUR](https://aur.mirror.sigmaos.org/) dan barcha tizim paketlarini yangilaydi (agar biron-bir AUR paketlarini o'rnatgan bo'lsangiz).
 
 Yangi relizlar chiqqanda, soatingizning o'ng tomonida doiraviy strelka belgisi paydo bo'ladi. Uni bosing va yangilanish jarayoni boshlanadi.
 
@@ -10,7 +10,7 @@ Yangi relizlar chiqqanda, soatingizning o'ng tomonida doiraviy strelka belgisi p
 
 ### To'rtta kanal
 
-SigmaOS to'rtta kanal bo'ylab yangilanadi: stable, RC, edge va dev. Yangi o'rnatishlar stable kanalidan boshlanadi, u [rasmiy relizlar](https://github.com/omacom/omarchy/releases/) ni, shuningdek eng so'nggisidan bir oy orqada qoladigan [barqaror SigmaOS Arch oynasi](https://github.com/omacom-io/sigmaos-mirror) ni kuzatib boradi, shunda biz konfiguratsiya o'zgarishlarini talab qiladigan har qanday yangi nomuvofiqliklarni odamlarga muammo tug'dirishidan oldin aniqlay olamiz.
+SigmaOS to'rtta kanal bo'ylab yangilanadi: stable, RC, edge va dev. Yangi o'rnatishlar stable kanalidan boshlanadi, u [rasmiy relizlar](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) ni, shuningdek eng so'nggisidan bir oy orqada qoladigan [barqaror SigmaOS Arch oynasi](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ni kuzatib boradi, shunda biz konfiguratsiya o'zgarishlarini talab qiladigan har qanday yangi nomuvofiqliklarni odamlarga muammo tug'dirishidan oldin aniqlay olamiz.
 
 Lekin agar siz ana shu ehtimoliy muammolarni aniqlashga yordam bermoqchi bo'lsangiz, edge kanalida ishlashingiz mumkin. Bu sizning SigmaOS paketlaringiz eng so'nggi ishlab chiqish yig'ilishlarini kuzatishda davom etishini ta'minlaydi va eng so'nggi Arch paketlari mavjud bo'lishi bilanoq ularni yangilash imkonini beradi. Buni faqat Linux bilan tajribangiz bo'lsa va muammoga duch kelgan tizimni qanday tiklashni bilsangizgina qilishingiz kerak.
 

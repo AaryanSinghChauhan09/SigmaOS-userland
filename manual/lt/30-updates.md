@@ -2,7 +2,7 @@
 
 SigmaOS ir jūsų paketai atnaujinami per _Atnaujinti > SigmaOS_ SigmaOS meniu (`Super + Space`).
 
-SigmaOS pati įdiegiama kaip įprasti pacman paketai iš [SigmaOS paketų saugyklos](https://github.com/omacom-io/sigmaos-pkgs), todėl atnaujinimas įdiegia [naujausią SigmaOS leidimą](https://github.com/omacom/omarchy/releases), paleidžia visas laukiančias migracijas, kad jūsų sistema atitiktų naujausią versiją, ir atnaujina visus sistemos paketus iš [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) ir [AUR](https://aur.mirror.sigmaos.org/) (jei esate įdiegę kokių nors AUR paketų).
+SigmaOS pati įdiegiama kaip įprasti pacman paketai iš [SigmaOS paketų saugyklos](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), todėl atnaujinimas įdiegia [naujausią SigmaOS leidimą](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), paleidžia visas laukiančias migracijas, kad jūsų sistema atitiktų naujausią versiją, ir atnaujina visus sistemos paketus iš [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ir [AUR](https://aur.mirror.sigmaos.org/) (jei esate įdiegę kokių nors AUR paketų).
 
 Kai pasirodo nauji leidimai, laikrodžio dešinėje atsiras apskritos rodyklės piktograma. Spustelėkite ją ir atnaujinimo procesas prasidės.
 
@@ -10,7 +10,7 @@ Kai pasirodo nauji leidimai, laikrodžio dešinėje atsiras apskritos rodyklės 
 
 ### Keturi kanalai
 
-SigmaOS atnaujinama keturiais kanalais: stable, RC, edge ir dev. Nauji diegimai prasideda stable kanale, kuris seka [oficialius leidimus](https://github.com/omacom/omarchy/releases/), taip pat stabilų [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror), kuris veikia vienu mėnesiu atsilikęs nuo naujausios versijos, kad galėtume pastebėti visus naujus nesuderinamumus, kuriems reikia konfigūracijos pakeitimų, kol jie dar nesukėlė problemų žmonėms.
+SigmaOS atnaujinama keturiais kanalais: stable, RC, edge ir dev. Nauji diegimai prasideda stable kanale, kuris seka [oficialius leidimus](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), taip pat stabilų [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror), kuris veikia vienu mėnesiu atsilikęs nuo naujausios versijos, kad galėtume pastebėti visus naujus nesuderinamumus, kuriems reikia konfigūracijos pakeitimų, kol jie dar nesukėlė problemų žmonėms.
 
 Bet jei norite padėti pastebėti tas galimas problemas, galite naudoti edge kanalą. Tada jūsų SigmaOS paketai seks naujausias kūrimo versijas ir galėsite atnaujinti į naujausius Arch paketus, vos tik jie pasirodys. Tai darykite tik jei esate patyrę su Linux ir mokate atkurti problemų turinčią sistemą.
 

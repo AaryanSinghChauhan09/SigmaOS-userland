@@ -2,7 +2,7 @@
 
 يتم تحديث SigmaOS وحزمك باستمرار عبر _التحديث > SigmaOS_ في قائمة SigmaOS (`Super + Space`).
 
-يتم تثبيت SigmaOS نفسه كحزم pacman عادية من [مستودع حزم SigmaOS](https://github.com/omacom-io/sigmaos-pkgs)، لذا يثبّت التحديث [أحدث إصدار من SigmaOS](https://github.com/omacom/omarchy/releases)، ويشغّل أي عمليات ترحيل معلّقة لمزامنة نظامك مع الأحدث، ويحدّث جميع حزم النظام من [مرآة SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) و[AUR](https://aur.mirror.sigmaos.org/) (إذا كنت قد ثبّت أي حزم AUR).
+يتم تثبيت SigmaOS نفسه كحزم pacman عادية من [مستودع حزم SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs)، لذا يثبّت التحديث [أحدث إصدار من SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)، ويشغّل أي عمليات ترحيل معلّقة لمزامنة نظامك مع الأحدث، ويحدّث جميع حزم النظام من [مرآة SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) و[AUR](https://aur.mirror.sigmaos.org/) (إذا كنت قد ثبّت أي حزم AUR).
 
 عند صدور إصدارات جديدة، ستظهر أيقونة سهم دائري إلى يمين ساعتك. انقر عليها وستبدأ عملية التحديث.
 
@@ -10,7 +10,7 @@
 
 ### أربع قنوات
 
-يتم تحديث SigmaOS عبر أربع قنوات: stable وRC وedge وdev. تبدأ عمليات التثبيت الجديدة على قناة stable، التي تتبع [الإصدارات الرسمية](https://github.com/omacom/omarchy/releases/)، بالإضافة إلى [مرآة SigmaOS Arch المستقرة](https://github.com/omacom-io/sigmaos-mirror) التي تتأخر بشهر واحد عن الأحدث، حتى نتمكن من اكتشاف أي حالات عدم توافق جديدة تتطلب تغييرات في الإعدادات قبل أن تسبب مشاكل للناس.
+يتم تحديث SigmaOS عبر أربع قنوات: stable وRC وedge وdev. تبدأ عمليات التثبيت الجديدة على قناة stable، التي تتبع [الإصدارات الرسمية](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/)، بالإضافة إلى [مرآة SigmaOS Arch المستقرة](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) التي تتأخر بشهر واحد عن الأحدث، حتى نتمكن من اكتشاف أي حالات عدم توافق جديدة تتطلب تغييرات في الإعدادات قبل أن تسبب مشاكل للناس.
 
 لكن إذا أردت المساعدة في اكتشاف تلك المشكلات المحتملة، فيمكنك التشغيل على قناة edge. سيجعل ذلك حزم SigmaOS تتبع أحدث بنيات التطوير، ويسمح لك بالتحديث إلى أحدث حزم Arch بمجرد توفرها. لا تفعل ذلك إلا إذا كنت متمرسًا في Linux، وتعرف كيفية استعادة نظام واجه مشاكل.
 

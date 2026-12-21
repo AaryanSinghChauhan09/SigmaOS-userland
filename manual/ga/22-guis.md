@@ -24,7 +24,7 @@ Tosaíonn tú Obsidian le `Super + Shift + O`. Chun sioncronú téamaí a úsái
 
 ## Omawrite
 
-Is é [Omawrite](https://github.com/omacom-io/omawrite) aip scríbhneoireachta Markdown féin SigmaOS atá fíorshimplí. Gan bhoghtaí, gan bhreiseáin, díreach tusa agus na focail.
+Is é [Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) aip scríbhneoireachta Markdown féin SigmaOS atá fíorshimplí. Gan bhoghtaí, gan bhreiseáin, díreach tusa agus na focail.
 
 Tosaíonn tú Omawrite le `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Tosaíonn tú LibreOffice tríd an tosaitheoir feidhmchlár (`Super + Space`).
 
 ## Hype
 
-Is é [Hype](https://github.com/omacom/hype) aip cur i láthair féin SigmaOS atá fíorshimplí. Is comhad Markdown amháin é do dheic agus a íomhánna agus a fhíseáin in aice leis: scríobh gach sleamhnán faoi réamhamharc beo, tarraing sleamhnáin in ord, ansin cuir i láthair ar lánscáileán é nó easpórtáil go PDF agus PowerPoint é. Glacann sé fiú le do théama SigmaOS.
+Is é [Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) aip cur i láthair féin SigmaOS atá fíorshimplí. Is comhad Markdown amháin é do dheic agus a íomhánna agus a fhíseáin in aice leis: scríobh gach sleamhnán faoi réamhamharc beo, tarraing sleamhnáin in ord, ansin cuir i láthair ar lánscáileán é nó easpórtáil go PDF agus PowerPoint é. Glacann sé fiú le do théama SigmaOS.
 
 Tosaíonn tú Hype tríd an tosaitheoir feidhmchlár (`Super + Space`). Brúigh `?` istigh ann chun gach aicearra a fheiceáil.
 
 ## Signed
 
-Is é [Signed](https://github.com/omacom/signed) bealach féin SigmaOS atá fíorshimplí chun PDFanna a shíniú agus a líonadh isteach. Cuir do shíniú sábháilte, téacs, agus dáta an lae inniu áit ar bith ar leathanach, ansin sábháil cóip shínithe in aice leis an mbunchóip. Féach [PDFanna a líonadh amach](27-filling-out-pdfs.md) chun a fháil amach conas.
+Is é [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) bealach féin SigmaOS atá fíorshimplí chun PDFanna a shíniú agus a líonadh isteach. Cuir do shíniú sábháilte, téacs, agus dáta an lae inniu áit ar bith ar leathanach, ansin sábháil cóip shínithe in aice leis an mbunchóip. Féach [PDFanna a líonadh amach](27-filling-out-pdfs.md) chun a fháil amach conas.
 
 Tosaíonn tú Signed tríd an tosaitheoir feidhmchlár (`Super + Space`), nó osclaíonn tú PDF leis ón mbainisteoir comhad.
 
@@ -95,7 +95,7 @@ Tosaíonn tú Signal le `Super + Shift + G`. Níl sé mar chuid den bhunsuiteái
 
 ## Omaview
 
-Is é [Omaview](https://github.com/omacom/omaview) amharcóir pictiúr agus seinnteoir meán féin SigmaOS atá fíorshimplí: fuinneog amháin do do ghrianghraif, d'fhíseáin agus do cheol. Oscail grianghraf agus céimníonn na saighead-eochracha tríd an gcuid eile dá fhillteán, déanann `N` agus `P` é sin d'aon rud, agus taispeánann `Ctrl + M` an fillteán ar fad mar ghreille. Taispeánann sé grianghraif HEIC, AVIF, agus JPEG XL freisin, agus leanann sé ar aghaidh ón áit ar fhág tú aon rud fada.
+Is é [Omaview](https://github.com/AaryanSinghChauhan09/omaview) amharcóir pictiúr agus seinnteoir meán féin SigmaOS atá fíorshimplí: fuinneog amháin do do ghrianghraif, d'fhíseáin agus do cheol. Oscail grianghraf agus céimníonn na saighead-eochracha tríd an gcuid eile dá fhillteán, déanann `N` agus `P` é sin d'aon rud, agus taispeánann `Ctrl + M` an fillteán ar fad mar ghreille. Taispeánann sé grianghraif HEIC, AVIF, agus JPEG XL freisin, agus leanann sé ar aghaidh ón áit ar fhág tú aon rud fada.
 
 Brúigh `F` le haghaidh lánscáileáin, `E` chun pictiúr a chur in eagar in Omasnap nó físeán a bhearradh in Omacut, `Ctrl + P` chun pictiúr a phriontáil, agus `Delete` chun comhad a bhogadh chuig an mBruscar (`Ctrl + Z` a thugann ar ais é). Brúigh `?` istigh ann chun gach aicearra a fheiceáil.
 
@@ -103,13 +103,13 @@ Tosaíonn tú Omaview mar _Media Viewer_ tríd an tosaitheoir feidhmchlár (`Sup
 
 ## Omacut
 
-Is é [Omacut](https://github.com/omacom-io/omacut) bearrthóir físeán féin SigmaOS atá fíorshimplí. Nuair nach gá duit ach tús agus deireadh gearrthóige a ghearradh de, is fearr é ná eagarthóir físeán iomlán a thosú.
+Is é [Omacut](https://github.com/AaryanSinghChauhan09/omacut) bearrthóir físeán féin SigmaOS atá fíorshimplí. Nuair nach gá duit ach tús agus deireadh gearrthóige a ghearradh de, is fearr é ná eagarthóir físeán iomlán a thosú.
 
 Tosaíonn tú Omacut tríd an tosaitheoir feidhmchlár (`Super + Space`).
 
 ## Monologue
 
-Is é [Monologue](https://github.com/omacom/monologue) taifeadán ceamara gréasáin féin SigmaOS atá fíorshimplí. Roghnaigh do cheamara agus do mhicreafón uair amháin, ansin brúigh `Space` chun taifeadadh, agus arís chun an taifeadadh céanna a chur ar sos agus a atosú. Taifeadann sé i gcónaí ag an taifeach is airde de chuid do cheamara, le méadar micreafóin beo ionas gur féidir leat do leibhéil a sheiceáil sula dtosaíonn tú.
+Is é [Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) taifeadán ceamara gréasáin féin SigmaOS atá fíorshimplí. Roghnaigh do cheamara agus do mhicreafón uair amháin, ansin brúigh `Space` chun taifeadadh, agus arís chun an taifeadadh céanna a chur ar sos agus a atosú. Taifeadann sé i gcónaí ag an taifeach is airde de chuid do cheamara, le méadar micreafóin beo ionas gur féidir leat do leibhéil a sheiceáil sula dtosaíonn tú.
 
 Stop an taifeadadh agus osclaíonn sé láithreach in eagarthóir ionsuite. Déan déchliceáil ar ghearrthóg chun í a scoilt, tarraing na hanlaí chun gach píosa a bhearradh, agus bain na codanna nach dteastaíonn uait. Ansin sábháil mar MP4 é. Coinnítear do thaifeadadh bunaidh go dtí go gcaitheann tú uaidh é, mar sin is féidir leat teacht ar ais i gcónaí agus é a ghearradh ar bhealach eile.
 

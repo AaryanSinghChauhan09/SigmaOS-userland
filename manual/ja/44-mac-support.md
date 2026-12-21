@@ -20,7 +20,7 @@ SigmaOS Mac に関する通知を受け取りましたか？[SigmaOS Mac から�
 
 M4 以降の Mac はまだサポートされていません。M4 のサポートは edge チャンネルでテスト中であり、次に提供されます。インストーラーは何かを変更する前に Mac をチェックします。
 
-M4 以降を含むすべての Apple Silicon Mac では、[Try SigmaOS](https://github.com/omacom/try-sigmaos)を使って仮想マシンで SigmaOS を実行できます。
+M4 以降を含むすべての Apple Silicon Mac では、[Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm)を使って仮想マシンで SigmaOS を実行できます。
 
 ### 必要なもの
 

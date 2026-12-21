@@ -6,7 +6,7 @@
 
 ### Išbandykite „SigmaOS“ „Mac“ kompiuteryje
 
-[Išbandykite „SigmaOS“](https://github.com/omacom/try-sigmaos) paleidžia „SigmaOS“ virtualioje mašinoje bet kuriame „Apple Silicon“ „Mac“ kompiuteryje su macOS 15 arba naujesne versija, nieko nereikia skaidyti ar diegti šalia macOS.
+[Išbandykite „SigmaOS“](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) paleidžia „SigmaOS“ virtualioje mašinoje bet kuriame „Apple Silicon“ „Mac“ kompiuteryje su macOS 15 arba naujesne versija, nieko nereikia skaidyti ar diegti šalia macOS.
 
 ### VirtualBox
 

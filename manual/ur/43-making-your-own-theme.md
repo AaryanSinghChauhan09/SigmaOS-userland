@@ -38,4 +38,4 @@ SigmaOS دونوں میں فرق اس بات سے کرتا ہے کہ آیا تھ
 
 یاد رکھیں کہ ریپو سے انسٹال ہونے کے بعد، اس کے ساتھ آنے والی کوئی بھی `.lua`، ٹرمینل کنفیگ یا `vscode.json` حذف کر دی جاتی ہے، اس لیے تھیم کو ان چیزوں کے گرد نہ بنائیں۔
 
-آپ [sigmaos-site ریپو](https://github.com/omacom-io/sigmaos-site) کو پل ریکویسٹ بھیج کر اپنا تھیم [اضافی تھیمز کے صفحے](https://omarchy.org/themes/) میں شامل کروا سکتے ہیں۔
+آپ [sigmaos-site ریپو](https://github.com/AaryanSinghChauhan09/SigmaOS-site) کو پل ریکویسٹ بھیج کر اپنا تھیم [اضافی تھیمز کے صفحے](https://omarchy.org/themes/) میں شامل کروا سکتے ہیں۔

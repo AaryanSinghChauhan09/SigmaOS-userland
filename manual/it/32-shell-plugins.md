@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Questo esegue gli stessi controlli che la shell fa al caricamento: la versione dello schema, i campi richiesti, un id che non sia riservato, entry point che siano percorsi relativi sicuri ed esistano effettivamente, un entry point per ogni tipo che hai dichiarato e nessun symlink da nessuna parte dentro la cartella.
 
-Per lo sviluppo di plugin, vedi il [riferimento della shell](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) e il [catalogo dei plugin di prima parte](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Per lo sviluppo di plugin, vedi il [riferimento della shell](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) e il [catalogo dei plugin di prima parte](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Condividere il tuo con il mondo
 

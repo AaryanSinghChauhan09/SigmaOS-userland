@@ -24,7 +24,7 @@ Inicies Obsidian amb `Super + Shift + O`. Per utilitzar la sincronització de te
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) és l'aplicació d'escriptura Markdown extremadament senzilla d'SigmaOS. Sense voltes, sense complements, només tu i les paraules.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) és l'aplicació d'escriptura Markdown extremadament senzilla d'SigmaOS. Sense voltes, sense complements, només tu i les paraules.
 
 Inicies Omawrite amb `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Inicies LibreOffice des del llançador d'aplicacions (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) és l'aplicació de presentacions extremadament senzilla d'SigmaOS. La teva presentació és un únic fitxer Markdown amb les seves imatges i vídeos al costat: escriu cada diapositiva sota una previsualització en directe, arrossega les diapositives per ordenar-les i després presenta a pantalla completa o exporta a PDF i PowerPoint. Fins i tot adopta el teu tema d'SigmaOS.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) és l'aplicació de presentacions extremadament senzilla d'SigmaOS. La teva presentació és un únic fitxer Markdown amb les seves imatges i vídeos al costat: escriu cada diapositiva sota una previsualització en directe, arrossega les diapositives per ordenar-les i després presenta a pantalla completa o exporta a PDF i PowerPoint. Fins i tot adopta el teu tema d'SigmaOS.
 
 Inicies Hype des del llançador d'aplicacions (`Super + Space`). Prem `?` un cop a dins per veure totes les dreceres.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) és la manera extremadament senzilla d'SigmaOS de signar PDF i emplenar-los. Col·loca la signatura desada, text i la data d'avui on vulguis d'una pàgina i després desa una còpia signada al costat de l'original. Consulta [Com emplenar PDF](27-filling-out-pdfs.md) per saber com fer-ho.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) és la manera extremadament senzilla d'SigmaOS de signar PDF i emplenar-los. Col·loca la signatura desada, text i la data d'avui on vulguis d'una pàgina i després desa una còpia signada al costat de l'original. Consulta [Com emplenar PDF](27-filling-out-pdfs.md) per saber com fer-ho.
 
 Inicies Signed des del llançador d'aplicacions (`Super + Space`), o obre-hi un PDF des del gestor de fitxers.
 
@@ -95,7 +95,7 @@ Inicies Signal amb `Super + Shift + G`. No forma part de la instal·lació base,
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) és el visor d'imatges i reproductor multimèdia extremadament senzill d'SigmaOS: una sola finestra per a les teves fotos, vídeos i música. Obre una foto i les tecles de fletxa passen per la resta de la seva carpeta, `N` i `P` ho fan per a qualsevol cosa i `Ctrl + M` mostra tota la carpeta com una quadrícula. També mostra fotos HEIC, AVIF i JPEG XL, i reprèn on ho vas deixar en qualsevol contingut llarg.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) és el visor d'imatges i reproductor multimèdia extremadament senzill d'SigmaOS: una sola finestra per a les teves fotos, vídeos i música. Obre una foto i les tecles de fletxa passen per la resta de la seva carpeta, `N` i `P` ho fan per a qualsevol cosa i `Ctrl + M` mostra tota la carpeta com una quadrícula. També mostra fotos HEIC, AVIF i JPEG XL, i reprèn on ho vas deixar en qualsevol contingut llarg.
 
 Prem `F` per a pantalla completa, `E` per editar una imatge a Omasnap o retallar un vídeo a Omacut, `Ctrl + P` per imprimir una imatge i `Delete` per moure un fitxer a la Trash (`Ctrl + Z` el recupera). Prem `?` un cop a dins per veure totes les dreceres.
 
@@ -103,13 +103,13 @@ Inicies Omaview com a _Media Viewer_ des del llançador d'aplicacions (`Super + 
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) és el retallador de vídeo extremadament senzill d'SigmaOS. Quan tot el que necessites és tallar l'inici i el final d'un clip, és millor que engegar un editor de vídeo complet.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) és el retallador de vídeo extremadament senzill d'SigmaOS. Quan tot el que necessites és tallar l'inici i el final d'un clip, és millor que engegar un editor de vídeo complet.
 
 Inicies Omacut des del llançador d'aplicacions (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) és l'enregistrador de càmera web extremadament senzill d'SigmaOS. Tria la càmera i el micròfon una vegada i després prem `Space` per enregistrar, i una altra vegada per posar en pausa i reprendre la mateixa presa. Sempre enregistra a la resolució més alta de la càmera, amb un mesurador de micròfon en directe perquè puguis comprovar els nivells abans de començar.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) és l'enregistrador de càmera web extremadament senzill d'SigmaOS. Tria la càmera i el micròfon una vegada i després prem `Space` per enregistrar, i una altra vegada per posar en pausa i reprendre la mateixa presa. Sempre enregistra a la resolució més alta de la càmera, amb un mesurador de micròfon en directe perquè puguis comprovar els nivells abans de començar.
 
 Atura la presa i s'obre immediatament en un editor integrat. Fes doble clic en un clip per dividir-lo, arrossega les nanses per retallar cada fragment i elimina les parts que no vols. Després desa'l com a MP4. L'enregistrament original es conserva fins que el descartes, de manera que sempre pots tornar i tallar-lo d'una altra manera.
 

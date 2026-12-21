@@ -6,7 +6,7 @@ Tumatakbo ang SigmaOS para sa Apple Silicon sa M1, M2 at M3 Macs at nag-i-instal
 
 ### Subukan ang SigmaOS sa isang Mac
 
-Pinapatakbo ng [Subukan ang SigmaOS](https://github.com/omacom/try-sigmaos) ang SigmaOS sa isang virtual machine sa anumang Apple Silicon Mac na may macOS 15 o mas bago, nang walang kailangang i-partition o i-install katabi ng macOS.
+Pinapatakbo ng [Subukan ang SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) ang SigmaOS sa isang virtual machine sa anumang Apple Silicon Mac na may macOS 15 o mas bago, nang walang kailangang i-partition o i-install katabi ng macOS.
 
 ### VirtualBox
 

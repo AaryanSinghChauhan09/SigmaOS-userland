@@ -24,7 +24,7 @@ Du startest Obsidian mit `Super + Shift + O`. Um die Theme-Synchronisierung zu n
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) ist SigmaOSs eigene kinderleichte Markdown-Schreib-App. Keine Vaults, keine Plugins, nur du und die Worte.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) ist SigmaOSs eigene kinderleichte Markdown-Schreib-App. Keine Vaults, keine Plugins, nur du und die Worte.
 
 Du startest Omawrite mit `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Du startest LibreOffice über den App-Launcher (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) ist SigmaOSs eigene kinderleichte Präsentations-App. Deine Präsentation ist eine einzelne Markdown-Datei mit ihren Bildern und Videos daneben: Schreibe jede Folie unter einer Live-Vorschau, ziehe Folien in die richtige Reihenfolge, und präsentiere dann im Vollbildmodus oder exportiere nach PDF und PowerPoint. Sie übernimmt sogar dein SigmaOS-Theme.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) ist SigmaOSs eigene kinderleichte Präsentations-App. Deine Präsentation ist eine einzelne Markdown-Datei mit ihren Bildern und Videos daneben: Schreibe jede Folie unter einer Live-Vorschau, ziehe Folien in die richtige Reihenfolge, und präsentiere dann im Vollbildmodus oder exportiere nach PDF und PowerPoint. Sie übernimmt sogar dein SigmaOS-Theme.
 
 Du startest Hype über den App-Launcher (`Super + Space`). Drücke `?` darin, um alle Tastaturkürzel zu sehen.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) ist SigmaOSs eigene kinderleichte Möglichkeit, PDFs zu signieren und auszufüllen. Platziere deine gespeicherte Unterschrift, Text und das heutige Datum irgendwo auf einer Seite und speichere dann eine signierte Kopie neben dem Original. Siehe [PDFs ausfüllen](27-filling-out-pdfs.md) für die Anleitung.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) ist SigmaOSs eigene kinderleichte Möglichkeit, PDFs zu signieren und auszufüllen. Platziere deine gespeicherte Unterschrift, Text und das heutige Datum irgendwo auf einer Seite und speichere dann eine signierte Kopie neben dem Original. Siehe [PDFs ausfüllen](27-filling-out-pdfs.md) für die Anleitung.
 
 Du startest Signed über den App-Launcher (`Super + Space`) oder öffnest ein PDF damit aus dem Dateimanager.
 
@@ -95,7 +95,7 @@ Du startest Signal mit `Super + Shift + G`. Es ist nicht Teil der Basisinstallat
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) ist SigmaOSs eigener kinderleichter Bildbetrachter und Medienplayer: ein Fenster für deine Fotos, Videos und Musik. Öffne ein Foto und die Pfeiltasten blättern durch den Rest seines Ordners, `N` und `P` tun das für alles, und `Ctrl + M` zeigt den gesamten Ordner als Raster. Es zeigt auch HEIC-, AVIF- und JPEG XL-Fotos und macht bei allem Längeren dort weiter, wo du aufgehört hast.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) ist SigmaOSs eigener kinderleichter Bildbetrachter und Medienplayer: ein Fenster für deine Fotos, Videos und Musik. Öffne ein Foto und die Pfeiltasten blättern durch den Rest seines Ordners, `N` und `P` tun das für alles, und `Ctrl + M` zeigt den gesamten Ordner als Raster. Es zeigt auch HEIC-, AVIF- und JPEG XL-Fotos und macht bei allem Längeren dort weiter, wo du aufgehört hast.
 
 Drücke `F` für Vollbild, `E`, um ein Bild in Omasnap zu bearbeiten oder ein Video in Omacut zu trimmen, `Ctrl + P`, um ein Bild zu drucken, und `Delete`, um eine Datei in den Papierkorb zu verschieben (`Ctrl + Z` holt sie zurück). Drücke `?` darin, um alle Tastaturkürzel zu sehen.
 
@@ -103,13 +103,13 @@ Du startest Omaview als _Media Viewer_ über den App-Launcher (`Super + Space`) 
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) ist SigmaOSs eigener kinderleichter Video-Trimmer. Wenn du nur Anfang und Ende eines Clips abschneiden musst, schlägt das das Hochfahren eines vollwertigen Video-Editors um Längen.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) ist SigmaOSs eigener kinderleichter Video-Trimmer. Wenn du nur Anfang und Ende eines Clips abschneiden musst, schlägt das das Hochfahren eines vollwertigen Video-Editors um Längen.
 
 Du startest Omacut über den App-Launcher (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) ist SigmaOSs eigener kinderleichter Webcam-Recorder. Wähle deine Kamera und dein Mikrofon einmal aus, drücke dann `Space`, um aufzunehmen, und erneut, um dieselbe Aufnahme zu pausieren und fortzusetzen. Er nimmt immer in der höchsten Auflösung deiner Kamera auf, mit einer Live-Mikrofonanzeige, sodass du deine Pegel überprüfen kannst, bevor du startest.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) ist SigmaOSs eigener kinderleichter Webcam-Recorder. Wähle deine Kamera und dein Mikrofon einmal aus, drücke dann `Space`, um aufzunehmen, und erneut, um dieselbe Aufnahme zu pausieren und fortzusetzen. Er nimmt immer in der höchsten Auflösung deiner Kamera auf, mit einer Live-Mikrofonanzeige, sodass du deine Pegel überprüfen kannst, bevor du startest.
 
 Beende die Aufnahme und sie öffnet sich sofort in einem eingebauten Editor. Doppelklicke auf einen Clip, um ihn zu teilen, ziehe an den Griffen, um jedes Stück zu trimmen, und entferne die Teile, die du nicht willst. Speichere ihn dann als MP4. Deine Originalaufnahme wird aufbewahrt, bis du sie verwirfst, sodass du jederzeit zurückkommen und sie anders schneiden kannst.
 

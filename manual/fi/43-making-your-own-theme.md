@@ -38,4 +38,4 @@ Jäljelle jäävästä `[themename]`-osasta tulee teeman hakemiston nimi, joten 
 
 Muista, että kun teema on asennettu reposta, kaikki sen mukana tulevat `.lua`-tiedostot, terminaaliasetukset tai `vscode.json` pudotetaan pois, joten älä rakenna teemaa niiden varaan.
 
-Voit saada teemasi lisättyä [lisäteemojen sivulle](https://omarchy.org/themes/) lähettämällä pull requestin [sigmaos-site-repoon](https://github.com/omacom-io/sigmaos-site).
+Voit saada teemasi lisättyä [lisäteemojen sivulle](https://omarchy.org/themes/) lähettämällä pull requestin [sigmaos-site-repoon](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

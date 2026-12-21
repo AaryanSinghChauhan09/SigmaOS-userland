@@ -2,7 +2,7 @@
 
 SigmaOS và các gói của bạn được cập nhật qua _Cập nhật > SigmaOS_ trong menu SigmaOS (`Super + Space`).
 
-SigmaOS tự thân được cài đặt dưới dạng các gói pacman thông thường từ [Kho gói SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), vì vậy một lần cập nhật sẽ cài đặt [bản phát hành SigmaOS mới nhất](https://github.com/omacom/omarchy/releases), chạy mọi quá trình di chuyển đang chờ để đồng bộ hệ thống của bạn với bản mới nhất, và cập nhật tất cả các gói hệ thống từ [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) và [AUR](https://aur.mirror.sigmaos.org/) (nếu bạn đã cài bất kỳ gói AUR nào).
+SigmaOS tự thân được cài đặt dưới dạng các gói pacman thông thường từ [Kho gói SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), vì vậy một lần cập nhật sẽ cài đặt [bản phát hành SigmaOS mới nhất](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), chạy mọi quá trình di chuyển đang chờ để đồng bộ hệ thống của bạn với bản mới nhất, và cập nhật tất cả các gói hệ thống từ [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) và [AUR](https://aur.mirror.sigmaos.org/) (nếu bạn đã cài bất kỳ gói AUR nào).
 
 Khi có bản phát hành mới, một biểu tượng mũi tên vòng tròn sẽ xuất hiện ở phía bên phải đồng hồ của bạn. Nhấp vào đó và quá trình cập nhật sẽ bắt đầu.
 
@@ -10,7 +10,7 @@ Khi có bản phát hành mới, một biểu tượng mũi tên vòng tròn s�
 
 ### Bốn kênh
 
-SigmaOS được cập nhật theo bốn kênh: stable, RC, edge và dev. Các bản cài đặt mới bắt đầu trên kênh stable, kênh này theo dõi [các bản phát hành chính thức](https://github.com/omacom/omarchy/releases/), cũng như [SigmaOS Arch mirror ổn định](https://github.com/omacom-io/sigmaos-mirror) chạy chậm hơn bản mới nhất một tháng, để chúng tôi có thể phát hiện bất kỳ sự không tương thích mới nào đòi hỏi thay đổi cấu hình trước khi chúng gây ra sự cố cho mọi người.
+SigmaOS được cập nhật theo bốn kênh: stable, RC, edge và dev. Các bản cài đặt mới bắt đầu trên kênh stable, kênh này theo dõi [các bản phát hành chính thức](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), cũng như [SigmaOS Arch mirror ổn định](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) chạy chậm hơn bản mới nhất một tháng, để chúng tôi có thể phát hiện bất kỳ sự không tương thích mới nào đòi hỏi thay đổi cấu hình trước khi chúng gây ra sự cố cho mọi người.
 
 Nhưng nếu bạn muốn giúp phát hiện những vấn đề tiềm ẩn đó, bạn có thể chạy trên kênh edge. Điều đó sẽ giữ cho các gói SigmaOS của bạn luôn theo dõi các bản dựng phát triển mới nhất, và cho phép bạn cập nhật lên các gói Arch mới nhất ngay khi chúng có sẵn. Bạn chỉ nên làm điều này nếu bạn đã có kinh nghiệm với Linux và biết cách khôi phục một hệ thống gặp sự cố.
 

@@ -38,4 +38,4 @@ SigmaOS แยกแยะทั้งสองแบบออกจากกั
 
 โปรดจำไว้ว่าเมื่อมันถูกติดตั้งจากที่เก็บแล้ว ไฟล์ `.lua`, การกำหนดค่าของเทอร์มินัล หรือ `vscode.json` ใด ๆ ที่มันมาพร้อมด้วยจะถูกตัดออก ดังนั้นอย่าสร้างธีมโดยยึดสิ่งเหล่านั้นเป็นหลัก
 
-คุณสามารถให้ธีมของคุณถูกเพิ่มลงใน [หน้าเว็บธีมเพิ่มเติม](https://omarchy.org/themes/) ได้โดยส่ง pull request ไปยัง [ที่เก็บ sigmaos-site](https://github.com/omacom-io/sigmaos-site)
+คุณสามารถให้ธีมของคุณถูกเพิ่มลงใน [หน้าเว็บธีมเพิ่มเติม](https://omarchy.org/themes/) ได้โดยส่ง pull request ไปยัง [ที่เก็บ sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site)

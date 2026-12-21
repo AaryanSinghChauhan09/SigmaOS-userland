@@ -38,4 +38,4 @@ SigmaOS दोनों में फ़र्क़ इस बात से ब
 
 याद रखें कि repo से इंस्टॉल हो जाने के बाद, उसके साथ आने वाली कोई भी `.lua`, terminal config या `vscode.json` हटा दी जाती है, इसलिए थीम को उनके इर्द-गिर्द न बनाएँ।
 
-आप अपनी थीम को [अतिरिक्त थीम पेज](https://omarchy.org/themes/) में जुड़वा सकते हैं, [sigmaos-site repo](https://github.com/omacom-io/sigmaos-site) को pull request भेजकर।
+आप अपनी थीम को [अतिरिक्त थीम पेज](https://omarchy.org/themes/) में जुड़वा सकते हैं, [sigmaos-site repo](https://github.com/AaryanSinghChauhan09/SigmaOS-site) को pull request भेजकर।

@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Det kör samma kontroller som skalet gör vid inläsning: schemaversionen, de obligatoriska fälten, ett id som inte är reserverat, entry points som är säkra relativa sökvägar och faktiskt existerar, en entry point för varje kind du gjort anspråk på, och inga symlinkar någonstans inne i mappen.
 
-För plugin-utveckling, se [shell-referensen](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) och [förstaparts-plugin-katalogen](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+För plugin-utveckling, se [shell-referensen](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) och [förstaparts-plugin-katalogen](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Dela din med världen
 

@@ -2,7 +2,7 @@
 
 SigmaOS tuleb toreda põhilise PDF-vaaturiga nimega Document Viewer. See on programm, mis avab kõik PDF-id, millel lihtsalt topeltklõpsad.
 
-Kuid Document Viewerit saad kasutada ainult nende PDF-ide täitmiseks, mis on seadistatud vormidena. Kui pead täitma PDF-e, mis seda pole, või pead PDF-i allkirjastama, kasuta rakendust [Signed](https://github.com/omacom/signed). Käivita see rakenduste käivitaja kaudu (`Super + Space`) või tee failil paremklõps, vali _Open With..._ ja vali Signed.
+Kuid Document Viewerit saad kasutada ainult nende PDF-ide täitmiseks, mis on seadistatud vormidena. Kui pead täitma PDF-e, mis seda pole, või pead PDF-i allkirjastama, kasuta rakendust [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Käivita see rakenduste käivitaja kaudu (`Super + Space`) või tee failil paremklõps, vali _Open With..._ ja vali Signed.
 
 Vajuta `T`, et teksti sisestada, ja `D`, et panna tänane kuupäev. Mõlemad jõuavad sinna, kus on sinu hiirekursor. Lohista midagi selle liigutamiseks, lohista selle nurka, et seda suuremaks või väiksemaks teha, ja topeltklõpsa teksti selle muutmiseks.
 

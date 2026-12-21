@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Asta rulează aceleași verificări pe care le face shell-ul la momentul încărcării: versiunea schemei, câmpurile cerute, un id care nu este rezervat, puncte de intrare care sunt căi relative sigure și există de fapt, un punct de intrare pentru fiecare tip revendicat și fără legături simbolice nicăieri în interiorul folderului.
 
-Pentru dezvoltarea de pluginuri, vezi [referința de shell](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) și [catalogul de pluginuri primare](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Pentru dezvoltarea de pluginuri, vezi [referința de shell](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) și [catalogul de pluginuri primare](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Partajarea pluginului tău cu lumea
 

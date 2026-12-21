@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 To izvede ista preverjanja kot lupina ob obremenitvi: različica sheme, zahtevana polja, id, ki ni rezerviran, vstopne točke, ki so varne relativne poti in dejansko obstajajo, vstopna točka za vsako vrsto, ki ste jo zahtevali, in nobenih simbolnih povezav znotraj mape.
 
-Za razvoj vtičnikov glejte [referenco lupine](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) in [katalog prvostrankarskih vtičnikov](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Za razvoj vtičnikov glejte [referenco lupine](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) in [katalog prvostrankarskih vtičnikov](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Deljenje svojega s svetom
 

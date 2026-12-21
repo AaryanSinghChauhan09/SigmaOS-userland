@@ -20,7 +20,7 @@ SigmaOS Mac সম্পর্কে কোনো নোটিশ পেয়�
 
 M4 এবং তার চেয়ে নতুন Mac এখনও সমর্থিত নয়। M4 সমর্থন edge channel-এ পরীক্ষাধীন আছে এবং এর পরেই আসছে। ইনস্টলার কিছু পরিবর্তন করার আগে আপনার Mac যাচাই করে।
 
-M4 এবং তার চেয়ে নতুনসহ যেকোনো Apple Silicon Mac-এ, আপনি [Try SigmaOS](https://github.com/omacom/try-sigmaos) দিয়ে একটি ভার্চুয়াল মেশিনে SigmaOS চালাতে পারবেন।
+M4 এবং তার চেয়ে নতুনসহ যেকোনো Apple Silicon Mac-এ, আপনি [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) দিয়ে একটি ভার্চুয়াল মেশিনে SigmaOS চালাতে পারবেন।
 
 ### আপনার যা যা লাগবে
 

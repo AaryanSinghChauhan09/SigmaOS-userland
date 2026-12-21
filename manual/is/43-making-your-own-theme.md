@@ -38,4 +38,4 @@ Sá `[themename]` sem eftir stendur verður möppuheiti þemans, svo það verð
 
 Mundu að um leið og það er sett upp úr repo er öllum `.lua`, terminal-stillingum eða `vscode.json` sem það sendir með fellt út, svo ekki byggja þemað í kringum þau.
 
-Þú getur látið bæta þemanu þínu við [síðuna með aukaþemum](https://omarchy.org/themes/) með því að senda pull request til [sigmaos-site repoisins](https://github.com/omacom-io/sigmaos-site).
+Þú getur látið bæta þemanu þínu við [síðuna með aukaþemum](https://omarchy.org/themes/) með því að senda pull request til [sigmaos-site repoisins](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

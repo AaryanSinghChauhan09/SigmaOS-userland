@@ -38,4 +38,4 @@ Ja vēlaties izplatīt savu tēmu, lai citi to varētu izmantot, jums tā jāiev
 
 Atcerieties: tiklīdz tā ir instalēta no repozitorija, jebkurš `.lua`, termināļa konfigurācija vai `vscode.json`, ko tā piegādā, tiek atmests, tāpēc neveidojiet tēmu ap tiem.
 
-Savu tēmu varat pievienot [papildu tēmu lapai](https://omarchy.org/themes/), nosūtot pull request uz [sigmaos-site repozitoriju](https://github.com/omacom-io/sigmaos-site).
+Savu tēmu varat pievienot [papildu tēmu lapai](https://omarchy.org/themes/), nosūtot pull request uz [sigmaos-site repozitoriju](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

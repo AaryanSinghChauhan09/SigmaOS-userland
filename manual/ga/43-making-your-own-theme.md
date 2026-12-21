@@ -38,4 +38,4 @@ Más mian leat do théama a dháileadh ionas gur féidir le daoine eile é a ús
 
 Cuimhnigh, a luaithe a shuiteáiltear ó repo é, go bhfágtar ar lár aon `.lua`, cumraíocht teirminéil nó `vscode.json` a sheolann sé, mar sin ná tóg an téama timpeall orthu siúd.
 
-Is féidir leat do théama a chur le [leathanach na dtéamaí breise](https://omarchy.org/themes/) trí iarratas tarraingthe a sheoladh chuig [an repo sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Is féidir leat do théama a chur le [leathanach na dtéamaí breise](https://omarchy.org/themes/) trí iarratas tarraingthe a sheoladh chuig [an repo sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

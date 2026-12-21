@@ -6,7 +6,7 @@
 
 ### جرّب SigmaOS على Mac
 
-يُشغّل [Try SigmaOS](https://github.com/omacom/try-sigmaos) SigmaOS في آلة افتراضية على أي Mac بـ Apple Silicon يعمل بـ macOS 15 أو أحدث، دون الحاجة إلى تقسيم أي شيء أو تثبيت أي شيء إلى جانب macOS.
+يُشغّل [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) SigmaOS في آلة افتراضية على أي Mac بـ Apple Silicon يعمل بـ macOS 15 أو أحدث، دون الحاجة إلى تقسيم أي شيء أو تثبيت أي شيء إلى جانب macOS.
 
 ### VirtualBox
 

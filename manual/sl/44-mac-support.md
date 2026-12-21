@@ -20,7 +20,7 @@ Deluje na teh Macih:
 
 Maci M4 in novejši še niso podprti. Podpora za M4 se testira na kanalu edge in prihaja naslednja. Namestitveni program preveri vaš Mac, preden karkoli spremeni.
 
-Na kateremkoli Macu z Apple Silicon, vključno z M4 in novejšimi, lahko SigmaOS poganjate v virtualni napravi z [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Na kateremkoli Macu z Apple Silicon, vključno z M4 in novejšimi, lahko SigmaOS poganjate v virtualni napravi z [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Kaj potrebujete
 

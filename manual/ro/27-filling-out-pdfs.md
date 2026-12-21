@@ -2,7 +2,7 @@
 
 SigmaOS vine cu un vizualizator PDF plăcut, de bază, numit Document Viewer. Acesta este programul care va deschide orice PDF pe care faci pur și simplu dublu clic.
 
-Dar poți folosi Document Viewer ca să completezi numai PDF-urile care au fost configurate ca formulare. Dacă trebuie să completezi PDF-uri care n-au fost, sau dacă trebuie să semnezi un PDF, folosește [Signed](https://github.com/omacom/signed). Pornește-l prin lansatorul de aplicații (`Super + Space`) sau fă clic dreapta pe fișier, selectează _Open With..._ și alege Signed.
+Dar poți folosi Document Viewer ca să completezi numai PDF-urile care au fost configurate ca formulare. Dacă trebuie să completezi PDF-uri care n-au fost, sau dacă trebuie să semnezi un PDF, folosește [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Pornește-l prin lansatorul de aplicații (`Super + Space`) sau fă clic dreapta pe fișier, selectează _Open With..._ și alege Signed.
 
 Apasă `T` ca să tastezi text și `D` ca să pui data de azi. Ambele ajung acolo unde se află indicatorul mouse-ului tău. Trage orice ca să-l miști, trage-i colțul ca să-l faci mai mare sau mai mic și fă dublu clic pe text ca să-l schimbi.
 

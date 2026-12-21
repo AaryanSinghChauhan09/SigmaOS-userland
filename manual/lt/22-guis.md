@@ -24,7 +24,7 @@ Obsidian paleidžiate paspaudę `Super + Shift + O`. Norėdami naudoti temų sin
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) yra pačios SigmaOS itin paprasta Markdown rašymo programa. Jokių saugyklų, jokių papildinių, tik jūs ir žodžiai.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) yra pačios SigmaOS itin paprasta Markdown rašymo programa. Jokių saugyklų, jokių papildinių, tik jūs ir žodžiai.
 
 Omawrite paleidžiate paspaudę `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ LibreOffice paleidžiate per programų paleidyklę (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) yra pačios SigmaOS itin paprasta pristatymų programa. Jūsų pristatymas yra vienas Markdown failas, o jo paveikslėliai ir vaizdo įrašai yra šalia: kiekvieną skaidrę rašykite po tiesiogine peržiūra, vilkite skaidres į norimą tvarką, tada pristatykite visame ekrane arba eksportuokite į PDF ir PowerPoint. Ji net perima jūsų SigmaOS temą.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) yra pačios SigmaOS itin paprasta pristatymų programa. Jūsų pristatymas yra vienas Markdown failas, o jo paveikslėliai ir vaizdo įrašai yra šalia: kiekvieną skaidrę rašykite po tiesiogine peržiūra, vilkite skaidres į norimą tvarką, tada pristatykite visame ekrane arba eksportuokite į PDF ir PowerPoint. Ji net perima jūsų SigmaOS temą.
 
 Hype paleidžiate per programų paleidyklę (`Super + Space`). Paspauskite `?` joje, kad pamatytumėte visus sparčiuosius klavišus.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) yra pačios SigmaOS itin paprastas būdas pasirašyti PDF ir juos užpildyti. Padėkite išsaugotą parašą, tekstą ir šiandienos datą bet kurioje puslapio vietoje, tada išsaugokite pasirašytą kopiją šalia originalo. Kaip tai padaryti, žr. [PDF pildymas](27-filling-out-pdfs.md).
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) yra pačios SigmaOS itin paprastas būdas pasirašyti PDF ir juos užpildyti. Padėkite išsaugotą parašą, tekstą ir šiandienos datą bet kurioje puslapio vietoje, tada išsaugokite pasirašytą kopiją šalia originalo. Kaip tai padaryti, žr. [PDF pildymas](27-filling-out-pdfs.md).
 
 Programą Signed paleidžiate per programų paleidyklę (`Super + Space`) arba atidarote su ja PDF iš failų tvarkyklės.
 
@@ -95,7 +95,7 @@ Signal paleidžiate paspaudę `Super + Shift + G`. Jis nėra bazinio įdiegimo d
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) yra pačios SigmaOS itin paprastas paveikslėlių peržiūros įrankis ir medijos leistuvas: vienas langas jūsų nuotraukoms, vaizdo įrašams ir muzikai. Atidarykite nuotrauką ir rodyklių klavišais pereikite per likusius jos aplanko failus, `N` ir `P` tai daro su bet kuo, o `Ctrl + M` rodo visą aplanką kaip tinklelį. Ji taip pat rodo HEIC, AVIF ir JPEG XL nuotraukas ir bet kokį ilgą įrašą tęsia nuo tos vietos, kurioje sustojote.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) yra pačios SigmaOS itin paprastas paveikslėlių peržiūros įrankis ir medijos leistuvas: vienas langas jūsų nuotraukoms, vaizdo įrašams ir muzikai. Atidarykite nuotrauką ir rodyklių klavišais pereikite per likusius jos aplanko failus, `N` ir `P` tai daro su bet kuo, o `Ctrl + M` rodo visą aplanką kaip tinklelį. Ji taip pat rodo HEIC, AVIF ir JPEG XL nuotraukas ir bet kokį ilgą įrašą tęsia nuo tos vietos, kurioje sustojote.
 
 Paspauskite `F`, kad įjungtumėte visą ekraną, `E`, kad redaguotumėte paveikslėlį programoje Omasnap arba apkarpytumėte vaizdo įrašą programoje Omacut, `Ctrl + P`, kad atspausdintumėte paveikslėlį, ir `Delete`, kad perkeltumėte failą į šiukšliadėžę (`Ctrl + Z` jį grąžina). Paspauskite `?` joje, kad pamatytumėte visus sparčiuosius klavišus.
 
@@ -103,13 +103,13 @@ Omaview paleidžiate kaip _Media Viewer_ per programų paleidyklę (`Super + Spa
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) yra pačios SigmaOS itin paprastas vaizdo įrašų karpymo įrankis. Kai tereikia nukirpti klipo pradžią ir pabaigą, jis pranoksta visavertės vaizdo redagavimo programos paleidimą.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) yra pačios SigmaOS itin paprastas vaizdo įrašų karpymo įrankis. Kai tereikia nukirpti klipo pradžią ir pabaigą, jis pranoksta visavertės vaizdo redagavimo programos paleidimą.
 
 Omacut paleidžiate per programų paleidyklę (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) yra pačios SigmaOS itin paprastas internetinės vaizdo kameros įrašymo įrankis. Kartą pasirinkite kamerą ir mikrofoną, tada paspauskite `Space`, kad įrašytumėte, ir dar kartą, kad pristabdytumėte ir tęstumėte tą patį įrašą. Jis visada įrašo didžiausia jūsų kameros raiška, su tiesioginiu mikrofono lygio matuokliu, kad prieš pradėdami galėtumėte patikrinti lygius.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) yra pačios SigmaOS itin paprastas internetinės vaizdo kameros įrašymo įrankis. Kartą pasirinkite kamerą ir mikrofoną, tada paspauskite `Space`, kad įrašytumėte, ir dar kartą, kad pristabdytumėte ir tęstumėte tą patį įrašą. Jis visada įrašo didžiausia jūsų kameros raiška, su tiesioginiu mikrofono lygio matuokliu, kad prieš pradėdami galėtumėte patikrinti lygius.
 
 Sustabdykite įrašą ir jis iškart atsidarys įmontuotame redaktoriuje. Dukart spustelėkite klipą, kad jį padalintumėte, vilkite rankenėles, kad apkarpytumėte kiekvieną dalį, ir pašalinkite dalis, kurių nenorite. Tada išsaugokite jį kaip MP4. Jūsų originalus įrašas išsaugomas, kol jo neatsisakysite, todėl visada galite sugrįžti ir perkarpyti jį kitaip.
 

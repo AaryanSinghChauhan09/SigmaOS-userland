@@ -2,7 +2,7 @@
 
 SigmaOS ja sinu paketid hoitakse ajakohasena SigmaOS menüü valiku _Uuendus > SigmaOS_ kaudu (`Super + Space`).
 
-SigmaOS ise on paigaldatud tavaliste pacman pakettidena [SigmaOS pakettide hoidlast](https://github.com/omacom-io/sigmaos-pkgs), nii et uuendus paigaldab [uusima SigmaOS väljaande](https://github.com/omacom/omarchy/releases), käivitab kõik ootel migratsioonid, et sinu süsteem uusimaga sünkroonis hoida, ja uuendab kõik süsteemipaketid [SigmaOS Archi peeglist](https://github.com/omacom-io/sigmaos-mirror) ja [AUR](https://aur.mirror.sigmaos.org/)-ist (kui oled mõne AUR paketi paigaldanud).
+SigmaOS ise on paigaldatud tavaliste pacman pakettidena [SigmaOS pakettide hoidlast](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), nii et uuendus paigaldab [uusima SigmaOS väljaande](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), käivitab kõik ootel migratsioonid, et sinu süsteem uusimaga sünkroonis hoida, ja uuendab kõik süsteemipaketid [SigmaOS Archi peeglist](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ja [AUR](https://aur.mirror.sigmaos.org/)-ist (kui oled mõne AUR paketi paigaldanud).
 
 Kui uued väljaanded ilmuvad, ilmub sinu kellast paremale ringikujulise noole ikoon. Klõpsa seda ja uuendusprotsess käivitub.
 
@@ -10,7 +10,7 @@ Kui uued väljaanded ilmuvad, ilmub sinu kellast paremale ringikujulise noole ik
 
 ### Neli kanalit
 
-SigmaOSt uuendatakse nelja kanali kaudu: stable, RC, edge ja dev. Uued paigaldused alustavad stable kanalil, mis järgib [ametlikke väljaandeid](https://github.com/omacom/omarchy/releases/), samuti [stabiilset SigmaOS Archi peeglit](https://github.com/omacom-io/sigmaos-mirror), mis on uusimast ühe kuu võrra maas, et saaksime kinni püüda kõik uued ühildumatused, mis nõuavad konfiguratsioonimuudatusi, enne kui need inimestele probleeme tekitavad.
+SigmaOSt uuendatakse nelja kanali kaudu: stable, RC, edge ja dev. Uued paigaldused alustavad stable kanalil, mis järgib [ametlikke väljaandeid](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), samuti [stabiilset SigmaOS Archi peeglit](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror), mis on uusimast ühe kuu võrra maas, et saaksime kinni püüda kõik uued ühildumatused, mis nõuavad konfiguratsioonimuudatusi, enne kui need inimestele probleeme tekitavad.
 
 Aga kui soovid aidata neid võimalikke probleeme märgata, võid kasutada edge kanalit. See hoiab sinu SigmaOS paketid uusimate arendusversioonide jälil ja laseb sul uuendada uusimatele Arch pakettidele kohe, kui need saadaval on. Peaksid seda tegema ainult siis, kui oled Linuxiga kogenud ja tead, kuidas probleemidega süsteemi taastada.
 

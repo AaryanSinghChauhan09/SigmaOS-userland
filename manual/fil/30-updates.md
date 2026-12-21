@@ -2,7 +2,7 @@
 
 Pinapanatiling napapanahon ang SigmaOS at ang iyong mga package sa pamamagitan ng _Update > SigmaOS_ sa menu ng SigmaOS (`Super + Space`).
 
-Naka-install ang SigmaOS mismo bilang mga regular na package ng pacman mula sa [SigmaOS Package Repository](https://github.com/omacom-io/sigmaos-pkgs), kaya nag-i-install ang isang update ng [pinakabagong release ng SigmaOS](https://github.com/omacom/omarchy/releases), pinapatakbo ang anumang nakabinbing migration para mai-sync ang iyong system sa pinakabago, at ina-update ang lahat ng package ng system mula sa [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) at [AUR](https://aur.mirror.sigmaos.org/) (kung may na-install kang anumang package ng AUR).
+Naka-install ang SigmaOS mismo bilang mga regular na package ng pacman mula sa [SigmaOS Package Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), kaya nag-i-install ang isang update ng [pinakabagong release ng SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), pinapatakbo ang anumang nakabinbing migration para mai-sync ang iyong system sa pinakabago, at ina-update ang lahat ng package ng system mula sa [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) at [AUR](https://aur.mirror.sigmaos.org/) (kung may na-install kang anumang package ng AUR).
 
 Kapag may mga bagong release, may lalabas na icon na bilog na arrow sa kanan ng iyong orasan. I-click ito at magsisimula ang proseso ng pag-update.
 
@@ -10,7 +10,7 @@ Kapag may mga bagong release, may lalabas na icon na bilog na arrow sa kanan ng 
 
 ### Apat na channel
 
-Ina-update ang SigmaOS sa apat na channel: stable, RC, edge, at dev. Nagsisimula ang mga bagong installation sa stable na channel, na sumusubaybay sa [mga opisyal na release](https://github.com/omacom/omarchy/releases/), pati na rin sa [stable SigmaOS Arch mirror](https://github.com/omacom-io/sigmaos-mirror) na isang buwan ang pagkaantala kumpara sa pinakabago, para mahuli namin ang anumang bagong incompatibility na nangangailangan ng mga pagbabago sa config bago pa man ito magdulot ng problema sa mga tao.
+Ina-update ang SigmaOS sa apat na channel: stable, RC, edge, at dev. Nagsisimula ang mga bagong installation sa stable na channel, na sumusubaybay sa [mga opisyal na release](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), pati na rin sa [stable SigmaOS Arch mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) na isang buwan ang pagkaantala kumpara sa pinakabago, para mahuli namin ang anumang bagong incompatibility na nangangailangan ng mga pagbabago sa config bago pa man ito magdulot ng problema sa mga tao.
 
 Pero kung gusto mong tumulong na matukoy ang mga posibleng isyung iyon, puwede kang tumakbo sa edge na channel. Pananatilihin nitong sumusunod ang iyong mga package ng SigmaOS sa pinakabagong development builds, at hahayaan kang mag-update sa pinakabagong mga package ng Arch sa sandaling maging available na ang mga ito. Dapat mo lang itong gawin kung may karanasan ka na sa Linux, at alam mo kung paano bawiin ang isang system na nagkaproblema.
 

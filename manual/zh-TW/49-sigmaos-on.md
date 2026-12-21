@@ -6,7 +6,7 @@
 
 ### 在 Mac 上試用 SigmaOS
 
-[試用 SigmaOS](https://github.com/omacom/try-sigmaos) 可在任何搭載 macOS 15 或更新版本的 Apple Silicon Mac 上，在虛擬機器中執行 SigmaOS，不需要分割磁碟，也不需要在 macOS 旁邊安裝任何東西。
+[試用 SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) 可在任何搭載 macOS 15 或更新版本的 Apple Silicon Mac 上，在虛擬機器中執行 SigmaOS，不需要分割磁碟，也不需要在 macOS 旁邊安裝任何東西。
 
 ### VirtualBox
 

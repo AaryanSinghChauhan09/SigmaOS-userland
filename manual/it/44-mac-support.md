@@ -20,7 +20,7 @@ Funziona su questi Mac:
 
 I Mac M4 e più recenti non sono ancora supportati. Il supporto per M4 è in fase di test sul canale edge e arriverà prossimamente. L'installer controlla il tuo Mac prima di modificare qualsiasi cosa.
 
-Su qualsiasi Mac Apple Silicon, compresi M4 e più recenti, puoi eseguire SigmaOS in una macchina virtuale con [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Su qualsiasi Mac Apple Silicon, compresi M4 e più recenti, puoi eseguire SigmaOS in una macchina virtuale con [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Cosa ti serve
 

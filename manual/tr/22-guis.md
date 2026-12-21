@@ -24,7 +24,7 @@ Obsidian'ı `Super + Shift + O` ile başlatırsınız. Tema senkronizasyonunu ku
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite), SigmaOS'nin kendi son derece basit Markdown yazma uygulamasıdır. Kasa yok, eklenti yok, sadece siz ve kelimeler var.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite), SigmaOS'nin kendi son derece basit Markdown yazma uygulamasıdır. Kasa yok, eklenti yok, sadece siz ve kelimeler var.
 
 Omawrite'ı `Super + Shift + W` ile başlatırsınız.
 
@@ -65,13 +65,13 @@ LibreOffice'i uygulama başlatıcı aracılığıyla (`Super + Space`) başlatı
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype), SigmaOS'nin kendi son derece basit sunum uygulamasıdır. Sunumunuz, görüntüleri ve videoları yanında olan tek bir Markdown dosyasıdır: her slaytı canlı bir önizlemenin altına yazın, slaytları sıraya sürükleyin, ardından tam ekran sunun veya PDF ve PowerPoint'e aktarın. SigmaOS temanızı bile alır.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype), SigmaOS'nin kendi son derece basit sunum uygulamasıdır. Sunumunuz, görüntüleri ve videoları yanında olan tek bir Markdown dosyasıdır: her slaytı canlı bir önizlemenin altına yazın, slaytları sıraya sürükleyin, ardından tam ekran sunun veya PDF ve PowerPoint'e aktarın. SigmaOS temanızı bile alır.
 
 Hype'ı uygulama başlatıcı aracılığıyla (`Super + Space`) başlatırsınız. Her kısayolu görmek için içinde `?` tuşuna basın.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed), SigmaOS'nin PDF'leri imzalamak ve doldurmak için kendi son derece basit yoludur. Kaydedilmiş imzanızı, metni ve bugünün tarihini bir sayfanın herhangi bir yerine koyun, ardından imzalı bir kopyayı orijinalin yanına kaydedin. Nasıl yapılacağı için bkz. [PDF'leri doldurma](27-filling-out-pdfs.md).
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed), SigmaOS'nin PDF'leri imzalamak ve doldurmak için kendi son derece basit yoludur. Kaydedilmiş imzanızı, metni ve bugünün tarihini bir sayfanın herhangi bir yerine koyun, ardından imzalı bir kopyayı orijinalin yanına kaydedin. Nasıl yapılacağı için bkz. [PDF'leri doldurma](27-filling-out-pdfs.md).
 
 Signed'ı uygulama başlatıcı aracılığıyla (`Super + Space`) başlatırsınız veya dosya yöneticisinden onunla bir PDF açarsınız.
 
@@ -95,7 +95,7 @@ Signal'i `Super + Shift + G` ile başlatırsınız. Temel kurulumun bir parças�
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview), SigmaOS'nin kendi son derece basit resim görüntüleyicisi ve medya oynatıcısıdır: fotoğraflarınız, videolarınız ve müziğiniz için tek bir pencere. Bir fotoğraf açın, ok tuşları klasörünün geri kalanında adım adım ilerler, `N` ve `P` bunu her şey için yapar ve `Ctrl + M` tüm klasörü bir ızgara olarak gösterir. HEIC, AVIF ve JPEG XL fotoğrafları da gösterir ve uzun olan her şeyde kaldığınız yerden devam eder.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview), SigmaOS'nin kendi son derece basit resim görüntüleyicisi ve medya oynatıcısıdır: fotoğraflarınız, videolarınız ve müziğiniz için tek bir pencere. Bir fotoğraf açın, ok tuşları klasörünün geri kalanında adım adım ilerler, `N` ve `P` bunu her şey için yapar ve `Ctrl + M` tüm klasörü bir ızgara olarak gösterir. HEIC, AVIF ve JPEG XL fotoğrafları da gösterir ve uzun olan her şeyde kaldığınız yerden devam eder.
 
 Tam ekran için `F` tuşuna, bir resmi Omasnap'te düzenlemek veya bir videoyu Omacut'ta kırpmak için `E` tuşuna, bir resmi yazdırmak için `Ctrl + P` tuşuna ve bir dosyayı Çöp'e taşımak için `Delete` tuşuna basın (`Ctrl + Z` onu geri getirir). Her kısayolu görmek için içinde `?` tuşuna basın.
 
@@ -103,13 +103,13 @@ Omaview'ı uygulama başlatıcı aracılığıyla (`Super + Space`) _Media Viewe
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut), SigmaOS'nin kendi son derece basit video kırpıcısıdır. İhtiyacınız olan tek şey bir klibin başını ve sonunu kesmek olduğunda, tam bir video düzenleyiciyi açmaktan iyidir.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut), SigmaOS'nin kendi son derece basit video kırpıcısıdır. İhtiyacınız olan tek şey bir klibin başını ve sonunu kesmek olduğunda, tam bir video düzenleyiciyi açmaktan iyidir.
 
 Omacut'ı uygulama başlatıcı aracılığıyla (`Super + Space`) başlatırsınız.
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue), SigmaOS'nin kendi son derece basit web kamerası kaydedicisidir. Kameranızı ve mikrofonunuzu bir kez seçin, ardından kaydetmek için `Space` tuşuna basın ve aynı çekimi duraklatmak ve sürdürmek için tekrar basın. Başlamadan önce seviyelerinizi kontrol edebilmeniz için canlı bir mikrofon ölçerle, her zaman kameranızın en yüksek çözünürlüğünde kaydeder.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue), SigmaOS'nin kendi son derece basit web kamerası kaydedicisidir. Kameranızı ve mikrofonunuzu bir kez seçin, ardından kaydetmek için `Space` tuşuna basın ve aynı çekimi duraklatmak ve sürdürmek için tekrar basın. Başlamadan önce seviyelerinizi kontrol edebilmeniz için canlı bir mikrofon ölçerle, her zaman kameranızın en yüksek çözünürlüğünde kaydeder.
 
 Çekimi durdurun, yerleşik bir düzenleyicide hemen açılır. Bölmek için bir klibe çift tıklayın, her parçayı kırpmak için tutamaçları sürükleyin ve istemediğiniz kısımları kaldırın. Ardından MP4 olarak kaydedin. Orijinal kaydınız siz atana kadar saklanır, böylece her zaman geri gelip farklı şekilde kesebilirsiniz.
 

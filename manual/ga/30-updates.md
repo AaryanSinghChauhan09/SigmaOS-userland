@@ -2,7 +2,7 @@
 
 Coinnítear SigmaOS agus do phacáistí cothrom le dáta trí _Nuashonrú > SigmaOS_ sa roghchlár SigmaOS (`Super + Space`).
 
-Suiteáiltear SigmaOS féin mar ghnáthphacáistí pacman ó [Stór Pacáistí SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), mar sin suiteálann nuashonrú [an eisiúint is déanaí de SigmaOS](https://github.com/omacom/omarchy/releases), ritheann sé aon aistrithe atá ar feitheamh chun do chóras a chur i sionc leis an gceann is déanaí, agus nuashonraíonn sé gach pacáiste córais ó [Scáthán Arch SigmaOS](https://github.com/omacom-io/sigmaos-mirror) agus [AUR](https://aur.mirror.sigmaos.org/) (má tá aon phacáistí AUR suiteáilte agat).
+Suiteáiltear SigmaOS féin mar ghnáthphacáistí pacman ó [Stór Pacáistí SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), mar sin suiteálann nuashonrú [an eisiúint is déanaí de SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), ritheann sé aon aistrithe atá ar feitheamh chun do chóras a chur i sionc leis an gceann is déanaí, agus nuashonraíonn sé gach pacáiste córais ó [Scáthán Arch SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) agus [AUR](https://aur.mirror.sigmaos.org/) (má tá aon phacáistí AUR suiteáilte agat).
 
 Nuair a dhéantar eisiúintí nua, beidh deilbhín saighead chiorclach le feiceáil ar dheis do chloig. Cliceáil air agus tosóidh an próiseas nuashonraithe.
 
@@ -10,7 +10,7 @@ Nuair a dhéantar eisiúintí nua, beidh deilbhín saighead chiorclach le feice�
 
 ### Ceithre bhealach
 
-Déantar SigmaOS a nuashonrú ar cheithre bhealach: stable, RC, edge, agus dev. Tosaíonn suiteálacha nua ar an mbealach stable, a leanann na [heisiúintí oifigiúla](https://github.com/omacom/omarchy/releases/), chomh maith leis an [scáthán Arch SigmaOS stable](https://github.com/omacom-io/sigmaos-mirror) atá mí taobh thiar den cheann is déanaí, ionas gur féidir linn aon neamh-chomhoiriúnachtaí nua a dteastaíonn athruithe cumraíochta uathu a aimsiú sula gcuireann siad fadhbanna ar dhaoine.
+Déantar SigmaOS a nuashonrú ar cheithre bhealach: stable, RC, edge, agus dev. Tosaíonn suiteálacha nua ar an mbealach stable, a leanann na [heisiúintí oifigiúla](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), chomh maith leis an [scáthán Arch SigmaOS stable](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) atá mí taobh thiar den cheann is déanaí, ionas gur féidir linn aon neamh-chomhoiriúnachtaí nua a dteastaíonn athruithe cumraíochta uathu a aimsiú sula gcuireann siad fadhbanna ar dhaoine.
 
 Ach más mian leat cabhrú leis na fadhbanna féideartha sin a aimsiú, is féidir leat rith ar an mbealach edge. Coinneoidh sé sin do phacáistí SigmaOS ag leanúint na bhforbairtí is déanaí, agus ligfidh sé duit nuashonrú chuig na pacáistí Arch is déanaí chomh luath agus a bhíonn siad ar fáil. Níor cheart duit é seo a dhéanamh ach amháin má tá taithí agat ar Linux, agus má tá a fhios agat conas córas a bhfuil fadhbanna aige a aisghabháil.
 

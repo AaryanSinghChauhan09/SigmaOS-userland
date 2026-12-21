@@ -38,4 +38,4 @@ Aquest `[themename]` restant es converteix en el nom del directori del tema, de 
 
 Recorda que, una vegada instal·lat des d'un repositori, qualsevol `.lua`, configuració de terminal o `vscode.json` que inclogui es descarta, així que no construeixis el tema al voltant d'aquests.
 
-Pots fer que el teu tema s'afegeixi a [la pàgina de temes addicionals](https://omarchy.org/themes/) enviant una pull request a [el repositori sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Pots fer que el teu tema s'afegeixi a [la pàgina de temes addicionals](https://omarchy.org/themes/) enviant una pull request a [el repositori sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

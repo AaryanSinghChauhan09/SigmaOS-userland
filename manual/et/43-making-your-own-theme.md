@@ -38,4 +38,4 @@ See järelejäänud `[themename]` saab teema kataloogi nimeks, nii et see peab o
 
 Pea meeles, et kui see on repositooriumist installitud, jäetakse kõik selle kaasa pandud `.lua`, terminali konfiguratsioon või `vscode.json` välja, nii et ära ehita teemat nende ümber.
 
-Saad lasta oma teema lisada [lisateemade lehele](https://omarchy.org/themes/), saates pull requesti [sigmaos-site repositooriumile](https://github.com/omacom-io/sigmaos-site).
+Saad lasta oma teema lisada [lisateemade lehele](https://omarchy.org/themes/), saates pull requesti [sigmaos-site repositooriumile](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

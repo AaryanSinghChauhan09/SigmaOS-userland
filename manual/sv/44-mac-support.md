@@ -20,7 +20,7 @@ Det körs på dessa Macar:
 
 Macar med M4 och nyare stöds inte än. Stöd för M4 testas på edge-kanalen och kommer härnäst. Installationsprogrammet kontrollerar din Mac innan det ändrar något.
 
-På alla Apple Silicon-Macar, inklusive M4 och nyare, kan du köra SigmaOS i en virtuell maskin med [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+På alla Apple Silicon-Macar, inklusive M4 och nyare, kan du köra SigmaOS i en virtuell maskin med [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Det här behöver du
 

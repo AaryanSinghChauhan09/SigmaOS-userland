@@ -20,7 +20,7 @@ Ele roda nestes Macs:
 
 Macs com M4 e mais recentes ainda não são suportados. O suporte ao M4 está em teste no canal edge e vem a seguir. O instalador verifica seu Mac antes de alterar qualquer coisa.
 
-Em qualquer Mac com Apple Silicon, incluindo M4 e mais recentes, você pode rodar o SigmaOS em uma máquina virtual com o [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Em qualquer Mac com Apple Silicon, incluindo M4 e mais recentes, você pode rodar o SigmaOS em uma máquina virtual com o [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### O que você precisa
 

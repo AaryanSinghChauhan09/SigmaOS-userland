@@ -6,7 +6,7 @@
 
 ### Δοκιμάστε το SigmaOS σε Mac
 
-Το [Try SigmaOS](https://github.com/omacom/try-sigmaos) τρέχει το SigmaOS σε μια εικονική μηχανή σε οποιοδήποτε Mac με Apple Silicon με macOS 15 ή νεότερο, χωρίς να χρειάζεται να κάνετε διαμερίσματα ή να εγκαταστήσετε κάτι δίπλα στο macOS.
+Το [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) τρέχει το SigmaOS σε μια εικονική μηχανή σε οποιοδήποτε Mac με Apple Silicon με macOS 15 ή νεότερο, χωρίς να χρειάζεται να κάνετε διαμερίσματα ή να εγκαταστήσετε κάτι δίπλα στο macOS.
 
 ### VirtualBox
 

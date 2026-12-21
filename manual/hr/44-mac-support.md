@@ -20,7 +20,7 @@ Radi na ovim Macovima:
 
 Macovi s čipom M4 i noviji još nisu podržani. Podrška za M4 testira se na kanalu edge i stiže sljedeća. Alat za instalaciju provjerava vaš Mac prije nego što išta promijeni.
 
-Na bilo kojem Macu s čipom Apple Silicon, uključujući M4 i novije, SigmaOS možete pokrenuti u virtualnom stroju pomoću alata [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Na bilo kojem Macu s čipom Apple Silicon, uključujući M4 i novije, SigmaOS možete pokrenuti u virtualnom stroju pomoću alata [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Što vam je potrebno
 

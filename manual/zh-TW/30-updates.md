@@ -2,7 +2,7 @@
 
 SigmaOS 與你的套件可透過 SigmaOS 選單中的 _Update > SigmaOS_（`Super + Space`）保持在最新狀態。
 
-SigmaOS 本身是以一般的 pacman 套件形式，從 [SigmaOS 套件儲存庫](https://github.com/omacom-io/sigmaos-pkgs) 安裝，因此更新時會安裝 [最新的 SigmaOS 版本](https://github.com/omacom/omarchy/releases)，執行所有待處理的遷移，讓你的系統與最新版本同步，並從 [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) 與 [AUR](https://aur.mirror.sigmaos.org/) 更新所有系統套件（如果你有安裝任何 AUR 套件）。
+SigmaOS 本身是以一般的 pacman 套件形式，從 [SigmaOS 套件儲存庫](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) 安裝，因此更新時會安裝 [最新的 SigmaOS 版本](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)，執行所有待處理的遷移，讓你的系統與最新版本同步，並從 [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) 與 [AUR](https://aur.mirror.sigmaos.org/) 更新所有系統套件（如果你有安裝任何 AUR 套件）。
 
 當新版本發布時，時鐘右側會出現一個圓形箭頭圖示。點擊它，更新程序就會開始。
 
@@ -10,7 +10,7 @@ SigmaOS 本身是以一般的 pacman 套件形式，從 [SigmaOS 套件儲存庫
 
 ### 四個頻道
 
-SigmaOS 透過四個頻道更新：stable、RC、edge 和 dev。新安裝會從 stable 頻道開始，該頻道追蹤 [官方版本](https://github.com/omacom/omarchy/releases/)，以及落後最新版本一個月的 [stable SigmaOS Arch mirror](https://github.com/omacom-io/sigmaos-mirror)，如此我們就能在任何需要變更設定的新不相容問題造成大家困擾之前，先行發現。
+SigmaOS 透過四個頻道更新：stable、RC、edge 和 dev。新安裝會從 stable 頻道開始，該頻道追蹤 [官方版本](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/)，以及落後最新版本一個月的 [stable SigmaOS Arch mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror)，如此我們就能在任何需要變更設定的新不相容問題造成大家困擾之前，先行發現。
 
 但如果你想協助找出這些潛在問題，可以使用 edge 頻道。這會讓你的 SigmaOS 套件追蹤最新的開發版本，並讓你在 Arch 套件一推出時就能更新到最新版。只有在你經驗豐富、熟悉 Linux，而且知道如何復原出問題的系統時，才應該這樣做。
 

@@ -6,7 +6,7 @@ Ritheann SigmaOS do Apple Silicon ar Mhacs M1, M2 agus M3 agus suiteálann sé t
 
 ### Bain triail as SigmaOS ar Mac
 
-Ritheann [Try SigmaOS](https://github.com/omacom/try-sigmaos) SigmaOS i meaisín fíorúil ar aon Mac Apple Silicon le macOS 15 nó níos nuaí, gan aon rud le deighilt ná le suiteáil taobh le macOS.
+Ritheann [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) SigmaOS i meaisín fíorúil ar aon Mac Apple Silicon le macOS 15 nó níos nuaí, gan aon rud le deighilt ná le suiteáil taobh le macOS.
 
 ### VirtualBox
 

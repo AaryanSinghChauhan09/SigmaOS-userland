@@ -20,7 +20,7 @@ Ji veikia šiuose Mac kompiuteriuose:
 
 M4 ir naujesni Mac kol kas nepalaikomi. M4 palaikymas testuojamas edge kanale ir pasirodys kitas. Diegimo programa patikrina jūsų Mac prieš ką nors keisdama.
 
-Bet kuriame Apple Silicon Mac, įskaitant M4 ir naujesnius, SigmaOS galite paleisti virtualioje mašinoje su [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Bet kuriame Apple Silicon Mac, įskaitant M4 ir naujesnius, SigmaOS galite paleisti virtualioje mašinoje su [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Ko jums reikia
 

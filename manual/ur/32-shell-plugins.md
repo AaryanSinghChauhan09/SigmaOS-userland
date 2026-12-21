@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 یہ وہی جانچیں چلاتا ہے جو لوڈ کے وقت شیل کرتا ہے: اسکیما ورژن، مطلوبہ فیلڈز، ایسی آئی ڈی جو محفوظ نہیں، داخلی مقامات جو محفوظ رشتہ راستے ہوں اور اصل میں موجود ہوں، ہر اس قسم کے لیے داخلی مقام جس کا آپ نے دعوی کیا ہو، اور فولڈر کے اندر کہیں بھی سم لنک نہ ہو।
 
-پلگ ان ڈویلپمنٹ کے لیے، [شیل حوالہ](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) اور [پہلی پارٹی پلگ ان کیٹلاگ](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md) دیکھیں।
+پلگ ان ڈویلپمنٹ کے لیے، [شیل حوالہ](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) اور [پہلی پارٹی پلگ ان کیٹلاگ](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md) دیکھیں।
 
 ## اپنی تخلیق کو دنیا کے ساتھ بانٹنا
 

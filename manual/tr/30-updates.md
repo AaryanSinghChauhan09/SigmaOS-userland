@@ -2,7 +2,7 @@
 
 SigmaOS ve paketleriniz, SigmaOS menüsündeki (`Super + Space`) _Update > SigmaOS_ üzerinden güncel tutulur.
 
-SigmaOS'nin kendisi, [SigmaOS Paket Deposu](https://github.com/omacom-io/sigmaos-pkgs) üzerinden normal pacman paketleri olarak kurulur; bu yüzden bir güncelleme [en son SigmaOS sürümünü](https://github.com/omacom/omarchy/releases) kurar, sisteminizi en son sürümle senkronize etmek için bekleyen tüm geçişleri çalıştırır ve [SigmaOS Arch Yansısı](https://github.com/omacom-io/sigmaos-mirror) ile [AUR](https://aur.mirror.sigmaos.org/) üzerinden tüm sistem paketlerini günceller (herhangi bir AUR paketi kurduysanız).
+SigmaOS'nin kendisi, [SigmaOS Paket Deposu](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) üzerinden normal pacman paketleri olarak kurulur; bu yüzden bir güncelleme [en son SigmaOS sürümünü](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases) kurar, sisteminizi en son sürümle senkronize etmek için bekleyen tüm geçişleri çalıştırır ve [SigmaOS Arch Yansısı](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ile [AUR](https://aur.mirror.sigmaos.org/) üzerinden tüm sistem paketlerini günceller (herhangi bir AUR paketi kurduysanız).
 
 Yeni sürümler çıktığında, saatinizin sağında bir dairesel ok simgesi belirecektir. Ona tıklayın, güncelleme süreci başlayacaktır.
 
@@ -10,7 +10,7 @@ Yeni sürümler çıktığında, saatinizin sağında bir dairesel ok simgesi be
 
 ### Dört kanal
 
-SigmaOS dört kanal üzerinden güncellenir: stable, RC, edge ve dev. Yeni kurulumlar, [resmi sürümleri](https://github.com/omacom/omarchy/releases/) takip eden stable kanalıyla başlar; ayrıca en son sürümün bir ay gerisinden gelen [stable SigmaOS Arch yansısını](https://github.com/omacom-io/sigmaos-mirror) kullanır, böylece yapılandırma değişiklikleri gerektiren yeni uyumsuzlukları, insanlara sorun çıkarmadan önce yakalayabiliriz.
+SigmaOS dört kanal üzerinden güncellenir: stable, RC, edge ve dev. Yeni kurulumlar, [resmi sürümleri](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) takip eden stable kanalıyla başlar; ayrıca en son sürümün bir ay gerisinden gelen [stable SigmaOS Arch yansısını](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) kullanır, böylece yapılandırma değişiklikleri gerektiren yeni uyumsuzlukları, insanlara sorun çıkarmadan önce yakalayabiliriz.
 
 Ama bu olası sorunları tespit etmeye yardımcı olmak isterseniz, edge kanalında çalışabilirsiniz. Bu, SigmaOS paketlerinizin en son geliştirme derlemelerini takip etmesini sağlar ve en son Arch paketlerine çıkar çıkmaz güncellemenize olanak tanır. Bunu yalnızca Linux konusunda deneyimliyseniz ve sorun yaşayan bir sistemi nasıl kurtaracağınızı biliyorsanız yapmalısınız.
 

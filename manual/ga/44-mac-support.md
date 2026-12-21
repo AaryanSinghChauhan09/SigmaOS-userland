@@ -20,7 +20,7 @@ Ritheann sé ar na Macanna seo:
 
 Ní thacaítear le Macanna M4 agus níos nuaí fós. Tá tacaíocht M4 á tástáil ar an gcainéal edge agus tiocfaidh sí ina dhiaidh sin. Seiceálann an suiteálaí do Mac sula n-athraíonn sé aon rud.
 
-Ar aon Mac Apple Silicon, M4 agus níos nuaí san áireamh, is féidir leat SigmaOS a rith i meaisín fíorúil le [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Ar aon Mac Apple Silicon, M4 agus níos nuaí san áireamh, is féidir leat SigmaOS a rith i meaisín fíorúil le [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### An méid a theastaíonn uait
 

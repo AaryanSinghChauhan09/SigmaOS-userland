@@ -20,7 +20,7 @@ SigmaOS Mac hakkında bir bildirim mi aldınız? [SigmaOS Mac'ten geliyorsanız]
 
 M4 ve daha yeni Mac'ler henüz desteklenmiyor. M4 desteği edge kanalında test ediliyor ve sırada o var. Yükleyici, herhangi bir değişiklik yapmadan önce Mac'inizi kontrol eder.
 
-M4 ve daha yenileri dahil herhangi bir Apple Silicon Mac'te, SigmaOS'yi [Try SigmaOS](https://github.com/omacom/try-sigmaos) ile bir sanal makinede çalıştırabilirsiniz.
+M4 ve daha yenileri dahil herhangi bir Apple Silicon Mac'te, SigmaOS'yi [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) ile bir sanal makinede çalıştırabilirsiniz.
 
 ### Neye ihtiyacınız var
 

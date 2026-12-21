@@ -20,7 +20,7 @@ Inafanya kazi kwenye Mac hizi:
 
 Mac za M4 na mpya zaidi bado haziungwi mkono. Usaidizi wa M4 unajaribiwa kwenye chaneli ya edge na utakuja baadaye. Kisakinishi hukagua Mac yako kabla ya kubadilisha chochote.
 
-Kwenye Mac yoyote ya Apple Silicon, ikijumuisha M4 na mpya zaidi, unaweza kuendesha SigmaOS kwenye mashine pepe ukitumia [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Kwenye Mac yoyote ya Apple Silicon, ikijumuisha M4 na mpya zaidi, unaweza kuendesha SigmaOS kwenye mashine pepe ukitumia [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Unachohitaji
 

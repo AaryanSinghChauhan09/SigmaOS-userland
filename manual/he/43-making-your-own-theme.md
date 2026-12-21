@@ -38,4 +38,4 @@ SigmaOS מבחינה בין השניים לפי האם לערכת הנושא י�
 
 זכרו שברגע שהיא מותקנת ממאגר, כל `.lua`, תצורת טרמינל או `vscode.json` שהיא מספקת מושמטים, אז אל תבנו את ערכת הנושא סביב אלה.
 
-תוכלו להוסיף את ערכת הנושא שלכם ל[דף ערכות הנושא הנוספות](https://omarchy.org/themes/) על ידי שליחת pull request ל[מאגר sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+תוכלו להוסיף את ערכת הנושא שלכם ל[דף ערכות הנושא הנוספות](https://omarchy.org/themes/) על ידי שליחת pull request ל[מאגר sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

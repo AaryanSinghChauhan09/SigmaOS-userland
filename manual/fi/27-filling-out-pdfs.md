@@ -2,7 +2,7 @@
 
 SigmaOSssa on mukana mukava, yksinkertainen PDF-katseluohjelma nimeltä Document Viewer. Tämä on ohjelma, joka avaa kaikki PDF:t, joita vain kaksoisnapsautat.
 
-Mutta Document Viewerilla voit täyttää vain PDF:iä, jotka on valmisteltu lomakkeiksi. Jos sinun pitää täyttää PDF:iä, joita ei ole, tai jos sinun pitää allekirjoittaa PDF, käytä ohjelmaa [Signed](https://github.com/omacom/signed). Käynnistä se sovellusten käynnistimen kautta (`Super + Space`) tai napsauta tiedostoa hiiren kakkospainikkeella, valitse _Open With..._ ja valitse Signed.
+Mutta Document Viewerilla voit täyttää vain PDF:iä, jotka on valmisteltu lomakkeiksi. Jos sinun pitää täyttää PDF:iä, joita ei ole, tai jos sinun pitää allekirjoittaa PDF, käytä ohjelmaa [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Käynnistä se sovellusten käynnistimen kautta (`Super + Space`) tai napsauta tiedostoa hiiren kakkospainikkeella, valitse _Open With..._ ja valitse Signed.
 
 Paina `T` kirjoittaaksesi tekstiä ja `D` laittaaksesi tämän päivän päivämäärän. Molemmat päätyvät sinne, missä hiiren osoittimesi on. Raahaa mitä tahansa siirtääksesi sitä, raahaa sen kulmasta tehdäksesi siitä suuremman tai pienemmän ja kaksoisnapsauta tekstiä muuttaaksesi sitä.
 

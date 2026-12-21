@@ -38,4 +38,4 @@ Ta pozostała część `[themename]` staje się nazwą katalogu motywu, więc mu
 
 Pamiętaj, że po zainstalowaniu z repozytorium każdy plik `.lua`, konfiguracja terminala lub `vscode.json`, który zawiera, jest porzucany, więc nie buduj motywu wokół nich.
 
-Możesz dodać swój motyw do [strony z dodatkowymi motywami](https://omarchy.org/themes/), wysyłając pull request do [repozytorium sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Możesz dodać swój motyw do [strony z dodatkowymi motywami](https://omarchy.org/themes/), wysyłając pull request do [repozytorium sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

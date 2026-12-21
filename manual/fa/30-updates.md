@@ -2,7 +2,7 @@
 
 SigmaOS و بسته‌های شما از طریق _به‌روزرسانی > SigmaOS_ در منوی SigmaOS (`Super + Space`) به‌روز نگه داشته می‌شوند.
 
-SigmaOS خودش به‌صورت بسته‌های معمولی pacman از [مخزن بسته‌های SigmaOS](https://github.com/omacom-io/sigmaos-pkgs) نصب می‌شود، پس یک به‌روزرسانی [آخرین نسخه SigmaOS](https://github.com/omacom/omarchy/releases) را نصب می‌کند، هر مهاجرت معلقی را اجرا می‌کند تا سیستم شما با آخرین نسخه همگام شود، و همه بسته‌های سیستم را از [آینه Arch SigmaOS](https://github.com/omacom-io/sigmaos-mirror) و [AUR](https://aur.mirror.sigmaos.org/) به‌روز می‌کند (اگر هر بسته AUR نصب کرده باشید).
+SigmaOS خودش به‌صورت بسته‌های معمولی pacman از [مخزن بسته‌های SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) نصب می‌شود، پس یک به‌روزرسانی [آخرین نسخه SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases) را نصب می‌کند، هر مهاجرت معلقی را اجرا می‌کند تا سیستم شما با آخرین نسخه همگام شود، و همه بسته‌های سیستم را از [آینه Arch SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) و [AUR](https://aur.mirror.sigmaos.org/) به‌روز می‌کند (اگر هر بسته AUR نصب کرده باشید).
 
 وقتی نسخه‌های جدید منتشر می‌شوند، یک آیکون پیکان دایره‌ای در سمت راست ساعت شما ظاهر می‌شود. روی آن کلیک کنید و فرایند به‌روزرسانی شروع می‌شود.
 
@@ -10,7 +10,7 @@ SigmaOS خودش به‌صورت بسته‌های معمولی pacman از [م�
 
 ### چهار کانال
 
-SigmaOS در چهار کانال به‌روز می‌شود: stable، RC، edge و dev. نصب‌های جدید روی کانال stable شروع می‌شوند، که [نسخه‌های رسمی](https://github.com/omacom/omarchy/releases/) را دنبال می‌کند، و همچنین [آینه پایدار Arch SigmaOS](https://github.com/omacom-io/sigmaos-mirror) را که یک ماه از آخرین نسخه عقب‌تر اجرا می‌شود، تا بتوانیم هر ناسازگاری جدیدی که به تغییر پیکربندی نیاز دارد را قبل از اینکه برای مردم مشکل ایجاد کند، بگیریم.
+SigmaOS در چهار کانال به‌روز می‌شود: stable، RC، edge و dev. نصب‌های جدید روی کانال stable شروع می‌شوند، که [نسخه‌های رسمی](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/) را دنبال می‌کند، و همچنین [آینه پایدار Arch SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) را که یک ماه از آخرین نسخه عقب‌تر اجرا می‌شود، تا بتوانیم هر ناسازگاری جدیدی که به تغییر پیکربندی نیاز دارد را قبل از اینکه برای مردم مشکل ایجاد کند، بگیریم.
 
 اما اگر دوست دارید به پیدا کردن آن مشکلات احتمالی کمک کنید، می‌توانید روی کانال edge اجرا کنید. این کار بسته‌های SigmaOS شما را در حال دنبال کردن آخرین بیلدهای توسعه نگه می‌دارد، و به شما اجازه می‌دهد به محض در دسترس قرار گرفتن آخرین بسته‌های Arch، به‌روز شوید. فقط اگر در Linux باتجربه هستید و می‌دانید چطور سیستمی را که مشکل دارد بازیابی کنید، باید این کار را انجام دهید.
 

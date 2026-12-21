@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 این همان بررسی‌هایی را اجرا می‌کند که شل در زمان بارگذاری انجام می‌دهد: نسخه طرحواره، فیلدهای الزامی، یک شناسه که رزرو نشده باشد، نقاط ورودی که مسیرهای نسبی امن هستند و واقعاً وجود دارند، یک نقطه ورودی برای هر نوعی که ادعا کردید، و هیچ پیوند نمادین در هیچ جایی داخل پوشه.
 
-برای توسعه افزونه، [مرجع شل](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) و [کاتالوگ افزونه‌های شخص اول](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md) را ببینید.
+برای توسعه افزونه، [مرجع شل](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) و [کاتالوگ افزونه‌های شخص اول](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md) را ببینید.
 
 ## اشتراک‌گذاری افزونه خود با جهان
 

@@ -2,7 +2,7 @@
 
 通过 SigmaOS 菜单中的 _Update > SigmaOS_（`Super + Space`），可以让 SigmaOS 和你的软件包保持最新状态。
 
-SigmaOS 本身是通过 [SigmaOS 软件包仓库](https://github.com/omacom-io/sigmaos-pkgs) 中的常规 pacman 软件包安装的，因此更新会安装 [最新版 SigmaOS 发布版本](https://github.com/omacom/omarchy/releases)，运行任何待处理的迁移以使你的系统与最新版本同步，并从 [SigmaOS Arch 镜像](https://github.com/omacom-io/sigmaos-mirror) 和 [AUR](https://aur.mirror.sigmaos.org/) 更新所有系统软件包（如果你安装了任何 AUR 软件包）。
+SigmaOS 本身是通过 [SigmaOS 软件包仓库](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs) 中的常规 pacman 软件包安装的，因此更新会安装 [最新版 SigmaOS 发布版本](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)，运行任何待处理的迁移以使你的系统与最新版本同步，并从 [SigmaOS Arch 镜像](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) 和 [AUR](https://aur.mirror.sigmaos.org/) 更新所有系统软件包（如果你安装了任何 AUR 软件包）。
 
 当有新版本发布时，时钟右侧会出现一个圆圈箭头图标。点击它，更新过程就会开始。
 
@@ -10,7 +10,7 @@ SigmaOS 本身是通过 [SigmaOS 软件包仓库](https://github.com/omacom-io/s
 
 ### 四个通道
 
-SigmaOS 通过四个通道更新：stable、RC、edge 和 dev。新安装的系统从 stable 通道开始，该通道跟踪 [官方发布版本](https://github.com/omacom/omarchy/releases/)，以及比最新版本落后一个月的 [stable SigmaOS Arch 镜像](https://github.com/omacom-io/sigmaos-mirror)，这样我们就能在任何需要更改配置的新不兼容问题给用户带来麻烦之前发现它们。
+SigmaOS 通过四个通道更新：stable、RC、edge 和 dev。新安装的系统从 stable 通道开始，该通道跟踪 [官方发布版本](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/)，以及比最新版本落后一个月的 [stable SigmaOS Arch 镜像](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror)，这样我们就能在任何需要更改配置的新不兼容问题给用户带来麻烦之前发现它们。
 
 但如果你想帮忙发现这些潜在问题，可以使用 edge 通道。这样你的 SigmaOS 软件包将跟踪最新的开发构建，并且一有最新的 Arch 软件包可用，你就可以立即更新。只有当你经验丰富、熟悉 Linux，并且知道如何恢复出现问题的系统时，才应该这样做。
 

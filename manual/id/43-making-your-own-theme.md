@@ -38,4 +38,4 @@ Sisa `[themename]` itu menjadi nama direktori tema, jadi nama itu haruslah nama 
 
 Ingatlah bahwa setelah tema itu dipasang dari sebuah repo, setiap `.lua`, konfigurasi terminal, atau `vscode.json` yang disertakannya akan dibuang, jadi jangan membangun tema dengan berpusat pada hal-hal tersebut.
 
-Anda dapat membuat tema Anda ditambahkan ke [halaman tema tambahan](https://omarchy.org/themes/) dengan mengirimkan pull request ke [repo sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Anda dapat membuat tema Anda ditambahkan ke [halaman tema tambahan](https://omarchy.org/themes/) dengan mengirimkan pull request ke [repo sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

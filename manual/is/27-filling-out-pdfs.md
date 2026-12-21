@@ -2,7 +2,7 @@
 
 SigmaOS kemur með fínum, einföldum PDF-skoðara sem kallast Document Viewer. Þetta er forritið sem opnar öll PDF sem þú bara tvísmellir á.
 
-En þú getur aðeins notað Document Viewer til að fylla út PDF sem hafa verið sett upp sem eyðublöð. Ef þú þarft að fylla út PDF sem hafa það ekki, eða þú þarft að undirrita PDF, skaltu nota [Signed](https://github.com/omacom/signed). Ræstu það í gegnum forritaræsinn (`Super + Space`), eða hægrismelltu á skrána, veldu _Open With..._ og veldu Signed.
+En þú getur aðeins notað Document Viewer til að fylla út PDF sem hafa verið sett upp sem eyðublöð. Ef þú þarft að fylla út PDF sem hafa það ekki, eða þú þarft að undirrita PDF, skaltu nota [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Ræstu það í gegnum forritaræsinn (`Super + Space`), eða hægrismelltu á skrána, veldu _Open With..._ og veldu Signed.
 
 Ýttu á `T` til að skrifa texta og `D` til að setja dagsetningu dagsins í dag. Bæði lenda þar sem músarbendillinn þinn er. Dragðu hvað sem er til að færa það, dragðu horn þess til að gera það stærra eða minna, og tvísmelltu á texta til að breyta honum.
 

@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Це запускає ті самі перевірки, які оболонка робить під час завантаження: версію схеми, обовʼязкові поля, ідентифікатор, який не зарезервовано, точки входу, які є безпечними відносними шляхами й насправді існують, точку входу для кожного виду, на який ви претендували, і жодних символьних посилань будь-де всередині теки.
 
-Для розробки плагінів дивіться [довідник оболонки](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) і [каталог плагінів від першої сторони](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Для розробки плагінів дивіться [довідник оболонки](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) і [каталог плагінів від першої сторони](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Поділитися своїм зі світом
 

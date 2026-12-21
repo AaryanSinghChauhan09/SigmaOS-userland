@@ -2,7 +2,7 @@
 
 SigmaOS og pakkarnir þínir eru haldnir uppfærðum í gegnum _Update > SigmaOS_ í SigmaOS-valmyndinni (`Super + Space`).
 
-SigmaOS sjálft er sett upp sem venjulegir pacman-pakkar frá [SigmaOS Package Repository](https://github.com/omacom-io/sigmaos-pkgs), svo uppfærsla setur upp [nýjustu SigmaOS-útgáfuna](https://github.com/omacom/omarchy/releases), keyrir alla flutninga sem eru í bið til að samstilla kerfið þitt við það nýjasta, og uppfærir alla kerfispakka frá [SigmaOS Arch Mirror](https://github.com/omacom-io/sigmaos-mirror) og [AUR](https://aur.mirror.sigmaos.org/) (ef þú hefur sett upp einhverja AUR-pakka).
+SigmaOS sjálft er sett upp sem venjulegir pacman-pakkar frá [SigmaOS Package Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), svo uppfærsla setur upp [nýjustu SigmaOS-útgáfuna](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), keyrir alla flutninga sem eru í bið til að samstilla kerfið þitt við það nýjasta, og uppfærir alla kerfispakka frá [SigmaOS Arch Mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) og [AUR](https://aur.mirror.sigmaos.org/) (ef þú hefur sett upp einhverja AUR-pakka).
 
 Þegar nýjar útgáfur koma út birtist tákn með hringör hægra megin við klukkuna þína. Smelltu á það og uppfærsluferlið hefst.
 
@@ -10,7 +10,7 @@ SigmaOS sjálft er sett upp sem venjulegir pacman-pakkar frá [SigmaOS Package R
 
 ### Fjórar rásir
 
-SigmaOS er uppfært eftir fjórum rásum: stable, RC, edge og dev. Nýjar uppsetningar byrja á stable-rásinni, sem fylgir [opinberum útgáfum](https://github.com/omacom/omarchy/releases/), sem og [stable SigmaOS Arch mirror](https://github.com/omacom-io/sigmaos-mirror) sem er einum mánuði á eftir því nýjasta, svo við getum gripið öll ný ósamrýmanleikavandamál sem krefjast stillingabreytinga áður en þau valda fólki vandræðum.
+SigmaOS er uppfært eftir fjórum rásum: stable, RC, edge og dev. Nýjar uppsetningar byrja á stable-rásinni, sem fylgir [opinberum útgáfum](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), sem og [stable SigmaOS Arch mirror](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) sem er einum mánuði á eftir því nýjasta, svo við getum gripið öll ný ósamrýmanleikavandamál sem krefjast stillingabreytinga áður en þau valda fólki vandræðum.
 
 En ef þú vilt hjálpa til við að koma auga á þessi hugsanlegu vandamál geturðu keyrt á edge-rásinni. Það heldur SigmaOS-pökkunum þínum í takt við nýjustu þróunarútgáfur og gerir þér kleift að uppfæra í nýjustu Arch-pakkana um leið og þeir verða fáanlegir. Þú ættir aðeins að gera þetta ef þú hefur reynslu af Linux og veist hvernig á að endurheimta kerfi sem lendir í vandræðum.
 

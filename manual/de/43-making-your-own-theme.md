@@ -38,4 +38,4 @@ Dieses übrig bleibende `[themename]` wird zum Verzeichnisnamen des Themes, also
 
 Denke daran, dass, sobald es aus einem Repo installiert wird, jede `.lua`, Terminal-Konfiguration oder `vscode.json`, die es mitliefert, entfernt wird, also baue das Theme nicht um diese herum auf.
 
-Du kannst dein Theme auf [die Seite mit den zusätzlichen Themes](https://omarchy.org/themes/) aufnehmen lassen, indem du einen Pull Request an [das sigmaos-site-Repo](https://github.com/omacom-io/sigmaos-site) sendest.
+Du kannst dein Theme auf [die Seite mit den zusätzlichen Themes](https://omarchy.org/themes/) aufnehmen lassen, indem du einen Pull Request an [das sigmaos-site-Repo](https://github.com/AaryanSinghChauhan09/SigmaOS-site) sendest.

@@ -2,7 +2,7 @@
 
 SigmaOS dan paket-paket Anda tetap diperbarui melalui _Pembaruan > SigmaOS_ di menu SigmaOS (`Super + Space`).
 
-SigmaOS sendiri terpasang sebagai paket pacman biasa dari [Repositori Paket SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), jadi pembaruan akan memasang [rilis SigmaOS terbaru](https://github.com/omacom/omarchy/releases), menjalankan migrasi apa pun yang tertunda agar sistem Anda selaras dengan versi terbaru, dan memperbarui semua paket sistem dari [Mirror Arch SigmaOS](https://github.com/omacom-io/sigmaos-mirror) dan [AUR](https://aur.mirror.sigmaos.org/) (jika Anda telah memasang paket AUR apa pun).
+SigmaOS sendiri terpasang sebagai paket pacman biasa dari [Repositori Paket SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), jadi pembaruan akan memasang [rilis SigmaOS terbaru](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), menjalankan migrasi apa pun yang tertunda agar sistem Anda selaras dengan versi terbaru, dan memperbarui semua paket sistem dari [Mirror Arch SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) dan [AUR](https://aur.mirror.sigmaos.org/) (jika Anda telah memasang paket AUR apa pun).
 
 Ketika rilis baru dibuat, ikon panah melingkar akan muncul di sebelah kanan jam Anda. Klik ikon tersebut dan proses pembaruan akan dimulai.
 
@@ -10,7 +10,7 @@ Ketika rilis baru dibuat, ikon panah melingkar akan muncul di sebelah kanan jam 
 
 ### Empat kanal
 
-SigmaOS diperbarui melalui empat kanal: stable, RC, edge, dan dev. Instalasi baru dimulai di kanal stable, yang mengikuti [rilis resmi](https://github.com/omacom/omarchy/releases/), serta [mirror Arch SigmaOS stable](https://github.com/omacom-io/sigmaos-mirror) yang berjalan satu bulan di belakang versi terbaru, agar kami bisa menangkap ketidakcocokan baru apa pun yang memerlukan perubahan konfigurasi sebelum hal itu menimbulkan masalah bagi orang-orang.
+SigmaOS diperbarui melalui empat kanal: stable, RC, edge, dan dev. Instalasi baru dimulai di kanal stable, yang mengikuti [rilis resmi](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), serta [mirror Arch SigmaOS stable](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) yang berjalan satu bulan di belakang versi terbaru, agar kami bisa menangkap ketidakcocokan baru apa pun yang memerlukan perubahan konfigurasi sebelum hal itu menimbulkan masalah bagi orang-orang.
 
 Namun jika Anda ingin membantu menemukan potensi masalah tersebut, Anda bisa menggunakan kanal edge. Itu akan membuat paket SigmaOS Anda tetap mengikuti build pengembangan terbaru, dan memungkinkan Anda memperbarui ke paket Arch terbaru segera setelah tersedia. Anda hanya boleh melakukan ini jika Anda berpengalaman dengan Linux, dan tahu cara memulihkan sistem yang bermasalah.
 

@@ -24,7 +24,7 @@ Pornești Obsidian cu `Super + Shift + O`. Pentru a folosi sincronizarea temelor
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) este aplicația de scriere Markdown extrem de simplă, proprie SigmaOS. Fără vaulturi, fără pluginuri, doar tu și cuvintele.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) este aplicația de scriere Markdown extrem de simplă, proprie SigmaOS. Fără vaulturi, fără pluginuri, doar tu și cuvintele.
 
 Pornești Omawrite cu `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Pornești LibreOffice prin lansatorul de aplicații (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) este aplicația de prezentări extrem de simplă, proprie SigmaOS. Prezentarea ta este un singur fișier Markdown, cu imaginile și videoclipurile sale alături: scrii fiecare diapozitiv sub o previzualizare în timp real, tragi diapozitivele în ordine, apoi prezinți pe ecran complet sau exporți în PDF și PowerPoint. Preia chiar și tema ta SigmaOS.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) este aplicația de prezentări extrem de simplă, proprie SigmaOS. Prezentarea ta este un singur fișier Markdown, cu imaginile și videoclipurile sale alături: scrii fiecare diapozitiv sub o previzualizare în timp real, tragi diapozitivele în ordine, apoi prezinți pe ecran complet sau exporți în PDF și PowerPoint. Preia chiar și tema ta SigmaOS.
 
 Pornești Hype prin lansatorul de aplicații (`Super + Space`). Apasă `?` în interiorul ei ca să vezi fiecare scurtătură.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) este modul extrem de simplu, propriu SigmaOS, de a semna PDF-uri și de a le completa. Pune semnătura salvată, text și data de azi oriunde pe o pagină, apoi salvează o copie semnată alături de original. Vezi [Completarea PDF-urilor](27-filling-out-pdfs.md) pentru a afla cum.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) este modul extrem de simplu, propriu SigmaOS, de a semna PDF-uri și de a le completa. Pune semnătura salvată, text și data de azi oriunde pe o pagină, apoi salvează o copie semnată alături de original. Vezi [Completarea PDF-urilor](27-filling-out-pdfs.md) pentru a afla cum.
 
 Pornești Signed prin lansatorul de aplicații (`Super + Space`) sau deschizi un PDF cu el din managerul de fișiere.
 
@@ -95,7 +95,7 @@ Pornești Signal cu `Super + Shift + G`. Nu face parte din instalarea de bază, 
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) este vizualizatorul de imagini și playerul media extrem de simplu, propriu SigmaOS: o singură fereastră pentru fotografiile, videoclipurile și muzica ta. Deschide o fotografie și tastele săgeată trec prin restul folderului ei, `N` și `P` fac asta pentru orice, iar `Ctrl + M` arată întregul folder ca o grilă. Afișează și fotografii HEIC, AVIF și JPEG XL și reia de unde ai rămas în orice conținut lung.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) este vizualizatorul de imagini și playerul media extrem de simplu, propriu SigmaOS: o singură fereastră pentru fotografiile, videoclipurile și muzica ta. Deschide o fotografie și tastele săgeată trec prin restul folderului ei, `N` și `P` fac asta pentru orice, iar `Ctrl + M` arată întregul folder ca o grilă. Afișează și fotografii HEIC, AVIF și JPEG XL și reia de unde ai rămas în orice conținut lung.
 
 Apasă `F` pentru ecran complet, `E` pentru a edita o imagine în Omasnap sau a tăia un videoclip în Omacut, `Ctrl + P` pentru a imprima o imagine și `Delete` pentru a muta un fișier în Trash (`Ctrl + Z` îl aduce înapoi). Apasă `?` în interiorul lui ca să vezi fiecare scurtătură.
 
@@ -103,13 +103,13 @@ Pornești Omaview ca _Media Viewer_ prin lansatorul de aplicații (`Super + Spac
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) este instrumentul de tăiere video extrem de simplu, propriu SigmaOS. Când tot ce ai nevoie este să tai începutul și sfârșitul unui clip, bate pornirea unui editor video complet.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) este instrumentul de tăiere video extrem de simplu, propriu SigmaOS. Când tot ce ai nevoie este să tai începutul și sfârșitul unui clip, bate pornirea unui editor video complet.
 
 Pornești Omacut prin lansatorul de aplicații (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) este recorderul webcam extrem de simplu, propriu SigmaOS. Alege-ți camera și microfonul o singură dată, apoi apasă `Space` ca să înregistrezi și din nou ca să pui pauză și să reiei aceeași înregistrare. Înregistrează întotdeauna la cea mai mare rezoluție a camerei tale, cu un indicator de microfon în timp real, astfel încât să-ți poți verifica nivelurile înainte să începi.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) este recorderul webcam extrem de simplu, propriu SigmaOS. Alege-ți camera și microfonul o singură dată, apoi apasă `Space` ca să înregistrezi și din nou ca să pui pauză și să reiei aceeași înregistrare. Înregistrează întotdeauna la cea mai mare rezoluție a camerei tale, cu un indicator de microfon în timp real, astfel încât să-ți poți verifica nivelurile înainte să începi.
 
 Oprești înregistrarea și se deschide imediat într-un editor integrat. Fă dublu clic pe un clip ca să-l împarți, trage de mânere ca să tai fiecare bucată și elimină părțile pe care nu le vrei. Apoi salvează-l ca MP4. Înregistrarea originală este păstrată până când o elimini, așa că poți oricând să revii și să o tai altfel.
 

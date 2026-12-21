@@ -38,4 +38,4 @@ Geriye kalan o `[themename]` kısmı temanın dizin adı olur, bu yüzden SigmaO
 
 Bir depodan yüklendikten sonra, beraberinde gelen tüm `.lua` dosyalarının, terminal yapılandırmalarının veya `vscode.json` dosyasının atıldığını unutmayın; bu yüzden temanızı bunların üzerine kurmayın.
 
-Temanızın [ekstra temalar sayfasına](https://omarchy.org/themes/) eklenmesini, [sigmaos-site deposuna](https://github.com/omacom-io/sigmaos-site) bir pull request göndererek sağlayabilirsiniz.
+Temanızın [ekstra temalar sayfasına](https://omarchy.org/themes/) eklenmesini, [sigmaos-site deposuna](https://github.com/AaryanSinghChauhan09/SigmaOS-site) bir pull request göndererek sağlayabilirsiniz.

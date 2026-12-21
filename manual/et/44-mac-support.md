@@ -20,7 +20,7 @@ See töötab neil Macidel:
 
 M4 ja uuemaid Mace veel ei toetata. M4 tugi on edge-kanalis testimisel ja tuleb järgmisena. Paigaldaja kontrollib sinu Maci enne, kui see midagi muudab.
 
-Igal Apple Silicon Macil, kaasa arvatud M4 ja uuematel, saad SigmaOS't käitada virtuaalmasinas [Try SigmaOS](https://github.com/omacom/try-sigmaos) abil.
+Igal Apple Silicon Macil, kaasa arvatud M4 ja uuematel, saad SigmaOS't käitada virtuaalmasinas [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) abil.
 
 ### Mida sul vaja on
 

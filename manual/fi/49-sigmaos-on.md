@@ -6,7 +6,7 @@ Apple Siliconille tarkoitettu SigmaOS toimii M1-, M2- ja M3-Maceissa ja asentuu 
 
 ### Kokeile SigmaOSa Macilla
 
-[Kokeile SigmaOSa](https://github.com/omacom/try-sigmaos) ajaa SigmaOSa virtuaalikoneessa millä tahansa Apple Silicon -Macilla, jossa on macOS 15 tai uudempi, ilman että mitään tarvitsee osioida tai asentaa macOS:n rinnalle.
+[Kokeile SigmaOSa](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) ajaa SigmaOSa virtuaalikoneessa millä tahansa Apple Silicon -Macilla, jossa on macOS 15 tai uudempi, ilman että mitään tarvitsee osioida tai asentaa macOS:n rinnalle.
 
 ### VirtualBox
 

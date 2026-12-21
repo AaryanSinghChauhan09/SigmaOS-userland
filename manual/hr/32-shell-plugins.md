@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 To pokreće iste provjere koje ljuska radi pri učitavanju: verziju sheme, obavezna polja, id koji nije rezerviran, ulazne točke koje su sigurne relativne putanje i zapravo postoje, ulaznu točku za svaku vrstu koju si prisvojio i nikakve simboličke poveznice nigdje unutar mape.
 
-Za razvoj dodataka pogledaj [referencu ljuske](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) i [katalog dodataka prve strane](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Za razvoj dodataka pogledaj [referencu ljuske](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) i [katalog dodataka prve strane](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Dijeljenje svog sa svijetom
 

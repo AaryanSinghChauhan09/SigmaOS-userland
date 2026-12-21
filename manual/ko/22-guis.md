@@ -24,7 +24,7 @@ Obsidian은 `Super + Shift + O`로 시작합니다. 테마 동기화를 사용�
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite)는 SigmaOS의 자체적인 아주 단순한 Markdown 글쓰기 앱입니다. 볼트도, 플러그인도 없고, 당신과 단어만 있습니다.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite)는 SigmaOS의 자체적인 아주 단순한 Markdown 글쓰기 앱입니다. 볼트도, 플러그인도 없고, 당신과 단어만 있습니다.
 
 Omawrite는 `Super + Shift + W`로 시작합니다.
 
@@ -65,13 +65,13 @@ LibreOffice는 애플리케이션 런처(`Super + Space`)를 통해 시작합니
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype)는 SigmaOS의 자체적인 아주 단순한 프레젠테이션 앱입니다. 덱은 이미지와 동영상을 옆에 둔 단일 Markdown 파일입니다: 실시간 미리보기 아래에 각 슬라이드를 작성하고, 슬라이드를 끌어 순서대로 정렬한 뒤, 전체 화면으로 발표하거나 PDF와 PowerPoint로 내보내세요. SigmaOS 테마까지 반영합니다.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype)는 SigmaOS의 자체적인 아주 단순한 프레젠테이션 앱입니다. 덱은 이미지와 동영상을 옆에 둔 단일 Markdown 파일입니다: 실시간 미리보기 아래에 각 슬라이드를 작성하고, 슬라이드를 끌어 순서대로 정렬한 뒤, 전체 화면으로 발표하거나 PDF와 PowerPoint로 내보내세요. SigmaOS 테마까지 반영합니다.
 
 Hype는 애플리케이션 런처(`Super + Space`)를 통해 시작합니다. 안에서 `?`를 누르면 모든 단축키를 볼 수 있습니다.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed)는 PDF에 서명하고 내용을 채워 넣는 SigmaOS의 자체적인 아주 단순한 방법입니다. 저장해 둔 서명, 텍스트, 오늘 날짜를 페이지 어디에든 놓고, 원본 옆에 서명된 사본을 저장하세요. 방법은 [PDF 작성하기](27-filling-out-pdfs.md)를 참고하세요.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed)는 PDF에 서명하고 내용을 채워 넣는 SigmaOS의 자체적인 아주 단순한 방법입니다. 저장해 둔 서명, 텍스트, 오늘 날짜를 페이지 어디에든 놓고, 원본 옆에 서명된 사본을 저장하세요. 방법은 [PDF 작성하기](27-filling-out-pdfs.md)를 참고하세요.
 
 Signed는 애플리케이션 런처(`Super + Space`)를 통해 시작하거나, 파일 관리자에서 PDF를 이 앱으로 열면 됩니다.
 
@@ -95,7 +95,7 @@ Signal은 `Super + Shift + G`로 시작합니다. 기본 설치에는 포함되�
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview)는 SigmaOS의 자체적인 아주 단순한 사진 뷰어이자 미디어 플레이어입니다: 사진, 동영상, 음악을 위한 하나의 창입니다. 사진을 열면 화살표 키로 그 폴더의 나머지 항목을 차례로 볼 수 있고, `N`과 `P`는 모든 파일에 대해 그렇게 하며, `Ctrl + M`은 폴더 전체를 그리드로 보여줍니다. HEIC, AVIF, JPEG XL 사진도 보여주고, 긴 재생 파일에서는 중단한 지점부터 이어서 재생합니다.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview)는 SigmaOS의 자체적인 아주 단순한 사진 뷰어이자 미디어 플레이어입니다: 사진, 동영상, 음악을 위한 하나의 창입니다. 사진을 열면 화살표 키로 그 폴더의 나머지 항목을 차례로 볼 수 있고, `N`과 `P`는 모든 파일에 대해 그렇게 하며, `Ctrl + M`은 폴더 전체를 그리드로 보여줍니다. HEIC, AVIF, JPEG XL 사진도 보여주고, 긴 재생 파일에서는 중단한 지점부터 이어서 재생합니다.
 
 `F`를 누르면 전체 화면, `E`를 누르면 Omasnap에서 사진을 편집하거나 Omacut에서 동영상을 다듬고, `Ctrl + P`를 누르면 사진을 인쇄하며, `Delete`를 누르면 파일을 Trash로 이동합니다(`Ctrl + Z`를 누르면 되돌아옵니다). 안에서 `?`를 누르면 모든 단축키를 볼 수 있습니다.
 
@@ -103,13 +103,13 @@ Signal은 `Super + Shift + G`로 시작합니다. 기본 설치에는 포함되�
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut)는 SigmaOS의 자체적인 아주 단순한 동영상 트리머입니다. 클립의 시작과 끝을 잘라내기만 하면 될 때, 본격적인 동영상 편집기를 켜는 것보다 낫습니다.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut)는 SigmaOS의 자체적인 아주 단순한 동영상 트리머입니다. 클립의 시작과 끝을 잘라내기만 하면 될 때, 본격적인 동영상 편집기를 켜는 것보다 낫습니다.
 
 Omacut는 애플리케이션 런처(`Super + Space`)를 통해 시작합니다.
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue)는 SigmaOS의 자체적인 아주 단순한 웹캠 레코더입니다. 카메라와 마이크를 한 번 선택한 뒤, `Space`를 눌러 녹화하고, 다시 눌러 같은 테이크를 일시 정지했다가 이어서 녹화하세요. 항상 카메라의 최고 해상도로 녹화하며, 시작 전에 레벨을 확인할 수 있도록 실시간 마이크 미터가 표시됩니다.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue)는 SigmaOS의 자체적인 아주 단순한 웹캠 레코더입니다. 카메라와 마이크를 한 번 선택한 뒤, `Space`를 눌러 녹화하고, 다시 눌러 같은 테이크를 일시 정지했다가 이어서 녹화하세요. 항상 카메라의 최고 해상도로 녹화하며, 시작 전에 레벨을 확인할 수 있도록 실시간 마이크 미터가 표시됩니다.
 
 촬영을 중단하면 내장 편집기에서 바로 열립니다. 클립을 더블클릭해 분할하고, 핸들을 끌어 각 조각을 다듬은 뒤, 원하지 않는 부분을 제거하세요. 그런 다음 MP4로 저장하세요. 원본 녹화물은 버릴 때까지 보관되므로 언제든지 돌아와 다르게 잘라낼 수 있습니다.
 

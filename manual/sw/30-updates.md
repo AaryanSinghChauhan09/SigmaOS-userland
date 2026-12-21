@@ -2,7 +2,7 @@
 
 SigmaOS na vifurushi vyako huwekwa vikiwa vimesasishwa kupitia _Update > SigmaOS_ katika menyu ya SigmaOS (`Super + Space`).
 
-SigmaOS yenyewe husakinishwa kama vifurushi vya kawaida vya pacman kutoka [Hifadhi ya Vifurushi ya SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), kwa hiyo sasisho husakinisha [toleo jipya zaidi la SigmaOS](https://github.com/omacom/omarchy/releases), huendesha uhamishaji wowote unaosubiri ili mfumo wako uendane na toleo jipya zaidi, na husasisha vifurushi vyote vya mfumo kutoka [Kioo cha SigmaOS Arch](https://github.com/omacom-io/sigmaos-mirror) na [AUR](https://aur.mirror.sigmaos.org/) (ikiwa umesakinisha vifurushi vyovyote vya AUR).
+SigmaOS yenyewe husakinishwa kama vifurushi vya kawaida vya pacman kutoka [Hifadhi ya Vifurushi ya SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), kwa hiyo sasisho husakinisha [toleo jipya zaidi la SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), huendesha uhamishaji wowote unaosubiri ili mfumo wako uendane na toleo jipya zaidi, na husasisha vifurushi vyote vya mfumo kutoka [Kioo cha SigmaOS Arch](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) na [AUR](https://aur.mirror.sigmaos.org/) (ikiwa umesakinisha vifurushi vyovyote vya AUR).
 
 Matoleo mapya yanapotolewa, aikoni ya mshale wa duara itaonekana upande wa kulia wa saa yako. Ibofye na mchakato wa kusasisha utaanza.
 
@@ -10,7 +10,7 @@ Matoleo mapya yanapotolewa, aikoni ya mshale wa duara itaonekana upande wa kulia
 
 ### Vituo vinne
 
-SigmaOS husasishwa kupitia vituo vinne: stable, RC, edge, na dev. Usakinishaji mpya huanza kwenye kituo cha stable, ambacho hufuata [matoleo rasmi](https://github.com/omacom/omarchy/releases/), pamoja na [kioo thabiti cha SigmaOS Arch](https://github.com/omacom-io/sigmaos-mirror) ambacho kiko nyuma kwa mwezi mmoja dhidi ya kilicho kipya zaidi, ili tuweze kugundua kutopatana kokote kupya kunakohitaji mabadiliko ya usanidi kabla hakujaleta matatizo kwa watu.
+SigmaOS husasishwa kupitia vituo vinne: stable, RC, edge, na dev. Usakinishaji mpya huanza kwenye kituo cha stable, ambacho hufuata [matoleo rasmi](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), pamoja na [kioo thabiti cha SigmaOS Arch](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) ambacho kiko nyuma kwa mwezi mmoja dhidi ya kilicho kipya zaidi, ili tuweze kugundua kutopatana kokote kupya kunakohitaji mabadiliko ya usanidi kabla hakujaleta matatizo kwa watu.
 
 Lakini ikiwa ungependa kusaidia kugundua matatizo hayo yanayowezekana, unaweza kutumia kituo cha edge. Hilo litaweka vifurushi vyako vya SigmaOS vikifuata matoleo mapya zaidi ya uendelezaji, na litakuruhusu kusasisha hadi vifurushi vipya zaidi vya Arch mara vinapopatikana. Unapaswa kufanya hivi tu ikiwa una uzoefu na Linux, na unajua jinsi ya kurejesha mfumo wenye matatizo.
 

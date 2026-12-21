@@ -2,7 +2,7 @@
 
 SigmaOS pristatoma su malonia, paprasta PDF peržiūros programa pavadinimu Document Viewer. Tai programa, kuri atvers bet kuriuos PDF, kuriuos tiesiog dukart spustelėsi.
 
-Bet Document Viewer gali naudoti tik tiems PDF pildyti, kurie buvo paruošti kaip formos. Jei reikia pildyti PDF, kurie nebuvo, arba reikia pasirašyti PDF, naudok [Signed](https://github.com/omacom/signed). Paleisk jį per programų paleidimo priemonę (`Super + Space`) arba dešiniuoju pelės klavišu spustelėk failą, pasirink _Open With..._ ir rinkis Signed.
+Bet Document Viewer gali naudoti tik tiems PDF pildyti, kurie buvo paruošti kaip formos. Jei reikia pildyti PDF, kurie nebuvo, arba reikia pasirašyti PDF, naudok [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Paleisk jį per programų paleidimo priemonę (`Super + Space`) arba dešiniuoju pelės klavišu spustelėk failą, pasirink _Open With..._ ir rinkis Signed.
 
 Paspausk `T`, kad įvestum tekstą, ir `D`, kad įdėtum šiandienos datą. Abu atsiduria ten, kur yra tavo pelės žymeklis. Vilk bet ką, kad jį perkeltum, vilk jo kampą, kad jį padidintum ar sumažintum, ir dukart spustelėk tekstą, kad jį pakeistum.
 

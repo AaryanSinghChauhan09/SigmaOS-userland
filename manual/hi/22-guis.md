@@ -24,7 +24,7 @@ Obsidian iOS और Android पर mobile apps के साथ sync करन�
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) SigmaOS का अपना बेहद सरल Markdown writing app है। कोई vaults नहीं, कोई plugins नहीं, बस आप और शब्द।
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) SigmaOS का अपना बेहद सरल Markdown writing app है। कोई vaults नहीं, कोई plugins नहीं, बस आप और शब्द।
 
 आप Omawrite को `Super + Shift + W` से शुरू करते हैं।
 
@@ -65,13 +65,13 @@ SigmaOS का firewall LocalSend के port को छोड़कर डि�
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) SigmaOS का अपना बेहद सरल presentation app है। आपका deck एक ही Markdown file है जिसके images और videos उसके पास हैं: हर slide को live preview के नीचे लिखें, slides को क्रम में drag करें, फिर fullscreen present करें या PDF और PowerPoint में export करें। यह आपकी SigmaOS theme को भी अपना लेता है।
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) SigmaOS का अपना बेहद सरल presentation app है। आपका deck एक ही Markdown file है जिसके images और videos उसके पास हैं: हर slide को live preview के नीचे लिखें, slides को क्रम में drag करें, फिर fullscreen present करें या PDF और PowerPoint में export करें। यह आपकी SigmaOS theme को भी अपना लेता है।
 
 आप Hype को application launcher (`Super + Space`) के ज़रिए शुरू करते हैं। हर shortcut देखने के लिए इसके अंदर `?` दबाएँ।
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) PDFs पर sign करने और उन्हें भरने का SigmaOS का अपना बेहद सरल तरीका है। अपने saved signature, text, और आज की date को किसी page पर कहीं भी रखें, फिर मूल के पास एक signed copy save करें। कैसे, इसके लिए [PDF भरना](27-filling-out-pdfs.md) देखें।
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) PDFs पर sign करने और उन्हें भरने का SigmaOS का अपना बेहद सरल तरीका है। अपने saved signature, text, और आज की date को किसी page पर कहीं भी रखें, फिर मूल के पास एक signed copy save करें। कैसे, इसके लिए [PDF भरना](27-filling-out-pdfs.md) देखें।
 
 आप Signed को application launcher (`Super + Space`) के ज़रिए शुरू करते हैं, या file manager से कोई PDF इसके साथ खोलते हैं।
 
@@ -95,7 +95,7 @@ Game Vibes, application launcher (`Super + Space`) में, वह जगह �
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) SigmaOS का अपना बेहद सरल picture viewer और media player है: आपकी photos, videos, और music के लिए एक ही window। कोई photo खोलें और arrow keys उसके folder की बाकी चीज़ों में कदम-कदम आगे बढ़ती हैं, `N` और `P` किसी भी चीज़ के लिए यही करते हैं, और `Ctrl + M` पूरे folder को grid के रूप में दिखाता है। यह HEIC, AVIF, और JPEG XL photos भी दिखाता है, और किसी भी लंबी चीज़ में जहाँ आपने छोड़ा था वहीं से फिर शुरू होता है।
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) SigmaOS का अपना बेहद सरल picture viewer और media player है: आपकी photos, videos, और music के लिए एक ही window। कोई photo खोलें और arrow keys उसके folder की बाकी चीज़ों में कदम-कदम आगे बढ़ती हैं, `N` और `P` किसी भी चीज़ के लिए यही करते हैं, और `Ctrl + M` पूरे folder को grid के रूप में दिखाता है। यह HEIC, AVIF, और JPEG XL photos भी दिखाता है, और किसी भी लंबी चीज़ में जहाँ आपने छोड़ा था वहीं से फिर शुरू होता है।
 
 Fullscreen के लिए `F`, किसी picture को Omasnap में edit करने या किसी video को Omacut में trim करने के लिए `E`, किसी picture को print करने के लिए `Ctrl + P`, और किसी file को Trash में भेजने के लिए `Delete` दबाएँ (`Ctrl + Z` उसे वापस लाता है)। हर shortcut देखने के लिए इसके अंदर `?` दबाएँ।
 
@@ -103,13 +103,13 @@ Fullscreen के लिए `F`, किसी picture को Omasnap में e
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) SigmaOS का अपना बेहद सरल video trimmer है। जब आपको बस किसी clip का शुरू और अंत काटना हो, तो यह पूरा video editor चलाने से बेहतर है।
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) SigmaOS का अपना बेहद सरल video trimmer है। जब आपको बस किसी clip का शुरू और अंत काटना हो, तो यह पूरा video editor चलाने से बेहतर है।
 
 आप Omacut को application launcher (`Super + Space`) के ज़रिए शुरू करते हैं।
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) SigmaOS का अपना बेहद सरल webcam recorder है। अपना camera और microphone एक बार चुनें, फिर record करने के लिए `Space` दबाएँ, और उसी take को pause और resume करने के लिए फिर से दबाएँ। यह हमेशा आपके camera के उच्चतम resolution पर record करता है, live microphone meter के साथ ताकि आप शुरू करने से पहले अपने levels जाँच सकें।
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) SigmaOS का अपना बेहद सरल webcam recorder है। अपना camera और microphone एक बार चुनें, फिर record करने के लिए `Space` दबाएँ, और उसी take को pause और resume करने के लिए फिर से दबाएँ। यह हमेशा आपके camera के उच्चतम resolution पर record करता है, live microphone meter के साथ ताकि आप शुरू करने से पहले अपने levels जाँच सकें।
 
 Take रोकें और यह तुरंत built-in editor में खुल जाता है। किसी clip को split करने के लिए उस पर double-click करें, हर टुकड़े को trim करने के लिए handles को drag करें, और जो हिस्से आप नहीं चाहते उन्हें हटा दें। फिर उसे MP4 के रूप में save करें। आपकी मूल recording तब तक रखी जाती है जब तक आप उसे discard न करें, इसलिए आप हमेशा वापस आकर उसे अलग तरह से काट सकते हैं।
 

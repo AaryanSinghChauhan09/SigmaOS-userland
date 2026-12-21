@@ -2,7 +2,7 @@
 
 SigmaOS tiek piegādāts ar jauku, vienkāršu PDF skatītāju ar nosaukumu Document Viewer. Šī ir programma, kas atvērs jebkuru PDF failu, uz kura vienkārši veiksiet dubultklikšķi.
 
-Taču Document Viewer varat izmantot tikai to PDF failu aizpildīšanai, kuri ir iestatīti kā veidlapas. Ja jums jāaizpilda PDF faili, kuri tādi nav, vai jāparaksta PDF fails, izmantojiet [Signed](https://github.com/omacom/signed). Palaidiet to ar lietotņu palaidēju (`Super + Space`) vai ar labo peles pogu noklikšķiniet uz faila, atlasiet _Open With..._ un izvēlieties Signed.
+Taču Document Viewer varat izmantot tikai to PDF failu aizpildīšanai, kuri ir iestatīti kā veidlapas. Ja jums jāaizpilda PDF faili, kuri tādi nav, vai jāparaksta PDF fails, izmantojiet [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed). Palaidiet to ar lietotņu palaidēju (`Super + Space`) vai ar labo peles pogu noklikšķiniet uz faila, atlasiet _Open With..._ un izvēlieties Signed.
 
 Nospiediet `T`, lai rakstītu tekstu, un `D`, lai ievietotu šodienas datumu. Abi nonāk vietā, kur atrodas jūsu peles rādītājs. Velciet jebko, lai to pārvietotu, velciet tā stūri, lai to padarītu lielāku vai mazāku, un veiciet dubultklikšķi uz teksta, lai to mainītu.
 

@@ -20,7 +20,7 @@ Nó chạy trên các máy Mac này:
 
 Các máy Mac M4 và mới hơn chưa được hỗ trợ. Hỗ trợ M4 đang được kiểm thử trên kênh edge và sẽ đến tiếp theo. Trình cài đặt kiểm tra máy Mac của bạn trước khi nó thay đổi bất cứ thứ gì.
 
-Trên bất kỳ máy Mac Apple Silicon nào, bao gồm M4 và mới hơn, bạn có thể chạy SigmaOS trong một máy ảo với [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Trên bất kỳ máy Mac Apple Silicon nào, bao gồm M4 và mới hơn, bạn có thể chạy SigmaOS trong một máy ảo với [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Những thứ bạn cần
 

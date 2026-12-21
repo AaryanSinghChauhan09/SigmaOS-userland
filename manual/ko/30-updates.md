@@ -2,7 +2,7 @@
 
 SigmaOS와 패키지는 SigmaOS 메뉴(`Super + Space`)의 _Update > SigmaOS_를 통해 최신 상태로 유지됩니다.
 
-SigmaOS 자체는 [SigmaOS 패키지 저장소](https://github.com/omacom-io/sigmaos-pkgs)에서 일반 pacman 패키지로 설치되므로, 업데이트를 하면 [최신 SigmaOS 릴리스](https://github.com/omacom/omarchy/releases)가 설치되고, 시스템을 최신 상태와 동기화하기 위해 보류 중인 마이그레이션이 실행되며, [SigmaOS Arch 미러](https://github.com/omacom-io/sigmaos-mirror)와 [AUR](https://aur.mirror.sigmaos.org/)에서 모든 시스템 패키지가 업데이트됩니다(AUR 패키지를 설치한 경우).
+SigmaOS 자체는 [SigmaOS 패키지 저장소](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs)에서 일반 pacman 패키지로 설치되므로, 업데이트를 하면 [최신 SigmaOS 릴리스](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases)가 설치되고, 시스템을 최신 상태와 동기화하기 위해 보류 중인 마이그레이션이 실행되며, [SigmaOS Arch 미러](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror)와 [AUR](https://aur.mirror.sigmaos.org/)에서 모든 시스템 패키지가 업데이트됩니다(AUR 패키지를 설치한 경우).
 
 새 릴리스가 나오면 시계 오른쪽에 원형 화살표 아이콘이 나타납니다. 이를 클릭하면 업데이트 과정이 시작됩니다.
 
@@ -10,7 +10,7 @@ SigmaOS 자체는 [SigmaOS 패키지 저장소](https://github.com/omacom-io/sig
 
 ### 네 가지 채널
 
-SigmaOS는 stable, RC, edge, dev 네 가지 채널로 업데이트됩니다. 새로 설치하면 stable 채널에서 시작하며, 이 채널은 [공식 릴리스](https://github.com/omacom/omarchy/releases/)를 따르고, 최신보다 한 달 뒤처진 [안정적인 SigmaOS Arch 미러](https://github.com/omacom-io/sigmaos-mirror)도 함께 사용하므로, 사람들에게 문제가 생기기 전에 구성 변경이 필요한 새로운 비호환성을 미리 잡아낼 수 있습니다.
+SigmaOS는 stable, RC, edge, dev 네 가지 채널로 업데이트됩니다. 새로 설치하면 stable 채널에서 시작하며, 이 채널은 [공식 릴리스](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/)를 따르고, 최신보다 한 달 뒤처진 [안정적인 SigmaOS Arch 미러](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror)도 함께 사용하므로, 사람들에게 문제가 생기기 전에 구성 변경이 필요한 새로운 비호환성을 미리 잡아낼 수 있습니다.
 
 하지만 그런 잠재적인 문제를 찾는 데 도움을 주고 싶다면 edge 채널을 실행할 수 있습니다. 그러면 SigmaOS 패키지가 최신 개발 빌드를 따르고, 최신 Arch 패키지가 나오는 즉시 업데이트할 수 있습니다. Linux에 익숙하고 문제가 생긴 시스템을 복구하는 방법을 아는 경우에만 이렇게 하세요.
 

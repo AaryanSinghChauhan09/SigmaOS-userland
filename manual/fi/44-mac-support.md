@@ -20,7 +20,7 @@ Se toimii näillä Maceilla:
 
 M4:ää ja uudempia Maceja ei vielä tueta. M4-tuki on testattavana edge-kanavalla ja tulee seuraavaksi. Asennusohjelma tarkistaa Macisi ennen kuin se muuttaa mitään.
 
-Millä tahansa Apple Silicon Macilla, myös M4:llä ja uudemmilla, voit ajaa SigmaOSa virtuaalikoneessa [Try SigmaOSlla](https://github.com/omacom/try-sigmaos).
+Millä tahansa Apple Silicon Macilla, myös M4:llä ja uudemmilla, voit ajaa SigmaOSa virtuaalikoneessa [Try SigmaOSlla](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Mitä tarvitset
 

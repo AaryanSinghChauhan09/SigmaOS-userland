@@ -38,4 +38,4 @@ SigmaOS разликује ово двоје по томе да ли тема и
 
 Запамтите да када се једном инсталира из репозиторијума, било која `.lua`, конфигурација терминала или `vscode.json` коју испоручује се уклања, па немојте да градите тему око њих.
 
-Своју тему можете да додате на [страницу са додатним темама](https://omarchy.org/themes/) слањем pull request-а у [sigmaos-site репозиторијум](https://github.com/omacom-io/sigmaos-site).
+Своју тему можете да додате на [страницу са додатним темама](https://omarchy.org/themes/) слањем pull request-а у [sigmaos-site репозиторијум](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

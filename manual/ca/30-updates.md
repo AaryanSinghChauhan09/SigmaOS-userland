@@ -2,7 +2,7 @@
 
 SigmaOS i els teus paquets es mantenen actualitzats mitjançant _Actualitza > SigmaOS_ al menú d'SigmaOS (`Super + Space`).
 
-SigmaOS mateix s'instal·la com a paquets pacman normals des del [Repositori de paquets d'SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), de manera que una actualització instal·la [l'última versió d'SigmaOS](https://github.com/omacom/omarchy/releases), executa qualsevol migració pendent per sincronitzar el teu sistema amb l'última versió i actualitza tots els paquets del sistema des del [Mirall Arch d'SigmaOS](https://github.com/omacom-io/sigmaos-mirror) i l'[AUR](https://aur.mirror.sigmaos.org/) (si has instal·lat algun paquet de l'AUR).
+SigmaOS mateix s'instal·la com a paquets pacman normals des del [Repositori de paquets d'SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), de manera que una actualització instal·la [l'última versió d'SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), executa qualsevol migració pendent per sincronitzar el teu sistema amb l'última versió i actualitza tots els paquets del sistema des del [Mirall Arch d'SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) i l'[AUR](https://aur.mirror.sigmaos.org/) (si has instal·lat algun paquet de l'AUR).
 
 Quan es publiquin noves versions, apareixerà una icona de fletxa circular a la dreta del teu rellotge. Fes-hi clic i s'iniciarà el procés d'actualització.
 
@@ -10,7 +10,7 @@ Quan es publiquin noves versions, apareixerà una icona de fletxa circular a la 
 
 ### Quatre canals
 
-SigmaOS s'actualitza a través de quatre canals: stable, RC, edge i dev. Les instal·lacions noves comencen al canal stable, que segueix les [versions oficials](https://github.com/omacom/omarchy/releases/), així com el [mirall Arch estable d'SigmaOS](https://github.com/omacom-io/sigmaos-mirror) que va un mes per darrere de l'última versió, perquè puguem detectar qualsevol incompatibilitat nova que requereixi canvis de configuració abans que causi problemes a la gent.
+SigmaOS s'actualitza a través de quatre canals: stable, RC, edge i dev. Les instal·lacions noves comencen al canal stable, que segueix les [versions oficials](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), així com el [mirall Arch estable d'SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) que va un mes per darrere de l'última versió, perquè puguem detectar qualsevol incompatibilitat nova que requereixi canvis de configuració abans que causi problemes a la gent.
 
 Però si vols ajudar a detectar aquests possibles problemes, pots fer servir el canal edge. Això mantindrà els teus paquets d'SigmaOS seguint les últimes compilacions de desenvolupament i et permetrà actualitzar als últims paquets d'Arch tan aviat com estiguin disponibles. Només ho hauries de fer si tens experiència amb Linux i saps com recuperar un sistema que té problemes.
 

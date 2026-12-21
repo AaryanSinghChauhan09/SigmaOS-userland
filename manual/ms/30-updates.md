@@ -2,7 +2,7 @@
 
 SigmaOS dan pakej anda dikekalkan terkini melalui _Kemas Kini > SigmaOS_ dalam menu SigmaOS (`Super + Space`).
 
-SigmaOS itu sendiri dipasang sebagai pakej pacman biasa daripada [Repositori Pakej SigmaOS](https://github.com/omacom-io/sigmaos-pkgs), jadi kemas kini akan memasang [keluaran SigmaOS terkini](https://github.com/omacom/omarchy/releases), menjalankan sebarang migrasi yang belum selesai untuk menyegerakkan sistem anda dengan versi terkini, dan mengemas kini semua pakej sistem daripada [Cermin Arch SigmaOS](https://github.com/omacom-io/sigmaos-mirror) dan [AUR](https://aur.mirror.sigmaos.org/) (jika anda telah memasang sebarang pakej AUR).
+SigmaOS itu sendiri dipasang sebagai pakej pacman biasa daripada [Repositori Pakej SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), jadi kemas kini akan memasang [keluaran SigmaOS terkini](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), menjalankan sebarang migrasi yang belum selesai untuk menyegerakkan sistem anda dengan versi terkini, dan mengemas kini semua pakej sistem daripada [Cermin Arch SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) dan [AUR](https://aur.mirror.sigmaos.org/) (jika anda telah memasang sebarang pakej AUR).
 
 Apabila keluaran baharu dibuat, ikon anak panah bulat akan muncul di sebelah kanan jam anda. Klik ikon tersebut dan proses kemas kini akan bermula.
 
@@ -10,7 +10,7 @@ Apabila keluaran baharu dibuat, ikon anak panah bulat akan muncul di sebelah kan
 
 ### Empat saluran
 
-SigmaOS dikemas kini melalui empat saluran: stable, RC, edge, dan dev. Pemasangan baharu bermula pada saluran stable, yang menjejaki [keluaran rasmi](https://github.com/omacom/omarchy/releases/), serta [cermin Arch SigmaOS stable](https://github.com/omacom-io/sigmaos-mirror) yang ketinggalan sebulan di belakang versi terkini, supaya kami dapat mengesan sebarang ketidakserasian baharu yang memerlukan perubahan konfigurasi sebelum ia menimbulkan masalah kepada pengguna.
+SigmaOS dikemas kini melalui empat saluran: stable, RC, edge, dan dev. Pemasangan baharu bermula pada saluran stable, yang menjejaki [keluaran rasmi](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), serta [cermin Arch SigmaOS stable](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) yang ketinggalan sebulan di belakang versi terkini, supaya kami dapat mengesan sebarang ketidakserasian baharu yang memerlukan perubahan konfigurasi sebelum ia menimbulkan masalah kepada pengguna.
 
 Tetapi jika anda ingin membantu mengesan isu-isu yang berpotensi itu, anda boleh menggunakan saluran edge. Saluran itu akan memastikan pakej SigmaOS anda menjejaki binaan pembangunan terkini, dan membolehkan anda mengemas kini kepada pakej Arch terkini sebaik sahaja ia tersedia. Anda patut melakukan ini hanya jika anda berpengalaman dengan Linux, dan tahu cara memulihkan sistem yang bermasalah.
 

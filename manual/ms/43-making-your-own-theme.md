@@ -38,4 +38,4 @@ Jika anda mahu mengedarkan tema anda supaya orang lain boleh menggunakannya, and
 
 Ingat bahawa sebaik sahaja ia dipasang dari repo, mana-mana `.lua`, konfigurasi terminal atau `vscode.json` yang disertakannya akan dibuang, jadi jangan bina tema anda berasaskan fail-fail tersebut.
 
-Anda boleh menambahkan tema anda pada [halaman tema tambahan](https://omarchy.org/themes/) dengan menghantar pull request kepada [repo sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Anda boleh menambahkan tema anda pada [halaman tema tambahan](https://omarchy.org/themes/) dengan menghantar pull request kepada [repo sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

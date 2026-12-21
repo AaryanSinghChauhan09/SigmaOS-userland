@@ -6,7 +6,7 @@ SigmaOS для Apple Silicon працює на комп’ютерах Mac з M1
 
 ### Спробуйте SigmaOS на Mac
 
-[Try SigmaOS](https://github.com/omacom/try-sigmaos) запускає SigmaOS у віртуальній машині на будь-якому комп’ютері Mac з Apple Silicon під керуванням macOS 15 або новішої версії, без потреби щось розбивати на розділи чи встановлювати поряд із macOS.
+[Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) запускає SigmaOS у віртуальній машині на будь-якому комп’ютері Mac з Apple Silicon під керуванням macOS 15 або новішої версії, без потреби щось розбивати на розділи чи встановлювати поряд із macOS.
 
 ### VirtualBox
 

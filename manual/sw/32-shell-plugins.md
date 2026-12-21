@@ -95,7 +95,7 @@ sigmaos plugin validate ./my-plugin
 
 Hiyo huendesha ukaguzi ule ule ambao shell hufanya wakati wa kupakia: toleo la schema, sehemu zinazohitajika, kitambulisho kisichohifadhiwa, pointi za kuingia ambazo ni njia salama za uhusiano na kwa kweli zipo, pointi ya kuingia kwa kila aina uliyodai, na hakuna viungo vya kiishara popote ndani ya folda.
 
-Kwa uendelezaji wa programu-jalizi, tazama [rejeleo la shell](https://github.com/omacom/omarchy/blob/quattro/docs/sigmaos-shell.md) na [orodha ya programu-jalizi za mtu wa kwanza](https://github.com/omacom/omarchy/blob/quattro/shell/plugins/README.md).
+Kwa uendelezaji wa programu-jalizi, tazama [rejeleo la shell](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/docs/sigmaos-shell.md) na [orodha ya programu-jalizi za mtu wa kwanza](https://github.com/AaryanSinghChauhan09/SigmaOS-userland/blob/main/shell/plugins/README.md).
 
 ## Kushiriki yako na dunia
 

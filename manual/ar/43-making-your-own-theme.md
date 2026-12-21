@@ -38,4 +38,4 @@
 
 تذكّر أنه بمجرد تثبيتها من مستودع، فإن أي `.lua` أو تكوين محطة طرفية أو `vscode.json` تُرفقه سيتم إسقاطه، لذا لا تبنِ السمة حول تلك الأشياء.
 
-يمكنك إضافة سمتك إلى [صفحة السمات الإضافية](https://omarchy.org/themes/) بإرسال طلب سحب إلى [مستودع sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+يمكنك إضافة سمتك إلى [صفحة السمات الإضافية](https://omarchy.org/themes/) بإرسال طلب سحب إلى [مستودع sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

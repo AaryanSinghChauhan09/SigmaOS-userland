@@ -38,4 +38,4 @@ Det resterende `[themename]` bliver temaets mappenavn, så det skal være ét, S
 
 Husk, at når det først er installeret fra et repo, bliver enhver `.lua`, terminalkonfiguration eller `vscode.json`, det leveres med, fjernet, så byg ikke temaet op omkring dem.
 
-Du kan få dit tema tilføjet til [siden med ekstra temaer](https://omarchy.org/themes/) ved at sende en pull request til [sigmaos-site-repoet](https://github.com/omacom-io/sigmaos-site).
+Du kan få dit tema tilføjet til [siden med ekstra temaer](https://omarchy.org/themes/) ved at sende en pull request til [sigmaos-site-repoet](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

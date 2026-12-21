@@ -2,7 +2,7 @@
 
 SigmaOS 自带一个不错的、简单的 PDF 查看器，叫 Document Viewer。这是你双击任何 PDF 时打开的程序。
 
-但你只能用 Document Viewer 填写已经设置为表单的 PDF。如果你需要填写尚未设置为表单的 PDF，或者需要签署 PDF，请使用 [Signed](https://github.com/omacom/signed)。通过应用程序启动器（`Super + Space`）启动它，或右键点击文件，选择 _Open With..._，然后选择 Signed。
+但你只能用 Document Viewer 填写已经设置为表单的 PDF。如果你需要填写尚未设置为表单的 PDF，或者需要签署 PDF，请使用 [Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed)。通过应用程序启动器（`Super + Space`）启动它，或右键点击文件，选择 _Open With..._，然后选择 Signed。
 
 按 `T` 输入文本，按 `D` 放下今天的日期。两者都落在你的鼠标指针所在的位置。拖动任何内容可移动它，拖动其角落可放大或缩小，双击文本可修改它。
 

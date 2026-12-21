@@ -20,7 +20,7 @@ Fékkstu tilkynningu um SigmaOS Mac? Farðu á [Að koma frá SigmaOS Mac](#comi
 
 M4 og nýrri Mac-tölvur eru ekki studdar ennþá. Stuðningur við M4 er í prófunum á edge-rásinni og kemur næst. Uppsetningarforritið athugar Mac-tölvuna þína áður en það breytir nokkru.
 
-Á hvaða Apple Silicon Mac sem er, þar á meðal M4 og nýrri, geturðu keyrt SigmaOS í sýndarvél með [Try SigmaOS](https://github.com/omacom/try-sigmaos).
+Á hvaða Apple Silicon Mac sem er, þar á meðal M4 og nýrri, geturðu keyrt SigmaOS í sýndarvél með [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm).
 
 ### Hvað þú þarft
 

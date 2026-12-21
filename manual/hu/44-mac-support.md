@@ -20,7 +20,7 @@ Ezeken a Maceken fut:
 
 Az M4-es és újabb Macek még nem támogatottak. Az M4 támogatása az edge csatornán tesztelés alatt áll, és következik. A telepítő ellenőrzi a Macedet, mielőtt bármit megváltoztatna.
 
-Bármely Apple Silicon Macen, beleértve az M4-es és újabb modelleket is, futtathatod az SigmaOSt virtuális gépben a [Try SigmaOS](https://github.com/omacom/try-sigmaos) segítségével.
+Bármely Apple Silicon Macen, beleértve az M4-es és újabb modelleket is, futtathatod az SigmaOSt virtuális gépben a [Try SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-vm) segítségével.
 
 ### Amire szükséged van
 

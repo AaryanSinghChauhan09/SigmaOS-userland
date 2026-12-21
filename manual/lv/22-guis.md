@@ -24,7 +24,7 @@ Obsidian palaižat ar `Super + Shift + O`. Lai izmantotu tēmu sinhronizāciju, 
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) ir SigmaOS paša ārkārtīgi vienkāršā Markdown rakstīšanas lietotne. Nekādu krātuvju, nekādu spraudņu, tikai jūs un vārdi.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) ir SigmaOS paša ārkārtīgi vienkāršā Markdown rakstīšanas lietotne. Nekādu krātuvju, nekādu spraudņu, tikai jūs un vārdi.
 
 Omawrite palaižat ar `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ LibreOffice palaižat, izmantojot lietotņu palaidēju (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) ir SigmaOS paša ārkārtīgi vienkāršā prezentāciju lietotne. Jūsu slaidu kopa ir viens Markdown fails ar attēliem un video blakus tam: rakstiet katru slaidu zem tiešā priekšskatījuma, velciet slaidus vajadzīgajā secībā, pēc tam prezentējiet pilnekrāna režīmā vai eksportējiet uz PDF un PowerPoint. Tā pat pārņem jūsu SigmaOS tēmu.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) ir SigmaOS paša ārkārtīgi vienkāršā prezentāciju lietotne. Jūsu slaidu kopa ir viens Markdown fails ar attēliem un video blakus tam: rakstiet katru slaidu zem tiešā priekšskatījuma, velciet slaidus vajadzīgajā secībā, pēc tam prezentējiet pilnekrāna režīmā vai eksportējiet uz PDF un PowerPoint. Tā pat pārņem jūsu SigmaOS tēmu.
 
 Hype palaižat, izmantojot lietotņu palaidēju (`Super + Space`). Nospiediet tajā `?`, lai redzētu visus īsinājumtaustiņus.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) ir SigmaOS paša ārkārtīgi vienkāršais veids, kā parakstīt PDF failus un tos aizpildīt. Novietojiet savu saglabāto parakstu, tekstu un šodienas datumu jebkurā lapas vietā, pēc tam saglabājiet parakstītu kopiju blakus oriģinālam. Skatiet [PDF failu aizpildīšana](27-filling-out-pdfs.md), lai uzzinātu, kā.
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) ir SigmaOS paša ārkārtīgi vienkāršais veids, kā parakstīt PDF failus un tos aizpildīt. Novietojiet savu saglabāto parakstu, tekstu un šodienas datumu jebkurā lapas vietā, pēc tam saglabājiet parakstītu kopiju blakus oriģinālam. Skatiet [PDF failu aizpildīšana](27-filling-out-pdfs.md), lai uzzinātu, kā.
 
 Signed palaižat, izmantojot lietotņu palaidēju (`Super + Space`), vai atveriet ar to PDF failu no failu pārvaldnieka.
 
@@ -95,7 +95,7 @@ Signal palaižat ar `Super + Shift + G`. Tas nav pamata instalācijas daļa, tā
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) ir SigmaOS paša ārkārtīgi vienkāršais attēlu skatītājs un multivides atskaņotājs: viens logs jūsu fotoattēliem, video un mūzikai. Atveriet fotoattēlu, un bulttaustiņi pārvietojas pa pārējiem tās mapes failiem, `N` un `P` to dara jebkam, un `Ctrl + M` parāda visu mapi kā režģi. Tas rāda arī HEIC, AVIF un JPEG XL fotoattēlus un turpina no vietas, kur pārtraucāt, jebko garu.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) ir SigmaOS paša ārkārtīgi vienkāršais attēlu skatītājs un multivides atskaņotājs: viens logs jūsu fotoattēliem, video un mūzikai. Atveriet fotoattēlu, un bulttaustiņi pārvietojas pa pārējiem tās mapes failiem, `N` un `P` to dara jebkam, un `Ctrl + M` parāda visu mapi kā režģi. Tas rāda arī HEIC, AVIF un JPEG XL fotoattēlus un turpina no vietas, kur pārtraucāt, jebko garu.
 
 Nospiediet `F` pilnekrāna režīmam, `E`, lai rediģētu attēlu Omasnap vai apgrieztu video Omacut, `Ctrl + P`, lai izdrukātu attēlu, un `Delete`, lai pārvietotu failu uz Trash (`Ctrl + Z` to atgriež). Nospiediet tajā `?`, lai redzētu visus īsinājumtaustiņus.
 
@@ -103,13 +103,13 @@ Omaview palaižat kā _Media Viewer_, izmantojot lietotņu palaidēju (`Super + 
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) ir SigmaOS paša ārkārtīgi vienkāršais video apgriezējs. Kad jums tikai jānogriež klipa sākums un beigas, tas pārspēj pilna video redaktora palaišanu.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) ir SigmaOS paša ārkārtīgi vienkāršais video apgriezējs. Kad jums tikai jānogriež klipa sākums un beigas, tas pārspēj pilna video redaktora palaišanu.
 
 Omacut palaižat, izmantojot lietotņu palaidēju (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) ir SigmaOS paša ārkārtīgi vienkāršais tīmekļa kameras ierakstītājs. Vienreiz izvēlieties kameru un mikrofonu, pēc tam nospiediet `Space`, lai ierakstītu, un vēlreiz, lai pauzētu un atsāktu to pašu ierakstu. Tas vienmēr ieraksta jūsu kameras augstākajā izšķirtspējā, ar dzīvu mikrofona līmeņa mērītāju, lai pirms sākšanas varētu pārbaudīt līmeņus.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) ir SigmaOS paša ārkārtīgi vienkāršais tīmekļa kameras ierakstītājs. Vienreiz izvēlieties kameru un mikrofonu, pēc tam nospiediet `Space`, lai ierakstītu, un vēlreiz, lai pauzētu un atsāktu to pašu ierakstu. Tas vienmēr ieraksta jūsu kameras augstākajā izšķirtspējā, ar dzīvu mikrofona līmeņa mērītāju, lai pirms sākšanas varētu pārbaudīt līmeņus.
 
 Apturiet ierakstu, un tas uzreiz atveras iebūvētā redaktorā. Veiciet dubultklikšķi uz klipa, lai to sadalītu, velciet rokturus, lai apgrieztu katru daļu, un noņemiet daļas, kuras nevēlaties. Pēc tam saglabājiet to kā MP4. Jūsu oriģinālais ieraksts tiek saglabāts, līdz to izmetat, tāpēc vienmēr varat atgriezties un sagriezt to citādi.
 

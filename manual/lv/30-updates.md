@@ -2,7 +2,7 @@
 
 SigmaOS un jūsu pakotnes tiek uzturētas aktuālas, izmantojot _Atjaunināšana > SigmaOS_ SigmaOS izvēlnē (`Super + Space`).
 
-SigmaOS pats ir instalēts kā parastas pacman pakotnes no [SigmaOS pakotņu repozitorija](https://github.com/omacom-io/sigmaos-pkgs), tāpēc atjauninājums instalē [jaunāko SigmaOS laidienu](https://github.com/omacom/omarchy/releases), palaiž visas neizpildītās migrācijas, lai jūsu sistēmu saskaņotu ar jaunāko versiju, un atjaunina visas sistēmas pakotnes no [SigmaOS Arch spoguļa](https://github.com/omacom-io/sigmaos-mirror) un [AUR](https://aur.mirror.sigmaos.org/) (ja esat instalējis kādas AUR pakotnes).
+SigmaOS pats ir instalēts kā parastas pacman pakotnes no [SigmaOS pakotņu repozitorija](https://github.com/AaryanSinghChauhan09/SigmaOS-pkgs), tāpēc atjauninājums instalē [jaunāko SigmaOS laidienu](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases), palaiž visas neizpildītās migrācijas, lai jūsu sistēmu saskaņotu ar jaunāko versiju, un atjaunina visas sistēmas pakotnes no [SigmaOS Arch spoguļa](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror) un [AUR](https://aur.mirror.sigmaos.org/) (ja esat instalējis kādas AUR pakotnes).
 
 Kad tiek izlaisti jauni laidieni, pulksteņa labajā pusē parādīsies apļa bultiņas ikona. Noklikšķiniet uz tās, un sāksies atjaunināšanas process.
 
@@ -10,7 +10,7 @@ Kad tiek izlaisti jauni laidieni, pulksteņa labajā pusē parādīsies apļa bu
 
 ### Četri kanāli
 
-SigmaOS tiek atjaunināts četros kanālos: stable, RC, edge un dev. Jaunas instalācijas sākas stable kanālā, kas seko [oficiālajiem laidieniem](https://github.com/omacom/omarchy/releases/), kā arī [stabilajam SigmaOS Arch spogulim](https://github.com/omacom-io/sigmaos-mirror), kas atpaliek par vienu mēnesi no jaunākā, lai mēs varētu pamanīt visas jaunās nesaderības, kurām nepieciešamas konfigurācijas izmaiņas, pirms tās sagādā problēmas cilvēkiem.
+SigmaOS tiek atjaunināts četros kanālos: stable, RC, edge un dev. Jaunas instalācijas sākas stable kanālā, kas seko [oficiālajiem laidieniem](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO/releases/), kā arī [stabilajam SigmaOS Arch spogulim](https://github.com/AaryanSinghChauhan09/SigmaOS-mirror), kas atpaliek par vienu mēnesi no jaunākā, lai mēs varētu pamanīt visas jaunās nesaderības, kurām nepieciešamas konfigurācijas izmaiņas, pirms tās sagādā problēmas cilvēkiem.
 
 Bet, ja vēlaties palīdzēt pamanīt šīs iespējamās problēmas, varat darboties edge kanālā. Tas nodrošinās, ka jūsu SigmaOS pakotnes seko jaunākajām izstrādes versijām, un ļaus jums atjaunināt uz jaunākajām Arch pakotnēm, tiklīdz tās kļūst pieejamas. Jums to vajadzētu darīt tikai tad, ja jums ir pieredze ar Linux un jūs zināt, kā atjaunot sistēmu, kurai radušās problēmas.
 

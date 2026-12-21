@@ -38,4 +38,4 @@ Acel `[themename]` rămas devine numele directorului temei, așa că trebuie să
 
 Reține că, odată instalată dintr-un repo, orice `.lua`, configurație de terminal sau `vscode.json` pe care o furnizează este eliminat, așa că nu construi tema în jurul acestora.
 
-Poți avea tema ta adăugată pe [pagina de teme suplimentare](https://omarchy.org/themes/) trimițând un pull request către [repo-ul sigmaos-site](https://github.com/omacom-io/sigmaos-site).
+Poți avea tema ta adăugată pe [pagina de teme suplimentare](https://omarchy.org/themes/) trimițând un pull request către [repo-ul sigmaos-site](https://github.com/AaryanSinghChauhan09/SigmaOS-site).

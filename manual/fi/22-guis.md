@@ -24,7 +24,7 @@ Käynnistät Obsidianin näppäimillä `Super + Shift + O`. Jos haluat käyttä�
 
 ## Omawrite
 
-[Omawrite](https://github.com/omacom-io/omawrite) on SigmaOSn oma äärimmäisen yksinkertainen Markdown-kirjoitussovellus. Ei holveja, ei lisäosia, vain sinä ja sanat.
+[Omawrite](https://github.com/AaryanSinghChauhan09/omawrite) on SigmaOSn oma äärimmäisen yksinkertainen Markdown-kirjoitussovellus. Ei holveja, ei lisäosia, vain sinä ja sanat.
 
 Käynnistät Omawritein näppäimillä `Super + Shift + W`.
 
@@ -65,13 +65,13 @@ Käynnistät LibreOfficen sovelluskäynnistimestä (`Super + Space`).
 
 ## Hype
 
-[Hype](https://github.com/omacom/hype) on SigmaOSn oma äärimmäisen yksinkertainen esityssovellus. Esityksesi on yksi Markdown-tiedosto, jonka kuvat ja videot ovat sen vieressä: kirjoita jokainen dia elävän esikatselun alle, raahaa diat järjestykseen ja esitä sitten koko näytöllä tai vie PDF:ksi ja PowerPointiin. Se poimii jopa SigmaOS-teemasi.
+[Hype](https://github.com/AaryanSinghChauhan09/SigmaOS-hype) on SigmaOSn oma äärimmäisen yksinkertainen esityssovellus. Esityksesi on yksi Markdown-tiedosto, jonka kuvat ja videot ovat sen vieressä: kirjoita jokainen dia elävän esikatselun alle, raahaa diat järjestykseen ja esitä sitten koko näytöllä tai vie PDF:ksi ja PowerPointiin. Se poimii jopa SigmaOS-teemasi.
 
 Käynnistät Hypen sovelluskäynnistimestä (`Super + Space`). Paina `?` sovelluksessa nähdäksesi kaikki pikanäppäimet.
 
 ## Signed
 
-[Signed](https://github.com/omacom/signed) on SigmaOSn oma äärimmäisen yksinkertainen tapa allekirjoittaa PDF:iä ja täyttää niitä. Sijoita tallennettu allekirjoituksesi, tekstiä ja tämän päivän päivämäärä minne tahansa sivulle ja tallenna sitten allekirjoitettu kopio alkuperäisen viereen. Katso ohjeet kohdasta [PDF-tiedostojen täyttäminen](27-filling-out-pdfs.md).
+[Signed](https://github.com/AaryanSinghChauhan09/SigmaOS-signed) on SigmaOSn oma äärimmäisen yksinkertainen tapa allekirjoittaa PDF:iä ja täyttää niitä. Sijoita tallennettu allekirjoituksesi, tekstiä ja tämän päivän päivämäärä minne tahansa sivulle ja tallenna sitten allekirjoitettu kopio alkuperäisen viereen. Katso ohjeet kohdasta [PDF-tiedostojen täyttäminen](27-filling-out-pdfs.md).
 
 Käynnistät Signedin sovelluskäynnistimestä (`Super + Space`) tai avaat sillä PDF:n tiedostonhallinnasta.
 
@@ -95,7 +95,7 @@ Käynnistät Signalin näppäimillä `Super + Shift + G`. Se ei ole osa perusase
 
 ## Omaview
 
-[Omaview](https://github.com/omacom/omaview) on SigmaOSn oma äärimmäisen yksinkertainen kuvankatselin ja mediasoitin: yksi ikkuna valokuvillesi, videoillesi ja musiikillesi. Avaa valokuva, niin nuolinäppäimillä voit selata sen kansion loput sisällöt läpi, `N` ja `P` tekevät saman kaikelle sisällölle, ja `Ctrl + M` näyttää koko kansion ruudukkona. Se näyttää myös HEIC-, AVIF- ja JPEG XL -valokuvia ja jatkaa kaikessa pitkässä sisällössä siitä, mihin jäit.
+[Omaview](https://github.com/AaryanSinghChauhan09/omaview) on SigmaOSn oma äärimmäisen yksinkertainen kuvankatselin ja mediasoitin: yksi ikkuna valokuvillesi, videoillesi ja musiikillesi. Avaa valokuva, niin nuolinäppäimillä voit selata sen kansion loput sisällöt läpi, `N` ja `P` tekevät saman kaikelle sisällölle, ja `Ctrl + M` näyttää koko kansion ruudukkona. Se näyttää myös HEIC-, AVIF- ja JPEG XL -valokuvia ja jatkaa kaikessa pitkässä sisällössä siitä, mihin jäit.
 
 Paina `F` koko näyttöä varten, `E` muokataksesi kuvaa Omasnapissa tai leikataksesi videota Omacutissa, `Ctrl + P` tulostaaksesi kuvan ja `Delete` siirtääksesi tiedoston roskakoriin (`Ctrl + Z` tuo sen takaisin). Paina `?` sovelluksessa nähdäksesi kaikki pikanäppäimet.
 
@@ -103,13 +103,13 @@ Käynnistät Omaviewin _Media Viewer_ -nimellä sovelluskäynnistimestä (`Super
 
 ## Omacut
 
-[Omacut](https://github.com/omacom-io/omacut) on SigmaOSn oma äärimmäisen yksinkertainen videoleikkuri. Kun sinun tarvitsee vain katkaista klipin alku ja loppu, se päihittää täyden videoeditorin käynnistämisen.
+[Omacut](https://github.com/AaryanSinghChauhan09/omacut) on SigmaOSn oma äärimmäisen yksinkertainen videoleikkuri. Kun sinun tarvitsee vain katkaista klipin alku ja loppu, se päihittää täyden videoeditorin käynnistämisen.
 
 Käynnistät Omacutin sovelluskäynnistimestä (`Super + Space`).
 
 ## Monologue
 
-[Monologue](https://github.com/omacom/monologue) on SigmaOSn oma äärimmäisen yksinkertainen verkkokameratallennin. Valitse kamerasi ja mikrofonisi kerran, paina sitten `Space` tallentaaksesi ja uudelleen tauottaaksesi ja jatkaaksesi samaa otosta. Se tallentaa aina kamerasi korkeimmalla tarkkuudella, ja siinä on reaaliaikainen mikrofonimittari, joten voit tarkistaa tasosi ennen aloittamista.
+[Monologue](https://github.com/AaryanSinghChauhan09/SigmaOS-monologue) on SigmaOSn oma äärimmäisen yksinkertainen verkkokameratallennin. Valitse kamerasi ja mikrofonisi kerran, paina sitten `Space` tallentaaksesi ja uudelleen tauottaaksesi ja jatkaaksesi samaa otosta. Se tallentaa aina kamerasi korkeimmalla tarkkuudella, ja siinä on reaaliaikainen mikrofonimittari, joten voit tarkistaa tasosi ennen aloittamista.
 
 Lopeta otos, niin se avautuu heti sisäänrakennetussa editorissa. Kaksoisnapsauta klippiä jakaaksesi sen, raahaa kahvoja leikataksesi jokaista palaa ja poista osat, joita et halua. Tallenna se sitten MP4:nä. Alkuperäinen tallenteesi säilytetään, kunnes hylkäät sen, joten voit aina palata ja leikata sen toisin.
 
