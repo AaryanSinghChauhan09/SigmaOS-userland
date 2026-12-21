@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### আবহাওয়া
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 আপনার IP ঠিকানা থেকে অবস্থানটি শনাক্ত করা হয়, যা সাধারণত যথেষ্ট কাছাকাছি হয়, কিন্তু সবসময় নয়। আপনি `sigmaos weather location --set Malibu` দিয়ে সেটি নির্দিষ্ট করে দিতে পারেন, অথবা স্থানাঙ্ক যোগ করে একেবারে নির্ভুল করে দিতে পারেন: `sigmaos weather location --set Malibu 34.0259,-118.7798`। এটি আপনাকে কোথায় আছে বলে মনে করছে তা দেখতে একা `sigmaos weather location` চালান, এবং স্বয়ংক্রিয় শনাক্তকরণে ফিরে যেতে `--clear` ব্যবহার করুন।
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

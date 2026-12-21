@@ -4,17 +4,17 @@ Kila kitu katika SigmaOS hutokea kupitia kibodi — _KILA KITU!_ Mfumo unapoanza
 
 Lakini menyu ya SigmaOS hata haijakusudiwa kuwa njia kuu ya kuendesha mfumo kwa sehemu kubwa ya muda. Tunaweza kuwa haraka zaidi kuliko hivyo! Programu zote muhimu zaidi zimefungwa moja kwa moja kwenye vitufe vya mkato vya mtu binafsi. Unaanzisha terminal kwa `Super + Return` na kivinjari kwa `Super + Shift + Return`. Jaribu kufanya moja baada ya jingine, na utaona uchawi wa uwekaji vigae wa Hyprland ukifanya kazi:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Kisha unaweza kubonyeza `Super + J` ili kuziweka moja juu ya nyingine badala ya kando kwa kando:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Bonyeza `Super + J` tena ili kuzirudisha kwenye nafasi zao za kando kwa kando. Kisha jaribu `Super + Shift + Arrow Right` ukiwa kwenye kivinjari ili kubadilishana madirisha.
 
 Sasa jaribu `Super + Shift + T` ili kuanzisha kifuatiliaji cha Activity. Hicho kitaonekana kama dirisha linaloelea. Unaweza kukiweka kama kigae kwa kutumia `Super + T` (na kubonyeza tena ili kukifanya kielee tena). Sasa bonyeza `Super + Shift + F` ili kufungua kidhibiti cha faili. Utakuwa na mpangilio nadhifu wa njia nne:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Unasafiri kati ya dirisha unalotaka liwe linalofanya kazi kwa `Super + Arrow`. Hii itabadilisha lengo na kusogeza kishale hadi katikati ya programu mpya. Kwenye ukingo wa skrini, inaendelea hadi kwenye monita iliyo upande huo.
 
@@ -32,13 +32,13 @@ Unaweza pia kwenda skrini nzima kwa `Super + F` au hata upana kamili tu (huku uk
 
 Mpangilio chaguomsingi wa SigmaOS unaitwa dwindle. Huweka madirisha yote unayofungua kwenye eneo moja la kazi yakiwa yanaonekana wakati wote, hata ikiwa inabidi kuyapunguza ukubwa.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Lakini unaweza pia kuchagua kubadilisha eneo la kazi kuwa mpangilio wa scrolling ambapo madirisha yamepangwa kando kwa kando, kupita ukingo unaoonekana wa onyesho. Unabadilisha eneo moja la kazi kuwa mpangilio huu kupitia `Super + L`.
 
 Kubonyeza `Super + L` tena hubadilisha eneo la kazi kuwa linaloelea, ambapo madirisha huingiliana kwa uhuru na unayaweka mwenyewe, na kubonyeza mara ya tatu kunalirudisha kwenye dwindle. `Super + Alt + L` hupitia hivyo kwa mwelekeo mwingine. Dirisha linaloelea hata hivyo — lile ulilolitoa kwa `Super + T`, au programu ambayo daima hufunguka ikielea — hubaki likielea eneo la kazi linaporudi kwenye uwekaji vigae. Upau wa juu huweka alama kwenye eneo la kazi ulilopo kwa mpangilio wake: mraba kwa dwindle, duara kwa scrolling, na pembe tatu kwa kuelea. Kubofya alama hiyo pia huzungusha mpangilio, na vivyo hivyo kitufe cha onyesho kwenye laptops zinazokuwa nacho.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Chaguo ni kwa kila eneo la kazi, na hubaki. Kwa hivyo unaweza kuweka eneo la kazi 1 kwenye dwindle kwa kuvinjari na eneo la kazi 2 kwenye scrolling kwa msimbo, na vitarejea hivyo baada ya kuwasha upya.
 
@@ -70,7 +70,7 @@ Unaweza kusogeza dirisha kutoka kwenye kikundi kwa `Super + Alt + G` au kuvunja 
 
 Unaweza kutoa dirisha kutoka kwenye mgawanyo wake wa eneo la kazi kwa `Super + O`. Hilo litalibandika kama dirisha linaloelea linalokufuata kwenye eneo lolote la kazi unaloenda. Nzuri kwa vicheza video na vingine kama hivyo.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Eneo la kazi la scratchpad
 

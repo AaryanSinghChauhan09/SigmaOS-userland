@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Nastavenie potom použijete príkazom `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, ktorý rovnaké farby a logo priradí aj prihlasovacej obrazovke SDDM. Ak to chcete vrátiť späť, môžete použiť `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Šetrič obrazovky
 
 Logo použité pre šetrič obrazovky môžete zmeniť v časti _Vzhľad > Branding > Šetrič obrazovky_. Je to ASCII logo, takže text môžete upravovať priamo, ale môžete mu aj odovzdať obrázok png alebo svg a my ho prevedieme do ASCII. Vyzerá to fakt dobre.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 V tomto menu sú tri položky:
 
@@ -32,7 +32,7 @@ Tie isté tri možnosti sú v časti _Vzhľad > Branding > Informácie_ pre obra
 
 Kým je okno otvorené, každých pár sekúnd sa cez obrázok preženie pás jasného bieleho svetla a potom ho zase nechá v pokoji. Dostane ho aj váš vlastný obrázok, pokiaľ je každý znak v ňom široký jeden stĺpec — a všetko, čo vytvorí _Nastaviť z obrázka_, také je. Obrázok zložený z emoji alebo znakov s dvojnásobnou šírkou namiesto toho zostáva nehybný, a rovnako aj obrazovka, ak si ponecháte vlastnú konfiguráciu fastfetch: nehybné logo je v týchto prípadoch tým, že sa animácia drží bokom, a nie tým, že zlyhala, pretože posúvanie odlesku cez ne by zvyšok riadka dostalo na nesprávne miesto.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Prevod obrázkov vlastnoručne
 

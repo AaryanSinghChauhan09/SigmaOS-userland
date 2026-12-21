@@ -18,13 +18,13 @@ Teavituste vaigistamine hoiab neid tagasi, välja arvatud SigmaOS enda kinnituse
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Ilm
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Asukoht tuvastatakse sinu IP-aadressi järgi, mis on tavaliselt piisavalt lähedal, kuid mitte alati. Saad selle paika panna käsuga `sigmaos weather location --set Malibu` või olla täpne, lisades koordinaadid: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Käivita `sigmaos weather location` omaette, et näha, kus see sinu arvates oled, ja `--clear`, et minna tagasi automaatse tuvastamise juurde.
 
@@ -32,4 +32,4 @@ Asukoht tuvastatakse sinu IP-aadressi järgi, mis on tavaliselt piisavalt lähed
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -6,7 +6,7 @@
 
 ছবির ফুটার থেকে ঠিকানা বা ওয়েবসাইটের হেডলাইনে এমবেড করা ফোন নম্বর তুলে নেওয়ার জন্য এটি খুবই কাজের।
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### ডিকটেশন
 

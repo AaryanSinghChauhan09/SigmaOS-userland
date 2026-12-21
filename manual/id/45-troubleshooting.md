@@ -59,6 +59,6 @@ Hal ini dapat terjadi karena 2 alasan:
 
 Agar prompt persetujuan lengkap tersebut muncul, Settings > Advanced > Use Hardware Acceleration harus diaktifkan. _Catatan: Ini memerlukan reboot agar mulai berfungsi._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Atau jika Anda belum membuka 1Password sejak booting, prompt tersebut tidak akan muncul.

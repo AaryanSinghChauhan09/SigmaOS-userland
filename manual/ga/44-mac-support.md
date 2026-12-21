@@ -66,7 +66,7 @@ Clúdaíonn [README an tsuiteálaí](https://github.com/AaryanSinghChauhan09/Sig
 
 I dtástáil shimplí, bhíomar in ann gnóthachain feidhmíochta 36% a bhaint amach ar MacBook Pro 2019 díreach trí SigmaOS a shuiteáil.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### SigmaOS a shuiteáil ar Mac
 

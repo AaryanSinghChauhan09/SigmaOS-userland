@@ -6,7 +6,7 @@ Drücke `Super + Ctrl + PrtScr`, um einen Bereich auf dem Bildschirm für die Te
 
 Das ist sehr hilfreich, um Adressen aus Bildfußzeilen oder Telefonnummern zu übernehmen, die in Überschriften auf Websites eingebettet sind.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktieren
 

@@ -20,8 +20,8 @@ _Забележете, че повечето agent harness-и ще използ�
 
 Историята на клипборда се предоставя от обвивката на SigmaOS и работи както за текст, така и за изображения. Извиквате я с `Super + Ctrl + V` и избирате записа си с Return, което го поставя директно в приложението, в което бяхте. Използвайте `Shift + Return`, за да го копирате само в клипборда, `Alt + Return`, за да го отворите, `Delete`, за да го премахнете от историята, и `Shift + Delete`, за да изчистите цялата история.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Можете също да търсите в историята, като просто започнете да пишете:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

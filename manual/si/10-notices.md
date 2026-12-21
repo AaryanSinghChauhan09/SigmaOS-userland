@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### කාලගුණය
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 ස්ථානය හඳුනාගනු ලබන්නේ ඔබේ IP ලිපිනයෙනි, එය සාමාන්‍යයෙන් ප්‍රමාණවත් තරම් නිවැරදි වුවද, සැමවිටම එසේ නොවේ. ඔබට `sigmaos weather location --set Malibu` මගින් එය නිශ්චය කරගත හැකිය, නැතහොත් ඛණ්ඩාංක එකතු කිරීමෙන් ඒ පිළිබඳව නිරවද්‍යම විය හැකිය: `sigmaos weather location --set Malibu 34.0259,-118.7798`. ඔබ සිටින්නේ කොතැනක යැයි එය සිතන්නේදැයි බැලීමට `sigmaos weather location` තනිවම ධාවනය කරන්න, ස්වයංක්‍රීය හඳුනාගැනීමට ආපසු යාමට `--clear` භාවිත කරන්න.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

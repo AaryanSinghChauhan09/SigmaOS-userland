@@ -14,7 +14,7 @@ Asennuksen jälkeen voit käynnistää Steamin näppäimillä `Super + Space`.
 
 Huomaa, että Steamin käynnistyminen voi kestää 10-20 sekuntia, eikä se anna mitään visuaalista palautetta latautumisestaan.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Näin pääset alkuun:
 
 Voit myös antaa suosikkipelillesi oman merkinnän sovelluskäynnistimeen kohdalla _Asenna > Pelaaminen > RetroArch Game Launcher_, jolla voit valita ytimen ja ROMin ja hypätä suoraan peliin näppäimillä `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Asenna Xbox Cloud Gaming -verkkosovellus valitsemalla SigmaOS-valikosta (`Super 
 
 Jos sinulla on jo Xbox Game Pass, tämä on mainio tapa pelata Fortnitea ja muita nimikkeitä, joita et voi ajaa natiivisti Linuxilla.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Asenna pilvipelipalvelu [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) valitsemalla SigmaOS-valikosta (`Super + Space`) _Asenna > Pelaaminen > NVIDIA GeForce NOW_. Toinen loistava tapa pelata nimikkeitä, jotka eivät ole saatavilla natiivisti Linuxilla.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Asenna Minecraft valitsemalla SigmaOS-valikosta (`Super + Space`) _Asenna > Pela
 
 Steamin tavoin huomaa, että kirjautumisen tai käynnistymisen jälkeen voi kestää hetken, ennen kuin seuraava näyttö tulee näkyviin, etkä saa mitään palautetta odottaessasi.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox-ohjaimet
 
@@ -70,7 +70,7 @@ Voit myös muuttaa SigmaOS-koneen isännäksi ajamalla `sigmaos install service 
 
 Asenna [Battle.net](https://eu.shop.battle.net/en-us) valitsemalla SigmaOS-valikosta (`Super + Space`) _Asenna > Pelaaminen > Battle.net_. Tämä tuo sinulle nimikkeet, kuten Diablo, Starcraft ja World of Warcraft, erillisenä asennuksena, joka toimii GE-Protonilla — Steamiä, Lutrisia tai Heroicia ei tarvita.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows-pelit)
 

@@ -18,13 +18,13 @@ Az értesítések némítása visszatartja őket, kivéve az SigmaOS saját mege
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Időjárás
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 A helyet az IP-címed alapján határozza meg, ami általában elég pontos, de nem mindig. Rögzítheted az `sigmaos weather location --set Malibu` paranccsal, vagy pontos lehetsz koordináták hozzáadásával: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Futtasd önmagában az `sigmaos weather location` parancsot, hogy lásd, hol gondol téged, a `--clear` kapcsolóval pedig visszatérhetsz az automatikus érzékeléshez.
 
@@ -32,4 +32,4 @@ A helyet az IP-címed alapján határozza meg, ami általában elég pontos, de 
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

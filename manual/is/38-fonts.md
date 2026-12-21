@@ -2,7 +2,7 @@
 
 SigmaOS notar JetBrainsMono Nerd Font sem bæði flugstöðvar- og kerfisleturgerð sjálfgefið.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Þú getur breytt þessu í valmyndinni _Útlit > Leturgerð_ í SigmaOS-valmyndinni (`Super + Space`). Það stillir einbreiðaletrið alls staðar: í flugstöðinni, á stikunni og í öllu öðru sem biður um það.
 

@@ -6,7 +6,7 @@ Naciśnij `Super + Ctrl + PrtScr`, aby zaznaczyć obszar na ekranie do wyodrębn
 
 To bardzo przydatne do wyciągania adresów ze stopek obrazów albo numerów telefonów osadzonych w nagłówkach stron internetowych.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dyktowanie
 

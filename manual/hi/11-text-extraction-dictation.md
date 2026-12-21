@@ -6,7 +6,7 @@
 
 यह इमेज फ़ुटर से पते या वेबसाइट की सुर्खियों में एम्बेड किए गए फ़ोन नंबर निकालने के लिए बहुत उपयोगी है।
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### डिक्टेशन
 

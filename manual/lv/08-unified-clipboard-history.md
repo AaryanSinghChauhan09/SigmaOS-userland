@@ -20,8 +20,8 @@ Izmantojiet `Super + A`, pēc tam `Super + C`, lai kopētu visu fokusētajā tek
 
 Starpliktuves vēsturi nodrošina SigmaOS čaula, un tā darbojas gan tekstam, gan attēliem. To aktivizējat ar `Super + Ctrl + V` un izvēlaties ierakstu ar return, kas to ielīmē tieši lietotnē, kurā bijāt. Izmantojiet `Shift + Return`, lai to tikai kopētu starpliktuvē, `Alt + Return`, lai to atvērtu, `Delete`, lai to noņemtu no vēstures, un `Shift + Delete`, lai notīrītu visu vēsturi.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Vēsturē varat arī meklēt, vienkārši sākot rakstīt:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

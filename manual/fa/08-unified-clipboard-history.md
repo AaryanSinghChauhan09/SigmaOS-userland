@@ -20,8 +20,8 @@ _توجه داشته باشید که بیشتر harnessهای agent از `Ctrl +
 
 تاریخچه کلیپ‌بورد توسط پوسته SigmaOS ارائه می‌شود و هم برای متن و هم برای تصاویر کار می‌کند. آن را با `Super + Ctrl + V` فعال می‌کنید و ورودی‌تان را با return انتخاب می‌کنید، که آن را مستقیماً در برنامه‌ای که در آن بودید می‌چسباند. از `Shift + Return` استفاده کنید تا فقط آن را در کلیپ‌بورد کپی کنید، از `Alt + Return` برای باز کردن آن، از `Delete` برای حذف آن از تاریخچه و از `Shift + Delete` برای پاک کردن کل تاریخچه استفاده کنید.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 همچنین می‌توانید فقط با شروع به تایپ کردن، در تاریخچه جستجو کنید:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

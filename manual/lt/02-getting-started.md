@@ -10,11 +10,11 @@ _BIOS turite išjungti Secure Boot ir / arba TPM. Turite juos išjungti, kad gal
 
 Tada atsakykite į konfigūracijos klausimus ir patvirtinkite juos taip:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Tada pasirinkite diegimui skirtą diską, atsiloškite ir stebėkite diegimo šou. Greičiausiuose šiuolaikiniuose kompiuteriuose tai gali būti atlikta greičiau nei per minutę, bet net ir senesniame kompiuteryje tai neturėtų užtrukti ilgiau nei 5 minutes.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Dabar esate pasiruošę SigmaOS!
 

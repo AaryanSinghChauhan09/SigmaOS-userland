@@ -8,28 +8,28 @@ Ez a telepítési módszer alapértelmezetten továbbra is LUKS-titkosítással 
 
 A Windows mellé történő telepítéshez írd be a `disk management` kifejezést a Start menübe, és válaszd a **Merevlemez-partíciók létrehozása és formázása** lehetőséget.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Keresd meg a megfelelő partíciót, kattints rá jobb gombbal, és válaszd a **Kötet zsugorítása** lehetőséget.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Add meg, mennyivel szeretnéd zsugorítani a kötetet. Ne feledd, hogy ez lesz a jövőbeli SigmaOS-telepítésed mérete, a rendszerindító partícióval együtt.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Ha kész vagy, valami hasonlót kell látnod, ahol ebben a példában az 50GB-os rész az, ahová az SigmaOS-t telepítjük.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Az SigmaOS telepítése
 
 Az SigmaOS telepítési folyamata gyakorlatilag ugyanaz, mint normál esetben. Miután kiválasztottad a lemezt, megjelenik a **Telepítés szabad helyre** lehetőség. Válaszd ezt a lehetőséget, hogy ne törlődjön a teljes lemez.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Ellenőrizd, hogy minden rendben van-e, és várd meg, amíg a telepítés a szokásos módon befejeződik. Itt választhatod azt is, hogy titkosítás nélkül telepítesz (nem ajánlott), ugyanúgy, mint egy teljes meghajtós telepítésnél.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Más telepítések hozzáadása a rendszerbetöltőhöz
 
@@ -41,7 +41,7 @@ Más operációs rendszerek hozzáadásához futtasd a `limine-scan` parancsot, 
 
 Fontos megjegyezni, hogy ez a telepítési módszer nem kompatibilis a Bitlockerrel, mivel az az egész meghajtót titkosítja, nem csak a partíciót. Ha olyan hibát kapsz, amely szerint a Bitlocker engedélyezve van, indítsd el a Windowst, lépj a **Beállítások -> Adatvédelem és biztonság -> Eszköztitkosítás** menüpontba, és kapcsold ki a Bitlockert. A meghajtó visszafejtése eltarthat egy ideig.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## A Windows újratelepítése
 

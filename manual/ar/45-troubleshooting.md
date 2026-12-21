@@ -59,6 +59,6 @@ mv -i ~/.config/uwsm/env.d/99-custom ~/.config/uwsm/disabled/
 
 لكي يظهر موجّه الموافقة الغني، يجب تشغيل الإعدادات > خيارات متقدمة > استخدام تسريع العتاد. _ملاحظة: يتطلب هذا إعادة تشغيل ليبدأ العمل._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 أو إذا لم تكن قد شغّلت 1Password منذ إقلاع الجهاز، فلن يظهر الموجّه.

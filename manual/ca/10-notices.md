@@ -18,13 +18,13 @@ Silenciar les notificacions les reté, excepte les confirmacions del mateix Sigm
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Temps
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 La ubicació es detecta a partir de la teva adreça IP, que normalment és prou aproximada, però no sempre. Pots fixar-la amb `sigmaos weather location --set Malibu`, o ser exacte afegint-hi coordenades: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Executa `sigmaos weather location` tot sol per veure on creu que ets, i `--clear` per tornar a la detecció automàtica.
 
@@ -32,4 +32,4 @@ La ubicació es detecta a partir de la teva adreça IP, que normalment és prou 
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -18,13 +18,13 @@ Membisukan notifikasi akan menahannya, kecuali konfirmasi milik SigmaOS sendiri,
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Cuaca
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Lokasi terdeteksi dari alamat IP kamu, yang biasanya cukup akurat, tapi tidak selalu. Kamu bisa menetapkannya dengan `sigmaos weather location --set Malibu`, atau lebih presisi dengan menambahkan koordinat: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Jalankan `sigmaos weather location` saja untuk melihat di mana lokasimu menurutnya, dan `--clear` untuk kembali ke deteksi otomatis.
 
@@ -32,4 +32,4 @@ Lokasi terdeteksi dari alamat IP kamu, yang biasanya cukup akurat, tapi tidak se
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

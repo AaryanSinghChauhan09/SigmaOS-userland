@@ -4,17 +4,17 @@ Vse v SigmaOSju se dogaja prek tipkovnice — _VSE!_ Ko se sistem prvič zažene
 
 Toda meni SigmaOS večinoma sploh ni namenjen kot glavni način upravljanja sistema. Lahko smo hitrejši od tega! Vse najpomembnejše aplikacije so vezane neposredno na posamezne bližnjice. Terminal zaženete s `Super + Return`, brskalnik pa s `Super + Shift + Return`. Poskusite storiti eno za drugim in videli boste čarobnost Hyprlandovega tlakovanja v akciji:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Nato lahko pritisnete `Super + J`, da ju zložite eno na drugo namesto eno ob drugo:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Znova pritisnite `Super + J`, da ju vrnete v položaj eno ob drugem. Nato v brskalniku poskusite `Super + Shift + Arrow Right`, da zamenjate okni.
 
 Zdaj poskusite `Super + Shift + T`, da zaženete nadzornik dejavnosti. Ta se bo prikazal kot lebdeče okno. Lahko ga postavite v tlakovanje s `Super + T` (in to pritisnete znova, da spet postane lebdeče). Zdaj pritisnite `Super + Shift + F`, da odprete upravitelj datotek. Imeli boste lično štirismerno postavitev:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Med okni, ki želite, da je aktivno, se pomikate s `Super + Arrow`. To bo preklopilo fokus in premaknilo kazalec v središče nove aplikacije. Na robu zaslona se nadaljuje na monitor na tisti strani.
 
@@ -32,13 +32,13 @@ Lahko greste tudi na cel zaslon s `Super + F` ali celo le na celo širino (pri �
 
 Privzeta postavitev v SigmaOSju se imenuje dwindle. Vsa okna, ki jih odprete na enem delovnem prostoru, ves čas ohranja vidna, tudi če jih mora zaradi tega zmanjšati.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Lahko pa se tudi odločite, da delovni prostor spremenite v drsno postavitev, kjer so okna postavljena eno ob drugem onkraj vidnega roba zaslona. Posamezen delovni prostor v to postavitev spremenite s `Super + L`.
 
 Če znova pritisnete `Super + L`, delovni prostor postane lebdeč, kjer se okna prosto prekrivajo in jih postavite sami, tretji pritisk pa ga vrne v dwindle. `Super + Alt + L` gre skozi nje v drugo smer. Okno, ki tako ali tako lebdi — tisto, ki ste ga iztaknili s `Super + T`, ali aplikacija, ki se vedno odpre lebdeče — ostane lebdeče, ko se delovni prostor vrne v tlakovanje. Zgornja vrstica delovni prostor, na katerem ste, označuje z njegovo postavitvijo: kvadrat za dwindle, krog za drsno in trikotnik za lebdeče. Klik na to oznako tudi kroži med postavitvami, prav tako pa tipka za zaslon na prenosnikih, ki jo imajo.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Izbira velja za posamezen delovni prostor in ostane. Tako lahko delovni prostor 1 obdržite na dwindle za brskanje in delovni prostor 2 na drsni postavitvi za kodo, po ponovnem zagonu pa se bosta vrnila takšna.
 
@@ -70,7 +70,7 @@ Okno lahko iz združevanja premaknete s `Super + Alt + G` ali pa celo skupino ra
 
 Okno lahko s `Super + O` iztaknete iz njegove dodelitve delovnemu prostoru. S tem ga boste pripeli kot lebdeče okno, ki vam sledi na kateri koli delovni prostor, na katerega greste. Odlično za predvajalnike videa in podobno.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Delovni prostor Scratchpad
 

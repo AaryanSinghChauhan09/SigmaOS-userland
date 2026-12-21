@@ -66,7 +66,7 @@ brew install omacom/mac/sigmaos
 
 Σε ένα απλό τεστ, καταφέραμε να πετύχουμε κέρδη απόδοσης 36% σε ένα MacBook Pro του 2019 απλώς εγκαθιστώντας το SigmaOS.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Εγκατάσταση του SigmaOS σε Mac
 

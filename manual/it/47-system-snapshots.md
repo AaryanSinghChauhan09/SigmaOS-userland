@@ -6,11 +6,11 @@ Per avviare e ripristinare uno snapshot, lo selezioni dal boot loader Limine. Il
 
 Da quella schermata, scegli lo snapshot da avviare in base alla data e alla versione. La versione di SigmaOS al momento dello snapshot è visibile nell'angolo in basso a sinistra.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Una volta dentro, comparirà una notifica per avvisarti che ti trovi in uno snapshot avviabile e, se ci fai clic sopra, avvierà il processo di ripristino. In alternativa, puoi utilizzare `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Questo ripristinerà il tuo filesystem root, ma non la tua `/home`. Quindi funziona per annullare un aggiornamento di sistema non riuscito, ma non per recuperare file personali persi.
 

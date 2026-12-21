@@ -6,11 +6,11 @@
 
 На том екрану изаберите снимак који желите да покренете на основу датума и верзије. Верзија SigmaOS-ја у време прављења снимка види се у доњем левом углу.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Када уђете унутра, појавиће се обавештење које вас обавештава да сте у снимку који се може покренути и, ако кликнете на њега, покренуће поступак враћања. Алтернативно, можете да користите `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Ово ће вратити ваш коренски систем датотека, али не и ваш `/home`. Дакле, ради за поништавање неисправног ажурирања система, али не и за опоравак изгубљених личних датотека.
 

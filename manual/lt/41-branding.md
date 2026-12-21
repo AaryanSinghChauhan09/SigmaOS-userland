@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Tuomet pritaikykite sąranką su `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, kuri taip pat suteiks SDDM prisijungimo ekranui tas pačias spalvas ir logotipą. Jei norite grąžinti ankstesnę būseną, galite naudoti `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Ekrano užsklanda
 
 Ekrano užsklandai naudojamą logotipą galite pakeisti skiltyje _Išvaizda > Prekės ženklas > Ekrano užsklanda_. Tai ASCII logotipas, todėl galite tiesiogiai redaguoti tekstą, bet taip pat galite pateikti jam png arba svg paveikslėlį, ir mes jį konvertuosime į ASCII. Atrodo gana šauniai.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Tame meniu yra trys įrašai:
 
@@ -32,7 +32,7 @@ Tie patys trys variantai yra skiltyje _Išvaizda > Prekės ženklas > Apie_ ir s
 
 Kol langas atidarytas, ryškios baltos šviesos juosta kas kelias sekundes nuslysta per piešinį ir tuomet vėl palieka jį ramų. Jūsų pačių piešinys ją taip pat gauna, jei kiekvienas jo simbolis yra vieno stulpelio pločio — toks yra viskas, ką sukuria _Nustatyti iš paveikslėlio_. Piešinys, sukurtas iš emoji arba dvigubo pločio simbolių, vietoj to lieka ramus, ir taip pat elgiasi ekranas, jei turite savo fastfetch konfigūraciją: nejudantis logotipas tais atvejais yra animacija, kuri pasitraukia iš kelio, o ne sugenda, nes nuslinkus blyksniui per juos likusi eilutės dalis atsidurtų netinkamoje vietoje.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Paveikslėlių konvertavimas savarankiškai
 

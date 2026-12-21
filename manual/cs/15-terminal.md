@@ -22,18 +22,18 @@ Protože je Tmux programovatelný, můžeme k vytváření rozložení používa
 
 Takže `tdl c` by spustilo toto (nebo prostě `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Můžete také spustit druhého agenta pomocí `tdl c cx` (opencode + claude) (nebo prostě `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Existuje také `tds`, který spustí čtyřcestný čtverec s editorem vlevo nahoře, živým sledovačem diffů vpravo nahoře, terminálem vlevo dole a opencode vpravo dole.
 
 Tuto konfiguraci rozložení můžete spustit také pro každý podadresář v aktuálním adresáři pomocí `tdlm [agent]` a poté se pohybovat pomocí `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Nakonec můžete spustit roj agentů pomocí `tsl [panes] [command]`. Takže `tsl 4 c` vám dá čtyřcestnou mřížku agentů opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

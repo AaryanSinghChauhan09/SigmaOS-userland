@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### 天気
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 現在地は IP アドレスから検出されます。通常はそれで十分近い場所になりますが、常に正確とは限りません。`sigmaos weather location --set Malibu` で固定できます。座標を追加すれば正確に指定できます: `sigmaos weather location --set Malibu 34.0259,-118.7798`。`sigmaos weather location` を単独で実行すると現在認識されている場所を確認でき、`--clear` で自動検出に戻せます。
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -10,11 +10,11 @@ _Siz BIOS da Secure Boot va/yoki TPM ni o'chirib qo'yishingiz shart. SigmaOS ni 
 
 Keyin konfiguratsiya savollariga javob bering va ularni mana bunday tasdiqlang:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Keyin o'rnatish uchun diskni tanlang, orqaga suyanib o'tirib, o'rnatish tomoshasini kuzating. Eng tezkor zamonaviy mashinalarda buni bir daqiqadan kam vaqt ichida bajarish mumkin, lekin eskiroq kompyuterda ham bu 5 daqiqadan ko'proq vaqt olmasligi kerak.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Endi siz SigmaOS ga tayyorsiz!
 

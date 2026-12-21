@@ -22,18 +22,18 @@ Eftersom Tmux är programmerbart kan vi använda funktioner för att skapa layou
 
 Så `tdl c` skulle starta detta (eller bara `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Du kan också starta en andra agent med `tdl c cx` (opencode + claude) (eller bara `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Det finns också `tds`, som startar en fyrvägsruta med redigeraren uppe till vänster, en live diff-bevakare uppe till höger, en terminal nere till vänster och opencode nere till höger.
 
 Du kan också starta den här layoutkonfigurationen för varje underkatalog i den aktuella katalogen med `tdlm [agent]`, och sedan navigera med `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Slutligen kan du starta en svärm av agenter med `tsl [panes] [command]`. Så `tsl 4 c` ger dig ett fyrvägsrutnät med opencode-agenter:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

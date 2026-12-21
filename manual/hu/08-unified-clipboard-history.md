@@ -20,8 +20,8 @@ Használd a `Super + A`, majd a `Super + C` billentyűkombinációt, ha mindent 
 
 A vágólap-előzményeket az SigmaOS shell biztosítja, és szöveggel és képekkel is működik. A `Super + Ctrl + V` billentyűkombinációval hívhatod elő, majd a Return billentyűvel kiválasztod a kívánt bejegyzést, amely ezután egyenesen beillesztődik abba az alkalmazásba, amelyben éppen voltál. A `Shift + Return` kombinációval csak a vágólapra másolod, az `Alt + Return` kombinációval megnyithatod, a `Delete` billentyűvel eltávolíthatod az előzményekből, a `Shift + Delete` kombinációval pedig törölheted az összes előzményt.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Az előzményekben egyszerűen úgy is kereshetsz, hogy elkezdesz gépelni:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

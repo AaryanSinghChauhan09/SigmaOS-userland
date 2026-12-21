@@ -20,8 +20,8 @@ _ほとんどの agent harness では画像の貼り付けに `Ctrl + V` を使�
 
 クリップボード履歴は SigmaOS シェルによって提供され、テキストと画像の両方に対応しています。`Super + Ctrl + V` で呼び出して Return で項目を選択すると、それまで使っていたアプリに直接貼り付けられます。`Shift + Return` を使えばクリップボードへコピーだけし、`Alt + Return` で開き、`Delete` で履歴から削除し、`Shift + Delete` で履歴全体を消去できます。
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 入力を始めるだけで履歴を検索することもできます：
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

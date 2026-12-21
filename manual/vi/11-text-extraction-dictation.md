@@ -6,7 +6,7 @@ Nhấn `Super + Ctrl + PrtScr` để chọn một vùng trên màn hình nhằm 
 
 Cách này rất hữu ích để lấy địa chỉ từ phần chân trang của hình ảnh hoặc số điện thoại được nhúng trong các tiêu đề của trang web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Nhập liệu bằng giọng nói
 

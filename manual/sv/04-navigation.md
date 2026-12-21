@@ -4,17 +4,17 @@ Allt i SigmaOS sker via tangentbordet — _ALLT!_ När systemet startar för fö
 
 Men SigmaOS-menyn är inte ens tänkt att vara det huvudsakliga sättet att använda systemet för det mesta. Vi kan göra det snabbare än så! Alla de viktigaste programmen är bundna direkt till enskilda snabbtangenter. Du startar terminalen med `Super + Return` och en webbläsare med `Super + Shift + Return`. Prova att göra det ena efter det andra, så får du se Hyprlands tiling-magi i aktion:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Du kan sedan trycka på `Super + J` för att stapla dem ovanpå varandra i stället för sida vid sida:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Tryck på `Super + J` igen för att återställa dem till positionerna sida vid sida. Prova sedan `Super + Shift + Arrow Right` medan du är i webbläsaren för att byta plats på fönstren.
 
 Prova nu `Super + Shift + T` för att starta aktivitetsövervakaren. Den visas som ett flytande fönster. Du kan lägga den i tiling med `Super + T` (och trycka på det igen för att göra den flytande igen). Tryck nu på `Super + Shift + F` för att öppna filhanteraren. Du får en snygg fyrvägsuppställning:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Du navigerar mellan det fönster du vill ska vara aktivt med `Super + Arrow`. Det flyttar fokus och flyttar markören till mitten av det nya programmet. Vid kanten av en skärm fortsätter det till bildskärmen på den sidan.
 
@@ -32,13 +32,13 @@ Du kan också gå till helskärm med `Super + F` eller till och med bara till fu
 
 SigmaOSs standardlayout kallas dwindle. Den håller alla fönster du öppnar på en enskild arbetsyta synliga hela tiden, även om den måste krympa dem.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Men du kan också välja att förvandla en arbetsyta till den rullande layouten där fönster radas upp sida vid sida, bortom skärmens synliga kant. Du förvandlar en enskild arbetsyta till den här layouten via `Super + L`.
 
 Att trycka på `Super + L` igen gör arbetsytan flytande, där fönster överlappar fritt och du placerar dem själv, och ett tredje tryck återställer den till dwindle. `Super + Alt + L` går igenom dem åt andra hållet. Ett fönster som flyter ändå — ett som du har lyft ut med `Super + T`, eller en app som alltid öppnas flytande — fortsätter att flyta när arbetsytan går tillbaka till tiling. Det övre fältet markerar arbetsytan du befinner dig på med dess layout: en fyrkant för dwindle, en cirkel för rullande och en triangel för flytande. Att klicka på det märket cyklar också layouten, och det gör även displaytangenten på bärbara datorer som har en sådan.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Valet gäller per arbetsyta, och det sitter kvar. Så du kan behålla arbetsyta 1 på dwindle för surfning och arbetsyta 2 på rullande för kod, och de kommer tillbaka på det sättet efter en omstart.
 
@@ -70,7 +70,7 @@ Du kan flytta ett fönster ur grupperingen med `Super + Alt + G` eller demontera
 
 Du kan lyfta ut ett fönster ur dess arbetsytetilldelning med `Super + O`. Det fäster det som ett flytande fönster som följer med dig till vilken arbetsyta du än går till. Perfekt för videospelare och liknande.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-arbetsyta
 

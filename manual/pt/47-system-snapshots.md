@@ -6,11 +6,11 @@ Para arrancar e restaurar um instantâneo, selecione-o a partir do carregador de
 
 Nesse ecrã, escolha o instantâneo em que pretende arrancar com base na data e na versão. A versão do SigmaOS à data do instantâneo pode ser vista no canto inferior esquerdo.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Quando entrar, vai surgir uma notificação a avisá-lo de que está num instantâneo arrancável e, se clicar nela, dará início ao processo de restauro. Em alternativa, pode utilizar `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Isto irá restaurar o seu sistema de ficheiros raiz, mas não o seu `/home`. Por isso, funciona para reverter uma atualização do sistema danificada, mas não para recuperar ficheiros pessoais perdidos.
 

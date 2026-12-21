@@ -6,7 +6,7 @@ SigmaOS ning o'zi [SigmaOS paketlar ombori](https://github.com/AaryanSinghChauha
 
 Yangi relizlar chiqqanda, soatingizning o'ng tomonida doiraviy strelka belgisi paydo bo'ladi. Uni bosing va yangilanish jarayoni boshlanadi.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### To'rtta kanal
 
@@ -38,6 +38,6 @@ Agar siz Arch bilan allaqachon tanish bo'lsangiz, shunchaki `pacman -Syu` yoki `
 
 Agar yangilanish qilganingizdan keyin hech qachon muammoga duch kelsangiz, tizimingizni yangilanishdan oldin olingan suratga qaytarishingiz mumkin. Shunchaki qayta yuklang va yuklash menyusida yangilanishni boshlashdan oldingi suratni tanlang.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Agar qandaydir tarzda konfiguratsiya fayllaringiz shikastlangan bo'lsa, terminalda `sigmaos reinstall` yordamida SigmaOS ni qayta o'rnatishni ham amalga oshirishingiz mumkin. Bu barcha sukut bo'yicha SigmaOS paketlarini qayta o'rnatadi, sizni stable ga o'tkazadi (Apple Silicon da edge) va juda yangi bo'lgan har qanday paketlarni pasaytiradi hamda barcha konfiguratsiya fayllarini tiklaydi. E'tibor bering, buni qilish bilan SigmaOS sukut bo'yicha sozlamalariga kiritgan barcha foydalanuvchi konfiguratsiya o'zgarishlaringiz ustidan yoziladi!

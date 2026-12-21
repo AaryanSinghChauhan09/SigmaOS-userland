@@ -6,7 +6,7 @@ Appuyez sur `Super + Ctrl + PrtScr` pour sélectionner une région de l'écran e
 
 C'est très utile pour récupérer des adresses dans les pieds de page d'images ou des numéros de téléphone intégrés aux titres de sites web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dictée
 

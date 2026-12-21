@@ -22,18 +22,18 @@
 
 Έτσι το `tdl c` θα ξεκινούσε αυτό (ή απλώς `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Μπορείς επίσης να ξεκινήσεις έναν δεύτερο πράκτορα με `tdl c cx` (opencode + claude) (ή απλώς `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Υπάρχει επίσης το `tds`, που ξεκινά ένα τετράγωνο τετραμερές με τον επεξεργαστή πάνω αριστερά, έναν παρατηρητή ζωντανού diff πάνω δεξιά, ένα τερματικό κάτω αριστερά, και opencode κάτω δεξιά.
 
 Μπορείς επίσης να ξεκινήσεις αυτή τη διαμόρφωση διάταξης για κάθε υποκατάλογο στον τρέχοντα κατάλογο χρησιμοποιώντας το `tdlm [agent]`, μετά να πλοηγηθείς χρησιμοποιώντας το `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Τέλος, μπορείς να ξεκινήσεις ένα σμήνος πρακτόρων χρησιμοποιώντας το `tsl [panes] [command]`. Έτσι το `tsl 4 c` θα σου δώσει ένα τετραμερές πλέγμα πρακτόρων opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

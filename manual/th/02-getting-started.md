@@ -10,11 +10,11 @@ _คุณต้องปิด Secure Boot และ/หรือ TPM ใน BI
 
 จากนั้นตอบคำถามการกำหนดค่า และยืนยันตามนี้:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 จากนั้นเลือกไดรฟ์สำหรับการติดตั้งของคุณ แล้วนั่งพักชมโชว์การติดตั้งไปได้เลย การติดตั้งอาจเสร็จได้ภายในไม่ถึงหนึ่งนาทีบนเครื่องสมัยใหม่ที่เร็วที่สุด แต่ก็ไม่ควรใช้เกิน 5 นาทีแม้แต่บนคอมพิวเตอร์รุ่นเก่ากว่า
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 ตอนนี้คุณพร้อมที่จะ SigmaOS แล้ว!
 

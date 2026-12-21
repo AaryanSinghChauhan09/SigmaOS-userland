@@ -6,7 +6,7 @@ Sua máquina precisa de virtualização KVM para isso, que a maioria tem — mas
 
 O instalador pergunta quanta RAM, quantos núcleos de CPU e quanto disco entregar (64GB ou mais é o mínimo sensato), e depois um nome de usuário e uma senha do Windows. Deixe-os em branco e você fica com `docker` / `admin`. O download demora um pouco — 10-15 minutos é normal — e você pode acompanhar o progresso no navegador em `http://127.0.0.1:8006`. O navegador pede o mesmo nome de usuário e a mesma senha antes de abrir o console.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Como usar
 

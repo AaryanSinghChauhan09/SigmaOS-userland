@@ -6,11 +6,11 @@ Pillanatkép indításához és visszaállításához a Limine rendszerbetöltő
 
 Ezen a képernyőn a dátum és a verzió alapján válaszd ki azt a pillanatképet, amelyet el szeretnél indítani. A pillanatkép készítésekor használt SigmaOS verziója a bal alsó sarokban látható.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Amikor bejutottál, egy értesítés jelenik meg, amely tájékoztat arról, hogy indítható pillanatképben vagy, és ha rákattintasz, elindul a visszaállítási folyamat. Alternatívaként használhatod az `sigmaos-snapshot restore` parancsot.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Ez visszaállítja a gyökér fájlrendszeredet, de a `/home` könyvtáradat nem. Tehát működik egy hibás rendszerfrissítés visszaállítására, de elveszett személyes fájlok helyreállítására nem.
 

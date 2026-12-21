@@ -6,7 +6,7 @@ SigmaOS sjálft er sett upp sem venjulegir pacman-pakkar frá [SigmaOS Package R
 
 Þegar nýjar útgáfur koma út birtist tákn með hringör hægra megin við klukkuna þína. Smelltu á það og uppfærsluferlið hefst.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Fjórar rásir
 
@@ -38,6 +38,6 @@ Ef þú þekkir Arch nú þegar gætir þú freistast til að keyra bara `pacman
 
 Ef þú lendir einhvern tíma í vandræðum eftir að hafa uppfært geturðu afturkallað kerfið þitt í skyndimyndina sem tekin var fyrir uppfærsluna. Endurræstu bara og veldu skyndimyndina í ræsivalmyndinni frá því áður en þú byrjaðir uppfærsluna.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Ef stillingarskrárnar þínar hafa einhvern veginn skemmst geturðu líka endursett SigmaOS með `sigmaos reinstall` í skelinni. Þetta mun endursetja alla sjálfgefna SigmaOS-pakka, setja þig á stable (edge á Apple Silicon) og lækka útgáfu allra pakka sem eru of nýir, og endurstilla allar stillingarskrár. Athugaðu að allar breytingar þínar á notandastillingum á sjálfgefnum stillingum SigmaOS verða yfirskrifaðar þegar þetta er gert!

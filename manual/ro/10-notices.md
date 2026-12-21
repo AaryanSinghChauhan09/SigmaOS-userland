@@ -18,13 +18,13 @@ Dacă pui notificările pe silențios, ele sunt reținute, cu excepția confirm�
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Vremea
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Locația este detectată după adresa ta IP, ceea ce de obicei este suficient de precis, dar nu întotdeauna. O poți fixa cu `sigmaos weather location --set Malibu` sau poți fi exact adăugând coordonate: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Rulează `sigmaos weather location` singur ca să vezi unde crede că ești și `--clear` ca să revii la detectarea automată.
 
@@ -32,4 +32,4 @@ Locația este detectată după adresa ta IP, ceea ce de obicei este suficient de
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

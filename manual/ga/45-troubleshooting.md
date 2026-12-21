@@ -59,6 +59,6 @@ Is féidir leis seo tarlú ar 2 chúis:
 
 Chun go mbeidh an leid cheadaithe shaibhir le feiceáil, ní mór Settings > Advanced > Use Hardware Acceleration a bheith casta air. _Nóta: Teastaíonn atosaigh uaidh seo chun tosú ag obair._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Nó mura bhfuil 1Password seolta agat ó thosaigh tú, ní bheidh an leid le feiceáil.

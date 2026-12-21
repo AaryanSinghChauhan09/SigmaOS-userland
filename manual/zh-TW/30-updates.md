@@ -6,7 +6,7 @@ SigmaOS 本身是以一般的 pacman 套件形式，從 [SigmaOS 套件儲存庫
 
 當新版本發布時，時鐘右側會出現一個圓形箭頭圖示。點擊它，更新程序就會開始。
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### 四個頻道
 
@@ -38,6 +38,6 @@ SigmaOS 使用它自己的 `linux-sigmaos` 核心開機，但你可以在旁邊�
 
 如果你在更新後遇到任何問題，你可以將系統還原到更新前所拍攝的快照。只要重新啟動，並在開機載入選單中選取你在開始更新前拍攝的快照即可。
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 如果不知何故你的設定檔已損壞，你也可以在終端機中使用 `sigmaos reinstall` 執行 SigmaOS 重新安裝。這將重新安裝所有預設的 SigmaOS 套件，將你切換到 stable（在 Apple Silicon 上為 edge），降級任何過新的套件，並重設所有設定檔。請注意，這麼做將會覆寫你對 SigmaOS 預設值所做的所有使用者設定變更！

@@ -22,18 +22,18 @@ SigmaOS มาพร้อมการกำหนดค่า Tmux ที่ป
 
 ดังนั้น `tdl c` จะเริ่มแบบนี้ (หรือแค่ `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 คุณยังเปิดเอเจนต์ตัวที่สองด้วย `tdl c cx` (opencode + claude) ได้ด้วย (หรือแค่ `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 ยังมี `tds` ซึ่งเริ่มสี่เหลี่ยมจัตุรัสสี่ช่อง โดยมีตัวแก้ไขซ้ายบน ตัวตรวจสอบความแตกต่างแบบสดขวาบน เทอร์มินัลซ้ายล่าง และ opencode ขวาล่าง
 
 คุณยังเปิดเค้าโครงกำหนดค่านี้สำหรับทุกไดเรกทอรีย่อยในไดเรกทอรีปัจจุบันโดยใช้ `tdlm [agent]` จากนั้นนำทางโดยใช้ `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 สุดท้าย คุณสามารถเริ่มกลุ่มของเอเจนต์โดยใช้ `tsl [panes] [command]` ดังนั้น `tsl 4 c` จะให้ตารางสี่ช่องของเอเจนต์ opencode แก่คุณ:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

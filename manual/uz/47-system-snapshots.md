@@ -6,11 +6,11 @@ Snapshotni yuklash va tiklash uchun uni Limine boot loader dan tanlaysiz. Yuklas
 
 O'sha ekrandan sana va versiyaga qarab yuklamoqchi bo'lgan snapshotni tanlang. Snapshot olingan paytdagi SigmaOS versiyasini pastki chap burchakda ko'rishingiz mumkin.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Ichkariga kirganingizda, yuklanadigan snapshotda ekanligingiz haqida xabar beradigan bildirishnoma chiqadi va uni bossangiz, tiklash jarayoni boshlanadi. Muqobil ravishda, `sigmaos-snapshot restore` dan foydalanishingiz mumkin.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Bu sizning root fayl tizimingizni tiklaydi, lekin `/home` ni emas. Shuning uchun u buzilgan tizim yangilanishini orqaga qaytarish uchun ishlaydi, lekin yo'qolgan shaxsiy fayllarni tiklash uchun emas.
 

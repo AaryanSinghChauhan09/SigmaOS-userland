@@ -6,7 +6,7 @@
 
 این برای برداشتن نشانی‌ها از پانویس تصاویر یا شماره‌تلفن‌های جاسازی‌شده در تیترهای وب‌سایت‌ها بسیار مفید است.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### دیکته
 

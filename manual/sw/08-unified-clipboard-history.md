@@ -20,8 +20,8 @@ Tumia `Super + A`, kisha `Super + C` kunakili kila kitu katika sehemu ya maandis
 
 Historia ya ubao wa kunakili hutolewa na SigmaOS shell na hufanya kazi kwa maandishi na picha zote mbili. Huiwasha kwa `Super + Ctrl + V` na kuchagua ingizo lako kwa return, ambayo hubandika moja kwa moja kwenye programu uliyokuwa ndani yake. Tumia `Shift + Return` kuilnakili tu kwenye ubao wa kunakili, `Alt + Return` kuifungua, `Delete` kuiondoa kutoka kwenye historia, na `Shift + Delete` kufuta historia nzima.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Unaweza pia kutafuta historia kwa kuanza tu kuandika:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

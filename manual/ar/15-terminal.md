@@ -22,18 +22,18 @@
 
 لذا `tdl c` سيبدأ هذا (أو فقط `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 يمكنك أيضًا بدء وكيل ثانٍ بـ `tdl c cx` (opencode + claude) (أو فقط `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 هناك أيضًا `tds`، الذي يبدأ مربّعًا رباعيًا مع المحرّر أعلى يسار، ومراقب فرق حي أعلى يمين، وطرفية أسفل يسار، وopencode أسفل يمين.
 
 يمكنك أيضًا بدء تكوين التخطيط هذا لكل دليل فرعي في الدليل الحالي باستخدام `tdlm [agent]`، ثم التنقّل باستخدام `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 أخيرًا، يمكنك بدء سرب من الوكلاء باستخدام `tsl [panes] [command]`. لذا `tsl 4 c` سيمنحك شبكة رباعية من وكلاء opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

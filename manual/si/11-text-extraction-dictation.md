@@ -6,7 +6,7 @@
 
 රූපවල පාදකවල ඇති ලිපින හෝ වෙබ් අඩවි සිරස්තලවල අන්තර්ගත දුරකථන අංක ලබා ගැනීමට මෙය ඉතා ප්‍රයෝජනවත් වේ.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### කටහඬින් ලිවීම
 

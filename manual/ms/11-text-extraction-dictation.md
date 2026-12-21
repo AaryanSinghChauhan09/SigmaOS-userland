@@ -6,7 +6,7 @@ Tekan `Super + Ctrl + PrtScr` untuk memilih kawasan pada skrin bagi pengekstraka
 
 Ini sangat membantu untuk mengambil alamat daripada pengaki imej atau nombor telefon yang terbenam dalam tajuk utama laman web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Pendiktean
 

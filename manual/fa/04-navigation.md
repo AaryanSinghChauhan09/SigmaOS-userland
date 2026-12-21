@@ -4,17 +4,17 @@
 
 اما منوی SigmaOS حتی قرار نیست بیشتر اوقات راه اصلی کار با سیستم باشد. می‌توانیم از این هم سریع‌تر باشیم! همهٔ مهم‌ترین برنامه‌ها مستقیماً به کلیدهای میانبر مجزا متصل شده‌اند. ترمینال را با `Super + Return` و یک مرورگر را با `Super + Shift + Return` اجرا می‌کنید. سعی کنید یکی را پس از دیگری انجام دهید، و جادوی کاشی‌کاری Hyprland را در عمل خواهید دید:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 سپس می‌توانید `Super + J` را بزنید تا به‌جای کنار هم، روی هم چیده شوند:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 دوباره `Super + J` را بزنید تا به موقعیت‌های کنار هم برگردند. سپس درحالی‌که در مرورگر هستید `Super + Shift + Arrow Right` را امتحان کنید تا پنجره‌ها جابه‌جا شوند.
 
 حالا `Super + Shift + T` را امتحان کنید تا Activity monitor اجرا شود. آن به‌صورت یک پنجرهٔ شناور ظاهر خواهد شد. می‌توانید با استفاده از `Super + T` آن را کاشی‌کاری کنید (و دوباره همان را بزنید تا دوباره شناور شود). حالا `Super + Shift + F` را فشار دهید تا مدیر فایل باز شود. یک چیدمان چهارطرفهٔ مرتب خواهید داشت:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 با `Super + Arrow` بین پنجره‌ای که می‌خواهید فعال باشد حرکت می‌کنید. این کار تمرکز را تغییر می‌دهد و مکان‌نما را به مرکز برنامهٔ جدید می‌برد. در لبهٔ یک صفحه، به مانیتور آن سمت ادامه پیدا می‌کند.
 
@@ -32,13 +32,13 @@
 
 چیدمان پیش‌فرض SigmaOS dwindle نام دارد. این چیدمان همهٔ پنجره‌هایی را که در یک فضای کاری باز می‌کنید همیشه قابل مشاهده نگه می‌دارد، حتی اگر مجبور شود آن‌ها را کوچک کند.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 اما همچنین می‌توانید انتخاب کنید که یک فضای کاری را به چیدمان scrolling تبدیل کنید که در آن پنجره‌ها کنار هم ردیف می‌شوند، فراتر از لبهٔ قابل مشاهدهٔ نمایشگر. یک فضای کاری منفرد را از طریق `Super + L` به این چیدمان تبدیل می‌کنید.
 
 فشار دادن دوبارهٔ `Super + L` فضای کاری را شناور می‌کند، جایی که پنجره‌ها آزادانه روی هم قرار می‌گیرند و خودتان آن‌ها را قرار می‌دهید، و فشار سوم آن را به dwindle برمی‌گرداند. `Super + Alt + L` آن‌ها را در جهت مخالف طی می‌کند. پنجره‌ای که در هر صورت شناور است — پنجره‌ای که با `Super + T` بیرون کشیده‌اید، یا برنامه‌ای که همیشه شناور باز می‌شود — وقتی فضای کاری به کاشی‌کاری برمی‌گردد شناور باقی می‌ماند. نوار بالا فضای کاری‌ای را که روی آن هستید با چیدمانش علامت می‌زند: یک مربع برای dwindle، یک دایره برای scrolling، و یک مثلث برای floating. کلیک کردن روی آن علامت نیز چیدمان را می‌چرخاند، و کلید نمایش در لپ‌تاپ‌هایی که یکی دارند نیز همین کار را می‌کند.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 این انتخاب برای هر فضای کاری جداگانه است، و باقی می‌ماند. پس می‌توانید فضای کاری ۱ را روی dwindle برای مرور وب و فضای کاری ۲ را روی scrolling برای کدنویسی نگه دارید، و آن‌ها بعد از یک راه‌اندازی مجدد به همین شکل برخواهند گشت.
 
@@ -70,7 +70,7 @@ hl.config({
 
 می‌توانید با `Super + O` یک پنجره را از تخصیص فضای کاری‌اش بیرون بکشید. این کار آن را به‌عنوان یک پنجرهٔ شناور سنجاق می‌کند که در هر فضای کاری که بروید شما را دنبال می‌کند. برای پخش‌کننده‌های ویدیو و مانند آن عالی است.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### فضای کاری Scratchpad
 

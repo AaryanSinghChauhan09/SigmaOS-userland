@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Keyin sozlamani `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` bilan qoʻllang, bu SDDM kirish ekraniga ham xuddi shu ranglar va logotipni beradi. Agar qaytarmoqchi boʻlsangiz, `sigmaos plymouth reset` dan foydalanishingiz mumkin.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Ekran saqlovchi
 
 Ekran saqlovchi uchun ishlatiladigan logotipni _Tashqi koʻrinish > Brending > Ekran saqlovchi_ ostida oʻzgartirishingiz mumkin. Bu ASCII logotip, shuning uchun matnni toʻgʻridan-toʻgʻri tahrirlashingiz mumkin, lekin unga png yoki svg tasvir ham berishingiz mumkin va biz uni ASCII ga aylantirib beramiz. Ancha zoʻr koʻrinadi.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Oʻsha menyuda uchta band bor:
 
@@ -32,7 +32,7 @@ Xuddi shu uchta variant SigmaOS menyusidan oladigan _Haqida_ ekraningiz uchun _T
 
 Oyna ochiq turganida, har bir necha soniyada yorqin oq yorugʻlik tasmasi tasvir ustidan qiya oʻtib ketadi va keyin uni yana tinch qoldiradi. Undagi har bir belgi bir ustun kengligida boʻlsa, sizning oʻz tasviringiz ham shuni oladi — _Rasmdan oʻrnatish_ ishlab chiqaradigan har qanday narsa shunday. Emoji yoki ikki kenglikdagi belgilardan tuzilgan tasvir esa harakatsiz qoladi, oʻzingizning fastfetch konfiguratsiyangiz boʻlsa, ekran ham shunday qoladi: bunday hollarda harakatsiz logotip animatsiya ishlamay qolganini emas, uning yoʻldan chekinayotganini bildiradi, chunki yaltirashni ular ustidan surish satrning qolgan qismini notoʻgʻri joyga tushirib qoʻyardi.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Tasvirlarni oʻzingiz konvertatsiya qilish
 

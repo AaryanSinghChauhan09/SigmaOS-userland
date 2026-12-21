@@ -20,8 +20,8 @@ _Tabhair faoi deara go n-úsáidfidh formhór na n-úim ghníomhaire `Ctrl + V` 
 
 Is é blaosc SigmaOS a chuireann stair na gearrthaisce ar fáil agus oibríonn sí do théacs agus d'íomhánna araon. Spreagann tú í le `Super + Ctrl + V` agus roghnaíonn tú d'iontráil le Return, a ghreamaíonn go díreach isteach san aip ina raibh tú í. Úsáid `Shift + Return` chun í a chóipeáil chuig an ngearrthaisce amháin, `Alt + Return` chun í a oscailt, `Delete` chun í a bhaint den stair, agus `Shift + Delete` chun an stair ar fad a ghlanadh.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Is féidir leat an stair a chuardach freisin ach tosú ag clóscríobh:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

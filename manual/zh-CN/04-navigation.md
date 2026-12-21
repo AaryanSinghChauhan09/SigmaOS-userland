@@ -4,17 +4,17 @@ SigmaOS 中的一切都通过键盘进行——_一切！_ 系统首次启动时
 
 但 SigmaOS 菜单甚至不是为了成为大多数时候操作系统的主要方式。我们还能更快！所有最重要的应用程序都直接绑定到各自的快捷键上。你用 `Super + Return` 启动终端，用 `Super + Shift + Return` 启动浏览器。试着一个接一个地做，你就会看到 Hyprland 平铺的魔力在发挥作用：
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 然后你可以按 `Super + J`，将它们上下堆叠，而不是并排放置：
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 再次按 `Super + J`，将它们恢复到并排的位置。然后在浏览器中试着按 `Super + Shift + Arrow Right`，交换这些窗口。
 
 现在试着按 `Super + Shift + T` 启动 Activity 监视器。它会以浮动窗口的形式出现。你可以用 `Super + T` 将它平铺（再次按该组合键会让它恢复浮动）。现在按 `Super + Shift + F` 打开文件管理器。你会得到一个整洁的四分设置：
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 你可以用 `Super + Arrow` 在你想要激活的窗口之间导航。这会切换焦点，并将光标移动到新应用程序的中心。在屏幕的边缘处，它会继续移动到该侧的显示器上。
 
@@ -32,13 +32,13 @@ SigmaOS 中的一切都通过键盘进行——_一切！_ 系统首次启动时
 
 SigmaOS 的默认布局叫做 dwindle。它让你在一个单一工作区上打开的所有窗口始终保持可见，即使这意味着它不得不将它们缩小。
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 但你也可以选择将一个工作区变为滚动布局，在这种布局中，窗口并排排成一行，超出显示屏可见边缘之外。你通过 `Super + L` 将单个工作区变为这种布局。
 
 再次按 `Super + L` 会让工作区变为浮动布局，在这种布局中窗口自由重叠，由你自行放置它们，第三次按下则返回到 dwindle。`Super + Alt + L` 以相反方向循环切换。无论如何都会浮动的窗口——你用 `Super + T` 弹出的窗口，或总是以浮动方式打开的应用——在工作区恢复平铺时仍会保持浮动。顶栏会用它的布局标记你所在的工作区：正方形代表 dwindle，圆形代表 scrolling，三角形代表浮动。点击该标记也会循环切换布局，带有该按键的笔记本电脑上的显示按键也可以做到这一点。
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 该选择是按工作区生效的，而且会保持不变。所以你可以让工作区 1 保持 dwindle 用于浏览，让工作区 2 保持 scrolling 用于写代码，重启后它们会以这种方式回来。
 
@@ -70,7 +70,7 @@ hl.config({
 
 你可以用 `Super + O` 将一个窗口从其工作区分配中弹出。那会将它固定为一个浮动窗口，无论你前往哪个工作区，它都会跟着你。非常适合视频播放器之类的东西。
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad 工作区
 

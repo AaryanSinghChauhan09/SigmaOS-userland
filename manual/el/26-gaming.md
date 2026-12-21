@@ -14,7 +14,7 @@
 
 Σημείωσε ότι το Steam μπορεί να χρειαστεί 10-20 δευτερόλεπτα για να ξεκινήσει και δεν πρόκειται να σου δώσει καμία οπτική ένδειξη ότι φορτώνει.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@
 
 Μπορείς επίσης να δώσεις σε ένα αγαπημένο παιχνίδι τη δική του καταχώριση στον εκκινητή εφαρμογών με το _Install > Gaming > RetroArch Game Launcher_, που σου επιτρέπει να διαλέξεις έναν core και μια ROM και να μπεις κατευθείαν στο παιχνίδι από το `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@
 
 Αν έχεις ήδη Xbox Game Pass, αυτός είναι ένας καλός τρόπος να παίζεις Fortnite και άλλους τίτλους που δεν μπορείς να τρέξεις εγγενώς στο Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Εγκατάστησε την υπηρεσία cloud gaming [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) επιλέγοντας _Install > Gaming > NVIDIA GeForce NOW_ από το μενού του SigmaOS (`Super + Space`). Άλλος ένας εξαιρετικός τρόπος να παίζεις τίτλους που δεν είναι διαθέσιμοι εγγενώς στο Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@
 
 Όπως και με το Steam, σημείωσε ότι μπορεί να πάρει λίγη ώρα μετά τη σύνδεση ή την εκκίνηση μέχρι να εμφανιστεί η επόμενη οθόνη και δεν πρόκειται να λάβεις καμία ένδειξη όσο περιμένεις.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Χειριστήρια Xbox
 
@@ -70,7 +70,7 @@
 
 Εγκατάστησε το [Battle.net](https://eu.shop.battle.net/en-us) επιλέγοντας _Install > Gaming > Battle.net_ από το μενού του SigmaOS (`Super + Space`). Αυτό σου δίνει τίτλους όπως Diablo, Starcraft και World of Warcraft ως αυτόνομη εγκατάσταση που τρέχει υπό GE-Proton — χωρίς να χρειάζονται Steam, Lutris ή Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Παιχνίδια Windows)
 

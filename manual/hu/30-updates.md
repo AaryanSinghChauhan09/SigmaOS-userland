@@ -6,7 +6,7 @@ Az SigmaOS maga hagyományos pacman csomagokként települ az [SigmaOS Package R
 
 Amikor új kiadások jelennek meg, egy kör alakú nyíl ikon jelenik meg az órádtól jobbra. Kattints rá, és a frissítési folyamat elindul.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Négy csatorna
 
@@ -38,6 +38,6 @@ Ha már ismered az Archot, csábító lehet egyszerűen magad futtatni a `pacman
 
 Ha frissítés után valaha is problémád adódik, visszaállíthatod a rendszeredet a frissítés előtt készített pillanatképre. Csak indítsd újra, és válaszd ki a boot betöltőmenüben azt a pillanatképet, amely a frissítés elindítása előtti állapotot rögzíti.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Ha a konfigurációs fájljaid valahogyan megsérültek, terminálban az `sigmaos reinstall` paranccsal SigmaOS-újratelepítést is végezhetsz. Ez újratelepíti az összes alapértelmezett SigmaOS csomagot, a stable csatornára tesz (Apple Silicon esetén edge csatornára), visszaminősít minden túl új csomagot, és visszaállítja az összes konfigurációs fájlt. Vedd figyelembe, hogy ezzel az SigmaOS alapértelmezéseihez fűzött összes saját konfigurációs módosításod felülíródik!

@@ -59,6 +59,6 @@ Maaari itong mangyari sa 2 dahilan:
 
 Para lumabas ang rich approval prompt, kailangang naka-on ang Settings > Advanced > Use Hardware Acceleration. _Paalala: Kailangan ng reboot para magsimula itong gumana._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 O kung hindi mo pa nailulunsad ang 1Password mula nang mag-boot up, hindi lalabas ang prompt.

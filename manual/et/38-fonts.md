@@ -2,7 +2,7 @@
 
 SigmaOS kasutab vaikimisi nii terminali- kui ka süsteemifondina JetBrainsMono Nerd Fonti.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Seda saad muuta SigmaOS menüüs (`Super + Space`) menüü _Appearance > Font_ kaudu. See määrab monospace-fondi kõikjal: terminalis, ribal ja kõiges muus, mis seda küsib.
 

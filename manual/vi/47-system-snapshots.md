@@ -6,11 +6,11 @@ Chúng tôi tự động tạo snapshot mỗi khi cập nhật SigmaOS, nhưng n
 
 Từ màn hình đó, hãy chọn snapshot bạn muốn khởi động vào dựa trên ngày và phiên bản. Phiên bản của SigmaOS tại thời điểm tạo snapshot có thể được xem ở góc dưới bên trái.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Khi bạn vào trong, một thông báo sẽ bật lên cho bạn biết rằng bạn đang ở trong một snapshot có thể khởi động được và nếu bạn nhấp vào nó, quá trình khôi phục sẽ bắt đầu. Ngoài ra, bạn có thể dùng `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Thao tác này sẽ khôi phục hệ thống tệp gốc của bạn, nhưng không khôi phục `/home` của bạn. Vì vậy nó có tác dụng để quay lui một bản cập nhật hệ thống bị hỏng, nhưng không dùng để khôi phục các tệp cá nhân đã mất.
 

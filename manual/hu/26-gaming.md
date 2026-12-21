@@ -14,7 +14,7 @@ Miután telepítetted, a Steamet a `Super + Space` billentyűkombinációval tud
 
 Ne feledd, hogy a Steam indulása 10-20 másodpercet is igénybe vehet, és semmilyen vizuális visszajelzést nem ad arról, hogy éppen tölt.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ A kezdéshez:
 
 Kedvenc játékodnak saját bejegyzést is adhatsz az alkalmazásindítóban az _Install > Gaming > RetroArch Game Launcher_ segítségével, amellyel kiválaszthatsz egy magot és egy ROM-ot, és egyenesen a játékba ugorhatsz a `Super + Space` billentyűkombinációval.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Telepítsd az Xbox Cloud Gaming webalkalmazást az _Install > Gaming > Xbox Clou
 
 Ha már van Xbox Game Passed, ez egy masszív módja annak, hogy Fortnite-tal és más olyan címekkel játssz, amelyeket nem tudsz natívan futtatni Linuxon.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Telepítsd a felhős játékszolgáltatást, az [NVIDIA GeForce NOW-t](https://www.nvidia.com/en-us/geforce-now/) az _Install > Gaming > NVIDIA GeForce NOW_ kiválasztásával az SigmaOS menüből (`Super + Space`). Egy másik remek módja annak, hogy olyan címekkel játssz, amelyek nem érhetők el natívan Linuxon.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Telepítsd a Minecraftot az _Install > Gaming > Minecraft_ kiválasztásával az
 
 A Steamhez hasonlóan ne feledd, hogy bejelentkezés vagy indulás után eltarthat egy ideig, amíg megjelenik a következő képernyő, és várakozás közben semmilyen visszajelzést nem kapsz.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ Az SigmaOS gépedet hoszttá is alakíthatod az `sigmaos install service sunshin
 
 Telepítsd a [Battle.netet](https://eu.shop.battle.net/en-us) az _Install > Gaming > Battle.net_ kiválasztásával az SigmaOS menüből (`Super + Space`). Így olyan címekhez jutsz, mint a Diablo, a Starcraft és a World of Warcraft, önálló telepítésként, GE-Proton alatt futtatva — nincs szükség Steamre, Lutrisra vagy Heroicra.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows-játékok)
 

@@ -6,7 +6,7 @@ SigmaOS piedāvā vienkāršu veidu, kā x86_64 datoros darbināt Windows, izman
 
 Instalētājs pajautās, cik daudz RAM, cik daudz CPU kodolu un cik daudz vietas diskā atvēlēt (64GB vai vairāk ir saprātīgā apakšējā robeža), un pēc tam pajautās Windows lietotājvārdu un paroli. Ja tos atstāsiet tukšus, iegūsiet `docker` / `admin`. Lejupielāde aizņem kādu laiku — 10-15 minūtes ir normāli —, un tās norisei var sekot pārlūkā adresē `http://127.0.0.1:8006`. Pirms konsoles atvēršanas pārlūks pieprasīs to pašu lietotājvārdu un paroli.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Lietošana
 

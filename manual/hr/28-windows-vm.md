@@ -6,7 +6,7 @@ Vašem računalu za to treba KVM virtualizacija, koju većina ima — ali poneka
 
 Instalacijski program pita koliko RAM-a, koliko CPU jezgri i koliko diska želite predati (64GB ili više razumna je donja granica), zatim Windows korisničko ime i lozinku. Ostavite ih praznima i dobit ćete `docker` / `admin`. Preuzimanje traje — 10-15 minuta je normalno — a napredak možete pratiti u pregledniku na `http://127.0.0.1:8006`. Preglednik prije otvaranja konzole traži isto korisničko ime i lozinku.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Korištenje
 

@@ -4,17 +4,17 @@ Alt i SigmaOS foregår via tastaturet — _ALT!_ Når systemet starter første g
 
 Men SigmaOS-menuen er ikke engang beregnet til at være den primære måde at betjene systemet på det meste af tiden. Vi kan komme hurtigere frem end det! Alle de vigtigste programmer er bundet direkte til individuelle genvejstaster. Du starter terminalen med `Super + Return` og en browser med `Super + Shift + Return`. Prøv at gøre det ene efter det andet, og du vil se magien i Hyprlands fliselayout i aktion:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Du kan derefter trykke på `Super + J` for at stable dem oven på hinanden i stedet for side om side:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Tryk på `Super + J` igen for at bringe dem tilbage til deres positioner side om side. Prøv derefter `Super + Shift + Arrow Right`, mens du er i browseren, for at bytte om på vinduerne.
 
 Prøv nu `Super + Shift + T` for at starte Activity-monitoren. Den vises som et flydende vindue. Du kan lægge den som flise med `Super + T` (og trykke på det igen for at gøre den flydende igen). Tryk nu på `Super + Shift + F` for at åbne filhåndteringen. Du får en pæn opsætning med fire felter:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Du navigerer mellem det vindue, du vil have aktivt, med `Super + Arrow`. Det skifter fokus og flytter markøren til midten af det nye program. Ved kanten af en skærm fortsætter den til skærmen i den side.
 
@@ -32,13 +32,13 @@ Du kan også gå i fuld skærm med `Super + F` eller endda bare i fuld bredde (o
 
 SigmaOSs standardlayout hedder dwindle. Det holder alle de vinduer, du åbner på et enkelt arbejdsområde, synlige hele tiden, selv hvis det er nødt til at krympe dem.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Men du kan også vælge at gøre et arbejdsområde til scrolling-layoutet, hvor vinduer står på række side om side ud over skærmens synlige kant. Du gør et enkelt arbejdsområde til dette layout via `Super + L`.
 
 Hvis du trykker på `Super + L` igen, bliver arbejdsområdet flydende, hvor vinduer overlapper frit, og du placerer dem selv, og et tredje tryk bringer det tilbage til dwindle. `Super + Alt + L` går gennem dem den anden vej. Et vindue, der alligevel flyder — et, du har poppet ud med `Super + T`, eller en app, der altid åbner flydende — bliver ved med at flyde, når arbejdsområdet går tilbage til tiling. Topbjælken markerer det arbejdsområde, du er på, med dets layout: en firkant for dwindle, en cirkel for scrolling og en trekant for flydende. Hvis du klikker på det mærke, skifter layoutet også, og det gør displaytasten på bærbare computere, der har en, også.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Valget gælder pr. arbejdsområde, og det bliver hængende. Så du kan beholde arbejdsområde 1 på dwindle til browsing og arbejdsområde 2 på scrolling til kode, og de kommer tilbage på den måde efter en genstart.
 
@@ -70,7 +70,7 @@ Du kan flytte et vindue ud af grupperingen med `Super + Alt + G` eller opløse h
 
 Du kan poppe et vindue ud af dets tildeling til et arbejdsområde med `Super + O`. Det fastgør det som et flydende vindue, der følger dig til det arbejdsområde, du går til. Perfekt til videoafspillere og lignende.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-arbejdsområde
 

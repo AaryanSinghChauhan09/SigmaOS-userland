@@ -18,13 +18,13 @@ Het dempen van notificaties houdt ze tegen, behalve SigmaOS's eigen bevestiginge
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Weer
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 De locatie wordt gedetecteerd op basis van je IP-adres, wat meestal dichtbij genoeg is, maar niet altijd. Je kunt hem vastzetten met `sigmaos weather location --set Malibu`, of er exact over zijn door coördinaten toe te voegen: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Voer `sigmaos weather location` afzonderlijk uit om te zien waar hij denkt dat je bent, en `--clear` om terug te gaan naar automatische detectie.
 
@@ -32,4 +32,4 @@ De locatie wordt gedetecteerd op basis van je IP-adres, wat meestal dichtbij gen
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

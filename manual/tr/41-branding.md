@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Ardından kurulumu `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` ile uygulayın; bu, SDDM giriş ekranına da aynı renkleri ve logoyu verir. Geri almak isterseniz `sigmaos plymouth reset` komutunu kullanabilirsiniz.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Ekran koruyucu
 
 Ekran koruyucu için kullanılan logoyu _Görünüm > Markalama > Ekran Koruyucu_ altında değiştirebilirsiniz. Bu bir ASCII logosu, yani metni doğrudan düzenleyebilirsiniz, ama ona bir png veya svg görseli de verebilirsiniz, biz de onu ASCII'ye dönüştürürüz. Oldukça havalı görünüyor.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Bu menüde üç giriş bulunur:
 
@@ -32,7 +32,7 @@ Aynı üç seçenek, SigmaOS menüsünden ulaştığınız _Hakkında_ ekranı i
 
 Pencere açıkken parlak beyaz bir ışık bandı birkaç saniyede bir görselin üzerinden eğilerek geçer ve sonra onu tekrar hareketsiz bırakır. Her karakteri tek sütun genişliğinde olduğu sürece kendi görseliniz de bunu alır — _Görselden Ayarla_ ile üretilen her şey öyledir. Emoji veya çift genişlikli karakterlerden oluşturulmuş görseller bunun yerine hareketsiz kalır; kendi fastfetch yapılandırmanızı koruyorsanız ekran da öyle kalır: bu durumlarda hareketsiz bir logo, animasyonun başarısız olmasından değil, yolundan çekilmesindendir, çünkü bir parıltıyı onların üzerinden kaydırmak satırın geri kalanını yanlış yere getirir.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Görselleri kendiniz dönüştürme
 

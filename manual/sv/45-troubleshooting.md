@@ -59,6 +59,6 @@ Det här kan hända av 2 anledningar:
 
 För att den utförliga godkännandeprompten ska visas måste Inställningar > Avancerat > Use Hardware Acceleration vara påslaget. _Obs: Det här kräver en omstart för att börja fungera._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Eller om du inte har startat 1Password sedan du startade upp, kommer prompten inte att visas.

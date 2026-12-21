@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 לאחר מכן מחילים את ההגדרה עם `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, מה שייתן גם למסך ההתחברות של SDDM את אותם הצבעים והלוגו. אם תרצו לחזור לאחור, אפשר להשתמש ב-`sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### שומר המסך
 
 אפשר לשנות את הלוגו המשמש את שומר המסך תחת _Appearance > Branding > Screensaver_. זהו לוגו ASCII, כך שאפשר לערוך את הטקסט ישירות, אבל אפשר גם לתת לו תמונת png או svg, ואנחנו נמיר אותה ל-ASCII. זה נראה די מגניב.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 יש שלוש אפשרויות בתפריט הזה:
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 בזמן שהחלון פתוח, רצועה של אור לבן בוהק נוטה על פני האמנות כל כמה שניות ואז מניחה אותה שוב ללא תנועה. גם האמנות שלכם מקבלת את זה, כל עוד כל תו בה הוא ברוחב עמודה אחת — וכל מה ש-_Set From Image_ מייצר הוא כזה. אמנות הבנויה מאמוג'י או מתווים ברוחב כפול נשארת ללא תנועה במקום זאת, וכך גם המסך אם אתם שומרים תצורת fastfetch משלכם: לוגו נייח במקרים האלה הוא האנימציה שמפנה את הדרך ולא כשל, מכיוון שהחלקת נצנוץ על פניהם הייתה שמה את שאר השורה במקום הלא נכון.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### המרת תמונות בעצמכם
 

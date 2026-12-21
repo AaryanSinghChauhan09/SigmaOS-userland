@@ -22,18 +22,18 @@ A `tdl [agent]` háromfelé osztott, IDE-szerű felületet indít, balra az `$ED
 
 Így a `tdl c` ezt indítaná (vagy csak az `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Második agentet is indíthatsz a `tdl c cx` paranccsal (opencode + claude) (vagy csak az `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Van még a `tds` is, amely négyes négyzetet indít: szerkesztő bal fent, élő diff-figyelő jobb fent, terminál bal lent és opencode jobb lent.
 
 Ezt a kiosztási konfigurációt az aktuális mappán belüli minden almappára is elindíthatod a `tdlm [agent]` paranccsal, majd az `alt + 1/2/3/4/5/...` kombinációkkal navigálhatsz:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Végül agentek swarmját is indíthatod a `tsl [panes] [command]` paranccsal. Így a `tsl 4 c` négyes rácsot ad az opencode agentekből:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

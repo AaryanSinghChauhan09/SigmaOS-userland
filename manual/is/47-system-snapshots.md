@@ -6,11 +6,11 @@ Til að ræsa og endurheimta augnabliksmynd velurðu hana úr Limine boot loader
 
 Á þeim skjá velurðu augnabliksmyndina sem þú vilt ræsa í, eftir dagsetningu og útgáfu. Útgáfu SigmaOS á þeim tíma sem augnabliksmyndin var tekin má sjá í neðra vinstra horninu.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Þegar þú ert kominn inn birtist tilkynning sem lætur þig vita að þú sért í ræsanlegri augnabliksmynd og ef þú smellir á hana hefst endurheimtarferlið. Að öðrum kosti geturðu notað `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Þetta endurheimtir rótarskráarkerfið þitt, en ekki `/home`. Það virkar því til að afturkalla bilaða kerfisuppfærslu, en ekki til að endurheimta týnd persónuleg skjöl.
 

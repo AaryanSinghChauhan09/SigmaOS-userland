@@ -6,7 +6,7 @@ Prem `Super + Ctrl + PrtScr` per seleccionar una regió de la pantalla per extre
 
 Això és molt útil per capturar adreces dels peus d'imatge o números de telèfon incrustats en titulars de llocs web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dictat
 

@@ -4,17 +4,17 @@ Wszystko w SigmaOS odbywa się za pomocą klawiatury — _WSZYSTKO!_ Gdy system 
 
 Ale Menu SigmaOS wcale nie ma być głównym sposobem obsługi systemu przez większość czasu. Możemy działać szybciej! Wszystkie najważniejsze aplikacje są przypisane bezpośrednio do osobnych skrótów klawiszowych. Terminal uruchomisz za pomocą `Super + Return`, a przeglądarkę za pomocą `Super + Shift + Return`. Spróbuj zrobić jedno po drugim, a zobaczysz magię kafelkowania Hyprland w akcji:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Możesz wtedy nacisnąć `Super + J`, aby ułożyć je jedno na drugim zamiast obok siebie:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Naciśnij `Super + J` ponownie, aby przywrócić je do pozycji obok siebie. Następnie, będąc w przeglądarce, spróbuj `Super + Shift + Arrow Right`, aby zamienić okna miejscami.
 
 Teraz spróbuj `Super + Shift + T`, aby uruchomić monitor Activity. Pojawi się on jako okno pływające. Możesz je ukafelkować za pomocą `Super + T` (i nacisnąć to ponownie, aby znów stało się pływające). Teraz naciśnij `Super + Shift + F`, aby otworzyć menedżer plików. Będziesz mieć zgrabny układ czterech okien:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Pomiędzy oknami, które chcesz uaktywnić, poruszasz się za pomocą `Super + Arrow`. Spowoduje to przełączenie fokusu i przeniesienie kursora na środek nowej aplikacji. Na krawędzi ekranu przechodzi dalej na monitor po tej stronie.
 
@@ -32,13 +32,13 @@ Możesz także przejść do trybu pełnoekranowego za pomocą `Super + F`, a naw
 
 Domyślny układ SigmaOS nazywa się dwindle. Utrzymuje wszystkie okna, które otwierasz na jednym obszarze roboczym, przez cały czas widoczne, nawet jeśli musi je w tym celu zmniejszyć.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Możesz jednak także wybrać przekształcenie obszaru roboczego w układ scrolling, w którym okna są ustawione obok siebie poza widoczną krawędzią ekranu. Pojedynczy obszar roboczy przekształcisz w ten układ za pomocą `Super + L`.
 
 Ponowne naciśnięcie `Super + L` przełącza obszar roboczy w tryb pływający, w którym okna swobodnie się nakładają, a Ty umieszczasz je samodzielnie, a trzecie naciśnięcie przywraca go do dwindle. `Super + Alt + L` przechodzi przez nie w drugą stronę. Okno, które i tak jest pływające — takie, które wypiąłeś za pomocą `Super + T`, lub aplikacja, która zawsze otwiera się jako pływająca — pozostaje pływające, gdy obszar roboczy wraca do kafelkowania. Górny pasek oznacza obszar roboczy, na którym się znajdujesz, jego układem: kwadratem dla dwindle, kołem dla scrolling i trójkątem dla trybu pływającego. Kliknięcie tego oznaczenia także przełącza cyklicznie układ, podobnie jak klawisz ekranu na laptopach, które go mają.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Wybór dotyczy każdego obszaru roboczego z osobna i się utrzymuje. Możesz więc trzymać obszar roboczy 1 w układzie dwindle do przeglądania, a obszar roboczy 2 w układzie scrolling do kodu, i wrócą w ten sposób po ponownym uruchomieniu.
 
@@ -70,7 +70,7 @@ Możesz przenieść okno poza grupę za pomocą `Super + Alt + G` lub rozłoży�
 
 Okno możesz wypiąć z przydzielonego mu obszaru roboczego za pomocą `Super + O`. Spowoduje to przypięcie go jako okna pływającego, które podąża za Tobą na każdy obszar roboczy, na który przejdziesz. Świetne do odtwarzaczy wideo i tym podobnych.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Obszar roboczy scratchpad
 

@@ -59,6 +59,6 @@ Dit kan 2 oorzaken hebben:
 
 Om de uitgebreide goedkeuringsprompt te laten verschijnen, moet Settings > Advanced > Use Hardware Acceleration zijn ingeschakeld. _Let op: Hiervoor is een herstart nodig voordat het werkt._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Of als je 1Password sinds het opstarten nog niet hebt gestart, verschijnt de prompt niet.

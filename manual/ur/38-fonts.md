@@ -2,7 +2,7 @@
 
 SigmaOS بطور ڈیفالٹ JetBrainsMono Nerd Font کو ٹرمینل اور سسٹم دونوں کے فونٹ کے طور پر استعمال کرتا ہے۔
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 آپ اسے SigmaOS مینو (`Super + Space`) میں _Appearance > Font_ مینو کے ذریعے تبدیل کر سکتے ہیں۔ یہ monospace فونٹ کو ہر جگہ سیٹ کرتا ہے: ٹرمینل، بار، اور کوئی بھی دوسری چیز جو اسے طلب کرے۔
 

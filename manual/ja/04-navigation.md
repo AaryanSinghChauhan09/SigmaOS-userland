@@ -4,17 +4,17 @@ SigmaOS ではすべてキーボードで操作します ― _すべてです！
 
 とはいえ、SigmaOS Menu はそもそも、普段システムを操作する主な方法として使うことすら想定されていません。もっと速くできます！最も重要なアプリケーションはすべて、それぞれ個別のホットキーに直接割り当てられています。ターミナルは `Super + Return` で、ブラウザは `Super + Shift + Return` で起動します。続けて一つずつ試してみれば、Hyprland のタイル配置の魔法が実際に動くところが見られます：
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 次に `Super + J` を押すと、横に並べる代わりに上下に重ねて配置できます：
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 もう一度 `Super + J` を押すと、横並びの位置に戻ります。次にブラウザにいる状態で `Super + Shift + Arrow Right` を試して、ウィンドウを入れ替えてみてください。
 
 今度は `Super + Shift + T` を押して Activity monitor を起動してみてください。フローティングウィンドウとして表示されます。`Super + T` を使えばタイル配置にできます（もう一度押せば再びフローティングに戻ります）。次に `Super + Shift + F` を押してファイルマネージャーを開いてください。きれいな4分割のセットアップができあがります：
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 アクティブにしたいウィンドウの間は `Super + Arrow` で移動します。これでフォーカスが切り替わり、カーソルが新しいアプリケーションの中央に移動します。画面の端では、その方向にあるモニターへそのまま移動します。
 
@@ -32,13 +32,13 @@ SigmaOS ではすべてキーボードで操作します ― _すべてです！
 
 SigmaOS のデフォルトレイアウトは dwindle と呼ばれます。単一のワークスペース上で開いたすべてのウィンドウを、縮小しなければならない場合でも、常にすべて表示したままにします。
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 しかし、ワークスペースを scrolling layout に変えることも選べます。このレイアウトではウィンドウが横に並び、ディスプレイの見える端の先まで続きます。単一のワークスペースは `Super + L` でこのレイアウトにできます。
 
 もう一度 `Super + L` を押すとワークスペースが floating になり、ウィンドウが自由に重なり、自分で配置できるようになり、3回目を押すと dwindle に戻ります。`Super + Alt + L` は逆の順序で切り替えます。もともとフローティングしているウィンドウ ― `Super + T` で取り出したものや、常にフローティングで開くアプリ ― は、ワークスペースがタイル配置に戻ってもフローティングのままです。トップバーには、今いるワークスペースにそのレイアウトを示すマークが表示されます：dwindle は四角、scrolling は円、floating は三角です。そのマークをクリックしてもレイアウトは順に切り替わり、そういうキーがあるラップトップではディスプレイキーでも切り替わります。
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 この選択はワークスペースごとで、保持されます。つまり、ワークスペース1はブラウジング用に dwindle のままにし、ワークスペース2はコード用に scrolling にしておけば、再起動後もその状態で戻ってきます。
 
@@ -70,7 +70,7 @@ floating workspace には dock も表示され、ピン留めしたアプリ、�
 
 ウィンドウは `Super + O` でワークスペースの割り当てから取り出すことができます。そうすると、どのワークスペースに行っても付いてくるフローティングウィンドウとしてピン留めされます。動画プレイヤーなどに最適です。
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad workspace
 

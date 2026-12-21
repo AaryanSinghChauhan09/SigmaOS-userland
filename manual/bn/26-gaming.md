@@ -14,7 +14,7 @@ SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > Steam_ �
 
 মনে রাখবেন, Steam চালু হতে 10-20 সেকেন্ড লাগতে পারে, আর এটা লোড হচ্ছে এমন কোনো ভিজ্যুয়াল ফিডব্যাক এটি দেবে না।
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > RetroArc
 
 _Install > Gaming > RetroArch Game Launcher_ দিয়ে আপনি প্রিয় কোনো গেমকে অ্যাপ লঞ্চারে নিজের আলাদা এন্ট্রিও দিতে পারেন, যেখানে আপনি একটি কোর আর একটি ROM বেছে নিতে পারেন, আর `Super + Space` থেকে সরাসরি গেমে ঝাঁপিয়ে পড়তে পারেন।
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > Xbox Clo
 
 আপনার কাছে ইতিমধ্যে Xbox Game Pass থাকলে, Fortnite আর Linux-এ নেটিভভাবে চালাতে পারবেন না এমন অন্যান্য টাইটেল খেলার জন্য এটি একটি শক্তপোক্ত উপায়।
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > NVIDIA GeForce NOW_ বেছে নিয়ে ক্লাউড-গেমিং সার্ভিস [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) ইনস্টল করুন। Linux-এ নেটিভভাবে পাওয়া যায় না এমন টাইটেল খেলার আরেকটি দারুণ উপায়।
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > Minecraf
 
 Steam-এর মতোই, মনে রাখবেন লগ ইন করার বা চালু হওয়ার পর পরের স্ক্রিন আসতে কিছুটা সময় লাগতে পারে, আর অপেক্ষা করার সময় আপনি কোনো ফিডব্যাক পাবেন না।
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > Moonligh
 
 SigmaOS মেনু (`Super + Space`) থেকে _Install > Gaming > Battle.net_ বেছে নিয়ে [Battle.net](https://eu.shop.battle.net/en-us) ইনস্টল করুন। এতে আপনি Diablo, Starcraft আর World of Warcraft-এর মতো টাইটেল GE-Proton-এর অধীনে চলা স্ট্যান্ডঅ্যালোন ইনস্টল হিসেবে পাবেন — Steam, Lutris বা Heroic-এর কোনো দরকার নেই।
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows গেম)
 

@@ -8,28 +8,28 @@
 
 כדי להתקין לצד Windows, הקלידו `disk management` בתפריט ההתחלה ובחרו באפשרות **יצירה ועיצוב של מחיצות דיסק קשיח**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 מצאו את המחיצה המתאימה, לחצו עליה בלחצן הימני ובחרו **כווץ אמצעי אחסון**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  הזינו את הכמות שברצונכם לכווץ בה את אמצעי האחסון. שימו לב שזה יהיה הגודל של התקנת SigmaOS העתידית שלכם, כולל מחיצת האתחול.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 כשתסיימו, אתם אמורים לראות משהו כזה, שבו החלק של 50GB הוא המקום שבו נתקין את SigmaOS בדוגמה זו.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## התקנת SigmaOS
 
 תהליך ההתקנה של SigmaOS זהה בפועל לתהליך הרגיל. לאחר שתבחרו את הדיסק, תקבלו את האפשרות **התקנה במקום פנוי**. בחרו באפשרות זו כדי למנוע מחיקה של הדיסק המלא.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 ודאו שהכול נראה תקין והמתינו לסיום ההתקנה כרגיל. כאן גם תוכלו לבחור להתקין ללא הצפנה (לא מומלץ), בדיוק כמו בהתקנה על כונן מלא.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## הוספת התקנות אחרות למנהל האתחול
 
@@ -41,7 +41,7 @@
 
 חשוב לציין ששיטת התקנה זו אינה תואמת ל-Bitlocker, מאחר שהוא מצפין את הכונן כולו, לא רק את המחיצה. אם תיתקלו בשגיאה המציינת ש-Bitlocker מופעל, אתחלו ל-Windows, עברו אל **הגדרות -> פרטיות ואבטחה -> הצפנת מכשיר** וכבו את Bitlocker. פענוח הכונן עשוי לקחת זמן מה.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## התקנה מחדש של Windows
 

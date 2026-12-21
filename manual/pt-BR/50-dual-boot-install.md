@@ -8,28 +8,28 @@ Este método de instalação ainda vem com criptografia LUKS para a partição p
 
 Para instalar ao lado do Windows, digite `disk management` no menu Iniciar e selecione a opção **Criar e formatar partições de disco rígido**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Encontre a partição apropriada, clique com o botão direito e escolha **Diminuir Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Digite o tamanho pelo qual você deseja diminuir o volume. Observe que esse será o tamanho da sua futura instalação do SigmaOS, incluindo a partição de boot.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Quando terminar, você deverá ver algo assim, onde a seção de 50GB é onde instalaremos o SigmaOS neste exemplo.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Instalando o SigmaOS
 
 O processo de instalação do SigmaOS é, na prática, o mesmo de uma instalação normal. Depois de selecionar o disco, você terá a opção **Free space install**. Selecione essa opção para evitar apagar o disco inteiro.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Confirme se tudo parece certo e aguarde a instalação terminar normalmente. É aqui também que você pode optar por instalar sem criptografia (não recomendado), assim como em uma instalação no disco inteiro.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Adicionando Outras Instalações ao Bootloader
 
@@ -41,7 +41,7 @@ Para adicionar outros sistemas operacionais, execute `limine-scan` e siga as ins
 
 É importante observar que este método de instalação não é compatível com o Bitlocker, pois ele criptografa o disco inteiro, não apenas a partição. Se você encontrar um erro informando que o Bitlocker está ativado, inicie o Windows, vá para **Configurações -> Privacidade e segurança -> Criptografia do dispositivo** e desative o Bitlocker. Pode levar algum tempo para descriptografar o disco.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Reinstalando o Windows
 

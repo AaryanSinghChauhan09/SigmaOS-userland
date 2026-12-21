@@ -18,13 +18,13 @@ Ilmoitusten vaimentaminen pidättää niitä, lukuun ottamatta SigmaOSn omia vah
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Sää
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Sijainti tunnistetaan IP-osoitteesi perusteella, mikä on yleensä tarpeeksi lähellä, mutta ei aina. Voit tarkentaa sen komennolla `sigmaos weather location --set Malibu` tai määrittää sen täsmällisesti lisäämällä koordinaatit: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Suorita `sigmaos weather location` sellaisenaan nähdäksesi, missä se luulee sinun olevan, ja palaa automaattiseen tunnistukseen valinnalla `--clear`.
 
@@ -32,4 +32,4 @@ Sijainti tunnistetaan IP-osoitteesi perusteella, mikä on yleensä tarpeeksi lä
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

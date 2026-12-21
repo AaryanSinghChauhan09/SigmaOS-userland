@@ -14,7 +14,7 @@ Baada ya kuisakinisha, utaweza kuzindua Steam kwa `Super + Space`.
 
 Kumbuka kwamba Steam inaweza kuchukua sekunde 10-20 kuanza, na haitatoa mrejesho wowote wa kuona kwamba inapakia.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Kuanza:
 
 Unaweza pia kuupa mchezo unaoupenda ingizo lake lenyewe katika kizindua programu kwa _Install > Gaming > RetroArch Game Launcher_, ambacho hukuwezesha kuchagua core na ROM, na kuruka moja kwa moja kwenye mchezo kutoka `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Sakinisha programu ya wavuti ya Xbox Cloud Gaming kwa kuchagua _Install > Gaming
 
 Ikiwa tayari una Xbox Game Pass, hii ni njia thabiti ya kucheza Fortnite na michezo mingine ambayo huwezi kuiendesha asilia kwenye Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Sakinisha huduma ya michezo ya wingu [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) kwa kuchagua _Install > Gaming > NVIDIA GeForce NOW_ kutoka kwenye menyu ya SigmaOS (`Super + Space`). Njia nyingine nzuri ya kucheza michezo ambayo haipatikani asilia kwenye Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Sakinisha Minecraft kwa kuchagua _Install > Gaming > Minecraft_ kutoka kwenye me
 
 Kama Steam, kumbuka kwamba inaweza kuchukua muda baada ya kuingia au kuanza kwa skrini inayofuata kuonekana, na hutapata mrejesho wowote unaposubiri.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Vidhibiti vya Xbox
 
@@ -70,7 +70,7 @@ Unaweza pia kubadilisha mashine ya SigmaOS kuwa mwenyeji kwa kuendesha `sigmaos 
 
 Sakinisha [Battle.net](https://eu.shop.battle.net/en-us) kwa kuchagua _Install > Gaming > Battle.net_ kutoka kwenye menyu ya SigmaOS (`Super + Space`). Hii hukupa michezo kama Diablo, Starcraft, na World of Warcraft kama usakinishaji unaojitegemea unaoendeshwa chini ya GE-Proton — Steam, Lutris, au Heroic haihitajiki.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Michezo ya Windows)
 

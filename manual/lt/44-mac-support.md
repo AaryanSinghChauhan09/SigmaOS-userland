@@ -66,7 +66,7 @@ SigmaOS Mac dabar yra SigmaOS, skirtos Apple Silicon, dalis, ir palaikomas kiekv
 
 Atlikę paprastą testą vien įdiegę SigmaOS 2019 m. MacBook Pro pasiekėme 36% didesnį našumą.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### SigmaOS diegimas Mac kompiuteryje
 

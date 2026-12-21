@@ -22,18 +22,18 @@ Keďže Tmux je programovateľný, môžeme použiť funkcie na vytváranie rozl
 
 Takže `tdl c` by spustilo toto (alebo len `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Môžete tiež spustiť druhého agenta pomocou `tdl c cx` (opencode + claude) (alebo len `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Existuje aj `tds`, ktoré spustí štvorcový štvorec s editorom vľavo hore, živým sledovačom rozdielov vpravo hore, terminálom vľavo dole a opencode vpravo dole.
 
 Túto konfiguráciu rozloženia môžete tiež spustiť pre každý podadresár v aktuálnom adresári pomocou `tdlm [agent]` a potom navigovať pomocou `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Nakoniec môžete spustiť roj agentov pomocou `tsl [panes] [command]`. Takže `tsl 4 c` vám dá štvorcestnú mriežku agentov opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

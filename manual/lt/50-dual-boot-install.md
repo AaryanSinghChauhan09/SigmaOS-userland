@@ -8,28 +8,28 @@ Taikant šį diegimo būdą, skaidinys pagal numatytuosius nustatymus vis tiek �
 
 Kad įdiegtumėte greta Windows, pradžios meniu įveskite `disk management` ir pasirinkite parinktį **Sukurti ir formatuoti standžiojo disko skaidinius**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Raskite tinkamą skaidinį, spustelėkite jį dešiniuoju pelės mygtuku ir pasirinkite **Sumažinti tomą**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Įveskite dydį, kuriuo norite sumažinti tomą. Atminkite, kad tai bus jūsų būsimo SigmaOS diegimo dydis, įskaitant įkrovos skaidinį.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Baigę turėtumėte matyti maždaug tokį vaizdą, kuriame 50GB skirsnis šiame pavyzdyje yra ta vieta, į kurią diegsime SigmaOS.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS diegimas
 
 SigmaOS diegimo procesas iš esmės yra toks pat, kaip įprastai. Pasirinkę diską, gausite parinktį **Diegimas į laisvą vietą**. Pasirinkite tą parinktį, kad nebūtų ištrintas visas diskas.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Patikrinkite, ar viskas atrodo gerai, ir, kaip įprastai, palaukite, kol diegimas bus baigtas. Čia taip pat galite pasirinkti diegti be šifravimo (nerekomenduojama), lygiai taip pat, kaip diegdami į visą diską.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Kitų įdiegtų sistemų įtraukimas į paleidyklę
 
@@ -41,7 +41,7 @@ Kad įtrauktumėte kitas operacines sistemas, paleiskite `limine-scan` ir vykdyk
 
 Svarbu atkreipti dėmesį, kad šis diegimo būdas nesuderinamas su Bitlocker, nes Bitlocker šifruoja visą diską, o ne tik skaidinį. Jei susidursite su klaida, kurioje teigiama, kad Bitlocker įjungtas, paleiskite Windows, eikite į **Nustatymai -> Privatumas ir sauga -> Įrenginio šifravimas** ir išjunkite Bitlocker. Disko iššifravimas gali užtrukti.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows diegimas iš naujo
 

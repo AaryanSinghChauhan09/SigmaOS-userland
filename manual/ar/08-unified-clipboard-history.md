@@ -20,8 +20,8 @@ _لاحظ أن معظم بيئات تشغيل الوكلاء ستستخدم `Ctr
 
 يُتاح سجل الحافظة بواسطة SigmaOS shell ويعمل للنصوص والصور على حد سواء. تشغّله باستخدام `Super + Ctrl + V` وتختار العنصر الذي تريده باستخدام return، فيلصقه مباشرة في التطبيق الذي كنت فيه. استخدم `Shift + Return` لنسخه فقط إلى الحافظة، و`Alt + Return` لفتحه، و`Delete` لإزالته من السجل، و`Shift + Delete` لمسح السجل بأكمله.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 يمكنك أيضًا البحث في السجل بمجرد البدء بالكتابة:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

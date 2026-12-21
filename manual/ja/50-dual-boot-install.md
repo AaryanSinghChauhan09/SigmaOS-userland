@@ -8,28 +8,28 @@ Windows や他のインストールと並べて、SigmaOS を1つのパーティ
 
 Windows と並べてインストールするには、スタートメニューで `disk management` と入力し、**ハードディスク パーティションの作成とフォーマット**というオプションを選択します。
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 該当するパーティションを見つけ、右クリックして**ボリュームの縮小**を選択します。
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  縮小する量を入力します。これが、ブートパーティションを含めた、将来の SigmaOS インストールのサイズになることに注意してください。
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 終了すると、この例では 50GB の部分に SigmaOS をインストールする、といったような表示になるはずです。
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS のインストール
 
 SigmaOS のインストールプロセスは、実質的には通常と同じです。ディスクを選択すると、**Free space install** というオプションが表示されます。ドライブ全体が消去されるのを防ぐため、そのオプションを選択してください。
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 すべて問題ないことを確認し、通常どおりインストールが終わるのを待ちます。ここでは、ドライブ全体へのインストールと同様に、暗号化せずにインストールすることも選択できます（非推奨）。
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## 他のインストールをブートローダーに追加する
 
@@ -41,7 +41,7 @@ SigmaOS のインストールが終わると、Limine ブートローダーが�
 
 このインストール方法は Bitlocker と互換性がないことに注意することが重要です。Bitlocker はパーティションだけでなくドライブ全体を暗号化するためです。Bitlocker が有効になっているというエラーが表示された場合は、Windows で起動し、**設定 -> プライバシーとセキュリティ -> デバイスの暗号化**に移動して Bitlocker をオフに切り替えてください。ドライブの暗号化解除には時間がかかる場合があります。
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows の再インストール
 

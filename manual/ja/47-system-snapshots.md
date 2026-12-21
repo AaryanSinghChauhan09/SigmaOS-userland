@@ -6,11 +6,11 @@ SigmaOS のアップデートのたびにスナップショットを自動で作
 
 その画面から、日付とバージョンを目安に、起動したいスナップショットを選んでください。スナップショット作成時点での SigmaOS のバージョンは、左下隅に表示されます。
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 起動が完了すると、起動可能なスナップショットの中にいることを知らせる通知がポップアップ表示され、それをクリックすると復元プロセスが開始されます。または、`sigmaos-snapshot restore` を使うこともできます。
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 これによりルートファイルシステムは復元されますが、`/home` は復元されません。そのため、壊れたシステムアップデートを元に戻すのには使えますが、失われた個人ファイルの復旧には使えません。
 

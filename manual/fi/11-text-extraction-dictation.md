@@ -6,7 +6,7 @@ Paina `Super + Ctrl + PrtScr` valitaksesi näytöltä alueen tekstin poimintaa v
 
 Tästä on paljon apua, kun poimit osoitteita kuvien alatunnisteista tai verkkosivujen otsikoihin upotettuja puhelinnumeroita.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Sanelu
 

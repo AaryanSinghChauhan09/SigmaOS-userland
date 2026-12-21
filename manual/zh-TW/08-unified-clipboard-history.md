@@ -20,8 +20,8 @@ _請注意，大多數 agent harness 會用 `Ctrl + V` 貼上圖片，但用 `Su
 
 剪貼簿歷史記錄由 SigmaOS shell 提供，文字和圖片都適用。你可以用 `Super + Ctrl + V` 觸發它，並用 return 選取你要的項目，它就會直接貼到你剛才所在的應用程式中。用 `Shift + Return` 只會將它複製到剪貼簿，用 `Alt + Return` 會開啟它，用 `Delete` 會將它從歷史記錄中移除，用 `Shift + Delete` 則會清除整個歷史記錄。
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 你也可以直接開始輸入，來搜尋歷史記錄：
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

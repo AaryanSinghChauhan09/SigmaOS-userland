@@ -6,7 +6,7 @@ Vajuta `Super + Ctrl + PrtScr`, et valida ekraanil teksti eraldamiseks ala. Avat
 
 See on väga abiks aadresside haaramisel piltide jalustest või veebilehtede pealkirjadesse peidetud telefoninumbritest.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dikteerimine
 

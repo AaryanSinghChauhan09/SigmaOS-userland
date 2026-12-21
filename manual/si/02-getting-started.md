@@ -10,11 +10,11 @@ _ඔබ BIOS තුළ Secure Boot සහ/හෝ TPM අක්‍රිය ක�
 
 ඉන්පසු වින්‍යාස ප්‍රශ්නවලට පිළිතුරු දී, මේ ආකාරයට ඒවා තහවුරු කරන්න:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 ඉන්පසු ඔබේ ස්ථාපනය සඳහා drive එකක් තෝරන්න, සහ ස්ථාපන සංදර්ශනය නැරඹීමට ඉඳගන්න. වේගවත්ම නවීන යන්ත්‍රවල එය මිනිත්තුවකට අඩු කාලයකින් කළ හැකි නමුත්, පැරණි පරිගණකයක වුවද එයට මිනිත්තු 5කට වැඩි කාලයක් ගත නොවිය යුතුය.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 දැන් ඔබ SigmaOS භාවිතයට සූදානම්!
 

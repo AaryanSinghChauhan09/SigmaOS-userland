@@ -6,7 +6,7 @@ Suiteáiltear SigmaOS féin mar ghnáthphacáistí pacman ó [Stór Pacáistí S
 
 Nuair a dhéantar eisiúintí nua, beidh deilbhín saighead chiorclach le feiceáil ar dheis do chloig. Cliceáil air agus tosóidh an próiseas nuashonraithe.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Ceithre bhealach
 
@@ -38,6 +38,6 @@ Má tá taithí agat ar Arch cheana féin, b'fhéidir go mbeadh cathú ort `pacm
 
 Má bhíonn fadhb agat riamh tar éis nuashonrú a dhéanamh, is féidir leat do chóras a aisrolladh chuig an seat a tógadh roimh an nuashonrú. Níl le déanamh ach atosú agus an seat sa roghchlár lódála tosaithe ón am sular thosaigh tú an nuashonrú a roghnú.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Má tá do chomhaid chumraíochta truaillithe ar bhealach éigin, is féidir leat athshuiteáil SigmaOS a dhéanamh freisin trí `sigmaos reinstall` a úsáid sa teirminéal. Athshuiteálfaidh sé seo gach pacáiste réamhshocraithe SigmaOS, cuirfidh sé ar stable thú (edge ar Apple Silicon) agus íosghrádóidh sé aon phacáistí atá ró-nua, agus athshocróidh sé gach comhad cumraíochta. Tabhair faoi deara go bhforscríobhfar gach athrú cumraíochta úsáideora a rinne tú ar réamhshocruithe SigmaOS agus é seo á dhéanamh agat!

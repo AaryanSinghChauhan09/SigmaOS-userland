@@ -2,7 +2,7 @@
 
 SigmaOS පෙරනිමියෙන් terminal එක සහ system font එක යන දෙකටම JetBrainsMono Nerd Font භාවිතා කරයි.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 SigmaOS menu එකේ (`Super + Space`) _පෙනුම > අකුරු මුහුණත_ menu එක හරහා ඔබට මෙය වෙනස් කළ හැකිය. එය monospace font එක සෑම තැනකම සකසයි: terminal එක, bar එක, සහ එය ඉල්ලන වෙනත් ඕනෑම දෙයක්.
 

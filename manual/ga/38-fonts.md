@@ -2,7 +2,7 @@
 
 Úsáideann SigmaOS JetBrainsMono Nerd Font mar chló an teirminéil agus an chórais araon de réir réamhshocraithe.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Is féidir leat é seo a athrú tríd an roghchlár _Appearance > Font_ i roghchlár SigmaOS (`Super + Space`). Socraíonn sé sin an cló monospace i ngach áit: an teirminéal, an barra, agus aon rud eile a iarrann é.
 

@@ -6,7 +6,7 @@ Vaš računalnik za to potrebuje virtualizacijo KVM, kar večina podpira — vč
 
 Namestitveni program vpraša, koliko RAM, koliko jeder CPU in koliko prostora na disku želite nameniti (64GB ali več je smiselna spodnja meja), nato pa še za uporabniško ime in geslo za Windows. Če ju pustite prazna, dobite `docker` / `admin`. Prenos traja nekaj časa — 10-15 minut je normalno — napredek pa lahko spremljate v brskalniku na `http://127.0.0.1:8006`. Brskalnik pred odpiranjem konzole zahteva isto uporabniško ime in geslo.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Uporaba
 

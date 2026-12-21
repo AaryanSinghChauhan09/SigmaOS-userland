@@ -2,7 +2,7 @@
 
 SigmaOS verwendet standardmäßig JetBrainsMono Nerd Font als Terminal- und Systemschrift.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Du kannst dies über das Menü _Appearance > Font_ im SigmaOS-Menü (`Super + Space`) ändern. Das legt die Monospace-Schrift überall fest: im Terminal, in der Leiste und in allem anderen, das danach fragt.
 

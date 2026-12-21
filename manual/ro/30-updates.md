@@ -6,7 +6,7 @@ SigmaOS însuși este instalat ca pachete pacman obișnuite din [Depozitul de pa
 
 Când apar versiuni noi, o pictogramă cu o săgeată circulară va apărea în dreapta ceasului tău. Dă clic pe ea și procesul de actualizare va porni.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Patru canale
 
@@ -38,6 +38,6 @@ Dacă ești deja familiarizat cu Arch, ai putea fi tentat să rulezi pur și sim
 
 Dacă ai vreodată o problemă după ce ai făcut o actualizare, îți poți readuce sistemul la instantaneul realizat înainte de actualizare. Pur și simplu repornește și alege din meniul de încărcare la pornire instantaneul de dinainte să începi actualizarea.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Dacă, cumva, fișierele tale de configurare au fost corupte, poți efectua și o reinstalare SigmaOS folosind `sigmaos reinstall` în terminal. Aceasta va reinstala toate pachetele SigmaOS implicite, te va trece pe stable (edge pe Apple Silicon), va retrograda orice pachete care sunt prea noi și va reseta toate fișierele de configurare. Reține că, făcând asta, toate modificările tale de configurare a valorilor implicite SigmaOS vor fi suprascrise!

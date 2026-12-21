@@ -6,7 +6,7 @@ Kailangan ng iyong makina ng KVM virtualization para dito, na mayroon ang karami
 
 Itatanong ng installer kung gaano karaming RAM, ilang CPU cores, at gaano karaming disk ang ibibigay (64GB o higit pa ang makatwirang pinakamababa), pagkatapos ay ang username at password para sa Windows. Iwanang blangko ang mga iyon at makukuha mo ang `docker` / `admin`. Medyo matagal ang pag-download — normal ang 10-15 minuto — at maaari mong sundan ang progreso sa browser sa `http://127.0.0.1:8006`. Hihingin ng browser ang parehong username at password bago buksan ang console.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Paggamit nito
 

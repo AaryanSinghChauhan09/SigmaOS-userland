@@ -2,7 +2,7 @@
 
 SigmaOS משתמש ב-JetBrainsMono Nerd Font כגופן ברירת המחדל הן של הטרמינל והן של המערכת.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 אפשר לשנות זאת דרך התפריט _מראה > גופן_ בתפריט SigmaOS‏ (`Super + Space`). זה קובע את הגופן המונו-מרווח בכל מקום: הטרמינל, הסרגל וכל דבר אחר שמבקש אותו.
 

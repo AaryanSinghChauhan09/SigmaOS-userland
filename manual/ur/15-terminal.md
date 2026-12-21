@@ -22,18 +22,18 @@ SigmaOS ارگونومک طور پر آپٹیمائز شدہ Tmux کنفیگری
 
 لہٰذا `tdl c` یہ شروع کرے گا (یا صرف `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 آپ `tdl c cx` (opencode + claude) سے دوسرا ایجنٹ بھی شروع کر سکتے ہیں (یا صرف `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 `tds` بھی ہے، جو چار طرفہ مربع شروع کرتا ہے جس میں ایڈیٹر اوپر بائیں، لائیو ڈِف واچر اوپر دائیں، ٹرمینل نیچے بائیں، اور opencode نیچے دائیں ہوتا ہے۔
 
 آپ `tdlm [agent]` استعمال کر کے موجودہ ڈائریکٹری میں ہر سب ڈائریکٹری کے لیے یہ لے آؤٹ کنفیگریشن بھی شروع کر سکتے ہیں، پھر `alt + 1/2/3/4/5/...` استعمال کر کے نیویگیٹ کر سکتے ہیں:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 آخر میں، آپ `tsl [panes] [command]` استعمال کر کے ایجنٹس کا ایک جھنڈ شروع کر سکتے ہیں۔ لہٰذا `tsl 4 c` آپ کو opencode ایجنٹس کی چار طرفہ گرڈ دے گا:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

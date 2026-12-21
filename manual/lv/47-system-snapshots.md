@@ -6,11 +6,11 @@ Lai sāknētu un atjaunotu momentuzņēmumu, izvēlieties to no Limine sāknēš
 
 Šajā ekrānā izvēlieties momentuzņēmumu, kurā vēlaties sāknēt, pēc datuma un versijas. SigmaOS versiju momentuzņēmuma izveides brīdī var redzēt apakšējā kreisajā stūrī.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Kad būsiet iekšā, parādīsies paziņojums, kas informēs, ka atrodaties sāknējamā momentuzņēmumā, un, ja noklikšķināsiet uz tā, sāksies atjaunošanas process. Vai arī varat izmantot `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Tas atjaunos jūsu saknes failu sistēmu, bet ne jūsu `/home`. Tātad tas noder, lai atceltu bojātu sistēmas atjauninājumu, bet ne zaudētu personīgo failu atgūšanai.
 

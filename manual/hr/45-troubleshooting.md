@@ -59,6 +59,6 @@ To se može dogoditi iz 2 razloga:
 
 Da bi se pojavio bogati upit za odobrenje, Settings > Advanced > Use Hardware Acceleration mora biti uključeno. _Napomena: Da bi počelo raditi, potrebno je ponovno pokretanje._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Ili ako niste pokrenuli 1Password od pokretanja sustava, upit se neće pojaviti.

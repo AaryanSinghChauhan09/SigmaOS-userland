@@ -2,7 +2,7 @@
 
 SigmaOS privzeto uporablja JetBrainsMono Nerd Font kot pisavo za terminal in sistem.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 To lahko spremenite v meniju _Videz > Pisava_ v meniju SigmaOS (`Super + Space`). S tem nastavite enoprostorsko pisavo povsod: v terminalu, v vrstici in vsem drugem, kar jo zahteva.
 

@@ -6,7 +6,7 @@ Tryk på `Super + Ctrl + PrtScr` for at vælge et område på skærmen til tekst
 
 Det er meget nyttigt til at hente adresser ud af sidefødder i billeder eller telefonnumre indlejret i overskrifter på websites.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktering
 

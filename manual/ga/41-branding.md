@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Ansin cuir an socrú i bhfeidhm le `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, a thabharfaidh na dathanna agus an lógó céanna do scáileán logála isteach SDDM freisin. Más mian leat é a chur ar ceal, is féidir leat `sigmaos plymouth reset` a úsáid.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Spárálaí scáileáin
 
 Is féidir leat an lógó a úsáidtear don spárálaí scáileáin a athrú faoi _Cuma > Brandáil > Spárálaí Scáileáin_. Is lógó ASCII é, mar sin is féidir leat an téacs a chur in eagar go díreach, ach is féidir leat íomhá png nó svg a thabhairt dó freisin, agus tiontóimid sin go ASCII. Tá cuma an-fhionnuar air.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Tá trí iontráil sa roghchlár sin:
 
@@ -32,7 +32,7 @@ Tá na trí rogha chéanna faoi _Cuma > Brandáil > Eolas_ don scáileán _Eolas
 
 Fad is atá an fhuinneog ar oscailt, claonann banda de sholas geal bán trasna na healaíne gach cúpla soicind agus ansin fágann sé socair arís í. Faigheann d'ealaín féin é freisin, chomh fada is a bhíonn gach carachtar inti aon cholún amháin ar leithead — bíonn gach rud a tháirgeann _Socraigh Ó Íomhá_ amhlaidh. Fanann ealaín a tógadh as emoji nó carachtair dhúbailte-leithead socair ina ionad sin, agus fanann an scáileán socair freisin má choinníonn tú cumraíocht fastfetch de do chuid féin: is é lógó socair sna cásanna sin an bheochan ag fanacht as an mbealach seachas ag teip, ós rud é go gcuirfeadh gliondar a shleamhnú trasna orthu an chuid eile den líne san áit mhícheart dá bharr.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Íomhánna a thiontú leat féin
 

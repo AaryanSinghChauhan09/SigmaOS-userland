@@ -6,11 +6,11 @@ SigmaOS 업데이트 때마다 자동으로 스냅샷을 만들지만, 직접 �
 
 그 화면에서 날짜와 버전을 기준으로 부팅할 스냅샷을 선택하세요. 스냅샷을 찍은 시점의 SigmaOS 버전은 왼쪽 아래 모서리에서 확인할 수 있습니다.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 안으로 들어가면 부팅 가능한 스냅샷에 있다는 알림이 뜨고, 그 알림을 클릭하면 복원 과정이 시작됩니다. 또는 `sigmaos-snapshot restore`를 사용해도 됩니다.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 이렇게 하면 루트 파일 시스템은 복원되지만 `/home`은 복원되지 않습니다. 따라서 망가진 시스템 업데이트를 되돌리는 데는 쓸 수 있지만, 잃어버린 개인 파일을 복구하는 데는 쓸 수 없습니다.
 

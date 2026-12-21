@@ -6,11 +6,11 @@
 
 من تلك الشاشة، اختر اللقطة التي تريد الإقلاع إليها بناءً على التاريخ والإصدار. يمكن رؤية إصدار SigmaOS وقت أخذ اللقطة في الزاوية السفلية اليسرى.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 عندما تصل إلى الداخل، سيظهر إشعار يُعلمك بأنك في لقطة قابلة للإقلاع، وإذا نقرت عليه، سيبدأ عملية الاستعادة. وبدلاً من ذلك، يمكنك استخدام `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 سيؤدي هذا إلى استعادة نظام ملفات الجذر الخاص بك، ولكن ليس `/home` الخاص بك. لذا يعمل هذا للتراجع عن تحديث نظام معطوب، ولكن ليس لاستعادة الملفات الشخصية المفقودة.
 

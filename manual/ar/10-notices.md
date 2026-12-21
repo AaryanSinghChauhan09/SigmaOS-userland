@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### الطقس
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 يُكتشف الموقع من عنوان IP الخاص بك، والذي عادة ما يكون قريبًا بما يكفي، لكن ليس دائمًا. يمكنك تثبيته باستخدام `sigmaos weather location --set Malibu`، أو كن دقيقًا بشأنه بإضافة الإحداثيات: `sigmaos weather location --set Malibu 34.0259,-118.7798`. شغّل `sigmaos weather location` وحده لترى أين يعتقد أنك موجود، و`--clear` للعودة إلى الكشف التلقائي.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

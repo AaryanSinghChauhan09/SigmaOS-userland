@@ -6,7 +6,7 @@ SigmaOS 提供一種簡單的方式，讓你在 x86_64 機器上透過 Docker VM
 
 安裝程式會詢問要分多少 RAM、多少 CPU 核心和多少磁碟空間（64GB 或更多是合理的下限），接著詢問 Windows 使用者名稱和密碼。把這兩欄留空，你就會得到 `docker` / `admin`。下載需要一段時間——10-15 分鐘是正常的——你可以在瀏覽器開啟 `http://127.0.0.1:8006` 追蹤進度。瀏覽器在開啟主控台之前，會要求輸入相同的使用者名稱和密碼。
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## 使用方式
 

@@ -4,17 +4,17 @@ SigmaOS'da hamma narsa klaviatura orqali bajariladi — _HAMMASI!_ Tizim birinch
 
 Lekin SigmaOS menyusi hatto ko'p vaqt davomida tizimni boshqarishning asosiy usuli bo'lishi ham mo'ljallanmagan. Bundan ham tezroq qilishimiz mumkin! Eng muhim ilovalarning barchasi to'g'ridan-to'g'ri alohida tezkor tugmalarga bog'langan. Siz terminalni `Super + Return` bilan, brauzerni esa `Super + Shift + Return` bilan ishga tushirasiz. Birin-ketin qilib ko'ring, shunda Hyprland plitkalashining sehrini amalda ko'rasiz:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Keyin ularni yonma-yon o'rniga bir-birining ustiga taxlash uchun `Super + J` tugmalarini bosishingiz mumkin:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Ularni yonma-yon holatiga qaytarish uchun yana `Super + J` tugmalarini bosing. Keyin brauzerda turgan holda oynalarni almashtirish uchun `Super + Shift + Arrow Right` tugmalarini bosib ko'ring.
 
 Endi Activity monitor'ni ishga tushirish uchun `Super + Shift + T` tugmalarini bosib ko'ring. U suzuvchi oyna sifatida paydo bo'ladi. Siz uni `Super + T` yordamida plitkalashingiz mumkin (va yana suzuvchi qilish uchun o'sha tugmani yana bosing). Endi fayl menejerini ochish uchun `Super + Shift + F` tugmalarini bosing. Sizda chiroyli to'rt tomonlama joylashuv hosil bo'ladi:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Faol bo'lishini xohlagan oynangiz o'rtasida `Super + Arrow` bilan harakatlanasiz. Bu fokusni almashtiradi va kursorni yangi ilovaning markaziga olib boradi. Ekranning chetida u o'sha tomondagi monitorga o'tib ketadi.
 
@@ -32,13 +32,13 @@ Shuningdek, `Super + F` bilan to'liq ekranga o'tishingiz yoki hatto `Super + Alt
 
 SigmaOS'ning standart tartibi dwindle deb ataladi. U bitta ish maydonida ochgan barcha oynalaringizni har doim ko'rinadigan holda saqlaydi, hatto ularni kichraytirishga to'g'ri kelsa ham.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Lekin siz ish maydonini oynalar yonma-yon, displeyning ko'rinadigan chetidan tashqarida tizilgan scrolling tartibiga aylantirishni ham tanlashingiz mumkin. Siz bitta ish maydonini `Super + L` orqali ushbu tartibga aylantirasiz.
 
 `Super + L` tugmalarini yana bosish ish maydonini suzuvchiga aylantiradi, bu yerda oynalar erkin ustma-ust tushadi va ularni o'zingiz joylashtirasiz, uchinchi marta bosish esa uni dwindle'ga qaytaradi. `Super + Alt + L` ularni boshqa yo'nalishda aylanib o'tadi. Baribir suzuvchi bo'lgan oyna — `Super + T` bilan chiqarib olganingiz yoki har doim suzuvchi bo'lib ochiladigan ilova — ish maydoni plitkalashga qaytganda suzuvchi bo'lib qoladi. Yuqori panel siz turgan ish maydonini uning tartibi bilan belgilaydi: dwindle uchun kvadrat, scrolling uchun doira va suzuvchi uchun uchburchak. Ushbu belgini bosish ham tartibni navbat bilan almashtiradi, bunday tugmaga ega noutbuklardagi displey tugmasi ham shunday qiladi.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Tanlov har bir ish maydoni uchun alohida va u saqlanib qoladi. Shunday qilib, siz 1-ish maydonini ko'rib chiqish uchun dwindle'da, 2-ish maydonini esa kod uchun scrolling'da saqlashingiz mumkin va ular qayta ishga tushirilgandan keyin ham shunday holatda qaytadi.
 
@@ -70,7 +70,7 @@ Siz oynani `Super + Alt + G` bilan guruhlashdan chiqarishingiz yoki yana `Super 
 
 Oynani `Super + O` bilan uning ish maydoniga ajratilgan joyidan chiqarib olishingiz mumkin. Bu uni qaysi ish maydoniga borsangiz ham siz bilan birga boradigan suzuvchi oyna sifatida mahkamlaydi. Video pleyerlar va shunga o'xshashlar uchun ajoyib.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad ish maydoni
 

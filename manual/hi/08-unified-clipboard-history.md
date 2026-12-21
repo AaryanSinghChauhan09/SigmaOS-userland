@@ -20,8 +20,8 @@ _ध्यान दें कि अधिकांश agent harness इमे�
 
 क्लिपबोर्ड इतिहास SigmaOS shell द्वारा प्रदान किया जाता है और यह टेक्स्ट और इमेज दोनों के लिए काम करता है। आप इसे `Super + Ctrl + V` से शुरू करते हैं और return के साथ अपनी एंट्री चुनते हैं, जिससे वह सीधे उस ऐप में पेस्ट हो जाती है जिसमें आप थे। इसे केवल क्लिपबोर्ड में कॉपी करने के लिए `Shift + Return`, इसे खोलने के लिए `Alt + Return`, इसे इतिहास से हटाने के लिए `Delete`, और पूरा इतिहास साफ़ करने के लिए `Shift + Delete` का उपयोग करें।
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 आप बस टाइप करना शुरू करके इतिहास में खोज भी सकते हैं:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

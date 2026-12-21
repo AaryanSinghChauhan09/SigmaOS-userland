@@ -14,7 +14,7 @@ Pärast paigaldamist saad Steami käivitada `Super + Space` abil.
 
 Pea meeles, et Steami käivitumine võib võtta 10-20 sekundit ja see ei anna mingit visuaalset märku, et see laadib.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Alustamiseks:
 
 Sa saad oma lemmikmängule anda ka rakenduste käivitajas oma kirje valikuga _Paigalda > Mängimine > RetroArch Game Launcher_, mis laseb sul valida tuuma ja ROM-i ning hüpata `Super + Space` kaudu otse mängu.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Paigalda Xbox Cloud Gaming veebirakendus valides SigmaOS menüüst (`Super + Spa
 
 Kui sul on juba Xbox Game Pass, on see kindel viis mängida Fortnite'it ja teisi mänge, mida sa Linuxil natiivselt jooksutada ei saa.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Paigalda pilvemänguteenus [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) valides SigmaOS menüüst (`Super + Space`) _Paigalda > Mängimine > NVIDIA GeForce NOW_. Teine suurepärane viis mängida mänge, mis pole Linuxil natiivselt saadaval.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Paigalda Minecraft valides SigmaOS menüüst (`Super + Space`) _Paigalda > Mäng
 
 Steami sarnaselt pea meeles, et pärast sisselogimist või käivitamist võib järgmise ekraani ilmumine aega võtta ja sa ei saa ootamise ajal mingit tagasisidet.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xboxi kontrollerid
 
@@ -70,7 +70,7 @@ Saad SigmaOS masina muuta ka hostiks, käivitades `sigmaos install service sunsh
 
 Paigalda [Battle.net](https://eu.shop.battle.net/en-us) valides SigmaOS menüüst (`Super + Space`) _Paigalda > Mängimine > Battle.net_. See annab sulle mängud nagu Diablo, Starcraft ja World of Warcraft eraldiseisva paigaldusena, mis töötab GE-Proton all — Steami, Lutrist ega Heroicut pole vaja.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windowsi mängud)
 

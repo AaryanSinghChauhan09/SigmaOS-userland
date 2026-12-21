@@ -4,17 +4,17 @@ Alles in SigmaOS läuft über die Tastatur — _ALLES!_ Wenn das System zum erst
 
 Aber das SigmaOS-Menü ist nicht einmal als die Hauptart gedacht, das System die meiste Zeit zu bedienen. Es geht noch schneller! Alle wichtigsten Anwendungen sind direkt an einzelne Hotkeys gebunden. Du startest das Terminal mit `Super + Return` und einen Browser mit `Super + Shift + Return`. Probier das eine nach dem anderen aus, und du siehst die Magie von Hyprlands Tiling in Aktion:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Du kannst dann `Super + J` drücken, um sie übereinander statt nebeneinander zu stapeln:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Drücke noch einmal `Super + J`, um sie wieder in ihre Positionen nebeneinander zurückzubringen. Probiere dann `Super + Shift + Arrow Right`, während du im Browser bist, um die Fenster zu tauschen.
 
 Probiere jetzt `Super + Shift + T`, um den Activity Monitor zu starten. Der erscheint als schwebendes Fenster. Du kannst ihn mit `Super + T` kacheln (und mit derselben Taste wieder schwebend machen). Drücke jetzt `Super + Shift + F`, um den Dateimanager zu öffnen. Du erhältst ein sauberes Vierer-Setup:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Zwischen den Fenstern, von denen eines aktiv sein soll, navigierst du mit `Super + Arrow`. Das wechselt den Fokus und bewegt den Cursor in die Mitte der neuen Anwendung. Am Rand eines Bildschirms geht es weiter zum Monitor auf dieser Seite.
 
@@ -32,13 +32,13 @@ Du kannst auch mit `Super + F` in den Vollbildmodus gehen oder mit `Super + Alt 
 
 SigmaOSs Standard-Layout heißt dwindle. Es hält alle Fenster, die du auf einem einzelnen Arbeitsbereich öffnest, jederzeit sichtbar, selbst wenn es sie dafür verkleinern muss.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Du kannst dich aber auch dafür entscheiden, einen Arbeitsbereich in das Scrolling-Layout zu verwandeln, bei dem die Fenster nebeneinander aufgereiht sind, bis über den sichtbaren Rand des Displays hinaus. Einen einzelnen Arbeitsbereich verwandelst du mit `Super + L` in dieses Layout.
 
 Wenn du noch einmal `Super + L` drückst, wird der Arbeitsbereich schwebend, wobei die Fenster sich frei überlappen und du sie selbst platzierst, und ein drittes Drücken bringt ihn zurück zu dwindle. `Super + Alt + L` geht sie in der anderen Richtung durch. Ein Fenster, das ohnehin schwebt — eines, das du mit `Super + T` herausgelöst hast, oder eine App, die immer schwebend öffnet — bleibt schwebend, wenn der Arbeitsbereich zurück zum Kacheln wechselt. Die obere Leiste kennzeichnet den Arbeitsbereich, auf dem du dich befindest, mit seinem Layout: ein Quadrat für dwindle, ein Kreis für scrolling und ein Dreieck für floating. Ein Klick auf diese Kennzeichnung wechselt das Layout ebenfalls, und ebenso tut es die Display-Taste auf Laptops, die eine haben.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Die Wahl gilt pro Arbeitsbereich, und sie bleibt bestehen. Du kannst also Arbeitsbereich 1 auf dwindle zum Surfen und Arbeitsbereich 2 auf scrolling für Code lassen, und sie kommen nach einem Neustart genau so zurück.
 
@@ -70,7 +70,7 @@ Du kannst ein Fenster mit `Super + Alt + G` aus der Gruppierung herausbewegen od
 
 Du kannst ein Fenster mit `Super + O` aus seiner Arbeitsbereichszuordnung herauslösen. Das heftet es als schwebendes Fenster an, das dir folgt, auf welchen Arbeitsbereich du auch gehst. Großartig für Videoplayer und dergleichen.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-Arbeitsbereich
 

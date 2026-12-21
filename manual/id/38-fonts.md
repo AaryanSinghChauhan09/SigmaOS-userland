@@ -2,7 +2,7 @@
 
 SigmaOS menggunakan JetBrainsMono Nerd Font sebagai font terminal sekaligus font sistem secara default.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Anda dapat mengubahnya melalui menu _Appearance > Font_ di menu SigmaOS (`Super + Space`). Itu mengatur font monospace di mana saja: terminal, bar, dan apa pun lainnya yang memintanya.
 

@@ -4,17 +4,17 @@ Viss SigmaOS notiek ar tastatūru — _VISU!_ Kad sistēma tikko startējusies, 
 
 Bet SigmaOS izvēlne pat nav paredzēta kā galvenais sistēmas lietošanas veids lielāko daļu laika. Mēs spējam vēl ātrāk! Visas svarīgākās lietotnes ir piesaistītas tieši atsevišķiem karstajiem taustiņiem. Termināli palaižat ar `Super + Return`, bet pārlūku — ar `Super + Shift + Return`. Pamēģiniet vienu pēc otra, un redzēsiet Hyprland flīzēšanas burvību darbībā:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Tad varat nospiest `Super + J`, lai sakārtotu tos vienu virs otra, nevis blakus:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Nospiediet `Super + J` vēlreiz, lai atgrieztu tos blakus novietojumā. Tad, esot pārlūkā, pamēģiniet `Super + Shift + Arrow Right`, lai apmainītu logus vietām.
 
 Tagad pamēģiniet `Super + Shift + T`, lai palaistu Activity monitoru. Tas parādīsies kā peldošs logs. Varat to noflīzēt ar `Super + T` (un nospiest to vēlreiz, lai atkal padarītu to peldošu). Tagad nospiediet `Super + Shift + F`, lai atvērtu failu pārvaldnieku. Iegūsiet glītu četru logu izkārtojumu:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Starp logiem, kurus vēlaties aktivizēt, pārvietojaties ar `Super + Arrow`. Tas pārslēgs fokusu un pārvietos kursoru uz jaunās lietotnes centru. Pie ekrāna malas tas turpinās uz monitoru tajā pusē.
 
@@ -32,13 +32,13 @@ Varat arī pāriet pilnekrāna režīmā ar `Super + F` vai pat tikai pilnā pla
 
 SigmaOS noklusējuma izkārtojumu sauc par dwindle. Tas visu laiku saglabā visus logus, ko atverat vienā darbvietā, redzamus, pat ja tam tie jāsamazina.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Bet varat arī izvēlēties pārvērst darbvietu ritināšanas izkārtojumā, kur logi ir sarindoti blakus, aiz displeja redzamās malas. Vienu darbvietu šajā izkārtojumā pārvēršat ar `Super + L`.
 
 `Super + L` nospiešana vēlreiz padara darbvietu peldošu, kur logi brīvi pārklājas un jūs tos izvietojat paši, un trešā nospiešana atgriež to uz dwindle. `Super + Alt + L` iziet tiem cauri pretējā virzienā. Logs, kas tāpat peldošs — tāds, ko izcēlāt ar `Super + T`, vai lietotne, kas vienmēr atveras peldoša — paliek peldošs, kad darbvieta atgriežas flīzēšanā. Augšējā josla atzīmē darbvietu, kurā atrodaties, ar tās izkārtojumu: kvadrāts dwindle, aplis ritināšanai un trijstūris peldošajam. Noklikšķināšana uz šīs atzīmes arī cikliski pārslēdz izkārtojumu, tāpat kā displeja taustiņš klēpjdatoros, kuriem tāds ir.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Izvēle ir katrai darbvietai atsevišķi, un tā saglabājas. Tātad varat saglabāt 1. darbvietu uz dwindle pārlūkošanai un 2. darbvietu uz ritināšanas kodam, un pēc restartēšanas tās atgriezīsies tieši tādas.
 
@@ -70,7 +70,7 @@ Varat pārvietot logu ārā no grupas ar `Super + Alt + G` vai izjaukt visu grup
 
 Varat izcelt logu no tā darbvietas piešķīruma ar `Super + O`. Tas to piespraudīs kā peldošu logu, kas jums seko, uz kuru darbvietu vien dodaties. Lieliski piemērots video atskaņotājiem un tamlīdzīgiem.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad darbvieta
 

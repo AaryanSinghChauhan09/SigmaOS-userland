@@ -6,11 +6,11 @@ Um einen Snapshot zu booten und wiederherzustellen, wählst du ihn im Limine-Boo
 
 Wähle auf diesem Bildschirm anhand von Datum und Version den Snapshot aus, in den du booten möchtest. Die Version von SigmaOS zum Zeitpunkt des Snapshots siehst du in der unteren linken Ecke.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Wenn du darin angekommen bist, erscheint eine Benachrichtigung, die dich darüber informiert, dass du dich in einem bootfähigen Snapshot befindest, und wenn du sie anklickst, startet der Wiederherstellungsprozess. Alternativ kannst du `sigmaos-snapshot restore` verwenden.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Dies stellt dein Root-Dateisystem wieder her, aber nicht dein `/home`. Es eignet sich also dazu, ein fehlerhaftes System-Update rückgängig zu machen, aber nicht dazu, verlorene persönliche Dateien wiederherzustellen.
 

@@ -6,7 +6,7 @@ SigmaOS pati įdiegiama kaip įprasti pacman paketai iš [SigmaOS paketų saugyk
 
 Kai pasirodo nauji leidimai, laikrodžio dešinėje atsiras apskritos rodyklės piktograma. Spustelėkite ją ir atnaujinimo procesas prasidės.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Keturi kanalai
 
@@ -38,6 +38,6 @@ Jei jau pažįstate Arch, gali kilti pagunda tiesiog pačiam paleisti `pacman -S
 
 Jei po atnaujinimo kada nors kils problemų, galite grąžinti sistemą į momentinę kopiją, padarytą prieš atnaujinimą. Tiesiog perkraukite ir įkrovos meniu pasirinkite momentinę kopiją iš laikotarpio prieš pradedant atnaujinimą.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Jei jūsų konfigūracijos failai kaip nors buvo sugadinti, taip pat galite iš naujo įdiegti SigmaOS terminale naudodami `sigmaos reinstall`. Tai iš naujo įdiegs visus numatytuosius SigmaOS paketus, perjungs jus į stable (Apple Silicon atveju – edge), pažemins visus per naujus paketus ir atkirs visus konfigūracijos failus į pradinę būseną. Atkreipkite dėmesį, kad tai atlikus visi jūsų padaryti SigmaOS numatytųjų nustatymų pakeitimai bus perrašyti!

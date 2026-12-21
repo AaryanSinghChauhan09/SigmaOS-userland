@@ -14,7 +14,7 @@ SigmaOS مینو (`Super + Space`) سے _Install > Gaming > Steam_ منتخب ک
 
 نوٹ کریں کہ Steam کو شروع ہونے میں 10-20 سیکنڈ لگ سکتے ہیں، اور یہ کوئی بصری اشارہ نہیں دے گا کہ یہ لوڈ ہو رہا ہے۔
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch اس بہترین ریٹرو لُک کے لیے خوبصورت CRT Roy
 
 آپ _Install > Gaming > RetroArch Game Launcher_ کے ساتھ کسی پسندیدہ گیم کو ایپ لانچر میں اس کی اپنی انٹری بھی دے سکتے ہیں، جس سے آپ ایک core اور ایک ROM منتخب کر سکتے ہیں، اور `Super + Space` سے سیدھا گیم میں جا سکتے ہیں۔
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS مینو (`Super + Space`) سے _Install > Gaming > Xbox Cloud Gaming_ �
 
 اگر آپ کے پاس پہلے سے Xbox Game Pass ہے، تو یہ Fortnite اور دیگر ایسے ٹائٹلز کھیلنے کا ایک مضبوط طریقہ ہے جنہیں آپ Linux پر مقامی طور پر نہیں چلا سکتے۔
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS مینو (`Super + Space`) سے _Install > Gaming > NVIDIA GeForce NOW_ منتخب کر کے کلاؤڈ گیمنگ سروس [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) انسٹال کریں۔ ان ٹائٹلز کو کھیلنے کا ایک اور بہترین طریقہ جو Linux پر مقامی طور پر دستیاب نہیں ہیں۔
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS مینو (`Super + Space`) سے _Install > Gaming > Minecraft_ منتخ�
 
 Steam کی طرح، نوٹ کریں کہ لاگ اِن کرنے یا شروع ہونے کے بعد اگلی اسکرین آنے میں کچھ وقت لگ سکتا ہے، اور انتظار کے دوران آپ کو کوئی اشارہ نہیں ملے گا۔
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ SigmaOS مینو (`Super + Space`) سے _Install > Gaming > Moonlight_ منتخ�
 
 SigmaOS مینو (`Super + Space`) سے _Install > Gaming > Battle.net_ منتخب کر کے [Battle.net](https://eu.shop.battle.net/en-us) انسٹال کریں۔ یہ آپ کو Diablo، Starcraft اور World of Warcraft جیسے ٹائٹلز GE-Proton کے تحت چلنے والی ایک الگ انسٹال کے طور پر دیتا ہے — کسی Steam، Lutris یا Heroic کی ضرورت نہیں۔
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows گیمز)
 

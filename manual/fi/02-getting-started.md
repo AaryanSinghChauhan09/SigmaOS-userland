@@ -10,11 +10,11 @@ _Sinun on poistettava Secure Boot ja/tai TPM käytöstä BIOSissa. Sinun on pois
 
 Vastaa sitten määrityskysymyksiin ja vahvista ne näin:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Valitse sitten levy asennusta varten, istu alas ja katso asennusshow'ta. Se voi valmistua alle minuutissa nopeimmilla nykyaikaisilla koneilla, mutta sen ei pitäisi kestää yli 5 minuuttia edes vanhemmalla tietokoneella.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Nyt olet valmis SigmaOSyn!
 

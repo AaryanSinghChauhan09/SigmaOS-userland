@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Lalu terapkan pengaturannya dengan `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, yang juga akan memberikan warna dan logo yang sama kepada layar login SDDM. Jika Anda ingin mengembalikannya, Anda bisa menggunakan `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Screensaver
 
 Anda bisa mengganti logo yang digunakan untuk screensaver di _Tampilan > Branding > Screensaver_. Logonya berupa logo ASCII, jadi Anda bisa mengedit teksnya langsung, tetapi Anda juga bisa memberinya gambar png atau svg, dan kami akan mengubahnya menjadi ASCII. Hasilnya cukup keren.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Ada tiga entri di menu itu:
 
@@ -32,7 +32,7 @@ Tiga opsi yang sama ada di _Tampilan > Branding > Tentang_ untuk layar _Tentang_
 
 Selama jendela terbuka, seberkas cahaya putih terang melintas miring melewati seni itu setiap beberapa detik lalu membiarkannya diam lagi. Seni Anda sendiri juga mendapatkannya, selama setiap karakter di dalamnya lebarnya satu kolom — semua yang dihasilkan _Atur Dari Gambar_ memang begitu. Seni yang dibangun dari emoji atau karakter lebar ganda tetap diam, dan begitu juga layarnya jika Anda mempertahankan config fastfetch Anda sendiri: logo yang diam dalam kasus-kasus itu adalah animasinya yang menyingkir agar tidak mengganggu alih-alih gagal, karena menggeser kilauan melewatinya akan membuat sisa barisnya mendarat di tempat yang salah.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Mengonversi gambar sendiri
 

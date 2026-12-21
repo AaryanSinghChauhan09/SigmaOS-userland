@@ -14,7 +14,7 @@ Po nainštalovaní budete môcť Steam spustiť pomocou `Super + Space`.
 
 Upozorňujeme, že spustenie Steamu môže trvať 10-20 sekúnd a nebude poskytovať žiadnu vizuálnu spätnú väzbu, že sa načítava.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Ako začať:
 
 Obľúbenej hre môžete dať aj vlastnú položku v spúšťači aplikácií pomocou _Install > Gaming > RetroArch Game Launcher_, ktorý vám umožní vybrať si jadro a ROM a skočiť rovno do hry z `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Nainštalujte webovú aplikáciu Xbox Cloud Gaming výberom _Install > Gaming > 
 
 Ak už máte Xbox Game Pass, je to solídny spôsob, ako hrať Fortnite a ďalšie tituly, ktoré na Linuxe natívne nespustíte.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Nainštalujte cloudovú hernú službu [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) výberom _Install > Gaming > NVIDIA GeForce NOW_ z ponuky SigmaOS (`Super + Space`). Ďalší skvelý spôsob, ako hrať tituly, ktoré na Linuxe nie sú dostupné natívne.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Nainštalujte Minecraft výberom _Install > Gaming > Minecraft_ z ponuky SigmaOS
 
 Rovnako ako pri Steame upozorňujeme, že po prihlásení alebo spustení môže chvíľu trvať, kým sa zobrazí ďalšia obrazovka, a počas čakania nebudete mať žiadnu spätnú väzbu.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Ovládače Xbox
 
@@ -70,7 +70,7 @@ Počítač s SigmaOS môžete premeniť aj na hostiteľa spustením `sigmaos ins
 
 Nainštalujte [Battle.net](https://eu.shop.battle.net/en-us) výberom _Install > Gaming > Battle.net_ z ponuky SigmaOS (`Super + Space`). Získate tak tituly ako Diablo, Starcraft a World of Warcraft ako samostatnú inštaláciu bežiacu pod GE-Proton — bez potreby Steamu, Lutrisu alebo Heroicu.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Hry pre Windows)
 

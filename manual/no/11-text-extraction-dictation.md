@@ -6,7 +6,7 @@ Trykk `Super + Ctrl + PrtScr` for å velge et område på skjermen til tekstutvi
 
 Dette er svært nyttig for å hente adresser ut av bunntekster i bilder eller telefonnumre innebygd i overskrifter på nettsteder.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktering
 

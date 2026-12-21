@@ -4,17 +4,17 @@ SigmaOS හි සියල්ල සිදු වන්නේ යතුරු�
 
 නමුත් SigmaOS මෙනුව බොහෝ වේලාවට පද්ධතිය ක්‍රියා කරවන ප්‍රධාන ක්‍රමය වීමට පවා අදහස් කර නැත. අපට ඊට වඩා වේගවත් විය හැකිය! වඩාත්ම වැදගත් යෙදුම් සියල්ලම සෘජුවම තනි තනි හොට්කී වෙත බැඳී ඇත. ඔබ `Super + Return` සමඟ ටර්මිනලය ආරම්භ කරන අතර `Super + Shift + Return` සමඟ බ්‍රවුසරයක් ආරම්භ කරයි. එකකට පසු අනෙක උත්සාහ කර බලන්න, එවිට Hyprland හි ටයිල් කිරීමේ මායාව ක්‍රියාවෙන් ඔබට පෙනෙනු ඇත:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 ඉන්පසු ඔබට `Super + J` ඔබා ඒවා එක පැත්තකින් එක පැත්තක තැබීම වෙනුවට එකක් මත එකක් ගොඩගැසිය හැකිය:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 නැවත `Super + J` ඔබා ඒවා ඒවායේ එක පැත්තකින් එක පැත්තක තිබෙන ස්ථාන වෙතට ආපසු ගෙන යන්න. ඉන්පසු බ්‍රවුසරයේ සිටියදී `Super + Shift + Arrow Right` උත්සාහ කර කවුළු හුවමාරු කර බලන්න.
 
 දැන් `Super + Shift + T` උත්සාහ කර Activity නිරීක්ෂකය ආරම්භ කරන්න. එය පාවෙන කවුළුවක් ලෙස දිස් වනු ඇත. ඔබට `Super + T` භාවිතා කර එය ටයිල් කළ හැකිය (එය නැවත එබීමෙන් එය නැවත පාවෙන ලෙස සකසයි). දැන් `Super + Shift + F` ඔබා ගොනු කළමනාකරුවා විවෘත කරන්න. ඔබට පිළිවෙළ සිව්-මාර්ග සැකසුමක් ලැබෙනු ඇත:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 ඔබට සක්‍රිය වීමට අවශ්‍ය කවුළුව අතර ඔබ `Super + Arrow` සමඟ සංචාලනය කරයි. මෙය අවධානය මාරු කරන අතර කර්සරය නව යෙදුමේ මධ්‍යයට ගෙන යනු ඇත. තිරයක දාරයේදී, එය එම පැත්තේ ඇති නිරීක්ෂකය වෙත දිගටම ගමන් කරයි.
 
@@ -32,13 +32,13 @@ SigmaOS හි සියල්ල සිදු වන්නේ යතුරු�
 
 SigmaOS හි පෙරනිමි පිරිසැලසුම dwindle ලෙස හැඳින්වේ. එය ඔබ තනි වැඩ අවකාශයක විවෘත කරන සියලුම කවුළු, ඒවා හැකිලීමට සිදු වුවද, සෑම විටම දෘශ්‍යමානව තබයි.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 නමුත් ඔබට වැඩ අවකාශයක්, කවුළු දර්ශනයේ දෘශ්‍යමාන දාරයෙන් ඔබ්බට එක පැත්තකින් එක පැත්තක පෙළගැසී ඇති scrolling පිරිසැලසුම බවට පත් කිරීමටද තෝරා ගත හැකිය. ඔබ `Super + L` හරහා තනි වැඩ අවකාශයක් මෙම පිරිසැලසුම බවට පත් කරයි.
 
 නැවත `Super + L` එබීමෙන් වැඩ අවකාශය පාවෙන බවට පත් කරයි, එහිදී කවුළු නිදහසේ අතිච්ඡාදනය වන අතර ඔබ ඒවා ඔබම ස්ථානගත කරයි, සහ තුන්වන වර එබීමෙන් එය dwindle වෙත ආපසු ගෙන එයි. `Super + Alt + L` ඒවා හරහා අනෙක් අතට යයි. කෙසේ හෝ පාවෙන කවුළුවක් — ඔබ `Super + T` සමඟ පිටතට ගත් එකක්, හෝ සැමවිටම පාවෙමින් විවෘත වන යෙදුමක් — වැඩ අවකාශය ටයිල් කිරීම වෙත ආපසු ගිය විට දිගටම පාවෙයි. ඉහළ තීරුව ඔබ සිටින වැඩ අවකාශය එහි පිරිසැලසුම සමඟ සලකුණු කරයි: dwindle සඳහා හතරැස්, scrolling සඳහා රවුම්, සහ floating සඳහා ත්‍රිකෝණයකි. එම සලකුණ ක්ලික් කිරීමද පිරිසැලසුම චක්‍රීයව මාරු කරයි, සහ එවැනි බොත්තමක් ඇති ලැප්ටොප් වල display යතුරද එසේ කරයි.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 තේරීම වැඩ අවකාශය අනුව වෙනස් වන අතර, එය එලෙසම පවතී. එබැවින් ඔබට වැඩ අවකාශය 1 බ්‍රවුස් කිරීම සඳහා dwindle මත තබා වැඩ අවකාශය 2 කේත සඳහා scrolling මත තබා ගත හැකි අතර, නැවත ආරම්භ කිරීමකින් පසුවද ඒවා එලෙසම ආපසු පැමිණෙනු ඇත.
 
@@ -70,7 +70,7 @@ hl.config({
 
 ඔබට `Super + O` සමඟ කවුළුවක් එහි වැඩ අවකාශ වෙන් කිරීමෙන් පිටතට ගත හැකිය. එය ඔබ යන ඕනෑම වැඩ අවකාශයක ඔබට පසුපසින් යන පාවෙන කවුළුවක් ලෙස එය පින් කරනු ඇත. වීඩියෝ වාදක සහ ඒ වැනි දේ සඳහා විශිෂ්ටයි.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad වැඩ අවකාශය
 

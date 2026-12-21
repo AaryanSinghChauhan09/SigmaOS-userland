@@ -59,6 +59,6 @@ Dette kan skje av 2 grunner:
 
 For at det fyldige godkjenningsvinduet skal vises, må Settings > Advanced > Use Hardware Acceleration være slått på. _Merk: Dette krever en omstart for å begynne å virke._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Eller hvis du ikke har startet 1Password siden oppstart, vises ikke vinduet.

@@ -8,28 +8,28 @@ Mbinu hii ya usakinishaji bado huja na usimbaji fiche wa LUKS kwa kizigeu kwa ch
 
 Ili kusakinisha pamoja na Windows, andika `disk management` kwenye menyu ya kuanza na uchague chaguo la **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Tafuta kizigeu kinachofaa, bofya kulia, na uchague **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Weka kiasi unachotaka kupunguza ujazo. Kumbuka kuwa huu utakuwa ukubwa wa usakinishaji wako wa baadaye wa SigmaOS ukiwemo kizigeu cha kuwasha.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Ukimaliza, unapaswa kuona kitu kama hiki ambapo sehemu ya 50GB ndipo tutakaposakinisha SigmaOS katika mfano huu.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Kusakinisha SigmaOS
 
 Mchakato wa kusakinisha SigmaOS kwa ufanisi ni sawa na wa kawaida. Baada ya kuchagua diski yako, utapewa chaguo la **Free space install**. Chagua chaguo hilo ili kuzuia kufuta diski kamili.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Thibitisha kuwa kila kitu kinaonekana sawa na usubiri usakinishaji ukamilike kama kawaida. Hapa ndipo pia unaweza kuchagua kusakinisha bila usimbaji fiche (haipendekezwi) kama ilivyo kwenye usakinishaji wa diski kamili.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Kuongeza Usakinishaji Mwingine kwenye Bootloader
 
@@ -41,7 +41,7 @@ Ili kuongeza mifumo mingine ya uendeshaji, endesha `limine-scan` na ufuate maele
 
 Ni muhimu kutambua kuwa mbinu hii ya usakinishaji haioani na Bitlocker kwani husimba fiche diski nzima, si kizigeu tu. Ukikumbana na hitilafu inayosema kuwa Bitlocker imewashwa, washa kwenye Windows, nenda **Settings -> Privacy & Security -> Device encryption** na uzime Bitlocker. Huenda ikachukua muda kusimbua diski.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Kusakinisha Tena Windows
 

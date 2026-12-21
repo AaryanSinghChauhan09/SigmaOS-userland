@@ -20,8 +20,8 @@ Pomocí `Super + A` a následně `Super + C` zkopírujete vše v aktivním texto
 
 Historii schránky zajišťuje shell SigmaOS a funguje pro text i obrázky. Spustíte ji pomocí `Super + Ctrl + V` a svou položku vyberete klávesou return, čímž ji vložíte přímo do aplikace, ve které jste byli. Pomocí `Shift + Return` ji pouze zkopírujete do schránky, pomocí `Alt + Return` ji otevřete, pomocí `Delete` ji odstraníte z historie a pomocí `Shift + Delete` vymažete celou historii.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Historii můžete také prohledávat prostě tím, že začnete psát:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

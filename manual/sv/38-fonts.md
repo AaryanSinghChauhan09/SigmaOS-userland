@@ -2,7 +2,7 @@
 
 SigmaOS använder JetBrainsMono Nerd Font som både terminal- och systemtypsnitt som standard.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Du kan ändra det via menyn _Utseende > Typsnitt_ i SigmaOS-menyn (`Super + Space`). Det ställer in typsnittet med fast bredd överallt: i terminalen, i panelen och i allt annat som frågar efter det.
 

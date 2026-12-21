@@ -18,13 +18,13 @@ Wyciszenie powiadomień wstrzymuje je, z wyjątkiem własnych potwierdzeń Sigma
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Pogoda
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Lokalizacja jest wykrywana na podstawie Twojego adresu IP, co zwykle jest wystarczająco dokładne, ale nie zawsze. Możesz ją doprecyzować poleceniem `sigmaos weather location --set Malibu` lub podać dokładne współrzędne: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Uruchom samo `sigmaos weather location`, aby zobaczyć, gdzie według systemu jesteś, oraz `--clear`, aby wrócić do automatycznego wykrywania.
 
@@ -32,4 +32,4 @@ Lokalizacja jest wykrywana na podstawie Twojego adresu IP, co zwykle jest wystar
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

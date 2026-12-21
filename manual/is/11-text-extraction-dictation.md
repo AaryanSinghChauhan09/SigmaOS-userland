@@ -6,7 +6,7 @@
 
 Þetta er mjög handhægt til að grípa heimilisföng úr síðurfótum mynda eða símanúmer sem eru felld inn í fyrirsagnir á vefsíðum.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Raddinnsláttur
 

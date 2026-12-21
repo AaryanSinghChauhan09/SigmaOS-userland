@@ -59,6 +59,6 @@ UWSM は構文エラーのあるファイルをスキップしますが、`bad s
 
 リッチな承認プロンプトを表示するには、Settings > Advanced > Use Hardware Acceleration をオンにする必要があります。_注：これが動作し始めるには再起動が必要です。_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 あるいは、起動してから 1Password を一度も起動していない場合も、プロンプトは表示されません。

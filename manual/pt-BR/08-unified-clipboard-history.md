@@ -20,8 +20,8 @@ Use `Super + A`, depois `Super + C` para copiar tudo em um campo de texto focado
 
 O histórico da área de transferência é fornecido pelo shell do SigmaOS e funciona tanto para texto quanto para imagens. Você o aciona com `Super + Ctrl + V` e seleciona sua entrada com Return, o que a cola direto no aplicativo em que você estava. Use `Shift + Return` para apenas copiá-la para a área de transferência, `Alt + Return` para abri-la, `Delete` para removê-la do histórico e `Shift + Delete` para limpar todo o histórico.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Você também pode pesquisar no histórico apenas começando a digitar:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

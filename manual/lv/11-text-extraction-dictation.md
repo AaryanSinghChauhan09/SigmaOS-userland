@@ -6,7 +6,7 @@ Nospied `Super + Ctrl + PrtScr`, lai atlasītu ekrāna apgabalu teksta iegūšan
 
 Tas ir ļoti noderīgi, lai iegūtu adreses no attēlu kājenēm vai tālruņa numurus, kas iegulti vietņu virsrakstos.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktēšana
 

@@ -20,8 +20,8 @@ Fokusdagi matn maydonidagi yoki `Ctrl + A` ni qo'llab-quvvatlaydigan boshqa ilov
 
 Bufer tarixini SigmaOS qobig'i taqdim etadi va u ham matn, ham rasmlar uchun ishlaydi. Uni `Super + Ctrl + V` bilan chaqirasiz va yozuvni Return bilan tanlaysiz, shunda u to'g'ridan-to'g'ri siz bo'lgan ilovaga joylashtiriladi. Uni faqat buferga nusxa ko'chirish uchun `Shift + Return` ni, uni ochish uchun `Alt + Return` ni, uni tarixdan o'chirish uchun `Delete` ni, butun tarixni tozalash uchun esa `Shift + Delete` ni ishlating.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Yozishni boshlash bilan tarixda qidirish ham mumkin:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

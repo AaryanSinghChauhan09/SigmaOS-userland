@@ -6,11 +6,11 @@
 
 از آن صفحه، اسنپ‌شاتی را که می‌خواهی واردش بوت شوی بر اساس تاریخ و نسخه انتخاب کن. نسخه SigmaOS در زمان گرفتن اسنپ‌شات در گوشه پایین سمت چپ دیده می‌شود.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 وقتی وارد شدی، یک اعلان ظاهر می‌شود و به تو اطلاع می‌دهد که در یک اسنپ‌شات قابل بوت هستی و اگر روی آن کلیک کنی، فرایند بازیابی شروع می‌شود. همچنین می‌توانی از `sigmaos-snapshot restore` استفاده کنی.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 این کار سیستم فایل ریشه تو را بازیابی می‌کند، اما `/home` تو را نه. پس برای برگرداندن یک به‌روزرسانی خراب سیستم جواب می‌دهد، اما برای بازیابی فایل‌های شخصی ازدست‌رفته نه.
 

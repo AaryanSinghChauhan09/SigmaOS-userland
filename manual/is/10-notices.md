@@ -18,13 +18,13 @@ Að þagga tilkynningar heldur þeim aftur, nema eigin staðfestingum SigmaOS, n
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Veður
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Staðsetningin er greind út frá IP-tölunni þinni, sem er yfirleitt nógu nálægt, en ekki alltaf. Þú getur fest hana með `sigmaos weather location --set Malibu`, eða verið nákvæmur með því að bæta við hnitum: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Keyrðu `sigmaos weather location` eitt og sér til að sjá hvar það heldur að þú sért, og `--clear` til að fara aftur í sjálfvirka greiningu.
 
@@ -32,4 +32,4 @@ Staðsetningin er greind út frá IP-tölunni þinni, sem er yfirleitt nógu ná
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

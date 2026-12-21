@@ -22,18 +22,18 @@ Fordi Tmux er programmerbar, kan vi bruge funktioner til at oprette layouts. Sig
 
 Så `tdl c` ville starte dette (eller bare `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Du kan også starte en anden agent med `tdl c cx` (opencode + claude) (eller bare `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Der er også `tds`, som starter en firedelt firkant med editoren øverst til venstre, en live diff-overvåger øverst til højre, en terminal nederst til venstre og opencode nederst til højre.
 
 Du kan også starte denne layoutkonfiguration for hver undermappe i den aktuelle mappe med `tdlm [agent]` og derefter navigere med `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Endelig kan du starte en sværm af agenter med `tsl [panes] [command]`. Så `tsl 4 c` giver dig et firedelt gitter af opencode-agenter:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

@@ -8,28 +8,28 @@
 
 Windows-এর পাশাপাশি ইনস্টল করতে স্টার্ট মেনুতে `disk management` লিখুন এবং **Create and format hard disk partitions** বিকল্পটি নির্বাচন করুন।
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 উপযুক্ত পার্টিশনটি খুঁজুন, ডান-ক্লিক করুন এবং **Shrink Volume** বেছে নিন।
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  আপনি ভলিউমটি যতটা ছোট করতে চান তার পরিমাণ লিখুন। মনে রাখবেন, এটাই হবে বুট পার্টিশনসহ আপনার ভবিষ্যৎ SigmaOS ইনস্টলের আকার।
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 শেষ হলে আপনার এরকম কিছু দেখা উচিত, যেখানে এই উদাহরণে 50GB অংশটিতে আমরা SigmaOS ইনস্টল করব।
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS ইনস্টল করা
 
 SigmaOS-র ইনস্টল প্রক্রিয়াটি কার্যত স্বাভাবিক প্রক্রিয়ার মতোই। আপনি আপনার ডিস্ক নির্বাচন করার পর আপনাকে **Free space install** বিকল্পটি দেওয়া হবে। সম্পূর্ণ ডিস্ক মুছে ফেলা এড়াতে সেই বিকল্পটি নির্বাচন করুন।
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 সবকিছু ঠিকঠাক আছে কিনা নিশ্চিত করুন এবং স্বাভাবিকভাবেই ইনস্টল শেষ হওয়ার জন্য অপেক্ষা করুন। এখানেই আপনি সম্পূর্ণ ড্রাইভে ইনস্টলের মতোই এনক্রিপশন ছাড়া ইনস্টল করাও বেছে নিতে পারেন (প্রস্তাবিত নয়)।
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Bootloader-এ অন্যান্য ইনস্টল যোগ করা
 
@@ -41,7 +41,7 @@ SigmaOS-র ইনস্টল প্রক্রিয়াটি কার্
 
 লক্ষ্য করা জরুরি যে এই ইনস্টলেশন পদ্ধতিটি Bitlocker-এর সঙ্গে সামঞ্জস্যপূর্ণ নয়, কারণ এটি শুধু পার্টিশন নয়, সম্পূর্ণ ড্রাইভ এনক্রিপ্ট করে। Bitlocker চালু আছে বলে কোনো ত্রুটি দেখলে Windows-এ বুট করুন, **Settings -> Privacy & Security -> Device encryption**-এ যান এবং Bitlocker বন্ধ করে দিন। ড্রাইভ ডিক্রিপ্ট হতে কিছুটা সময় লাগতে পারে।
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows পুনরায় ইনস্টল করা
 

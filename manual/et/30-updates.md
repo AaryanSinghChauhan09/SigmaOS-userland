@@ -6,7 +6,7 @@ SigmaOS ise on paigaldatud tavaliste pacman pakettidena [SigmaOS pakettide hoidl
 
 Kui uued väljaanded ilmuvad, ilmub sinu kellast paremale ringikujulise noole ikoon. Klõpsa seda ja uuendusprotsess käivitub.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Neli kanalit
 
@@ -38,6 +38,6 @@ Kui oled Archiga juba tuttav, võib sul tekkida kiusatus käivitada lihtsalt ise
 
 Kui sul kunagi pärast uuendamist probleem tekib, saad oma süsteemi taastada uuenduse eel tehtud hetktõmmisele. Lihtsalt taaskäivita ja vali alglaadimismenüüst hetktõmmis ajast enne uuenduse alustamist.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Kui sinu konfiguratsioonifailid on kuidagi rikutud, saad terminalis käsuga `sigmaos reinstall` teha ka SigmaOS uuesti paigaldamise. See paigaldab uuesti kõik SigmaOS vaikepaketid, paneb sind stable kanalile (Apple Siliconil edge kanalile) ja alandab kõik liiga uued paketid ning lähtestab kõik konfiguratsioonifailid. Pane tähele, et kõik sinu kasutaja konfiguratsioonimuudatused SigmaOS vaikesätetele kirjutatakse seda tehes üle!

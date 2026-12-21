@@ -2,7 +2,7 @@
 
 SigmaOS używa JetBrainsMono Nerd Font domyślnie zarówno jako czcionki terminala, jak i czcionki systemowej.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Możesz to zmienić w menu _Wygląd > Czcionka_ w menu SigmaOS (`Super + Space`). Ustawia to czcionkę o stałej szerokości wszędzie: w terminalu, na pasku i we wszystkim innym, co o nią pyta.
 

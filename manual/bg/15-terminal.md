@@ -22,18 +22,18 @@ SigmaOS идва с ергономично оптимизирана Tmux кон�
 
 Така `tdl c` би стартирал това (или просто `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Можеш също да стартираш втори агент с `tdl c cx` (opencode + claude) (или просто `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Има също `tds`, който стартира четворен квадрат с редактора горе вляво, наблюдател за разлики в реално време горе вдясно, терминал долу вляво и opencode долу вдясно.
 
 Можеш също да стартираш тази конфигурация за оформление за всяка поддиректория в текущата директория с `tdlm [agent]`, след това да навигираш с `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Накрая, можеш да стартираш рояк от агенти с `tsl [panes] [command]`. Така `tsl 4 c` ще ти даде четворна решетка от opencode агенти:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

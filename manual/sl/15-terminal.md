@@ -22,18 +22,18 @@ Ker je Tmux programirljiv, lahko funkcije uporabljamo za ustvarjanje postavitev.
 
 Torej bi `tdl c` zagnal tole (ali samo `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Zagnati lahko tudi drugega agenta s `tdl c cx` (opencode + claude) (ali samo `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Tu je tudi `tds`, ki zažene štiridelni kvadrat z urejevalnikom zgoraj levo, opazovalnikom razlik v živo zgoraj desno, terminalom spodaj levo in opencodeom spodaj desno.
 
 To konfiguracijo postavitve lahko zaženete tudi za vsak podimenik v trenutnem imeniku z `tdlm [agent]`, nato pa navigirate z `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Nazadnje lahko zaženete roj agentov z `tsl [panes] [command]`. Tako vam bo `tsl 4 c` dal štiridelno mrežo agentov opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

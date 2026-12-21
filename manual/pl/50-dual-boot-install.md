@@ -8,28 +8,28 @@ Ta metoda instalacji domyślnie nadal obejmuje szyfrowanie LUKS dla partycji, wi
 
 Aby zainstalować obok Windows, wpisz `disk management` w menu Start i wybierz opcję **Utwórz i sformatuj partycje dysku twardego**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Znajdź odpowiednią partycję, kliknij ją prawym przyciskiem myszy i wybierz **Zmniejsz wolumen**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Wprowadź wartość, o jaką chcesz zmniejszyć wolumen. Pamiętaj, że będzie to rozmiar Twojej przyszłej instalacji SigmaOS wraz z partycją rozruchową.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Po zakończeniu powinieneś zobaczyć coś takiego, gdzie sekcja 50GB to w tym przykładzie miejsce, w którym zainstalujemy SigmaOS.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Instalowanie SigmaOS
 
 Proces instalacji SigmaOS jest w praktyce taki sam jak zwykle. Po wybraniu dysku otrzymasz opcję **Free space install**. Wybierz tę opcję, aby zapobiec wyczyszczeniu całego dysku.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Potwierdź, że wszystko wygląda dobrze, i poczekaj na zakończenie instalacji jak zwykle. To również miejsce, w którym możesz zdecydować się na instalację bez szyfrowania (niezalecane), tak samo jak przy instalacji na całym dysku.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Dodawanie innych instalacji do bootloadera
 
@@ -41,7 +41,7 @@ Aby dodać inne systemy operacyjne, uruchom `limine-scan` i postępuj zgodnie z 
 
 Należy pamiętać, że ta metoda instalacji nie jest zgodna z Bitlocker, ponieważ szyfruje on cały dysk, a nie tylko partycję. Jeśli napotkasz błąd informujący, że Bitlocker jest włączony, uruchom Windows, przejdź do **Settings -> Privacy & Security -> Device encryption** i wyłącz Bitlocker. Odszyfrowanie dysku może zająć trochę czasu.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Ponowna instalacja Windows
 

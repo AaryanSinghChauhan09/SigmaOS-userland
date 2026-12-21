@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 然後使用 `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` 套用這套設定，這也會讓 SDDM 登入畫面使用相同的顏色和標誌。如果你想還原，可以使用 `sigmaos plymouth reset`。
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### 螢幕保護程式
 
 你可以在 _外觀 > 品牌形象 > 螢幕保護程式_ 下更改螢幕保護程式使用的標誌。這是一個 ASCII 標誌，所以你可以直接編輯文字，但你也可以給它一張 png 或 svg 圖片，我們會將它轉換為 ASCII。看起來相當酷。
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 該選單中有三個項目：
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 視窗開啟時，一道明亮的白光每隔幾秒會斜掠過圖案，然後讓它再次恢復靜止。只要你自己的圖案中每個字元都是單欄寬，它也會有這個效果 — 任何透過 _從圖片設定_ 產生的圖案都是如此。由 emoji 或雙寬字元組成的圖案則會保持靜止，如果你保留你自己的 fastfetch 設定，畫面也會保持靜止：在這些情況下，靜止的標誌是動畫在主動避讓，而不是失敗，因為在它們上面滑過一道閃光，會讓該行其餘部分落在錯誤的位置。
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### 自己轉換圖片
 

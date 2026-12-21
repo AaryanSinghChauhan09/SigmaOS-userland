@@ -6,7 +6,7 @@ La teva màquina necessita virtualització KVM per a això, i la majoria en tene
 
 L'instal·lador pregunta quanta RAM, quants nuclis de CPU i quant disc vols cedir (64GB o més és el mínim assenyat), i després un nom d'usuari i una contrasenya de Windows. Deixa'ls en blanc i obtindràs `docker` / `admin`. La descàrrega triga una estona — 10-15 minuts és normal — i pots seguir-ne el progrés al navegador a `http://127.0.0.1:8006`. El navegador demana el mateix nom d'usuari i la mateixa contrasenya abans d'obrir la consola.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Com fer-la servir
 

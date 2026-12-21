@@ -22,18 +22,18 @@ Kerana Tmux boleh diprogramkan, kita boleh menggunakan fungsi untuk mencipta sus
 
 Jadi `tdl c` akan memulakan ini (atau hanya `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Anda juga boleh memulakan Ejen kedua dengan `tdl c cx` (opencode + claude) (atau hanya `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Terdapat juga `tds`, yang memulakan segi empat sama empat hala dengan penyunting di kiri atas, pemerhati perbezaan langsung di kanan atas, terminal di kiri bawah, dan opencode di kanan bawah.
 
 Anda juga boleh memulakan konfigurasi susun atur ini untuk setiap subdirektori dalam direktori semasa menggunakan `tdlm [agent]`, kemudian menavigasi menggunakan `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Akhir sekali, anda boleh memulakan kawanan Ejen menggunakan `tsl [panes] [command]`. Jadi `tsl 4 c` akan memberi anda grid empat hala Ejen opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

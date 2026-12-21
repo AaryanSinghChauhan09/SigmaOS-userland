@@ -10,11 +10,11 @@ _Kailangan mong i-off ang Secure Boot at/o TPM sa BIOS. Kailangan mong i-off ang
 
 Pagkatapos ay sagutin ang mga tanong sa configuration, at kumpirmahin ang mga ito nang ganito:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Pagkatapos ay pumili ng drive para sa iyong installation, at maupo na lang at panoorin ang palabas ng installation. Matatapos ito sa loob ng wala pang isang minuto sa pinakamabilis na mga modernong makina, pero hindi ito dapat tumagal nang higit sa 5 minuto kahit sa isang mas lumang computer.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Handa ka nang mag-SigmaOS!
 

@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### வானிலை
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 இடம் உங்கள் IP முகவரியில் இருந்து கண்டறியப்படுகிறது, இது பொதுவாகப் போதுமான அளவு நெருக்கமாக இருக்கும், ஆனால் எப்போதும் அல்ல. `sigmaos weather location --set Malibu` மூலம் அதை நிலைப்படுத்தலாம், அல்லது ஆயத்தொலைவுகளைச் சேர்ப்பதன் மூலம் அதைத் துல்லியமாக்கலாம்: `sigmaos weather location --set Malibu 34.0259,-118.7798`. நீங்கள் எங்கே இருக்கிறீர்கள் என்று அது நினைக்கிறது என்பதைப் பார்க்க `sigmaos weather location` ஐத் தனியாக இயக்குங்கள், தானியங்கு கண்டறிதலுக்குத் திரும்ப `--clear` ஐ இயக்குங்கள்.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

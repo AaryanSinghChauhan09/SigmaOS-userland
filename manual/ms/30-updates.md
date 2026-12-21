@@ -6,7 +6,7 @@ SigmaOS itu sendiri dipasang sebagai pakej pacman biasa daripada [Repositori Pak
 
 Apabila keluaran baharu dibuat, ikon anak panah bulat akan muncul di sebelah kanan jam anda. Klik ikon tersebut dan proses kemas kini akan bermula.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Empat saluran
 
@@ -38,6 +38,6 @@ Jika anda sudah biasa dengan Arch, anda mungkin tergoda untuk hanya menjalankan 
 
 Jika anda pernah menghadapi masalah selepas melakukan kemas kini, anda boleh mengundurkan sistem anda kepada snapshot yang diambil sebelum kemas kini. Hanya mulakan semula dan pilih snapshot dalam menu pemuatan but dari sebelum anda memulakan kemas kini.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Jika entah bagaimana fail konfigurasi anda telah rosak, anda juga boleh melakukan pemasangan semula SigmaOS menggunakan `sigmaos reinstall` dalam terminal. Ini akan memasang semula semua pakej SigmaOS lalai, meletakkan anda pada stable (edge pada Apple Silicon) dan menurunkan taraf sebarang pakej yang terlalu baharu, serta menetapkan semula semua fail konfigurasi. Ambil perhatian bahawa semua perubahan konfigurasi pengguna anda terhadap lalai SigmaOS akan ditulis ganti apabila anda melakukan ini!

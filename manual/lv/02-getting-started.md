@@ -10,11 +10,11 @@ _Jums BIOS ir jāizslēdz Secure Boot un/vai TPM. Lai varētu instalēt SigmaOS,
 
 Pēc tam atbildiet uz konfigurācijas jautājumiem un apstipriniet tos šādi:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Pēc tam izvēlieties instalācijas disku, atsēdieties un vērojiet instalācijas šovu. Ātrākajos mūsdienu datoros to var paveikt mazāk nekā minūtē, bet pat vecākā datorā tai nevajadzētu aizņemt vairāk par 5 minūtēm.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Tagad esat gatavs SigmaOS!
 

@@ -59,6 +59,6 @@ mv -i ~/.config/uwsm/env.d/99-custom ~/.config/uwsm/disabled/
 
 Για να εμφανιστεί το πλούσιο μήνυμα έγκρισης, το Settings > Advanced > Use Hardware Acceleration πρέπει να είναι ενεργοποιημένο. _Σημείωση: Αυτό απαιτεί επανεκκίνηση για να αρχίσει να λειτουργεί._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Ή αν δεν έχετε εκκινήσει το 1Password από τότε που εκκινήσατε το σύστημα, το μήνυμα δεν θα εμφανιστεί.

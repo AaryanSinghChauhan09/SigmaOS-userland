@@ -14,7 +14,7 @@ SigmaOS не е само за _пРоДуКтИвНоСт_, а е и за заб
 
 Имайте предвид, че на Steam може да са му необходими 10-20 секунди за стартиране и няма да ви покаже никаква визуална обратна връзка, че зарежда.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch е напълно предварително конфигуриран 
 
 Можете също да дадете на любима игра отделен запис в програмата за стартиране на приложения чрез _Инсталиране > Игри > RetroArch Game Launcher_, което ви позволява да изберете ядро и ROM и да влезете направо в играта от `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch е напълно предварително конфигуриран 
 
 Ако вече имате Xbox Game Pass, това е солиден начин да играете Fortnite и други заглавия, които не можете да стартирате нативно на Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Инсталирайте услугата за облачен гейминг [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/), като изберете _Инсталиране > Игри > NVIDIA GeForce NOW_ от менюто на SigmaOS (`Super + Space`). Още един чудесен начин да играете заглавия, които не са налични нативно на Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ RetroArch е напълно предварително конфигуриран 
 
 Както при Steam, имайте предвид, че след влизане или стартиране може да мине известно време, преди да се появи следващият екран, и няма да получите никаква обратна връзка, докато чакате.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ RetroArch е напълно предварително конфигуриран 
 
 Инсталирайте [Battle.net](https://eu.shop.battle.net/en-us), като изберете _Инсталиране > Игри > Battle.net_ от менюто на SigmaOS (`Super + Space`). Това ви дава заглавия като Diablo, Starcraft и World of Warcraft като самостоятелна инсталация, работеща под GE-Proton — не са ви нужни Steam, Lutris или Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows игри)
 

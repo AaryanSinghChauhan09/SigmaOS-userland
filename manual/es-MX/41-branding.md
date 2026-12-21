@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Luego aplica la configuración con `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, que también le dará a la pantalla de inicio de sesión de SDDM los mismos colores y logo. Si quieres revertirlo, puedes usar `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Protector de pantalla
 
 Puedes cambiar el logo usado para el protector de pantalla en _Apariencia > Imagen de marca > Protector de pantalla_. Es un logo en ASCII, así que puedes editar el texto directamente, pero también puedes darle una imagen png o svg, y la convertiremos a ASCII. Se ve muy padre.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Hay tres entradas en ese menú:
 
@@ -32,7 +32,7 @@ Las mismas tres opciones están en _Apariencia > Imagen de marca > Acerca de_ pa
 
 Mientras la ventana está abierta, una franja de luz blanca brillante se desplaza inclinada sobre el arte cada pocos segundos y luego lo deja quieto de nuevo. Tu propio arte también la recibe, siempre que cada carácter que contiene ocupe una columna de ancho: todo lo que produce _Establecer desde imagen_ lo cumple. En cambio, el arte hecho con emoji o caracteres de doble ancho se queda quieto, y lo mismo pasa con la pantalla si conservas una configuración de fastfetch propia: en esos casos, un logo quieto significa que la animación se hace a un lado en lugar de fallar, ya que deslizar un destello sobre ellos haría que el resto de la línea quedara en el lugar equivocado.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Convertir imágenes por tu cuenta
 

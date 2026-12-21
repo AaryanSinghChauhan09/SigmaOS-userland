@@ -20,8 +20,8 @@ _대부분의 에이전트 하네스는 이미지를 붙여넣을 때는 `Ctrl +
 
 클립보드 히스토리는 SigmaOS shell에서 제공하며 텍스트와 이미지 모두에서 작동합니다. `Super + Ctrl + V`로 실행하고 Return으로 항목을 선택하면, 이전에 있던 앱에 바로 붙여넣어집니다. 클립보드에 복사만 하려면 `Shift + Return`을, 열려면 `Alt + Return`을, 히스토리에서 제거하려면 `Delete`를, 전체 히스토리를 지우려면 `Shift + Delete`를 사용하세요.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 타이핑을 시작하기만 하면 히스토리를 검색할 수도 있습니다:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

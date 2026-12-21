@@ -6,11 +6,11 @@ Hetktõmmise käivitamiseks ja taastamiseks vali see Limine alglaadurist. Alglaa
 
 Sellel ekraanil vali kuupäeva ja versiooni põhjal hetktõmmis, millesse soovid käivituda. Hetktõmmise tegemise ajal kehtinud SigmaOS versiooni näed vasakus allnurgas.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Kui oled sisse jõudnud, ilmub teade, mis annab sulle teada, et oled käivitatavas hetktõmmises, ja sellel klõpsates käivitub taastamisprotsess. Teise võimalusena saad kasutada käsku `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 See taastab sinu juurfailisüsteemi, kuid mitte sinu `/home`. Nii et see sobib katkise süsteemivärskenduse tagasipööramiseks, kuid mitte kadunud isiklike failide taastamiseks.
 

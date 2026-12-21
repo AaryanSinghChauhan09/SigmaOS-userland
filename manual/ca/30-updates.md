@@ -6,7 +6,7 @@ SigmaOS mateix s'instal·la com a paquets pacman normals des del [Repositori de 
 
 Quan es publiquin noves versions, apareixerà una icona de fletxa circular a la dreta del teu rellotge. Fes-hi clic i s'iniciarà el procés d'actualització.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Quatre canals
 
@@ -38,6 +38,6 @@ Si ja coneixes Arch, potser tindràs la temptació d'executar simplement `pacman
 
 Si mai tens un problema després de fer una actualització, pots revertir el teu sistema a la instantània presa abans de l'actualització. Només cal que reiniciïs i triïs la instantània al menú de càrrega d'arrencada d'abans que comencessis l'actualització.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Si d'alguna manera els teus fitxers de configuració s'han corromput, també pots fer una reinstal·lació d'SigmaOS utilitzant `sigmaos reinstall` al terminal. Això reinstal·larà tots els paquets per defecte d'SigmaOS, et posarà a stable (edge a Apple Silicon) i rebaixarà qualsevol paquet que sigui massa nou, i restablirà tots els fitxers de configuració. Tingues en compte que, en fer això, se sobreescriuran tots els canvis de configuració d'usuari que hagis fet als valors per defecte d'SigmaOS!

@@ -6,7 +6,7 @@ Paspauskite `Super + Ctrl + PrtScr`, kad pasirinktumėte ekrano sritį tekstui i
 
 Tai labai naudinga norint paimti adresus iš paveikslėlių poraščių ar telefono numerius, įterptus į svetainių antraštes.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktavimas
 

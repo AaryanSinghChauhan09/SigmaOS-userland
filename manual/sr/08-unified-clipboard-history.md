@@ -20,8 +20,8 @@ _Имајте на уму да ће већина окружења за аген�
 
 Историју клипборда обезбеђује SigmaOS shell и ради и за текст и за слике. Покрећете је помоћу `Super + Ctrl + V` и бирате унос тастером return, чиме га лепите право у апликацију у којој сте били. Користите `Shift + Return` да га само копирате у клипборд, `Alt + Return` да га отворите, `Delete` да га уклоните из историје, а `Shift + Delete` да обришете целу историју.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Историју можете и да претражујете тако што једноставно почнете да куцате:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

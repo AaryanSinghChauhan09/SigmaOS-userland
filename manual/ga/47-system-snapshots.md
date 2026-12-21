@@ -6,11 +6,11 @@ Chun seatán a thosú agus a athchóiriú, roghnaíonn tú é ón lódálaí tos
 
 Ón scáileán sin, roghnaigh an seatán ar mhaith leat tosú isteach ann bunaithe ar an dáta agus ar an leagan. Is féidir leagan SigmaOS ag am an tseatáin a fheiceáil sa chúinne íochtair ar chlé.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Nuair a shroicheann tú an taobh istigh, preabfaidh fógra aníos ag cur in iúl duit go bhfuil tú i seatán intosaithe agus, má chliceálann tú air, cuirfidh sé tús leis an bpróiseas athchóirithe. Nó is féidir leat `sigmaos-snapshot restore` a úsáid.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Déanfaidh sé seo do chóras comhad fréimhe a athchóiriú, ach ní dhéanfaidh sé do `/home`. Mar sin oibríonn sé chun nuashonrú córais briste a chur ar ais, ach ní chun comhaid phearsanta caillte a aisghabháil.
 

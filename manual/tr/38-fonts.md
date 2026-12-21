@@ -2,7 +2,7 @@
 
 SigmaOS varsayılan olarak hem terminal hem de sistem yazı tipi olarak JetBrainsMono Nerd Font kullanır.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Bunu SigmaOS menüsündeki (`Super + Space`) _Görünüm > Yazı Tipi_ menüsünden değiştirebilirsiniz. Bu, tek aralıklı yazı tipini her yerde ayarlar: terminalde, çubukta ve onu isteyen diğer her şeyde.
 

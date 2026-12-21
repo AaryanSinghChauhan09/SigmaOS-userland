@@ -8,28 +8,28 @@ SigmaOS vari instalēt vienā nodalījumā līdzās Windows vai citām instalāc
 
 Lai instalētu līdzās Windows, sākuma izvēlnē ieraksti `disk management` un atlasī opciju **Izveidot un formatēt cietā diska nodalījumus**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Atrodi atbilstošo nodalījumu, noklikšķini uz tā ar peles labo pogu un izvēlies **Samazināt sējumu**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Ievadi apjomu, par kādu vēlies samazināt sējumu. Ņem vērā, ka tas būs tavas nākamās SigmaOS instalācijas lielums, ieskaitot sāknēšanas nodalījumu.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Kad būsi pabeidzis, vajadzētu redzēt kaut ko līdzīgu šim, kur 50GB sadaļa šajā piemērā ir vieta, kur instalēsim SigmaOS.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS instalēšana
 
 SigmaOS instalēšanas process faktiski ir tāds pats kā parasti. Kad būsi atlasījis disku, tev tiks piedāvāta opcija **Instalēšana brīvajā vietā**. Atlasī šo opciju, lai neizdzēstu visu disku.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Apstiprini, ka viss izskatās labi, un gaidi, līdz instalēšana pabeigsies kā parasti. Šeit vari arī izvēlēties instalēt bez šifrēšanas (nav ieteicams), tāpat kā instalējot visā diskā.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Citu instalāciju pievienošana sāknēšanas ielādētājam
 
@@ -41,7 +41,7 @@ Lai pievienotu citas operētājsistēmas, palaid `limine-scan` un seko norādēm
 
 Svarīgi ņemt vērā, ka šī instalēšanas metode nav saderīga ar Bitlocker, jo tas šifrē visu disku, nevis tikai nodalījumu. Ja redzi kļūdu, kas norāda, ka Bitlocker ir iespējots, sāknē Windows, dodies uz **Iestatījumi -> Konfidencialitāte un drošība -> Ierīces šifrēšana** un izslēdz Bitlocker. Diska atšifrēšana var aizņemt kādu laiku.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows pārinstalēšana
 

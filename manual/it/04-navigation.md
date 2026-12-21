@@ -4,17 +4,17 @@ Tutto in SigmaOS avviene tramite la tastiera — _TUTTO!_ Quando il sistema si a
 
 Ma il menu di SigmaOS non è nemmeno pensato per essere il modo principale di utilizzare il sistema per la maggior parte del tempo. Possiamo essere ancora più veloci! Tutte le applicazioni più importanti sono associate direttamente a singoli tasti di scelta rapida. Avvii il terminale con `Super + Return` e un browser con `Super + Shift + Return`. Prova a fare l'una e poi l'altra cosa, e vedrai la magia dell'affiancamento di Hyprland in azione:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Poi puoi premere `Super + J` per impilarle una sopra l'altra invece che affiancate:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Premi di nuovo `Super + J` per riportarle nelle posizioni affiancate. Poi prova `Super + Shift + Arrow Right` mentre sei nel browser per scambiare le finestre.
 
 Ora prova `Super + Shift + T` per avviare il monitor Activity. Apparirà come finestra fluttuante. Puoi affiancarla usando `Super + T` (e premi di nuovo quel tasto per renderla di nuovo fluttuante). Ora premi `Super + Shift + F` per aprire il file manager. Avrai una bella configurazione a quattro:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Naviga tra le finestre per attivare quella desiderata con `Super + Arrow`. Questo sposterà il focus e porterà il cursore al centro della nuova applicazione. Al bordo di uno schermo, continua verso il monitor su quel lato.
 
@@ -32,13 +32,13 @@ Puoi anche passare a schermo intero con `Super + F` o persino solo a larghezza i
 
 Il layout predefinito di SigmaOS si chiama dwindle. Mantiene tutte le finestre che apri su un singolo workspace visibili in ogni momento, anche se deve ridurle.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Ma puoi anche scegliere di trasformare un workspace nel layout scrolling, in cui le finestre sono allineate affiancate, oltre il bordo visibile dello schermo. Trasformi un singolo workspace in questo layout tramite `Super + L`.
 
 Premendo di nuovo `Super + L` il workspace diventa fluttuante, in cui le finestre si sovrappongono liberamente e le posizioni tu stesso, e una terza pressione lo riporta a dwindle. `Super + Alt + L` li scorre nell'altro verso. Una finestra che è comunque fluttuante — una che hai estratto con `Super + T`, o un'app che si apre sempre come fluttuante — resta fluttuante quando il workspace torna all'affiancamento. La barra superiore contrassegna il workspace su cui ti trovi con il suo layout: un quadrato per dwindle, un cerchio per scrolling e un triangolo per fluttuante. Anche facendo clic su quel contrassegno si scorre il layout, e lo stesso fa il tasto display sui portatili che ne hanno uno.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 La scelta è per workspace, ed è persistente. Quindi puoi mantenere il workspace 1 su dwindle per la navigazione e il workspace 2 su scrolling per il codice, e torneranno così dopo un riavvio.
 
@@ -70,7 +70,7 @@ Puoi spostare una finestra fuori dal raggruppamento con `Super + Alt + G` o smon
 
 Puoi estrarre una finestra dalla sua assegnazione al workspace con `Super + O`. Questo la bloccherà come finestra fluttuante che ti segue su qualsiasi workspace tu vada. Perfetto per i lettori video e simili.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Workspace scratchpad
 

@@ -18,13 +18,13 @@ Utišavanje obavijesti zadržava ih, osim SigmaOSjevih vlastitih potvrda, hitnih
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Vrijeme
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Lokacija se određuje prema vašoj IP adresi, što je obično dovoljno točno, ali ne uvijek. Možete je precizirati pomoću `sigmaos weather location --set Malibu` ili biti posve precizni dodavanjem koordinata: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Pokrenite `sigmaos weather location` samostalno da vidite gdje misli da se nalazite, a `--clear` da se vratite na automatsko otkrivanje.
 
@@ -32,4 +32,4 @@ Lokacija se određuje prema vašoj IP adresi, što je obično dovoljno točno, a
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

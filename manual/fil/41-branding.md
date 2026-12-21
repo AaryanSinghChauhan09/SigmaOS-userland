@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Pagkatapos ay ilapat ang setup gamit ang `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, na magbibigay din sa SDDM login screen ng parehong mga kulay at logo. Kung gusto mong ibalik sa dati, magagamit mo ang `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Screensaver
 
 Mababago mo ang logo na ginagamit para sa screensaver sa ilalim ng _Hitsura > Branding > Screensaver_. ASCII logo ito, kaya maaari mong i-edit nang direkta ang teksto, pero maaari ka ring magbigay dito ng png o svg image, at iko-convert namin iyon sa ASCII. Mukha itong talagang astig.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 May tatlong entry sa menu na iyon:
 
@@ -32,7 +32,7 @@ Ang parehong tatlong opsyon ay nasa ilalim ng _Hitsura > Branding > About_ para 
 
 Habang nakabukas ang window, isang banda ng maliwanag na puting liwanag ang tumatawid nang nakahilig sa art bawat ilang segundo at pagkatapos ay iiwan itong muli nang nakatigil. Makukuha rin ito ng sarili mong art, basta isang column lang ang lapad ng bawat character dito — lahat ng ginagawa ng _Itakda Mula sa Larawan_ ay ganoon. Mananatiling nakatigil sa halip ang art na gawa sa emoji o double-width na mga character, at ganoon din ang screen kung magpapanatili ka ng sarili mong fastfetch config: ang nakatigil na logo sa mga kasong iyon ay ang animation na umiiwas sa halip na nabibigo, dahil ang pag-slide ng kislap sa mga ito ay maglalagay sa natitirang bahagi ng linya sa maling lugar.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Pag-convert ng mga larawan nang mag-isa
 

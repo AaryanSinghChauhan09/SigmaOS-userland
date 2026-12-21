@@ -59,6 +59,6 @@ Może się to zdarzyć z 2 powodów:
 
 Aby pojawił się rozbudowany monit zatwierdzenia, opcja Settings > Advanced > Use Hardware Acceleration musi być włączona. _Uwaga: wymaga to ponownego uruchomienia komputera, aby zaczęło działać._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Albo jeśli nie uruchomiłeś 1Password od czasu uruchomienia komputera, monit się nie pojawi.

@@ -20,8 +20,8 @@ Usa `Super + A` y luego `Super + C` para copiar todo lo que haya en un campo de 
 
 El historial del portapapeles lo proporciona el shell de SigmaOS y funciona tanto para texto como para imágenes. Lo activas con `Super + Ctrl + V` y seleccionas la entrada con Return, lo que la pega directamente en la app en la que estabas. Usa `Shift + Return` para solo copiarla al portapapeles, `Alt + Return` para abrirla, `Delete` para quitarla del historial y `Shift + Delete` para borrar todo el historial.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 También puedes buscar en el historial con solo empezar a escribir:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

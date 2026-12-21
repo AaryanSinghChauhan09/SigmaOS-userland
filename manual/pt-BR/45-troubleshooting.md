@@ -59,6 +59,6 @@ Isso pode acontecer por 2 motivos:
 
 Para o prompt de aprovação completo aparecer, Settings > Advanced > Use Hardware Acceleration precisa estar ativado. _Nota: Isso requer uma reinicialização para começar a funcionar._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Ou, se você não abriu o 1Password desde que ligou o computador, o prompt não vai aparecer.

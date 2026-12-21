@@ -59,6 +59,6 @@ Asta se poate întâmpla din 2 motive:
 
 Pentru ca mesajul complet de aprobare să apară, Settings > Advanced > Use Hardware Acceleration trebuie să fie activat. _Notă: Asta necesită o repornire ca să înceapă să funcționeze._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Sau, dacă nu ai lansat 1Password de când ai pornit sistemul, mesajul nu va apărea.

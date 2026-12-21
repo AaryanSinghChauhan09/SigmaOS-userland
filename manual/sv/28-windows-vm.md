@@ -6,7 +6,7 @@ Din maskin behöver KVM-virtualisering för detta, vilket de flesta har — men 
 
 Installationsprogrammet frågar hur mycket RAM, hur många CPU-kärnor och hur mycket disk du vill ge den (64GB eller mer är det rimliga minimumet), och därefter efter ett användarnamn och lösenord för Windows. Lämna dem tomma så får du `docker` / `admin`. Nedladdningen tar en stund — 10-15 minuter är normalt — och du kan följa förloppet i webbläsaren på `http://127.0.0.1:8006`. Webbläsaren frågar efter samma användarnamn och lösenord innan den öppnar konsolen.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Att använda den
 

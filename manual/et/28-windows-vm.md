@@ -6,7 +6,7 @@ Sinu masin vajab selleks KVM virtualiseerimist, mida enamik masinaid toetab — 
 
 Paigaldaja küsib, kui palju RAM-i, mitu CPU tuuma ja kui palju kettaruumi üle anda (64GB või rohkem on mõistlik alampiir), seejärel Windowsi kasutajanime ja parooli. Jäta need tühjaks ja saad `docker` / `admin`. Allalaadimine võtab aega — 10-15 minutit on normaalne — ja saad edenemist jälgida brauseris aadressil `http://127.0.0.1:8006`. Brauser küsib enne konsooli avamist sama kasutajanime ja parooli.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Kasutamine
 

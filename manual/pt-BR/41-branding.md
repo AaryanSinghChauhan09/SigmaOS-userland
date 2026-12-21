@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Depois aplique a configuração com `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, que também dará à tela de login do SDDM as mesmas cores e o mesmo logo. Se quiser reverter, você pode usar `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Protetor de tela
 
 Você pode alterar o logo usado no protetor de tela em _Aparência > Branding > Protetor de tela_. É um logo em ASCII, então você pode editar o texto diretamente, mas também pode passar uma imagem png ou svg, e nós converteremos isso para ASCII. Fica bem legal.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Há três entradas nesse menu:
 
@@ -32,7 +32,7 @@ As mesmas três opções estão em _Aparência > Branding > Sobre_ para a tela _
 
 Enquanto a janela estiver aberta, uma faixa de luz branca intensa atravessa a arte inclinada a cada poucos segundos e depois a deixa imóvel de novo. Sua própria arte também recebe esse efeito, desde que cada caractere nela tenha uma coluna de largura — tudo o que _Definir a partir de uma imagem_ produz tem. Arte feita com emoji ou caracteres de largura dupla fica parada, e a tela também fica se você mantiver uma configuração do fastfetch própria: um logo parado nesses casos é a animação saindo do caminho em vez de falhando, já que deslizar um brilho sobre eles colocaria o restante da linha no lugar errado.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Convertendo imagens por conta própria
 

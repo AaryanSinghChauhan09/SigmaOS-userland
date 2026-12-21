@@ -4,17 +4,17 @@ Kõik SigmaOS's toimub klaviatuuri kaudu — _KÕIK!_ Kui süsteem esimest korda
 
 Kuid SigmaOS menüü ei ole isegi mõeldud enamiku ajast süsteemi peamiseks juhtimisviisiks. Me saame sellest kiiremini! Kõik kõige olulisemad rakendused on seotud otse üksikute kiirklahvidega. Terminali käivitad klahvidega `Super + Return` ja brauseri klahvidega `Super + Shift + Return`. Proovi teha üht kohe teise järel ja näed Hyprlandi paanpaigutuse võlu tegevuses:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Seejärel saad vajutada `Super + J`, et laduda need kõrvuti seismise asemel üksteise peale:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Vajuta uuesti `Super + J`, et viia need tagasi kõrvuti asenditesse. Seejärel proovi brauseris olles `Super + Shift + Arrow Right`, et aknad omavahel vahetada.
 
 Nüüd proovi `Super + Shift + T`, et käivitada Activity monitor. See ilmub ujuva aknana. Saad selle paanpaigutada klahvidega `Super + T` (ja vajuta seda uuesti, et muuta see jälle ujuvaks). Nüüd vajuta `Super + Shift + F`, et avada failihaldur. Sul on korralik nelja aknaga paigutus:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Sa navigeerid akna vahel, mida soovid aktiivseks muuta, klahvidega `Super + Arrow`. See vahetab fookust ja liigutab kursori uue rakenduse keskele. Ekraani serval liigub see edasi sellel poolel olevale monitorile.
 
@@ -32,13 +32,13 @@ Saad minna ka täisekraanile klahvidega `Super + F` või isegi ainult täislaius
 
 SigmaOS vaikepaigutust nimetatakse dwindle'iks. See hoiab kõiki aknaid, mille avad ühel tööruumil, kogu aeg nähtaval, isegi kui see peab neid selleks väiksemaks kahandama.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Kuid saad valida ka tööruumi muutmise kerivaks paigutuseks, kus aknad on rivistatud kõrvuti, väljapoole ekraani nähtavat serva. Ühe tööruumi muudad sellesse paigutusse klahvidega `Super + L`.
 
 `Super + L` uuesti vajutamine muudab tööruumi ujuvaks, kus aknad kattuvad vabalt ja paigutad need ise, ning kolmas vajutus viib selle tagasi dwindle'i. `Super + Alt + L` käib need läbi teistpidi. Aken, mis ujub niikuinii — selline, mille tõstsid välja `Super + T` abil, või rakendus, mis avaneb alati ujuvana — jääb ujuvaks, kui tööruum läheb tagasi paanpaigutusse. Ülemine riba märgib tööruumi, millel sa oled, selle paigutusega: ruut dwindle'i jaoks, ring keriva jaoks ja kolmnurk ujuva jaoks. Selle märgi klõpsamine vahetab ka paigutust läbi ning sama teeb ekraaniklahv sülearvutitel, millel see on.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Valik kehtib tööruumide kaupa ja see jääb püsima. Nii saad hoida tööruumi 1 dwindle'il sirvimiseks ja tööruumi 2 kerival koodi jaoks ning need tulevad pärast taaskäivitust samamoodi tagasi.
 
@@ -70,7 +70,7 @@ Saad akna rühmitusest välja liigutada klahvidega `Super + Alt + G` või kogu r
 
 Saad akna selle tööruumi paigutusest välja tõsta klahvidega `Super + O`. See kinnitab selle ujuva aknana, mis järgneb sulle, ükskõik millisele tööruumile sa lähed. Suurepärane videopleieritele ja muule sarnasele.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-tööruum
 

@@ -22,18 +22,18 @@ Comme Tmux est programmable, nous pouvons utiliser des fonctions pour créer des
 
 Ainsi, `tdl c` démarrerait ceci (ou simplement `ic`) :
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Vous pouvez aussi démarrer un deuxième agent avec `tdl c cx` (opencode + claude) (ou simplement `icx`) :
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Il y a aussi `tds`, qui démarre un carré en quatre parties avec l'éditeur en haut à gauche, un surveillant de diff en direct en haut à droite, un terminal en bas à gauche, et opencode en bas à droite.
 
 Vous pouvez aussi démarrer cette configuration de disposition pour chaque sous-répertoire du répertoire courant avec `tdlm [agent]`, puis naviguer avec `alt + 1/2/3/4/5/...` :
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Enfin, vous pouvez démarrer un essaim d'agents avec `tsl [panes] [command]`. Ainsi, `tsl 4 c` vous donnera une grille en quatre parties d'agents opencode :
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

@@ -8,28 +8,28 @@ Selle paigaldusmeetodiga kaasneb partitsioonile vaikimisi endiselt LUKS-krüptim
 
 Windowsi kõrvale paigaldamiseks kirjuta menüüs Start `disk management` ja vali suvand **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Leia sobiv partitsioon, tee sellel paremklõps ja vali **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Sisesta maht, mille võrra soovid köidet kahandada. Pane tähele, et see saab olema sinu tulevase SigmaOS paigalduse suurus koos alglaadimispartitsiooniga.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Kui oled valmis, peaksid nägema midagi sellist, kus 50GB suurune osa on see, kuhu me selles näites SigmaOS paigaldame.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS paigaldamine
 
 SigmaOS paigaldusprotsess on tegelikult sama mis tavaliselt. Pärast ketta valimist antakse sulle suvand **Free space install**. Vali see suvand, et vältida kogu ketta tühjendamist.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Veendu, et kõik näeb hea välja, ja oota nagu tavaliselt, kuni paigaldamine lõpeb. Siin saad samuti valida krüptimata paigaldamise (ei ole soovitatav), nagu täisketta paigalduse puhulgi.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Muude paigalduste lisamine alglaadurisse
 
@@ -41,7 +41,7 @@ Muude operatsioonisüsteemide lisamiseks käivita `limine-scan` ja järgi juhise
 
 Oluline on märkida, et see paigaldusmeetod ei ühildu Bitlockeriga, kuna see krüptib kogu ketta, mitte ainult partitsiooni. Kui näed veateadet, et Bitlocker on lubatud, käivita Windows, mine **Settings -> Privacy & Security -> Device encryption** ja lülita Bitlocker välja. Ketta dekrüptimine võib võtta aega.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windowsi uuesti paigaldamine
 

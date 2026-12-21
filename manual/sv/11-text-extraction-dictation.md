@@ -6,7 +6,7 @@ Tryck på `Super + Ctrl + PrtScr` för att välja ett område på skärmen för 
 
 Det här är väldigt användbart för att fånga upp adresser ur bildsidfötter eller telefonnummer inbäddade i rubriker på webbplatser.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktering
 

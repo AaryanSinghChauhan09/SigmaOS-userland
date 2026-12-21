@@ -22,18 +22,18 @@ Koska Tmux on ohjelmoitava, voimme käyttää funktioita asetteluiden luomiseen.
 
 Joten `tdl c` käynnistäisi tämän (tai vain `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Voit myös käynnistää toisen agentin yhdistelmällä `tdl c cx` (opencode + claude) (tai vain `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 On myös `tds`, joka käynnistää neliosaisen neliön, jossa editori on vasemmalla ylhäällä, reaaliaikainen diff-valvoja oikealla ylhäällä, pääte vasemmalla alhaalla ja opencode oikealla alhaalla.
 
 Voit myös käynnistää tämän asettelumäärityksen jokaiselle nykyisen hakemiston alihakemistolle komennolla `tdlm [agent]` ja sitten navigoida näppäinyhdistelmillä `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Lopuksi voit käynnistää agenttiparven komennolla `tsl [panes] [command]`. Joten `tsl 4 c` antaa sinulle neliosaisen ruudukon opencode-agentteja:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

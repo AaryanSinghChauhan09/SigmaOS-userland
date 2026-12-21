@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Pēc tam lietojiet iestatījumu ar `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, kas arī SDDM pieteikšanās ekrānam piešķirs tās pašas krāsas un logotipu. Ja vēlaties atsaukt izmaiņas, varat izmantot `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Ekrānsaudzētājs
 
 Ekrānsaudzētājam izmantoto logotipu varat mainīt sadaļā _Izskats > Zīmols > Ekrānsaudzētājs_. Tas ir ASCII logotips, tāpēc varat rediģēt tekstu tieši, bet varat arī iedot tam png vai svg attēlu, un mēs to pārveidosim par ASCII. Izskatās diezgan forši.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Tajā izvēlnē ir trīs ieraksti:
 
@@ -32,7 +32,7 @@ Tās pašas trīs iespējas sadaļā _Izskats > Zīmols > Par_ ir paredzētas _P
 
 Kamēr logs ir atvērts, ik pēc dažām sekundēm pāri mākslai pārslīd spilgti baltas gaismas josla un pēc tam atkal atstāj to nekustīgu. Arī jūsu pašu māksla to iegūst, ja vien katra rakstzīme tajā ir vienas kolonnas platumā — viss, ko rada _Iestatīt no attēla_, tāds ir. Māksla, kas veidota no emoji vai dubulta platuma rakstzīmēm, tā vietā paliek nekustīga, un tāpat paliek ekrāns, ja paturat savu fastfetch konfigurāciju: nekustīgs logotips šajos gadījumos nozīmē, ka animācija apzināti netraucē, nevis ka tā ir izgāzusies, jo atspīduma pārslīdēšana pāri tiem novietotu pārējo rindas daļu nepareizā vietā.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Attēlu konvertēšana pašam
 

@@ -18,13 +18,13 @@ At slå notifikationer fra holder dem tilbage, undtagen SigmaOSs egne bekræftel
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Vejr
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Placeringen registreres ud fra din IP-adresse, hvilket normalt er tæt nok på, men ikke altid. Du kan fastlåse den med `sigmaos weather location --set Malibu`, eller være præcis ved at tilføje koordinater: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Kør `sigmaos weather location` alene for at se, hvor den tror, du er, og `--clear` for at gå tilbage til automatisk registrering.
 
@@ -32,4 +32,4 @@ Placeringen registreres ud fra din IP-adresse, hvilket normalt er tæt nok på, 
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

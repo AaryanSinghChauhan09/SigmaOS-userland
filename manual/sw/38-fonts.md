@@ -2,7 +2,7 @@
 
 SigmaOS hutumia JetBrainsMono Nerd Font kama fonti ya terminali na ya mfumo kwa chaguo-msingi.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Unaweza kubadilisha hii kupitia menyu ya _Appearance > Font_ katika menyu ya SigmaOS (`Super + Space`). Hiyo huweka fonti ya monospace kila mahali: terminali, upau, na chochote kingine kinachoiomba.
 

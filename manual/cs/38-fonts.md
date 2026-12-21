@@ -2,7 +2,7 @@
 
 SigmaOS ve výchozím nastavení používá JetBrainsMono Nerd Font jako písmo terminálu i systému.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Změnit to můžete přes nabídku _Appearance > Font_ v nabídce SigmaOS (`Super + Space`). Tím nastavíte neproporcionální písmo všude: v terminálu, na liště a všude jinde, kde se na něj něco ptá.
 

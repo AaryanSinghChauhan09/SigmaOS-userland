@@ -14,7 +14,7 @@ Depois de o instalares, poderás iniciar o Steam com `Super + Space`.
 
 Repara que o Steam pode demorar 10-20 segundos a arrancar e não vai mostrar qualquer indicação visual de que está a carregar.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Para começares:
 
 Também podes dar a um jogo favorito a sua própria entrada no lançador de aplicações com _Install > Gaming > RetroArch Game Launcher_, que te permite escolher um núcleo e uma ROM e saltar diretamente para o jogo a partir do `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Instala a aplicação web Xbox Cloud Gaming selecionando _Install > Gaming > Xbo
 
 Se já tens Xbox Game Pass, esta é uma forma sólida de jogar Fortnite e outros títulos que não consegues correr nativamente no Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Instala o serviço de jogos na nuvem [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) selecionando _Install > Gaming > NVIDIA GeForce NOW_ no menu do SigmaOS (`Super + Space`). Outra excelente forma de jogar títulos que não estão disponíveis nativamente no Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Instala o Minecraft selecionando _Install > Gaming > Minecraft_ no menu do Sigma
 
 Tal como o Steam, repara que pode demorar algum tempo, depois de iniciares sessão ou de arrancares, até aparecer o ecrã seguinte, e não vais receber qualquer indicação enquanto estás à espera.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Comandos Xbox
 
@@ -70,7 +70,7 @@ Também podes transformar uma máquina SigmaOS na máquina anfitriã executando 
 
 Instala o [Battle.net](https://eu.shop.battle.net/en-us) selecionando _Install > Gaming > Battle.net_ no menu do SigmaOS (`Super + Space`). Isto dá-te títulos como Diablo, Starcraft e World of Warcraft como uma instalação autónoma a correr sob GE-Proton — sem precisares do Steam, do Lutris ou do Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Jogos Windows)
 

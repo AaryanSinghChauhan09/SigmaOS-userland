@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Погода
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Местоположение определяется по вашему IP-адресу, что обычно достаточно близко, но не всегда. Вы можете уточнить его с помощью `sigmaos weather location --set Malibu` или указать его точно, добавив координаты: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Запустите `sigmaos weather location` саму по себе, чтобы увидеть, где, по её мнению, вы находитесь, и `--clear` — чтобы вернуться к автоматическому определению.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -20,8 +20,8 @@ _שימו לב שרוב מעטפות הסוכנים ישתמשו ב-`Ctrl + V` �
 
 היסטוריית לוח הגזירים מסופקת על ידי מעטפת SigmaOS ועובדת גם עבור טקסט וגם עבור תמונות. מפעילים אותה באמצעות `Super + Ctrl + V` ובוחרים את הערך שלכם עם Return, מה שמדביק אותו ישירות לאפליקציה שהייתם בה. השתמשו ב-`Shift + Return` כדי רק להעתיק אותו ללוח הגזירים, ב-`Alt + Return` כדי לפתוח אותו, ב-`Delete` כדי להסיר אותו מההיסטוריה, וב-`Shift + Delete` כדי לנקות את כל ההיסטוריה.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 אפשר גם לחפש בהיסטוריה פשוט על ידי התחלת הקלדה:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

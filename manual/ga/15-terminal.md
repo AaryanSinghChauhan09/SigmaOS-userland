@@ -22,18 +22,18 @@ Tosaíonn `tdl [agent]` comhéadan cosúil le IDE trí-bhealach scoilte leis an 
 
 Mar sin thosódh `tdl c` é seo (nó díreach `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Is féidir leat an dara gníomhaire a thosú freisin le `tdl c cx` (opencode + claude) (nó díreach `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Tá `tds` ann freisin, a thosaíonn cearnóg ceithre-bhealach leis an eagarthóir ag barr ar chlé, faireoir diff beo ag barr ar dheis, teirminéal ag bun ar chlé, agus opencode ag bun ar dheis.
 
 Is féidir leat an chumraíocht leagan amach seo a thosú freisin do gach focheannlann san eolaire reatha le `tdlm [agent]`, ansin nascleanúint le `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Ar deireadh, is féidir leat saith gníomhairí a thosú le `tsl [panes] [command]`. Mar sin tabharfaidh `tsl 4 c` greille ceithre-bhealach de ghníomhairí opencode duit:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

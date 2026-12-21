@@ -22,18 +22,18 @@ Como o Tmux é programável, podemos usar funções para criar layouts. O SigmaO
 
 Então `tdl c` iniciaria isto (ou apenas `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Você também pode iniciar um segundo agente com `tdl c cx` (opencode + claude) (ou apenas `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Há também o `tds`, que inicia um quadrado de quatro partes com o editor no canto superior esquerdo, um observador de diff ao vivo no canto superior direito, um terminal no canto inferior esquerdo e o opencode no canto inferior direito.
 
 Você também pode iniciar essa configuração de layout para cada subdiretório no diretório atual usando `tdlm [agent]`, e depois navegar usando `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Por fim, você pode iniciar um enxame de agentes usando `tsl [panes] [command]`. Então `tsl 4 c` lhe dará uma grade de quatro agentes opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

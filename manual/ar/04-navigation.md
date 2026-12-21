@@ -4,17 +4,17 @@
 
 لكن قائمة SigmaOS ليست حتى الطريقة الرئيسية المقصودة لتشغيل النظام في معظم الوقت. يمكننا أن نصبح أسرع من ذلك! كل التطبيقات الأهم مربوطة مباشرة بمفاتيح اختصار فردية. تبدأ الطرفية بـ `Super + Return` والمتصفح بـ `Super + Shift + Return`. جرّب فعل أحدهما بعد الآخر، وسترى سحر التبليط في Hyprland أثناء العمل:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 يمكنك بعد ذلك الضغط على `Super + J` لتكديسهما فوق بعضهما بدلًا من جنبًا إلى جنب:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 اضغط على `Super + J` مرة أخرى لإعادتهما إلى موضعيهما جنبًا إلى جنب. ثم جرّب `Super + Shift + Arrow Right` أثناء وجودك في المتصفح لتبديل النوافذ.
 
 الآن جرّب `Super + Shift + T` لبدء مراقب النشاط. سيظهر ذلك كنافذة عائمة. يمكنك تبليطه باستخدام `Super + T` (واضغط عليه مرة أخرى لجعله عائمًا مرة أخرى). الآن اضغط على `Super + Shift + F` لفتح مدير الملفات. ستحصل على إعداد أنيق رباعي الاتجاهات:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 تتنقل بين النافذة التي تريد أن تكون نشطة باستخدام `Super + Arrow`. سيؤدي ذلك إلى تبديل التركيز ونقل المؤشر إلى وسط التطبيق الجديد. عند حافة شاشة، ينتقل إلى الشاشة الموجودة على ذلك الجانب.
 
@@ -32,13 +32,13 @@
 
 يُسمى التخطيط الافتراضي في SigmaOS باسم dwindle. يُبقي كل النوافذ التي تفتحها على مساحة عمل واحدة مرئية في جميع الأوقات، حتى لو اضطر إلى تقليصها.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 لكن يمكنك أيضًا اختيار تحويل مساحة عمل إلى تخطيط التمرير حيث تصطف النوافذ جنبًا إلى جنب، خلف الحافة المرئية من الشاشة. تحوّل مساحة عمل واحدة إلى هذا التخطيط عبر `Super + L`.
 
 الضغط على `Super + L` مرة أخرى يجعل مساحة العمل عائمة، حيث تتراكب النوافذ بحرية وتضعها بنفسك، وضغطة ثالثة تعيدها إلى dwindle. يمر `Super + Alt + L` بها في الاتجاه الآخر. النافذة التي تطفو على أي حال — واحدة أخرجتها باستخدام `Super + T`، أو تطبيق يفتح دائمًا عائمًا — تبقى عائمة عندما تعود مساحة العمل إلى التبليط. يميّز الشريط العلوي مساحة العمل التي أنت عليها بتخطيطها: مربع لـ dwindle، ودائرة للتمرير، ومثلث للعائم. النقر على تلك العلامة يتنقل بين التخطيطات أيضًا، وكذلك يفعل مفتاح العرض على أجهزة الكمبيوتر المحمولة التي لديها واحد.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 الاختيار لكل مساحة عمل، ويثبت. لذا يمكنك إبقاء مساحة العمل 1 على dwindle للتصفح ومساحة العمل 2 على التمرير للبرمجة، وستعودان بتلك الطريقة بعد إعادة التشغيل.
 
@@ -70,7 +70,7 @@ hl.config({
 
 يمكنك إخراج نافذة من تخصيص مساحة عملها باستخدام `Super + O`. سيؤدي ذلك إلى تثبيتها كنافذة عائمة تتبعك في أي مساحة عمل تذهب إليها. رائع لمشغلات الفيديو وما شابه.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### مساحة عمل Scratchpad
 

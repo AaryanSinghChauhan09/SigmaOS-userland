@@ -14,7 +14,7 @@ Ko ga namestite, boste Steam lahko zagnali s `Super + Space`.
 
 Upoštevajte, da lahko zagon Steama traja 10-20 sekund in da ne bo nobenega vizualnega odziva, da se nalaga.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Za začetek:
 
 Najljubši igri lahko daste tudi lasten vnos v zaganjalniku aplikacij z _Namesti > Igranje iger > Zaganjalnik iger RetroArch_, ki vam omogoča, da izberete jedro in ROM ter skočite naravnost v igro iz `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Spletno aplikacijo Xbox Cloud Gaming namestite tako, da v meniju SigmaOS (`Super
 
 Če že imate Xbox Game Pass, je to zanesljiv način za igranje Fortnitea in drugih naslovov, ki jih na Linuxu ne morete poganjati izvorno.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Storitev za igranje iger v oblaku [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) namestite tako, da v meniju SigmaOS (`Super + Space`) izberete _Namesti > Igranje iger > NVIDIA GeForce NOW_. Še en odličen način za igranje naslovov, ki na Linuxu niso na voljo izvorno.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Minecraft namestite tako, da v meniju SigmaOS (`Super + Space`) izberete _Namest
 
 Tako kot pri Steamu upoštevajte, da lahko po prijavi ali zagonu traja nekaj časa, preden se prikaže naslednji zaslon, in da med čakanjem ne boste dobili nobenega odziva.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Krmilniki Xbox
 
@@ -70,7 +70,7 @@ Računalnik z SigmaOS lahko spremenite tudi v gostitelja, tako da zaženete `sig
 
 [Battle.net](https://eu.shop.battle.net/en-us) namestite tako, da v meniju SigmaOS (`Super + Space`) izberete _Namesti > Igranje iger > Battle.net_. To vam prinaša naslove, kot so Diablo, Starcraft in World of Warcraft, kot samostojno namestitev, ki teče pod GE-Proton — brez potrebe po Steamu, Lutrisu ali Heroicu.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (igre za Windows)
 

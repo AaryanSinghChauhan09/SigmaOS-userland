@@ -8,28 +8,28 @@ Phương pháp cài đặt này vẫn đi kèm mã hóa LUKS cho phân vùng the
 
 Để cài đặt cùng với Windows, nhập `disk management` trong menu Start và chọn tùy chọn **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Tìm phân vùng phù hợp, nhấp chuột phải và chọn **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Nhập dung lượng bạn muốn thu nhỏ phân vùng. Lưu ý rằng đây sẽ là kích thước của bản cài đặt SigmaOS trong tương lai của bạn, bao gồm cả phân vùng khởi động.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Khi hoàn tất, bạn sẽ thấy một cái gì đó như thế này, trong đó phần 50GB là nơi chúng ta sẽ cài đặt SigmaOS trong ví dụ này.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Cài đặt SigmaOS
 
 Quá trình cài đặt SigmaOS về cơ bản giống như bình thường. Sau khi bạn chọn ổ đĩa, bạn sẽ được cung cấp tùy chọn **Free space install**. Chọn tùy chọn đó để tránh xóa toàn bộ ổ đĩa.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Xác nhận mọi thứ trông ổn và chờ cài đặt hoàn tất như bình thường. Đây cũng là nơi bạn có thể chọn cài đặt không mã hóa (không khuyến nghị) giống như khi cài đặt toàn bộ ổ đĩa.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Thêm các bản cài đặt khác vào Bootloader
 
@@ -41,7 +41,7 @@ Khi bạn hoàn tất cài đặt SigmaOS, bạn sẽ nhận thấy bootloader L
 
 Điều quan trọng cần lưu ý là phương pháp cài đặt này không tương thích với Bitlocker vì nó mã hóa toàn bộ ổ đĩa, không chỉ phân vùng. Nếu bạn gặp lỗi cho biết Bitlocker đã được bật, hãy khởi động vào Windows, đi tới **Settings -> Privacy & Security -> Device encryption** và tắt Bitlocker. Có thể mất một thời gian để giải mã ổ đĩa.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Cài đặt lại Windows
 

@@ -6,11 +6,11 @@ Da biste pokrenuli i vratili snimku, odabirete je iz Limine boot loadera. Izborn
 
 Na tom zaslonu odaberite snimku koju želite pokrenuti na temelju datuma i verzije. Verziju SigmaOSja u trenutku izrade snimke možete vidjeti u donjem lijevom kutu.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Kada uđete unutra, pojavit će se obavijest koja vas obavještava da ste u snimci koju je moguće pokrenuti i, ako kliknete na nju, pokrenut će postupak vraćanja. Alternativno, možete upotrijebiti `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Ovo će vratiti vaš korijenski datotečni sustav, ali ne i vaš `/home`. Dakle radi za poništavanje pokvarenog ažuriranja sustava, ali ne i za oporavak izgubljenih osobnih datoteka.
 

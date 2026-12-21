@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Kemudian gunakan persediaan itu dengan `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, yang juga akan memberikan skrin log masuk SDDM warna dan logo yang sama. Jika anda mahu mengembalikannya, anda boleh menggunakan `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Pelindung skrin
 
 Anda boleh menukar logo yang digunakan untuk pelindung skrin di bawah _Appearance > Branding > Screensaver_. Ia ialah logo ASCII, jadi anda boleh menyunting teks secara langsung, tetapi anda juga boleh memberikannya imej png atau svg, dan kami akan menukarnya kepada ASCII. Ia kelihatan agak menarik.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Terdapat tiga entri dalam menu itu:
 
@@ -32,7 +32,7 @@ Tiga pilihan yang sama terdapat di bawah _Appearance > Branding > About_ untuk s
 
 Semasa tetingkap itu terbuka, jalur cahaya putih terang melintasi seni itu setiap beberapa saat dan kemudian membiarkannya diam semula. Seni anda sendiri juga mendapatnya, selagi setiap aksara di dalamnya selebar satu lajur — apa sahaja yang dihasilkan oleh _Tetapkan Daripada Imej_ memang begitu. Seni yang dibina daripada emoji atau aksara dwi-lebar kekal diam sebaliknya, dan begitu juga skrin jika anda mengekalkan konfigurasi fastfetch anda sendiri: logo yang diam dalam kes-kes tersebut ialah animasi yang mengelak daripada mengganggu dan bukannya gagal, kerana meluncurkan kilauan melintasinya akan meletakkan baki baris di tempat yang salah.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Menukar imej sendiri
 

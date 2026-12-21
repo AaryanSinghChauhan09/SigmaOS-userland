@@ -6,11 +6,11 @@
 
 מהמסך הזה, בחרו את תמונת המצב שאליה תרצו לאתחל לפי התאריך והגרסה. את גרסת SigmaOS בזמן תמונת המצב אפשר לראות בפינה השמאלית התחתונה.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 כשתגיעו פנימה, תופיע התראה שתודיע לכם שאתם נמצאים בתמונת מצב הניתנת לאתחול, ואם תלחצו עליה, היא תתחיל את תהליך השחזור. לחלופין, תוכלו להשתמש ב-`sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 פעולה זו תשחזר את מערכת הקבצים של ה-root שלכם, אבל לא את `/home` שלכם. כך שהיא מתאימה לביטול עדכון מערכת שבור, אבל לא לשחזור קבצים אישיים שאבדו.
 

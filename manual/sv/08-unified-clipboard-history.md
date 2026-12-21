@@ -20,8 +20,8 @@ Använd `Super + A` och sedan `Super + C` för att kopiera allt i ett fokuserat 
 
 Urklippshistoriken tillhandahålls av SigmaOS-skalet och fungerar för både text och bilder. Du öppnar den med `Super + Ctrl + V` och väljer din post med retur, vilket klistrar in den direkt i appen du var i. Använd `Shift + Return` för att bara kopiera den till urklippet, `Alt + Return` för att öppna den, `Delete` för att ta bort den från historiken och `Shift + Delete` för att rensa hela historiken.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Du kan också söka i historiken genom att bara börja skriva:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

@@ -2,7 +2,7 @@
 
 SigmaOS はデフォルトで、ターミナルフォントとしてもシステムフォントとしても JetBrainsMono Nerd Font を使用します。
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 これは SigmaOS メニュー（`Super + Space`）の _外観 > フォント_ メニューから変更できます。それにより、等幅フォントがあらゆる場所で設定されます。ターミナル、バー、その他それを要求するすべてのものです。
 

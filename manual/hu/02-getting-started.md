@@ -10,11 +10,11 @@ _Ki kell kapcsolnod a Secure Bootot és/vagy a TPM-et a BIOS-ban. Ki kell kapcso
 
 Ezután válaszolj a konfigurációs kérdésekre, és erősítsd meg őket így:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Ezután válassz ki egy meghajtót a telepítéshez, dőlj hátra, és nézd a telepítés műsorát. A leggyorsabb modern gépeken egy perc alatt megvan, de még egy régebbi számítógépen sem tarthat tovább 5 percnél.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Most már készen állsz az SigmaOS-ra!
 

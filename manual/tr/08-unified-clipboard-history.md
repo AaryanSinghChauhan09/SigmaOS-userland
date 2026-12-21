@@ -20,8 +20,8 @@ Odaklanmış bir metin alanındaki veya `Ctrl + A` kısayolunu destekleyen başk
 
 Pano geçmişi SigmaOS shell tarafından sağlanır ve hem metin hem de görseller için çalışır. `Super + Ctrl + V` ile tetiklersiniz ve return ile girişinizi seçersiniz; bu da onu doğrudan içinde bulunduğunuz uygulamaya yapıştırır. Yalnızca panoya kopyalamak için `Shift + Return`, açmak için `Alt + Return`, geçmişten kaldırmak için `Delete` ve tüm geçmişi temizlemek için `Shift + Delete` kullanın.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Yazmaya başlayarak geçmişte arama da yapabilirsiniz:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

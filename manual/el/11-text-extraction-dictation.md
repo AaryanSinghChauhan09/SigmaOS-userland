@@ -6,7 +6,7 @@
 
 Αυτό είναι πολύ χρήσιμο για να αρπάζεις διευθύνσεις από υποσέλιδα εικόνων ή αριθμούς τηλεφώνου ενσωματωμένους σε επικεφαλίδες ιστοσελίδων.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Υπαγόρευση
 

@@ -6,7 +6,7 @@ Makineniz bunun için KVM sanallaştırmasına ihtiyaç duyuyor; çoğu makinede
 
 Kurulum programı ne kadar RAM, kaç CPU çekirdeği ve ne kadar disk tahsis edeceğinizi sorar (64GB veya daha fazlası makul alt sınırdır), ardından bir Windows kullanıcı adı ve parolası sorar. Bunları boş bırakırsanız `docker` / `admin` alırsınız. İndirme biraz zaman alır — 10-15 dakika normaldir — ve ilerlemeyi tarayıcıda `http://127.0.0.1:8006` adresinden takip edebilirsiniz. Tarayıcı, konsolu açmadan önce aynı kullanıcı adını ve parolayı ister.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Kullanımı
 

@@ -22,18 +22,18 @@ Ponieważ Tmux jest programowalny, możemy używać funkcji do tworzenia układ�
 
 Tak więc `tdl c` uruchomiłoby to (albo po prostu `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Możesz też uruchomić drugiego agenta przez `tdl c cx` (opencode + claude) (albo po prostu `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Jest też `tds`, który uruchamia kwadrat na cztery części, z edytorem w lewym górnym rogu, obserwatorem różnic na żywo w prawym górnym rogu, terminalem w lewym dolnym rogu i opencode w prawym dolnym rogu.
 
 Możesz też uruchomić tę konfigurację układu dla każdego podkatalogu w bieżącym katalogu, używając `tdlm [agent]`, a następnie poruszać się przez `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Na koniec możesz uruchomić rój agentów przez `tsl [panes] [command]`. Tak więc `tsl 4 c` da ci siatkę czterech agentów opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

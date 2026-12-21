@@ -59,6 +59,6 @@ UWSM מדלג על קובץ עם שגיאת תחביר, אבל שגיאה קטל
 
 כדי שהנחיית האישור העשירה תופיע, Settings > Advanced > Use Hardware Acceleration חייב להיות מופעל. _הערה: נדרש אתחול כדי שזה יתחיל לעבוד._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 או שאם לא הפעלתם את 1Password מאז האתחול, ההנחיה לא תופיע.

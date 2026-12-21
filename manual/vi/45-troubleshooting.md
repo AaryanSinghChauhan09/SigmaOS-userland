@@ -59,6 +59,6 @@ Khi bạn có thể đăng nhập, hãy sửa bản sao đã lưu trước khi d
 
 Để lời nhắc phê duyệt đầy đủ xuất hiện, Settings > Advanced > Use Hardware Acceleration phải được bật. _Lưu ý: Điều này đòi hỏi khởi động lại để bắt đầu hoạt động._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Hoặc nếu bạn chưa khởi chạy 1Password kể từ khi khởi động máy, lời nhắc sẽ không xuất hiện.

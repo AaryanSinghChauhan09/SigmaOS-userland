@@ -22,18 +22,18 @@ Tmux dasturlashtiriladigan boʻlgani uchun, tartiblar yaratish uchun funksiyalar
 
 Demak `tdl c` buni boshlaydi (yoki shunchaki `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Ikkinchi agentni `tdl c cx` (opencode + claude) bilan ham boshlashingiz mumkin (yoki shunchaki `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Yana `tds` bor, u yuqorida chapda editor, yuqorida oʻngda jonli diff kuzatuvchisi, pastda chapda terminal va pastda oʻngda opencode bilan toʻrt tomonlama kvadratni boshlaydi.
 
 Bu tartib konfiguratsiyasini joriy katalogdagi har bir subkatalog uchun `tdlm [agent]` yordamida ham boshlashingiz mumkin, keyin `alt + 1/2/3/4/5/...` yordamida harakatlanasiz:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Va nihoyat, `tsl [panes] [command]` yordamida agentlar toʻdasini boshlashingiz mumkin. Demak `tsl 4 c` sizga opencode agentlarining toʻrt tomonlama panjarasini beradi:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

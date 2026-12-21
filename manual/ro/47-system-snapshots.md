@@ -6,11 +6,11 @@ Pentru a porni și a restaura un instantaneu, îl selectezi din încărcătorul 
 
 Din acel ecran, alege instantaneul în care vrei să pornești în funcție de dată și versiune. Versiunea SigmaOS din momentul instantaneului poate fi văzută în colțul din stânga jos.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Când ajungi înăuntru, va apărea o notificare care te anunță că ești într-un instantaneu bootabil și, dacă dai clic pe ea, va porni procesul de restaurare. Alternativ, poți utiliza `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Aceasta îți va restaura sistemul de fișiere rădăcină, dar nu și `/home`-ul tău. Așa că funcționează pentru a reveni de la o actualizare de sistem stricată, dar nu pentru a recupera fișiere personale pierdute.
 

@@ -20,8 +20,8 @@ Dùng `Super + A`, rồi `Super + C` để sao chép mọi thứ trong một tr�
 
 Lịch sử clipboard do shell của SigmaOS cung cấp và hoạt động cho cả văn bản lẫn hình ảnh. Bạn kích hoạt nó bằng `Super + Ctrl + V` và chọn mục của mình bằng phím Return, mục đó sẽ được dán thẳng vào ứng dụng bạn đang dùng. Dùng `Shift + Return` để chỉ sao chép nó vào clipboard, `Alt + Return` để mở nó, `Delete` để xóa nó khỏi lịch sử, và `Shift + Delete` để xóa toàn bộ lịch sử.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Bạn cũng có thể tìm kiếm trong lịch sử chỉ bằng cách bắt đầu gõ:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

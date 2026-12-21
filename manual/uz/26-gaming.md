@@ -14,7 +14,7 @@ Uni o'rnatganingizdan keyin Steam'ni `Super + Space` bilan ishga tushira olasiz.
 
 E'tibor bering, Steam ishga tushishi uchun 10-20 soniya vaqt ketishi mumkin va u yuklanayotganda hech qanday vizual bildirish bermaydi.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Boshlash uchun:
 
 Sevimli o'yiningizga ilova ishga tushirgichida o'z yozuvini ham berishingiz mumkin: _Install > Gaming > RetroArch Game Launcher_ yadro va ROM tanlash hamda `Super + Space` dan to'g'ridan-to'g'ri o'yinga sakrash imkonini beradi.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS menyusidan (`Super + Space`) _Install > Gaming > Xbox Cloud Gaming_ ni t
 
 Agar sizda allaqachon Xbox Game Pass bo'lsa, bu Fortnite va Linuxda mahalliy ishga tushirib bo'lmaydigan boshqa o'yinlarni o'ynashning puxta usuli.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS menyusidan (`Super + Space`) _Install > Gaming > NVIDIA GeForce NOW_ ni tanlab bulutli o'yin xizmati [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) ni o'rnating. Linuxda mahalliy mavjud bo'lmagan o'yinlarni o'ynashning yana bir ajoyib usuli.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS menyusidan (`Super + Space`) _Install > Gaming > Minecraft_ ni tanlab Mi
 
 Steam kabi, e'tibor bering, tizimga kirgandan yoki ishga tushgandan keyin keyingi ekran paydo bo'lishi uchun biroz vaqt ketishi mumkin va siz kutayotganingizda hech qanday bildirish olmaysiz.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ Agar SigmaOS mashinangiz ham, masofaviy o'yin PC ham simli ulangan bo'lsa, tajri
 
 SigmaOS menyusidan (`Super + Space`) _Install > Gaming > Battle.net_ ni tanlab [Battle.net](https://eu.shop.battle.net/en-us) ni o'rnating. Bu sizga Diablo, Starcraft va World of Warcraft kabi o'yinlarni GE-Proton ostida ishlaydigan alohida o'rnatma sifatida beradi — Steam, Lutris yoki Heroic kerak emas.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows o'yinlari)
 

@@ -6,11 +6,11 @@ Ak chcete snímku spustiť a obnoviť, vyberiete ju zo zavádzača Limine. Ponuk
 
 Na tejto obrazovke si podľa dátumu a verzie vyberte snímku, do ktorej chcete systém spustiť. Verziu SigmaOS v čase vytvorenia snímky vidíte v ľavom dolnom rohu.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Keď sa dostanete dovnútra, vyskočí oznámenie, že sa nachádzate v spustiteľnej snímke, a ak naň kliknete, spustí sa proces obnovenia. Prípadne môžete použiť `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Týmto sa obnoví váš koreňový súborový systém, ale nie váš `/home`. Funguje to teda na vrátenie pokazenej aktualizácie systému, ale nie na obnovu stratených osobných súborov.
 

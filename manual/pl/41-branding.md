@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Następnie zastosuj konfigurację poleceniem `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, które nada ekranowi logowania SDDM te same kolory i logo. Jeśli chcesz to cofnąć, możesz użyć `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Wygaszacz ekranu
 
 Logo używane w wygaszaczu ekranu możesz zmienić w _Appearance > Branding > Screensaver_. To logo ASCII, więc możesz bezpośrednio edytować tekst, ale możesz też podać mu obraz png lub svg, a my przekonwertujemy go do ASCII. Wygląda to całkiem nieźle.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 W tym menu znajdują się trzy pozycje:
 
@@ -32,7 +32,7 @@ Te same trzy opcje znajdują się w _Appearance > Branding > About_ dla ekranu _
 
 Gdy okno jest otwarte, co kilka sekund przez grafikę przechyla się pasmo jasnego, białego światła, a potem znów pozostawia ją w bezruchu. Twoja własna grafika też je otrzyma, o ile każdy znak w niej ma szerokość jednej kolumny — a każda grafika utworzona przez _Set From Image_ taką ma. Grafika zbudowana z emoji lub znaków o podwójnej szerokości pozostaje natomiast nieruchoma, podobnie jak ekran, jeśli zachowasz własną konfigurację fastfetch: nieruchome logo w tych przypadkach oznacza, że animacja trzyma się z daleka, a nie że coś się nie udało, ponieważ przesunięcie błysku przez takie znaki umieściłoby resztę wiersza w niewłaściwym miejscu.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Samodzielna konwersja obrazów
 

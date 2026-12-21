@@ -22,18 +22,18 @@ Tmux programlanabilir olduğundan, düzenler oluşturmak için işlevler kullana
 
 Yani `tdl c` bunu başlatır (veya sadece `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 `tdl c cx` (opencode + claude) ile ikinci bir ajan da başlatabilirsiniz (veya sadece `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Ayrıca sol üstte editör, sağ üstte canlı bir diff izleyicisi, sol altta bir terminal ve sağ altta opencode ile dört yollu bir kare başlatan `tds` de var.
 
 Bu düzen yapılandırmasını geçerli dizindeki her alt dizin için `tdlm [agent]` kullanarak da başlatabilir, ardından `alt + 1/2/3/4/5/...` kullanarak gezinebilirsiniz:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Son olarak, `tsl [panes] [command]` kullanarak bir ajan sürüsü başlatabilirsiniz. Yani `tsl 4 c` size dört yollu bir opencode ajanları ızgarası verecektir:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

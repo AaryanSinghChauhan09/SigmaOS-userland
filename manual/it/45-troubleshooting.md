@@ -59,6 +59,6 @@ Questo può succedere per 2 motivi:
 
 Affinché compaia la richiesta di approvazione completa, Settings > Advanced > Use Hardware Acceleration deve essere attivato. _Nota: questo richiede un riavvio per iniziare a funzionare._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Oppure, se non hai avviato 1Password dall'accensione, la richiesta non comparirà.

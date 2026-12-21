@@ -22,18 +22,18 @@ Tmux වැඩසටහන්ගත කළ හැකි බැවින්, ස�
 
 එබැවින් `tdl c` මෙය ආරම්භ කරනු ඇත (හෝ පමණක් `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 ඔබට `tdl c cx` (opencode + claude) සමඟ දෙවන නියෝජිතයෙකු ද ආරම්භ කළ හැකිය (හෝ පමණක් `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 සංස්කාරකය ඉහළ වම්පස, සජීවී diff නිරීක්ෂකයෙකු ඉහළ දකුණු පස, ටර්මිනලයක් පහළ වම්පස, සහ opencode පහළ දකුණු පස සමඟ සිව්-මාර්ග චතුරස්‍රයක් ආරම්භ කරන `tds` ද ඇත.
 
 ඔබට `tdlm [agent]` භාවිතයෙන් වත්මන් නාමාවලියේ සෑම උපනාමාවලියක් සඳහාම මෙම සැකැස්ම වින්‍යාසය ද ආරම්භ කළ හැකිය, ඉන්පසු `alt + 1/2/3/4/5/...` භාවිතයෙන් සංචාලනය කළ හැකිය:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 අවසාන වශයෙන්, ඔබට `tsl [panes] [command]` භාවිතයෙන් නියෝජිතයන්ගේ සමූහයක් ආරම්භ කළ හැකිය. එබැවින් `tsl 4 c` ඔබට opencode නියෝජිතයන්ගේ සිව්-මාර්ග ජාලයක් ලබා දෙනු ඇත:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

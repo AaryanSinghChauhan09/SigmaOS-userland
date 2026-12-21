@@ -6,7 +6,7 @@
 
 这对于抓取图片页脚中的地址，或嵌入在网站标题中的电话号码非常有帮助。
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### 听写
 

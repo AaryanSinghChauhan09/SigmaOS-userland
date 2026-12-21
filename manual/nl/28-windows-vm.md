@@ -6,7 +6,7 @@ Je machine heeft hiervoor KVM-virtualisatie nodig, wat de meeste machines hebben
 
 Het installatieprogramma vraagt hoeveel RAM, hoeveel CPU-cores en hoeveel schijfruimte je wilt overhandigen (64GB of meer is de verstandige ondergrens), en daarna om een Windows-gebruikersnaam en -wachtwoord. Laat die leeg en je krijgt `docker` / `admin`. De download duurt even — 10-15 minuten is normaal — en je kunt de voortgang volgen in de browser op `http://127.0.0.1:8006`. De browser vraagt om dezelfde gebruikersnaam en hetzelfde wachtwoord voordat de console wordt geopend.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Gebruik
 

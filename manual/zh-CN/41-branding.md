@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 然后使用 `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` 应用这套设置，这也会让 SDDM 登录屏幕使用相同的颜色和徽标。如果你想恢复，可以使用 `sigmaos plymouth reset`。
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### 屏幕保护程序
 
 你可以在 _外观 > 品牌标识 > 屏幕保护程序_ 下更改屏幕保护程序使用的徽标。它是一个 ASCII 徽标，所以你可以直接编辑文本，但你也可以给它一个 png 或 svg 图像，我们会将其转换为 ASCII。它看起来相当酷。
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 该菜单中有三个条目：
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 窗口打开时，一道明亮的白光带每隔几秒就会斜掠过图案，然后又让它静止下来。只要你的图案中每个字符都是单列宽，你自己的图案也会有这个效果——任何通过 _从图像设置_ 生成的都是如此。由 emoji 或双宽字符构成的图案则保持静止，如果你保留了自己的 fastfetch 配置，屏幕也会如此：在这些情况下，静止的徽标是动画主动避让而不是失败，因为让一道 glint 滑过它们会使行中其余部分落在错误的位置。
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### 自己转换图像
 

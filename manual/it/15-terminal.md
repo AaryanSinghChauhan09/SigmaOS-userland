@@ -22,18 +22,18 @@ Poiché Tmux è programmabile, possiamo usare le funzioni per creare layout. Sig
 
 Quindi `tdl c` avvierebbe questo (o semplicemente `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Puoi anche avviare un secondo agente con `tdl c cx` (opencode + claude) (o semplicemente `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 C'è anche `tds`, che avvia un quadrato a quattro con l'editor in alto a sinistra, un osservatore diff in diretta in alto a destra, un terminale in basso a sinistra e opencode in basso a destra.
 
 Puoi anche avviare questa configurazione di layout per ogni sottocartella nella cartella corrente usando `tdlm [agent]`, poi navigare usando `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Infine, puoi avviare uno sciame di agenti usando `tsl [panes] [command]`. Quindi `tsl 4 c` ti darà una griglia a quattro di agenti opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

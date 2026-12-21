@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### 天氣
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 所在位置是根據你的 IP 位址偵測的，通常夠接近了，但並非總是如此。你可以使用 `sigmaos weather location --set Malibu` 將它固定下來，或加上座標來精確指定：`sigmaos weather location --set Malibu 34.0259,-118.7798`。單獨執行 `sigmaos weather location` 即可查看它認為你所在的位置，並使用 `--clear` 回到自動偵測。
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 그런 다음 `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`로 설정을 적용합니다. 그러면 SDDM 로그인 화면에도 같은 색상과 로고가 적용됩니다. 되돌리려면 `sigmaos plymouth reset`을 사용하면 됩니다.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### 화면 보호기
 
 화면 보호기에 사용되는 로고는 _Appearance > Branding > Screensaver_에서 변경할 수 있습니다. ASCII 로고이므로 텍스트를 직접 편집할 수도 있지만, png나 svg 이미지를 건네면 ASCII로 변환해 드립니다. 꽤 멋집니다.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 해당 메뉴에는 세 가지 항목이 있습니다:
 
@@ -32,7 +32,7 @@ SigmaOS 메뉴에서 열리는 _About_ 화면에도 _Appearance > Branding > Abo
 
 창이 열려 있는 동안 밝은 흰색 빛의 띠가 몇 초마다 아트 위로 기울어 지나갔다가, 다시 가만히 둡니다. 여러분의 아트도 마찬가지입니다. 단, 아트의 모든 문자가 한 열 너비여야 합니다. _Set From Image_로 만든 것은 모두 그렇습니다. 이모지나 double-width 문자로 만든 아트는 대신 가만히 있습니다. 직접 만든 fastfetch 설정을 유지하는 경우 화면도 마찬가지입니다. 그런 경우 로고가 가만히 있는 것은 애니메이션이 실패한 것이 아니라 방해하지 않으려고 비켜 있는 것입니다. 반짝임을 그 위로 밀어 지나가면 줄의 나머지가 잘못된 위치에 놓이기 때문입니다.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### 직접 이미지 변환하기
 

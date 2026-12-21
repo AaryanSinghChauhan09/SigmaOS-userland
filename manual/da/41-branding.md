@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Anvend derefter opsætningen med `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, hvilket også giver SDDM-loginskærmen de samme farver og det samme logo. Hvis du vil fortryde, kan du bruge `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Pauseskærm
 
 Du kan ændre det logo, der bruges til pauseskærmen, under _Udseende > Branding > Pauseskærm_. Det er et ASCII-logo, så du kan redigere teksten direkte, men du kan også give den et png- eller svg-billede, så konverterer vi det til ASCII. Det ser ret fedt ud.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Der er tre punkter i den menu:
 
@@ -32,7 +32,7 @@ De samme tre muligheder findes under _Udseende > Branding > Om_ til _Om_-skærme
 
 Mens vinduet er åbent, læner et bånd af skarpt hvidt lys sig hen over grafikken med få sekunders mellemrum og efterlader den derefter i ro igen. Din egen grafik får det også, så længe hvert tegn i den er én kolonne bredt — det er alt, hvad _Indstil fra billede_ producerer. Grafik bygget af emoji eller tegn med dobbelt bredde forbliver i stedet i ro, og det gør skærmen også, hvis du beholder din egen fastfetch-konfiguration: Et logo i ro i de tilfælde er animationen, der holder sig væk, snarere end at fejle, da det at lade et lysglimt glide hen over dem ville få resten af linjen til at lande det forkerte sted.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Konvertér selv billeder
 

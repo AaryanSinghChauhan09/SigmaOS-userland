@@ -6,7 +6,7 @@ Twój komputer potrzebuje do tego wirtualizacji KVM, którą większość obsłu
 
 Instalator pyta, ile pamięci RAM, ile rdzeni CPU i ile miejsca na dysku przekazać (64GB lub więcej to rozsądne minimum), a następnie o nazwę użytkownika i hasło do systemu Windows. Zostaw je puste, a otrzymasz `docker` / `admin`. Pobieranie trwa chwilę — 10-15 minut to norma — a postęp możesz śledzić w przeglądarce pod adresem `http://127.0.0.1:8006`. Przed otwarciem konsoli przeglądarka poprosi o tę samą nazwę użytkownika i hasło.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Korzystanie z niej
 

@@ -59,6 +59,6 @@ UWSM از یک فایل دارای خطای نحوی عبور می‌کند، ا
 
 برای اینکه پیام تأیید پیشرفته ظاهر شود، Settings > Advanced > Use Hardware Acceleration باید روشن باشد. _توجه: برای شروع به کار کردن این قابلیت، ریبوت لازم است._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 یا اگر از زمان بوت شدن 1Password را اجرا نکرده‌اید، این پیام ظاهر نخواهد شد.

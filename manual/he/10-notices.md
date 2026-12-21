@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### מזג אוויר
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 המיקום מזוהה מכתובת ה-IP שלך, שבדרך כלל קרובה מספיק, אבל לא תמיד. אפשר לקבע אותו עם `sigmaos weather location --set Malibu`, או לדייק אותו על ידי הוספת קואורדינטות: `sigmaos weather location --set Malibu 34.0259,-118.7798`. הרץ את `sigmaos weather location` בפני עצמו כדי לראות היכן הוא חושב שאתה נמצא, ואת `--clear` כדי לחזור לזיהוי אוטומטי.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

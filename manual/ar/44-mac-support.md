@@ -66,7 +66,7 @@ brew install omacom/mac/sigmaos
 
 في اختبار بسيط، تمكنا من تحقيق مكاسب أداء بنسبة 36% على MacBook Pro من عام 2019 بمجرد تثبيت SigmaOS.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### تثبيت SigmaOS على Mac
 

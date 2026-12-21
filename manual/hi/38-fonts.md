@@ -2,7 +2,7 @@
 
 SigmaOS डिफ़ॉल्ट रूप से JetBrainsMono Nerd Font को टर्मिनल और सिस्टम दोनों के फ़ॉन्ट के रूप में उपयोग करता है।
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 आप इसे SigmaOS मेनू (`Super + Space`) में _दिखावट > फ़ॉन्ट_ मेनू के ज़रिए बदल सकते हैं। यह मोनोस्पेस फ़ॉन्ट को हर जगह सेट कर देता है: टर्मिनल में, बार में, और हर उस चीज़ में जो इसके लिए पूछती है।
 

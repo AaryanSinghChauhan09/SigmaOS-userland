@@ -6,7 +6,7 @@ Koneesi tarvitsee tähän KVM-virtualisoinnin, joka useimmissa onkin — mutta s
 
 Asennusohjelma kysyy, kuinka paljon RAM-muistia, kuinka monta CPU-ydintä ja kuinka paljon levytilaa luovutat (64GB tai enemmän on järkevä alaraja), ja sen jälkeen Windows-käyttäjänimeä ja -salasanaa. Jätä ne tyhjiksi, niin saat `docker` / `admin`. Lataus kestää jonkin aikaa — 10-15 minuuttia on normaalia — ja voit seurata edistymistä selaimessa osoitteessa `http://127.0.0.1:8006`. Selain kysyy samaa käyttäjänimeä ja salasanaa ennen konsolin avaamista.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Käyttö
 

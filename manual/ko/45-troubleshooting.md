@@ -59,6 +59,6 @@ UWSM은 구문 오류가 있는 파일은 건너뛰지만, `bad substitution`처
 
 자세한 승인 프롬프트가 나타나려면 Settings > Advanced > Use Hardware Acceleration이 켜져 있어야 합니다. _참고: 이 설정을 적용하려면 재부팅해야 합니다._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 또는 부팅한 뒤 1Password를 실행한 적이 없다면 프롬프트가 나타나지 않습니다.

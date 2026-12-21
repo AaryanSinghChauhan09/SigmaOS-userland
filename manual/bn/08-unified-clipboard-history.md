@@ -20,8 +20,8 @@ _খেয়াল করুন, বেশিরভাগ এজেন্ট �
 
 ক্লিপবোর্ড ইতিহাস SigmaOS শেল সরবরাহ করে এবং এটি লেখা ও ছবি দুটোর জন্যই কাজ করে। আপনি `Super + Ctrl + V` দিয়ে এটি চালু করেন এবং return দিয়ে আপনার এন্ট্রি নির্বাচন করেন, যা সেটিকে সরাসরি আপনি যে অ্যাপে ছিলেন সেখানে পেস্ট করে দেয়। শুধু ক্লিপবোর্ডে কপি করতে `Shift + Return`, সেটি খুলতে `Alt + Return`, ইতিহাস থেকে তা সরাতে `Delete` এবং পুরো ইতিহাস মুছে ফেলতে `Shift + Delete` ব্যবহার করুন।
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 আপনি শুধু টাইপ করা শুরু করেই ইতিহাসে খুঁজতেও পারেন:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

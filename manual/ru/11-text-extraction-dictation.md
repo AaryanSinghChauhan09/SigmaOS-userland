@@ -6,7 +6,7 @@
 
 Это очень полезно, чтобы вытащить адреса из подвалов изображений или номера телефонов, встроенные в заголовки сайтов.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Диктовка
 

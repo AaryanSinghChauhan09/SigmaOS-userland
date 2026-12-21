@@ -6,7 +6,7 @@ Stlačte `Super + Ctrl + PrtScr`, ak chcete vybrať oblasť na obrazovke na extr
 
 Je to veľmi užitočné na získavanie adries z pätičiek obrázkov alebo telefónnych čísel vložených do nadpisov na webových stránkach.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktovanie
 

@@ -20,8 +20,8 @@ Naudokite `Super + A`, tada `Super + C`, kad nukopijuotumėte viską aktyviame t
 
 Iškarpinės istoriją teikia SigmaOS apvalkalas, ir ji veikia tiek tekstui, tiek vaizdams. Ją iškviečiate paspaudę `Super + Ctrl + V` ir klavišu return pasirenkate įrašą, kuris tada įklijuojamas tiesiai į programą, kurioje buvote. Naudokite `Shift + Return`, kad tik nukopijuotumėte jį į iškarpinę, `Alt + Return`, kad jį atidarytumėte, `Delete`, kad pašalintumėte jį iš istorijos, ir `Shift + Delete`, kad išvalytumėte visą istoriją.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Istorijoje taip pat galite ieškoti tiesiog pradėję rašyti:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

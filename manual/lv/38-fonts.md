@@ -2,7 +2,7 @@
 
 SigmaOS pēc noklusējuma kā termināļa un sistēmas fontu izmanto JetBrainsMono Nerd Font.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 To var nomainīt SigmaOS izvēlnē (`Super + Space`) sadaļā _Izskats > Fonts_. Tādējādi monospace fonts tiks iestatīts visur: terminālī, joslā un visur citur, kur tas tiek pieprasīts.
 

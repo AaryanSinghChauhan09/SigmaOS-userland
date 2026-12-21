@@ -59,6 +59,6 @@ UWSM सिंटैक्स त्रुटि वाली फ़ाइल �
 
 रिच अनुमोदन प्रॉम्प्ट दिखाई देने के लिए, Settings > Advanced > Use Hardware Acceleration चालू होना चाहिए। _नोट: इसके काम करना शुरू करने के लिए रीबूट आवश्यक है।_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 या अगर आपने बूट करने के बाद से 1Password लॉन्च नहीं किया है, तो प्रॉम्प्ट दिखाई नहीं देगा।

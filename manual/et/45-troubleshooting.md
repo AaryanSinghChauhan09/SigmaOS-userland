@@ -59,6 +59,6 @@ See võib juhtuda kahel põhjusel:
 
 Selleks, et rikkalik heakskiiduviip ilmuks, peab Settings > Advanced > Use Hardware Acceleration olema sisse lülitatud. _Märkus: See hakkab tööle alles pärast taaskäivitamist._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Või kui sa ei ole pärast arvuti käivitamist 1Passwordi käivitanud, siis viip ei ilmu.

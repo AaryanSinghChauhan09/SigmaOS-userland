@@ -6,7 +6,7 @@ Prima `Super + Ctrl + PrtScr` para selecionar uma região no ecrã para extraç�
 
 Isto é muito útil para apanhar moradas em rodapés de imagens ou números de telefone incorporados em títulos de sítios web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Ditado
 

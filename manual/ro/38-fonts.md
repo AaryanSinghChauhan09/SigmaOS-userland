@@ -2,7 +2,7 @@
 
 SigmaOS folosește JetBrainsMono Nerd Font ca font implicit atât pentru terminal, cât și pentru sistem.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Poți schimba acest lucru din meniul _Aspect > Font_ din meniul SigmaOS (`Super + Space`). Asta setează fontul monospace peste tot: în terminal, în bară și în orice altceva îl solicită.
 

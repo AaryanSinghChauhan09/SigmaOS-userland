@@ -22,18 +22,18 @@ Tmux는 프로그래밍 가능하므로 함수를 사용해 레이아웃을 만�
 
 따라서 `tdl c`를 실행하면 다음과 같은 화면이 시작됩니다(또는 그냥 `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 `tdl c cx`(opencode + claude)로 두 번째 에이전트도 시작할 수 있습니다(또는 그냥 `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 왼쪽 위에 편집기, 오른쪽 위에 실시간 diff 감시자, 왼쪽 아래에 터미널, 오른쪽 아래에 opencode가 있는 4분할 정사각형을 시작하는 `tds`도 있습니다.
 
 `tdlm [agent]`를 사용해 현재 디렉터리의 모든 하위 디렉터리에 대해 이 레이아웃 구성을 시작할 수도 있으며, 그런 다음 `alt + 1/2/3/4/5/...`로 이동합니다:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 마지막으로 `tsl [panes] [command]`를 사용해 에이전트 스웜을 시작할 수 있습니다. 따라서 `tsl 4 c`를 실행하면 opencode 에이전트로 구성된 4분할 그리드가 생성됩니다:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

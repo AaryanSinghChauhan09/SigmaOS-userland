@@ -18,13 +18,13 @@ Att tysta aviseringar håller dem tillbaka, förutom SigmaOSs egna bekräftelser
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Väder
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Platsen identifieras från din IP-adress, vilket vanligtvis är tillräckligt nära, men inte alltid. Du kan precisera den med `sigmaos weather location --set Malibu`, eller vara exakt genom att lägga till koordinater: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Kör `sigmaos weather location` på egen hand för att se var den tror att du är, och `--clear` för att gå tillbaka till automatisk identifiering.
 
@@ -32,4 +32,4 @@ Platsen identifieras från din IP-adress, vilket vanligtvis är tillräckligt n�
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

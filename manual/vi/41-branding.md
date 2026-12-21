@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Sau đó áp dụng thiết lập bằng `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, lệnh này cũng sẽ áp dụng cùng màu sắc và logo đó cho màn hình đăng nhập SDDM. Nếu bạn muốn hoàn nguyên, bạn có thể dùng `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Trình bảo vệ màn hình
 
 Bạn có thể thay đổi logo dùng cho trình bảo vệ màn hình trong _Giao diện > Thương hiệu > Trình bảo vệ màn hình_. Đó là một logo ASCII, vì vậy bạn có thể chỉnh sửa trực tiếp văn bản, nhưng bạn cũng có thể đưa cho nó một hình ảnh png hoặc svg, và chúng tôi sẽ chuyển đổi hình ảnh đó thành ASCII. Trông nó khá ngầu.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Có ba mục trong menu đó:
 
@@ -32,7 +32,7 @@ Ba tùy chọn tương tự nằm trong _Giao diện > Thương hiệu > Giới 
 
 Trong khi cửa sổ đang mở, một dải ánh sáng trắng chói lướt nghiêng qua hình cứ sau vài giây rồi lại để nó đứng yên. Hình của riêng bạn cũng có hiệu ứng đó, miễn là mọi ký tự trong đó đều rộng một cột — mọi thứ mà _Đặt từ hình ảnh_ tạo ra đều như vậy. Hình được tạo từ emoji hoặc các ký tự có độ rộng gấp đôi sẽ đứng yên thay vào đó, và màn hình cũng vậy nếu bạn giữ một cấu hình fastfetch của riêng mình: một logo đứng yên trong những trường hợp đó là do hoạt ảnh tránh sang một bên chứ không phải bị lỗi, vì việc trượt một tia sáng lấp lánh qua chúng sẽ khiến phần còn lại của dòng nằm sai vị trí.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Tự chuyển đổi hình ảnh
 

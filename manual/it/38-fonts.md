@@ -2,7 +2,7 @@
 
 Per impostazione predefinita, SigmaOS usa JetBrainsMono Nerd Font sia come font del terminale sia come font di sistema.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Puoi cambiarlo tramite il menu _Aspetto > Font_ nel menu di SigmaOS (`Super + Space`). Questo imposta il font a spaziatura fissa ovunque: nel terminale, nella barra e in qualsiasi altra cosa lo richieda.
 

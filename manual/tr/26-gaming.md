@@ -14,7 +14,7 @@ Kurduktan sonra Steam'i `Super + Space` ile başlatabileceksiniz.
 
 Steam'in başlamasının 10-20 saniye sürebileceğini ve yüklenirken herhangi bir görsel geri bildirim vermeyeceğini unutmayın.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Başlamak için:
 
 _Favori bir oyuna Kurulum > Oyun > RetroArch Game Launcher_ ile uygulama başlatıcıda kendi girişini de verebilirsiniz; bu, bir çekirdek ve bir ROM seçmenize ve `Super + Space` üzerinden doğrudan oyuna atlamanıza olanak tanır.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS menüsünden (`Super + Space`) _Kurulum > Oyun > Xbox Cloud Gaming_ seç
 
 Zaten Xbox Game Pass'iniz varsa bu, Fortnite'ı ve Linux'ta yerel olarak çalıştıramadığınız diğer oyunları oynamanın sağlam bir yolu.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS menüsünden (`Super + Space`) _Kurulum > Oyun > NVIDIA GeForce NOW_ seçeneğini seçerek bulut oyun hizmeti [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)'ı kurun. Linux'ta yerel olarak bulunmayan oyunları oynamanın bir başka harika yolu.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS menüsünden (`Super + Space`) _Kurulum > Oyun > Minecraft_ seçeneğini
 
 Steam gibi, giriş yaptıktan veya başlattıktan sonra bir sonraki ekranın görünmesinin biraz zaman alabileceğini ve beklerken herhangi bir geri bildirim almayacağınızı unutmayın.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ Bir SigmaOS makinesini `sigmaos install service sunshine` komutunu çalıştıra
 
 SigmaOS menüsünden (`Super + Space`) _Kurulum > Oyun > Battle.net_ seçeneğini seçerek [Battle.net](https://eu.shop.battle.net/en-us)'i kurun. Bu, Diablo, Starcraft ve World of Warcraft gibi oyunları GE-Proton altında çalışan bağımsız bir kurulum olarak sunar — Steam, Lutris veya Heroic gerekmez.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows oyunları)
 

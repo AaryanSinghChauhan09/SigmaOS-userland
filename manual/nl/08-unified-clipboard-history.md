@@ -20,8 +20,8 @@ Gebruik `Super + A` en daarna `Super + C` om alles te kopiëren in een gefocust 
 
 De klembordgeschiedenis wordt geleverd door de SigmaOS shell en werkt voor zowel tekst als afbeeldingen. Je opent hem met `Super + Ctrl + V` en selecteert je item met return, waarmee het direct wordt geplakt in de app waar je in zat. Gebruik `Shift + Return` om het alleen naar het klembord te kopiëren, `Alt + Return` om het te openen, `Delete` om het uit de geschiedenis te verwijderen en `Shift + Delete` om de hele geschiedenis te wissen.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Je kunt de geschiedenis ook doorzoeken door gewoon te beginnen met typen:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

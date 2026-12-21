@@ -59,6 +59,6 @@ UWSM 会跳过有语法错误的文件，但只在文件运行时才会出现的
 
 要让内容丰富的批准提示出现，必须打开 Settings > Advanced > Use Hardware Acceleration。_注意：这需要重启后才能开始生效。_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 或者，如果你开机后还没有启动过 1Password，提示也不会出现。

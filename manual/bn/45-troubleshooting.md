@@ -59,6 +59,6 @@ UWSM সিনট্যাক্স ত্রুটিযুক্ত একট�
 
 সমৃদ্ধ অনুমোদন প্রম্পটটি আসার জন্য, Settings > Advanced > Use Hardware Acceleration চালু থাকতে হবে। _দ্রষ্টব্য: এটি কাজ শুরু করতে একটি রিবুট প্রয়োজন।_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 অথবা আপনি যদি বুট করার পর থেকে 1Password চালু না করে থাকেন, তাহলে প্রম্পটটি আসবে না।

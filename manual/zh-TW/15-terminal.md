@@ -22,18 +22,18 @@ SigmaOS 內建了一套符合人體工學、最佳化過的 Tmux 設定，它有
 
 所以 `tdl c` 會啟動這個（或直接用 `ic`）：
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 你也可以用 `tdl c cx`（opencode + claude）啟動第二個代理程式（或直接用 `icx`）：
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 還有 `tds`，它會啟動一個四分割的方形配置，左上是編輯器，右上是即時 diff 監看器，左下是終端機，右下是 opencode。
 
 你也可以用 `tdlm [agent]` 為目前目錄中的每一個子目錄啟動這個配置，然後用 `alt + 1/2/3/4/5/...` 來導覽：
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 最後，你可以用 `tsl [panes] [command]` 啟動一群代理程式。所以 `tsl 4 c` 會給你一個四分割的 opencode 代理程式格子：
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

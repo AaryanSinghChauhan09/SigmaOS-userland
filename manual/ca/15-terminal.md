@@ -22,18 +22,18 @@ Com que Tmux és programable, podem fer servir funcions per crear disposicions. 
 
 Així `tdl c` iniciaria això (o simplement `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 També podeu iniciar un segon agent amb `tdl c cx` (opencode + claude) (o simplement `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 També hi ha `tds`, que inicia un quadrat de quatre amb l'editor a dalt a l'esquerra, un observador de diferències en directe a dalt a la dreta, un terminal a baix a l'esquerra i opencode a baix a la dreta.
 
 També podeu iniciar aquesta configuració de disposició per a cada subdirectori del directori actual amb `tdlm [agent]`, i després navegar amb `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Finalment, podeu iniciar un eixam d'agents amb `tsl [panes] [command]`. Així `tsl 4 c` us donarà una graella de quatre agents opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

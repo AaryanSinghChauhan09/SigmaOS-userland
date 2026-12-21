@@ -2,7 +2,7 @@
 
 O SigmaOS utiliza por predefinição a JetBrainsMono Nerd Font como tipo de letra tanto do terminal como do sistema.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Pode alterar isto através do menu _Aparência > Tipo de letra_ no menu do SigmaOS (`Super + Space`). Isto define o tipo de letra monoespaçado em todo o lado: no terminal, na barra e em tudo o resto que o solicite.
 

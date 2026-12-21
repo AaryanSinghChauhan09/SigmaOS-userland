@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Временска прогноза
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Локација се одређује на основу ваше IP адресе, што је обично довољно близу, али не увек. Можете је тачно одредити помоћу `sigmaos weather location --set Malibu`, или бити прецизни додавањем координата: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Покрените самостално `sigmaos weather location` да видите где мисли да се налазите, а `--clear` да се вратите на аутоматско одређивање.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -6,7 +6,7 @@ Stiskněte `Super + Ctrl + PrtScr` a vyberte oblast na obrazovce pro extrakci te
 
 Tohle je velmi užitečné pro získávání adres ze zápatí obrázků nebo telefonních čísel vložených do nadpisů webových stránek.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktování
 

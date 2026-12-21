@@ -59,6 +59,6 @@ UWSM විසින් syntax දෝෂයක් ඇති ගොනුවක�
 
 සවිස්තරාත්මක approval prompt එක දිස් වීමට නම්, Settings > Advanced > Use Hardware Acceleration සක්‍රිය කළ යුතුය. _සටහන: මෙය ක්‍රියා කිරීම ආරම්භ වීමට reboot එකක් අවශ්‍ය වේ._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 හෝ boot වූ පසු සිට ඔබ 1Password දියත් කර නොමැති නම්, prompt එක දිස් නොවේ.

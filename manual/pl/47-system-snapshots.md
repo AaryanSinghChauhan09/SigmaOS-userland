@@ -6,11 +6,11 @@ Aby uruchomić system z migawki i ją przywrócić, wybierasz ją z boot loadera
 
 Na tym ekranie wybierz migawkę, z której chcesz uruchomić system, na podstawie daty i wersji. Wersję SigmaOS z czasu utworzenia migawki widać w lewym dolnym rogu.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Kiedy już znajdziesz się w środku, wyskoczy powiadomienie informujące, że jesteś w rozruchowej migawce, a kliknięcie go rozpocznie proces przywracania. Alternatywnie możesz skorzystać z `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Przywróci to Twój główny system plików, ale nie Twój `/home`. Działa to więc przy cofaniu zepsutej aktualizacji systemu, ale nie przy odzyskiwaniu utraconych plików osobistych.
 

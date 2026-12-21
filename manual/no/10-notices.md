@@ -18,13 +18,13 @@ Kort tilbyr det de bærer: _Kopier kode_ for verifiseringskoder (holdt utenfor [
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Vær
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Stedet oppdages fra IP-adressen din, noe som vanligvis er nær nok, men ikke alltid. Du kan presisere det med `sigmaos weather location --set Malibu`, eller være nøyaktig ved å legge til koordinater: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Kjør `sigmaos weather location` på egen hånd for å se hvor den tror du er, og `--clear` for å gå tilbake til automatisk oppdagelse.
 
@@ -32,4 +32,4 @@ Stedet oppdages fra IP-adressen din, noe som vanligvis er nær nok, men ikke all
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

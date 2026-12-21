@@ -8,28 +8,28 @@
 
 หากต้องการติดตั้งควบคู่ไปกับ Windows ให้พิมพ์ `disk management` ในเมนู Start แล้วเลือกตัวเลือก **Create and format hard disk partitions**
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 ค้นหาพาร์ติชันที่เหมาะสม คลิกขวา แล้วเลือก **Shrink Volume**
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  ป้อนจำนวนพื้นที่ที่คุณต้องการลดขนาดโวลุ่มลง โปรดทราบว่านี่จะเป็นขนาดของการติดตั้ง SigmaOS ในอนาคตของคุณ รวมพาร์ติชันสำหรับบูตด้วย
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 เมื่อเสร็จแล้ว คุณจะเห็นบางอย่างลักษณะนี้ โดยส่วนขนาด 50GB คือตำแหน่งที่เราจะติดตั้ง SigmaOS ในตัวอย่างนี้
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## การติดตั้ง SigmaOS
 
 ขั้นตอนการติดตั้ง SigmaOS โดยพื้นฐานแล้วเหมือนกับการติดตั้งปกติ หลังจากที่คุณเลือกดิสก์แล้ว คุณจะได้รับตัวเลือก **Free space install** ให้เลือกตัวเลือกนั้นเพื่อป้องกันการล้างข้อมูลทั้งดิสก์
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 ยืนยันว่าทุกอย่างเรียบร้อยดี แล้วรอให้การติดตั้งเสร็จสิ้นตามปกติ นี่เป็นขั้นตอนที่คุณสามารถเลือกติดตั้งแบบไม่เข้ารหัสได้เช่นกัน (ไม่แนะนำ) เหมือนกับการติดตั้งแบบเต็มไดรฟ์
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## การเพิ่มการติดตั้งอื่น ๆ ลงใน Bootloader
 
@@ -41,7 +41,7 @@
 
 สิ่งสำคัญที่ต้องทราบคือวิธีการติดตั้งนี้ไม่สามารถใช้งานร่วมกับ Bitlocker ได้ เนื่องจากมันเข้ารหัสทั้งไดรฟ์ ไม่ใช่แค่พาร์ติชัน หากคุณพบข้อผิดพลาดที่ระบุว่า Bitlocker เปิดใช้งานอยู่ ให้บูตเข้าสู่ Windows ไปที่ **Settings -> Privacy & Security -> Device encryption** แล้วปิด Bitlocker อาจใช้เวลาสักพักในการถอดรหัสไดรฟ์
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## การติดตั้ง Windows ใหม่
 

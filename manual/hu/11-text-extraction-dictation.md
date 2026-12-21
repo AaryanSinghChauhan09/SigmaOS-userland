@@ -6,7 +6,7 @@ Nyomd meg a `Super + Ctrl + PrtScr` billentyűket, hogy kijelölj egy területet
 
 Ez nagyon hasznos címek kinyeréséhez képek láblécéből vagy weboldalak címsoraiba ágyazott telefonszámok megszerzéséhez.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktálás
 

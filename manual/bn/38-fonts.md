@@ -2,7 +2,7 @@
 
 SigmaOS ডিফল্টভাবে টার্মিনাল এবং সিস্টেম উভয় ফন্ট হিসেবেই JetBrainsMono Nerd Font ব্যবহার করে।
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 আপনি SigmaOS মেনুতে (`Super + Space`) _চেহারা > ফন্ট_ মেনুর মাধ্যমে এটি পরিবর্তন করতে পারেন। এটি সর্বত্র মনোস্পেস ফন্ট সেট করে: টার্মিনালে, বারে এবং অন্য যেকোনো কিছুতেই যা এটি চায়।
 

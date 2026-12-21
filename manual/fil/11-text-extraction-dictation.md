@@ -6,7 +6,7 @@ Pindutin ang `Super + Ctrl + PrtScr` upang pumili ng bahagi sa screen para sa pa
 
 Napakakatulong nito para sa pagkuha ng mga address mula sa mga footer ng larawan o mga numero ng telepono na nakapaloob sa mga headline ng website.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Pagdidikta
 

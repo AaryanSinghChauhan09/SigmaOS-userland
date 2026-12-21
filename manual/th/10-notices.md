@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### สภาพอากาศ
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 ตำแหน่งจะถูกตรวจจับจากที่อยู่ IP ของคุณ ซึ่งโดยปกติก็ใกล้เคียงพอ แต่ไม่เสมอไป คุณสามารถตรึงมันไว้ด้วย `sigmaos weather location --set Malibu` หรือระบุให้แม่นยำด้วยการเพิ่มพิกัด: `sigmaos weather location --set Malibu 34.0259,-118.7798` รัน `sigmaos weather location` เพียงอย่างเดียวเพื่อดูว่ามันคิดว่าคุณอยู่ที่ไหน และ `--clear` เพื่อกลับไปใช้การตรวจจับอัตโนมัติ
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

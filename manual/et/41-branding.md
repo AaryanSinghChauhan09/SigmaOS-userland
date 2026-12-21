@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Seejärel rakenda seadistus käsuga `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, mis annab ka SDDM-i sisselogimisekraanile samad värvid ja logo. Kui tahad selle tagasi pöörata, saad kasutada käsku `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Ekraanisäästja
 
 Saad ekraanisäästja jaoks kasutatavat logo muuta kohas _Välimus > Bränding > Ekraanisäästja_. See on ASCII logo, nii et saad teksti otse muuta, aga võid anda sellele ka png- või svg-pildi ja me teisendame selle ASCII-ks. See näeb päris lahe välja.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Selles menüüs on kolm kirjet:
 
@@ -32,7 +32,7 @@ Samad kolm valikut asuvad SigmaOS menüüst saadava _Teave_ ekraani jaoks kohas 
 
 Kuni aken on avatud, kaldub iga paari sekundi tagant üle kunsti ereda valge valguse riba ja jätab selle seejärel jälle paigale. Ka sinu oma kunst saab selle, kuni iga märk selles on ühe veeru laiune — kõik, mida _Määra pildist_ toodab, on. Emoji'dest või kahelaiustest märkidest ehitatud kunst püsib selle asemel paigal ja nii teeb ka ekraan, kui hoiad enda fastfetch konfiguratsiooni: neil juhtudel tähendab paigal püsiv logo, et animatsioon hoiab meelega eemale, mitte et see oleks katki, kuna helgi libistamine üle nende paneks rea ülejäänud osa valesse kohta maanduma.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Piltide ise teisendamine
 

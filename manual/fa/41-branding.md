@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 سپس این تنظیم را با `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` اعمال کنید، که همان رنگ‌ها و لوگو را به صفحهٔ ورود SDDM هم می‌دهد. اگر خواستید برگردید، می‌توانید از `sigmaos plymouth reset` استفاده کنید.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### محافظ صفحه
 
 می‌توانید لوگویی را که برای محافظ صفحه استفاده می‌شود از مسیر _ظاهر > برندینگ > محافظ صفحه_ تغییر دهید. این یک لوگوی ASCII است، پس می‌توانید متن را مستقیم ویرایش کنید، اما می‌توانید یک تصویر png یا svg هم به آن بدهید و ما آن را به ASCII تبدیل می‌کنیم. خیلی باحال به نظر می‌رسد.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 در آن منو سه گزینه هست:
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 وقتی پنجره باز است، هر چند ثانیه یک نوار نور سفید درخشان روی اثر خم می‌شود و از آن رد می‌شود و بعد دوباره آن را ثابت رها می‌کند. اثر خودتان هم آن را دریافت می‌کند، به شرطی که هر نویسه در آن یک ستون پهنا داشته باشد — هر چیزی که _تنظیم از تصویر_ تولید می‌کند همین‌طور است. اثری که از ایموجی یا نویسه‌های دوپهنا ساخته شده باشد در عوض ثابت می‌ماند، و اگر کانفیگ fastfetch مخصوص خودتان را نگه دارید صفحه هم همین‌طور می‌شود: لوگوی ثابت در این موارد یعنی انیمیشن خودش را کنار کشیده است، نه اینکه خراب شده باشد، چون لغزاندن یک برق نور روی آن‌ها بقیهٔ خط را در جای اشتباه قرار می‌دهد.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### خودتان تصاویر را تبدیل کنید
 

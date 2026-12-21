@@ -10,11 +10,11 @@ _Musíte vypnúť Secure Boot a/alebo TPM v BIOSe. Tieto veci musíte vypnúť, 
 
 Potom odpovedzte na konfiguračné otázky a potvrďte ich takto:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Potom vyberte disk pre svoju inštaláciu, pohodlne sa usaďte a sledujte inštalačnú šou. Na najrýchlejších moderných počítačoch to zvládnete za menej než minútu, ale ani na staršom počítači by to nemalo trvať viac než 5 minút.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Teraz ste pripravení na SigmaOS!
 

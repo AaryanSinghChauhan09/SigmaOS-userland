@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 その後、`sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` で設定を適用する。これにより、SDDM ログイン画面にも同じ色とロゴが反映される。元に戻したい場合は `sigmaos plymouth reset` を使える。
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### スクリーンセーバー
 
 スクリーンセーバーに使うロゴは _Appearance > Branding > Screensaver_ で変更できる。これは ASCII ロゴなので、テキストを直接編集できるが、png や svg 画像を渡せば、ASCII に変換もできる。かなりかっこいい。
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 このメニューには 3 つの項目がある：
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 ウィンドウが開いている間、数秒ごとに明るい白い光の帯がアートを斜めに横切って傾き、また静止した状態に戻る。自分のアートにもこの効果が付く。ただし、アート内のすべての文字が 1 列幅である場合に限る — _Set From Image_ で生成されるものはすべてそうなっている。絵文字や全角文字で作られたアートは代わりに静止したままになるし、自分用の fastfetch 設定を使っている場合も画面は静止する。これらの場合にロゴが静止しているのは、アニメーションが失敗しているのではなく、邪魔をしないように控えているためだ。きらめきを横切らせると、行の残りの部分が間違った位置に来てしまうからだ。
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### 自分で画像を変換する
 

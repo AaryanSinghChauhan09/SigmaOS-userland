@@ -6,7 +6,7 @@ Matn chiqarib olish uchun ekranda hududni tanlash uchun `Super + Ctrl + PrtScr` 
 
 Bu rasmlarning pastki qismidagi manzillarni yoki veb-sayt sarlavhalariga joylashtirilgan telefon raqamlarini olish uchun juda foydali.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktant
 

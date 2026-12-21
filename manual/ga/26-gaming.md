@@ -14,7 +14,7 @@ Tar éis duit é a shuiteáil, beidh tú in ann Steam a sheoladh le `Super + Spa
 
 Tabhair faoi deara gur féidir le Steam 10-20 soicind a thógáil le tosú, agus nach dtabharfaidh sé aon aiseolas amhairc duit go bhfuil sé á lódáil.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Chun tosú:
 
 Is féidir leat iontráil dá chuid féin sa tosaitheoir feidhmchlár a thabhairt do chluiche is fearr leat freisin le _Suiteáil > Cluichíocht > Tosaitheoir Cluiche RetroArch_, a ligeann duit croíleacán agus ROM a roghnú, agus léim díreach isteach sa chluiche ó `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Suiteáil feidhmchlár gréasáin Xbox Cloud Gaming trí _Suiteáil > Cluichíoc
 
 Má tá Xbox Game Pass agat cheana féin, is bealach maith é seo le Fortnite agus teidil eile nach féidir leat a rith go dúchasach ar Linux a imirt.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Suiteáil an tseirbhís scamall-chluichíochta [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) trí _Suiteáil > Cluichíocht > NVIDIA GeForce NOW_ a roghnú ó roghchlár SigmaOS (`Super + Space`). Bealach iontach eile le teidil nach bhfuil ar fáil go dúchasach ar Linux a imirt.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Suiteáil Minecraft trí _Suiteáil > Cluichíocht > Minecraft_ a roghnú ó rog
 
 Cosúil le Steam, tabhair faoi deara gur féidir go dtógfaidh sé tamall tar éis logáil isteach nó tosú sula dtaispeánfar an chéad scáileán eile, agus nach bhfaighidh tú aon aiseolas fad is atá tú ag fanacht.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Rialaitheoirí Xbox
 
@@ -70,7 +70,7 @@ Is féidir leat meaisín SigmaOS a thiontú ina óstach freisin trí `sigmaos in
 
 Suiteáil [Battle.net](https://eu.shop.battle.net/en-us) trí _Suiteáil > Cluichíocht > Battle.net_ a roghnú ó roghchlár SigmaOS (`Super + Space`). Tugann sé seo teidil ar nós Diablo, Starcraft, agus World of Warcraft duit mar shuiteáil neamhspleách a ritheann faoi GE-Proton — ní gá Steam, Lutris, ná Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Cluichí Windows)
 

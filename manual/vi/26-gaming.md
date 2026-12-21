@@ -14,7 +14,7 @@ Sau khi đã cài đặt, bạn sẽ có thể khởi chạy Steam bằng `Super
 
 Lưu ý rằng Steam có thể mất 10-20 giây để khởi động, và nó sẽ không cho bất kỳ phản hồi trực quan nào cho thấy nó đang tải.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch được cấu hình sẵn hoàn toàn với shader CRT Royale tuyệt
 
 Bạn cũng có thể cho một game yêu thích mục riêng của nó trong trình khởi chạy ứng dụng bằng _Install > Gaming > RetroArch Game Launcher_, cho phép bạn chọn một core và một ROM, rồi nhảy thẳng vào game từ `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Cài đặt ứng dụng web Xbox Cloud Gaming bằng cách chọn _Install > Ga
 
 Nếu bạn đã có Xbox Game Pass, đây là một cách vững chắc để chơi Fortnite và các tựa game khác mà bạn không thể chạy nguyên bản trên Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Cài đặt dịch vụ chơi game trên đám mây [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) bằng cách chọn _Install > Gaming > NVIDIA GeForce NOW_ từ menu SigmaOS (`Super + Space`). Một cách tuyệt vời khác để chơi các tựa game không có sẵn nguyên bản trên Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Cài đặt Minecraft bằng cách chọn _Install > Gaming > Minecraft_ từ me
 
 Giống như Steam, lưu ý rằng nó có thể mất một lúc sau khi đăng nhập hoặc khởi động thì màn hình tiếp theo mới xuất hiện, và bạn sẽ không nhận được bất kỳ phản hồi nào trong khi chờ đợi.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ Bạn cũng có thể biến một máy SigmaOS thành máy chủ bằng cách c
 
 Cài đặt [Battle.net](https://eu.shop.battle.net/en-us) bằng cách chọn _Install > Gaming > Battle.net_ từ menu SigmaOS (`Super + Space`). Điều này mang đến cho bạn các tựa game như Diablo, Starcraft và World of Warcraft dưới dạng bản cài đặt độc lập chạy dưới GE-Proton — không cần Steam, Lutris hay Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Game Windows)
 

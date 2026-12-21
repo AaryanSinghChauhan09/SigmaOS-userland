@@ -6,7 +6,7 @@ Mashine yako inahitaji upepe wa KVM kwa hili, ambao mashine nyingi zinao — lak
 
 Kisakinishi kinauliza kiasi gani cha RAM, cores ngapi za CPU, na nafasi ngapi ya diski ya kutoa (64GB au zaidi ndio kiwango cha chini kinachofaa), kisha jina la mtumiaji na nenosiri la Windows. Viache wazi na utapata `docker` / `admin`. Upakuaji huchukua muda — dakika 10-15 ni kawaida — na unaweza kufuatilia maendeleo kwenye kivinjari katika `http://127.0.0.1:8006`. Kivinjari kinaomba jina la mtumiaji na nenosiri sawa kabla ya kufungua konsoli.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Kuitumia
 

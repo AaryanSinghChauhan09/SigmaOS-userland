@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Ota sitten kokoonpano käyttöön komennolla `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, mikä antaa myös SDDM-kirjautumisnäytölle samat värit ja logon. Jos haluat palauttaa aiemman, voit käyttää komentoa `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Näytönsäästäjä
 
 Voit vaihtaa näytönsäästäjälle käytettävän logon kohdassa _Ulkoasu > Brändäys > Näytönsäästäjä_. Se on ASCII-logo, joten voit muokata tekstiä suoraan, mutta voit myös antaa sille png- tai svg-kuvan, ja me muunnamme sen ASCII:ksi. Se näyttää melko hienolta.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Siinä valikossa on kolme kohtaa:
 
@@ -32,7 +32,7 @@ Samot kolme vaihtoehtoa ovat kohdassa _Ulkoasu > Brändäys > Tietoja_ SigmaOS-v
 
 Kun ikkuna on auki, kirkkaan valkoisen valon kaistale nojaa taiteen yli muutaman sekunnin välein ja jättää sen sitten taas paikalleen. Myös oma taiteesi saa sen, kunhan jokainen merkki siinä on yhden sarakkeen levyinen — kaikki, mitä _Aseta kuvasta_ tuottaa, on. Emojeista tai kaksinkertaisen levyisistä merkeistä rakennettu taide pysyy sen sijaan paikallaan, ja niin pysyy myös näyttö, jos pidät omaa fastfetch-konfiguraatiotasi: liikkumaton logo on niissä tapauksissa animaatio, joka pysyy poissa tieltä, eikä epäonnistuminen, sillä häikäisyn liu'uttaminen niiden yli asettaisi rivin loppuosan väärään paikkaan.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Kuvien muuntaminen itse
 

@@ -6,7 +6,7 @@ SigmaOS는 x86_64 컴퓨터에서 Docker VM을 통해 Windows를 실행할 수 �
 
 설치 프로그램은 RAM 용량, CPU 코어 수, 디스크 용량을 얼마나 넘겨줄지(64GB 이상이 합리적인 최소값입니다) 묻고, 이어서 Windows 사용자 이름과 비밀번호를 묻습니다. 비워 두면 `docker` / `admin`이 됩니다. 다운로드에는 시간이 걸립니다. 10-15분이 정상입니다. 브라우저에서 `http://127.0.0.1:8006`으로 진행 상황을 확인할 수 있습니다. 브라우저는 콘솔을 열기 전에 같은 사용자 이름과 비밀번호를 묻습니다.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## 사용하기
 

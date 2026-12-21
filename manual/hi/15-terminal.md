@@ -22,18 +22,18 @@ SigmaOS एर्गोनॉमिक रूप से अनुकूलित
 
 इसलिए `tdl c` यह शुरू करेगा (या बस `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 आप `tdl c cx` (opencode + claude) से दूसरा एजेंट भी शुरू कर सकते हैं (या बस `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 `tds` भी है, जो ऊपर बाईं ओर संपादक, ऊपर दाईं ओर लाइव डिफ़ वॉचर, नीचे बाईं ओर टर्मिनल, और नीचे दाईं ओर opencode के साथ चार-तरफ़ा वर्ग शुरू करता है।
 
 आप `tdlm [agent]` से वर्तमान डायरेक्टरी की हर उप-डायरेक्टरी के लिए यह लेआउट कॉन्फ़िगरेशन भी शुरू कर सकते हैं, फिर `alt + 1/2/3/4/5/...` से नेविगेट कर सकते हैं:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 अंत में, आप `tsl [panes] [command]` से एजेंटों का एक झुंड शुरू कर सकते हैं। इसलिए `tsl 4 c` आपको opencode एजेंटों की चार-तरफ़ा ग्रिड देगा:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

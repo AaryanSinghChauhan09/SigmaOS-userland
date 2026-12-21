@@ -18,13 +18,13 @@ Tắt tiếng thông báo sẽ giữ chúng lại, ngoại trừ các xác nhậ
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Thời tiết
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Vị trí được phát hiện từ địa chỉ IP của bạn, thường đủ gần, nhưng không phải lúc nào cũng vậy. Bạn có thể ghim nó lại bằng `sigmaos weather location --set Malibu`, hoặc chính xác về nó bằng cách thêm tọa độ: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Chạy `sigmaos weather location` riêng lẻ để xem nó nghĩ bạn đang ở đâu, và `--clear` để quay lại tự động phát hiện.
 
@@ -32,4 +32,4 @@ Vị trí được phát hiện từ địa chỉ IP của bạn, thường đ�
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

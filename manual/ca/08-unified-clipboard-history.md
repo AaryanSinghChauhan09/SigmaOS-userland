@@ -20,8 +20,8 @@ Fes servir `Super + A` i després `Super + C` per copiar-ho tot en un camp de te
 
 L'historial del portaretalls el proporciona la shell d'SigmaOS i funciona tant per a text com per a imatges. L'actives amb `Super + Ctrl + V` i selecciones l'entrada amb la tecla de retorn, que l'enganxa directament a l'aplicació on eres. Fes servir `Shift + Return` per copiar-lo només al portaretalls, `Alt + Return` per obrir-lo, `Delete` per eliminar-lo de l'historial i `Shift + Delete` per esborrar tot l'historial.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 També pots cercar a l'historial només començant a escriure:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

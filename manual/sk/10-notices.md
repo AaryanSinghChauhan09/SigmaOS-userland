@@ -18,13 +18,13 @@ Stíšenie oznámení ich zadrží, okrem vlastných potvrdení systému SigmaOS
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Počasie
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Poloha sa zisťuje z vašej adresy IP, čo je zvyčajne dosť presné, ale nie vždy. Môžete ju upresniť pomocou `sigmaos weather location --set Malibu`, alebo byť úplne presní pridaním súradníc: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Spustením samotného príkazu `sigmaos weather location` zistíte, kde si myslí, že sa nachádzate, a pomocou `--clear` sa vrátite k automatickej detekcii.
 
@@ -32,4 +32,4 @@ Poloha sa zisťuje z vašej adresy IP, čo je zvyčajne dosť presné, ale nie v
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

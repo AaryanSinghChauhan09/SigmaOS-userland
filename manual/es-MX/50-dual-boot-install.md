@@ -8,28 +8,28 @@ Este método de instalación sigue incluyendo cifrado LUKS para la partición de
 
 Para instalarlo junto a Windows, escribe `disk management` en el menú Inicio y selecciona la opción **Crear y formatear particiones del disco duro**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Encuentra la partición adecuada, haz clic derecho y elige **Reducir volumen**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Ingresa la cantidad en la que quieres reducir el volumen. Ten en cuenta que este será el tamaño de tu futura instalación de SigmaOS, incluida la partición de arranque.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Cuando termines, deberías ver algo como esto, donde la sección de 50GB es donde instalaremos SigmaOS en este ejemplo.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Instalar SigmaOS
 
 El proceso de instalación de SigmaOS es en la práctica el mismo de siempre. Después de seleccionar tu disco, se te dará la opción **Instalación en espacio libre**. Selecciona esa opción para evitar borrar todo el disco.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Confirma que todo se ve bien y espera a que la instalación termine como de costumbre. Aquí también podrías elegir instalar sin cifrado (no recomendado), igual que en una instalación que usa todo el disco.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Agregar otras instalaciones al cargador de arranque
 
@@ -41,7 +41,7 @@ Para agregar otros sistemas operativos, ejecuta `limine-scan` y sigue las indica
 
 Es importante tener en cuenta que este método de instalación no es compatible con Bitlocker, ya que cifra todo el disco, no solo la partición. Si te encuentras con un error que indica que Bitlocker está activado, arranca en Windows, ve a **Configuración -> Privacidad y seguridad -> Cifrado de dispositivo** y desactiva Bitlocker. Puede tardar un tiempo en descifrar el disco.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Reinstalar Windows
 

@@ -6,7 +6,7 @@ Mashinangizda buning uchun KVM virtualizatsiyasi kerak bo'ladi, aksariyat mashin
 
 O'rnatuvchi qancha RAM, nechta CPU yadrosi va qancha disk ajratishni so'raydi (64GB yoki undan ko'pi — oqilona minimum), so'ng Windows foydalanuvchi nomi va parolini so'raydi. Ularni bo'sh qoldirsangiz, `docker` / `admin` ni olasiz. Yuklab olish biroz vaqt oladi — 10-15 daqiqa odatiy hol — va jarayonni brauzerda `http://127.0.0.1:8006` manzilida kuzatishingiz mumkin. Konsolni ochishdan oldin brauzer xuddi shu foydalanuvchi nomi va parolni so'raydi.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Undan foydalanish
 

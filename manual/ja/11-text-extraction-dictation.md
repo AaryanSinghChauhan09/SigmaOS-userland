@@ -6,7 +6,7 @@
 
 画像のフッターにある住所や、Webサイトの見出しに埋め込まれた電話番号を取り出すのにとても便利です。
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### 音声入力
 

@@ -22,18 +22,18 @@ Kuna Tmux on programmeeritav, saame kasutada funktsioone paigutuste loomiseks. S
 
 Nii et `tdl c` käivitaks selle (või lihtsalt `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Saad käivitada ka teise agendi `tdl c cx` abil (opencode + claude) (või lihtsalt `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Olemas on ka `tds`, mis käivitab neljapoolse ruudu koos redaktoriga vasakul üleval, reaalajas diffi jälgijaga paremal üleval, terminaliga vasakul all ja opencode'iga paremal all.
 
 Saad käivitada selle paigutusseadistuse ka iga praeguse kataloogi alamkataloogi jaoks `tdlm [agent]` abil, seejärel navigeerida `alt + 1/2/3/4/5/...` abil:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Lõpuks saad käivitada agentide parve `tsl [panes] [command]` abil. Nii et `tsl 4 c` annab sulle neljapoolse ruudustiku opencode'i agente:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

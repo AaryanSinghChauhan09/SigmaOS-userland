@@ -6,11 +6,11 @@
 
 在該畫面中，根據日期與版本選擇你想要開機進入的快照。快照當時的 SigmaOS 版本可以在左下角看到。
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 當你進入系統後，會跳出一個通知，告知你目前位於可開機的快照中，如果你點選它，就會開始還原程序。或者，你也可以使用 `sigmaos-snapshot restore`。
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 這會還原你的根檔案系統，但不會還原你的 `/home`。因此它適用於還原損壞的系統更新，但不適用於找回遺失的個人檔案。
 

@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 ثم طبّق الإعداد باستخدام `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`، والذي سيمنح شاشة تسجيل دخول SDDM الألوان والشعار نفسها أيضًا. إذا أردت التراجع، يمكنك استخدام `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### شاشة التوقف
 
 يمكنك تغيير الشعار المستخدم لشاشة التوقف من _المظهر > العلامة التجارية > شاشة التوقف_. إنه شعار ASCII، لذا يمكنك تحرير النص مباشرة، لكن يمكنك أيضًا أن تعطيه صورة png أو svg، وسنحوّلها إلى ASCII. يبدو رائعًا جدًا.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 توجد ثلاثة إدخالات في تلك القائمة:
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 بينما تكون النافذة مفتوحة، يميل شريط من الضوء الأبيض الساطع عبر العمل الفني كل بضع ثوانٍ ثم يتركه ساكنًا مرة أخرى. يحصل عملك الفني الخاص على ذلك أيضًا، طالما أن كل حرف فيه بعرض عمود واحد — وكل ما ينتجه _التعيين من صورة_ كذلك. يبقى العمل الفني المبني من الرموز التعبيرية أو الأحرف مزدوجة العرض ساكنًا بدلًا من ذلك، وكذلك تبقى الشاشة إذا احتفظت بتكوين fastfetch خاص بك: الشعار الساكن في تلك الحالات هو الحركة تتنحى جانبًا بدلًا من أن تفشل، لأن تمرير لمعان عبرها سيضع بقية السطر في المكان الخاطئ.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### تحويل الصور بنفسك
 

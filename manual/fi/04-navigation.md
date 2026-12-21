@@ -4,17 +4,17 @@ Kaikki SigmaOSssa tapahtuu näppäimistön kautta — _KAIKKI!_ Kun järjestelm�
 
 Mutta SigmaOS-valikon ei ole edes tarkoitus olla pääasiallinen tapa käyttää järjestelmää suurimman osan ajasta. Pääsemme sitä nopeammaksi! Kaikki tärkeimmät sovellukset on sidottu suoraan yksittäisiin pikanäppäimiin. Käynnistät päätteen näppäimillä `Super + Return` ja selaimen näppäimillä `Super + Shift + Return`. Kokeile tehdä toinen toisensa jälkeen, niin näet Hyprlandin laatoituksen taian toiminnassa:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Voit sitten painaa `Super + J` pinotaksesi ne päällekkäin vierekkäisyyden sijaan:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Paina `Super + J` uudelleen palauttaaksesi ne vierekkäisiin asemiinsa. Kokeile sitten `Super + Shift + Arrow Right` selaimessa ollessasi vaihtaaksesi ikkunat keskenään.
 
 Kokeile nyt `Super + Shift + T` käynnistääksesi Activity monitorin. Se ilmestyy kelluvana ikkunana. Voit laatoittaa sen käyttämällä `Super + T` (ja painaa sitä uudelleen tehdäksesi siitä taas kelluvan). Paina nyt `Super + Shift + F` avataksesi tiedostonhallinnan. Saat siistin neljän ikkunan kokoonpanon:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Siirryt sen ikkunan välillä, jonka haluat olevan aktiivinen, näppäimillä `Super + Arrow`. Tämä vaihtaa fokuksen ja siirtää kursorin uuden sovelluksen keskelle. Näytön reunalla se jatkaa sillä puolella olevalle monitorille.
 
@@ -32,13 +32,13 @@ Voit myös siirtyä koko näytölle näppäimillä `Super + F` tai vaikka vain k
 
 SigmaOSn oletusasettelua kutsutaan nimellä dwindle. Se pitää kaikki yhdelle työtilalle avaamasi ikkunat näkyvissä kaikkina aikoina, vaikka sen täytyisi kutistaa niitä.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Mutta voit myös valita muuttaa työtilan vieriväksi asetteluksi, jossa ikkunat on rivissä vierekkäin, näytön näkyvän reunan tuolle puolen. Muutat yksittäisen työtilan tähän asetteluun näppäimillä `Super + L`.
 
 `Super + L` uudelleen painaminen tekee työtilasta kelluvan, jossa ikkunat menevät vapaasti päällekkäin ja sijoitat ne itse, ja kolmas painallus palauttaa sen dwindleen. `Super + Alt + L` käy ne läpi toiseen suuntaan. Ikkuna, joka kelluu joka tapauksessa — sellainen, jonka irrotit näppäimillä `Super + T`, tai sovellus, joka avautuu aina kelluvana — pysyy kelluvana, kun työtila palaa laatoitukseen. Yläpalkki merkitsee työtilan, jolla olet, sen asettelulla: neliö dwindlelle, ympyrä vierivälle ja kolmio kelluvalle. Sen merkin napsauttaminen kierrättää asettelua myös, ja samoin tekee näyttönäppäin kannettavissa, joissa sellainen on.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Valinta on työtilakohtainen, ja se pysyy. Voit siis pitää työtilan 1 dwindlessä selaamista varten ja työtilan 2 vierivässä koodia varten, ja ne palaavat sellaisina uudelleenkäynnistyksen jälkeen.
 
@@ -70,7 +70,7 @@ Voit siirtää ikkunan pois ryhmittelystä näppäimillä `Super + Alt + G` tai 
 
 Voit irrottaa ikkunan sen työtilavarauksesta näppäimillä `Super + O`. Se kiinnittää sen kelluvaksi ikkunaksi, joka seuraa sinua mille tahansa työtilalle menetkin. Erinomainen videosoittimille ja vastaaville.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-työtila
 

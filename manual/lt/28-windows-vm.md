@@ -6,7 +6,7 @@ Jūsų kompiuteriui tam reikia KVM virtualizacijos, kurią turi dauguma — bet 
 
 Diegimo programa paklausia, kiek RAM, kiek CPU branduolių ir kiek vietos diske atiduoti (64GB ar daugiau yra protinga apatinė riba), tada — Windows vartotojo vardo ir slaptažodžio. Palikite juos tuščius ir gausite `docker` / `admin`. Atsisiuntimas užtrunka — 10-15 minučių yra normalu — o eigą galite sekti naršyklėje adresu `http://127.0.0.1:8006`. Prieš atidarydama konsolę, naršyklė paprašys to paties vartotojo vardo ir slaptažodžio.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Naudojimas
 

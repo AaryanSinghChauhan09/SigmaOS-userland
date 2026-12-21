@@ -10,11 +10,11 @@ _يجب عليك إيقاف Secure Boot و/أو TPM في BIOS. عليك إيقا
 
 ثم أجب عن أسئلة الإعداد، وأكّدها كما يلي:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 ثم حدد محرك أقراص لتثبيتك، واسترخِ واستمتع بمشاهدة عرض التثبيت. يمكن إنجازه في أقل من دقيقة على أسرع الأجهزة الحديثة، لكنه لا ينبغي أن يستغرق أكثر من 5 دقائق حتى على حاسوب أقدم.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 الآن أنت جاهز لـ SigmaOS!
 

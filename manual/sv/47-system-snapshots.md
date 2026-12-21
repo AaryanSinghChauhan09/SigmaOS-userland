@@ -6,11 +6,11 @@ För att starta från och återställa en snapshot väljer du den i Limines boot
 
 På den skärmen väljer du den snapshot du vill starta från, baserat på datum och version. Vilken version av SigmaOS som användes när snapshoten togs ser du i det nedre vänstra hörnet.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 När du kommer in visas en avisering som talar om att du befinner dig i en startbar snapshot, och om du klickar på den startar återställningsprocessen. Alternativt kan du använda `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Detta återställer ditt rotfilsystem, men inte ditt `/home`. Så det fungerar för att rulla tillbaka en trasig systemuppdatering, men inte för att återställa förlorade personliga filer.
 

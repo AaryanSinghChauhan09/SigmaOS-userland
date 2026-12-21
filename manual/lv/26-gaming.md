@@ -14,7 +14,7 @@ Pēc instalēšanas Steam varēsiet palaist ar `Super + Space`.
 
 Ņemiet vērā, ka Steam startēšanās var aizņemt 10-20 sekundes, un tas nesniegs nekādu vizuālu atgriezenisko saiti, ka tas ielādējas.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Lai sāktu:
 
 Mīļākajai spēlei varat arī piešķirt atsevišķu ierakstu lietotņu palaidējā, izmantojot _Install > Gaming > RetroArch Game Launcher_, kas ļauj izvēlēties kodolu un ROM un uzreiz pāriet uz spēli no `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Instalējiet Xbox Cloud Gaming tīmekļa lietotni, SigmaOS izvēlnē (`Super + S
 
 Ja jums jau ir Xbox Game Pass, tas ir labs veids, kā spēlēt Fortnite un citas spēles, kuras nevarat palaist vietēji Linux sistēmā.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Instalējiet mākoņspēļu pakalpojumu [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/), SigmaOS izvēlnē (`Super + Space`) izvēloties _Install > Gaming > NVIDIA GeForce NOW_. Vēl viens lielisks veids, kā spēlēt spēles, kas Linux sistēmā nav pieejamas vietēji.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Instalējiet Minecraft, SigmaOS izvēlnē (`Super + Space`) izvēloties _Install
 
 Tāpat kā Steam gadījumā, ņemiet vērā, ka pēc pieteikšanās vai startēšanas var paiet kāds laiks, līdz parādās nākamais ekrāns, un gaidīšanas laikā jūs nesaņemsiet nekādu atgriezenisko saiti.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox kontrolieri
 
@@ -70,7 +70,7 @@ Varat arī pārvērst SigmaOS datoru par resursdatoru, palaižot `sigmaos instal
 
 Instalējiet [Battle.net](https://eu.shop.battle.net/en-us), SigmaOS izvēlnē (`Super + Space`) izvēloties _Install > Gaming > Battle.net_. Tas sniedz jums tādas spēles kā Diablo, Starcraft un World of Warcraft kā atsevišķu instalāciju, kas darbojas ar GE-Proton — Steam, Lutris vai Heroic nav nepieciešami.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows spēles)
 

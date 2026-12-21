@@ -6,11 +6,11 @@ For at starte op fra og gendanne et snapshot vælger du det i Limine-bootloadere
 
 På den skærm vælger du det snapshot, du vil starte op i, ud fra dato og version. Den version af SigmaOS, der var aktiv, da snapshottet blev taget, kan ses i nederste venstre hjørne.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Når du er kommet ind, dukker der en notifikation op, der fortæller dig, at du er i et snapshot, der kan startes op fra, og hvis du klikker på den, starter gendannelsesprocessen. Alternativt kan du bruge `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Dette gendanner dit rodfilsystem, men ikke dit `/home`. Så det virker til at rulle en ødelagt systemopdatering tilbage, men ikke til at gendanne mistede personlige filer.
 

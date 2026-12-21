@@ -2,7 +2,7 @@
 
 SigmaOS използва JetBrainsMono Nerd Font като шрифт за терминала и системата по подразбиране.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Можете да промените това от менюто _Външен вид > Шрифт_ в менюто на SigmaOS (`Super + Space`). Това задава моноширинния шрифт навсякъде: в терминала, в лентата и навсякъде другаде, където се изисква.
 

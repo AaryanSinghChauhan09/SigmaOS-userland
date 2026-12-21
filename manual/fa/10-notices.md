@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### آب‌وهوا
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 موقعیت مکانی از نشانی IP شما شناسایی می‌شود، که معمولاً به‌اندازهٔ کافی نزدیک است، اما نه همیشه. می‌توانید آن را با `sigmaos weather location --set Malibu` دقیق مشخص کنید، یا با افزودن مختصات کاملاً دقیقش کنید: `sigmaos weather location --set Malibu 34.0259,-118.7798`. `sigmaos weather location` را به‌تنهایی اجرا کنید تا ببینید فکر می‌کند کجا هستید، و `--clear` را بزنید تا به شناسایی خودکار برگردید.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -59,6 +59,6 @@ Tam var būt 2 iemesli:
 
 Lai parādītos pilnvērtīgā apstiprinājuma uzvedne, Settings > Advanced > Use Hardware Acceleration jābūt ieslēgtam. _Piezīme: Lai tas sāktu darboties, nepieciešama pārstartēšana._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Vai arī, ja neesi palaidis 1Password kopš datora ieslēgšanas, uzvedne neparādīsies.

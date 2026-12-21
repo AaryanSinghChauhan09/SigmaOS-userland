@@ -20,8 +20,8 @@ Uporabite `Super + A` in nato `Super + C`, da kopirate vse v osredotočenem bese
 
 Zgodovino odložišča zagotavlja lupina SigmaOS in deluje tako za besedilo kot za slike. Sprožite jo s `Super + Ctrl + V` in z return izberete vnos, ki ga prilepi naravnost v aplikacijo, v kateri ste bili. Uporabite `Shift + Return`, da ga samo kopirate v odložišče, `Alt + Return`, da ga odprete, `Delete`, da ga odstranite iz zgodovine, in `Shift + Delete`, da počistite celotno zgodovino.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Zgodovino lahko tudi preiščete tako, da preprosto začnete tipkati:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

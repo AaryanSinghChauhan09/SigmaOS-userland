@@ -66,7 +66,7 @@ SigmaOS Mac දැන් Apple Silicon සඳහා SigmaOS හි කොටස�
 
 සරල පරීක්ෂණයකදී, SigmaOS ස්ථාපනය කිරීමෙන් පමණක් 2019 MacBook Pro එකක 36% කාර්ය සාධන වාසියක් ලබා ගැනීමට අපට හැකි විය.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Mac මත SigmaOS ස්ථාපනය කිරීම
 

@@ -6,7 +6,7 @@
 
 이미지 푸터에 있는 주소나 웹사이트 헤드라인에 포함된 전화번호를 가져올 때 매우 유용합니다.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### 받아쓰기
 

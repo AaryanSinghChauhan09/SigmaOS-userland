@@ -6,11 +6,11 @@
 
 اس اسکرین سے، تاریخ اور ورژن کی بنیاد پر وہ اسنیپ شاٹ منتخب کریں جس میں آپ بوٹ کرنا چاہتے ہیں۔ اسنیپ شاٹ کے وقت SigmaOS کا ورژن نیچے بائیں کونے میں دیکھا جا سکتا ہے۔
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 جب آپ اندر پہنچ جائیں گے تو ایک نوٹیفکیشن ظاہر ہوگا جو آپ کو اطلاع دے گا کہ آپ ایک بوٹ ایبل اسنیپ شاٹ میں ہیں اور اگر آپ اس پر کلک کریں گے تو بحالی کا عمل شروع ہو جائے گا۔ متبادل طور پر، آپ `sigmaos-snapshot restore` استعمال کر سکتے ہیں۔
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 یہ آپ کے روٹ فائل سسٹم کو بحال کرے گا، لیکن آپ کے `/home` کو نہیں۔ لہٰذا یہ خراب سسٹم اپ ڈیٹ کو واپس پلٹنے کے لیے کام کرتا ہے، لیکن کھوئی ہوئی ذاتی فائلوں کی بازیابی کے لیے نہیں۔
 

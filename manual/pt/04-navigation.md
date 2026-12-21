@@ -4,17 +4,17 @@ Tudo no SigmaOS acontece através do teclado — _TUDO!_ Quando o sistema arranc
 
 Mas o menu SigmaOS nem sequer foi pensado para ser a forma principal de operar o sistema na maior parte do tempo. Conseguimos ser mais rápidos do que isso! Todas as aplicações mais importantes estão associadas diretamente a teclas de atalho individuais. Arrancas o terminal com `Super + Return` e um navegador com `Super + Shift + Return`. Experimenta fazer um a seguir ao outro e vais ver a magia do tiling do Hyprland em ação:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Podes depois carregar em `Super + J` para as empilhar uma em cima da outra em vez de ficarem lado a lado:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Carrega outra vez em `Super + J` para as devolver às suas posições lado a lado. Depois experimenta `Super + Shift + Arrow Right` enquanto estás no navegador para trocar as janelas.
 
 Agora experimenta `Super + Shift + T` para arrancar o monitor de Atividade. Isso vai aparecer como uma janela flutuante. Podes colocá-la em mosaico com `Super + T` (e carregar outra vez nessa combinação para a tornar flutuante de novo). Agora carrega em `Super + Shift + F` para abrir o gestor de ficheiros. Vais ficar com uma bela configuração de quatro janelas:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Navegas entre a janela que queres que esteja ativa com `Super + Arrow`. Isto muda o foco e move o cursor para o centro da nova aplicação. No limite de um ecrã, continua para o monitor desse lado.
 
@@ -32,13 +32,13 @@ Também podes passar para ecrã inteiro com `Super + F`, ou até apenas para a l
 
 O layout predefinido do SigmaOS chama-se dwindle. Mantém todas as janelas que abres num único espaço de trabalho visíveis a todo o momento, mesmo que tenha de as encolher.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Mas também podes optar por transformar um espaço de trabalho no layout scrolling, onde as janelas ficam alinhadas lado a lado, para lá do limite visível do ecrã. Transformas um único espaço de trabalho neste layout através de `Super + L`.
 
 Carregar outra vez em `Super + L` torna o espaço de trabalho flutuante, onde as janelas se sobrepõem livremente e és tu que as colocas, e um terceiro toque devolve-o ao dwindle. `Super + Alt + L` percorre-os na ordem inversa. Uma janela que já seja flutuante de qualquer forma — uma que tenhas retirado com `Super + T`, ou uma aplicação que abre sempre flutuante — continua flutuante quando o espaço de trabalho volta ao tiling. A barra superior marca o espaço de trabalho onde estás com o seu layout: um quadrado para o dwindle, um círculo para o scrolling e um triângulo para o flutuante. Clicar nessa marca também percorre o layout, e o mesmo acontece com a tecla de ecrã dos computadores portáteis que têm uma.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 A escolha é por espaço de trabalho, e fica guardada. Por isso, podes manter o espaço de trabalho 1 em dwindle para navegar e o espaço de trabalho 2 em scrolling para código, e eles vão voltar dessa forma depois de um reinício.
 
@@ -70,7 +70,7 @@ Podes mover uma janela para fora do agrupamento com `Super + Alt + G` ou desmont
 
 Podes destacar uma janela da sua atribuição ao espaço de trabalho com `Super + O`. Isso fixa-a como uma janela flutuante que te segue para qualquer espaço de trabalho a que vás. Ótimo para leitores de vídeo e afins.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Espaço de trabalho scratchpad
 

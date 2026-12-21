@@ -20,8 +20,8 @@ Verwende `Super + A` und dann `Super + C`, um alles in einem fokussierten Textfe
 
 Der Zwischenablageverlauf wird von der SigmaOS-Shell bereitgestellt und funktioniert sowohl für Text als auch für Bilder. Du rufst ihn mit `Super + Ctrl + V` auf und wählst deinen Eintrag mit Return aus, wodurch er direkt in die App eingefügt wird, in der du gerade warst. Verwende `Shift + Return`, um ihn nur in die Zwischenablage zu kopieren, `Alt + Return`, um ihn zu öffnen, `Delete`, um ihn aus dem Verlauf zu entfernen, und `Shift + Delete`, um den gesamten Verlauf zu löschen.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Du kannst den Verlauf auch durchsuchen, indem du einfach anfängst zu tippen:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

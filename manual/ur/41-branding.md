@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 پھر `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` کے ساتھ setup apply کریں، جو SDDM login screen کو بھی وہی colors اور logo دے گا۔ اگر آپ واپس پلٹنا چاہیں تو `sigmaos plymouth reset` استعمال کر سکتے ہیں۔
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Screensaver
 
 آپ screensaver کے لیے استعمال ہونے والا logo _Appearance > Branding > Screensaver_ میں جا کر تبدیل کر سکتے ہیں۔ یہ ایک ASCII logo ہے، اس لیے آپ text کو براہ راست edit کر سکتے ہیں، لیکن آپ اسے png یا svg image بھی دے سکتے ہیں، اور ہم اسے ASCII میں تبدیل کر دیں گے۔ یہ کافی زبردست لگتا ہے۔
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 اس menu میں تین entries ہیں:
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 جب window کھلا ہوتا ہے تو ہر چند seconds میں روشن سفید روشنی کی ایک پٹی art پر ترچھی گزرتی ہے اور پھر اسے دوبارہ ساکن چھوڑ دیتی ہے۔ آپ کے اپنے art کو بھی یہی ملتا ہے، بشرطیکہ اس کا ہر character ایک column چوڑا ہو — _Set From Image_ سے بننے والی ہر چیز ایسی ہی ہوتی ہے۔ emoji یا double-width characters سے بنا ہوا art اس کے بجائے ساکن رہتا ہے، اور اسی طرح وہ screen بھی اگر آپ اپنی خود کی fastfetch config رکھیں: ان صورتوں میں ساکن logo animation کی ناکامی نہیں ہے بلکہ اس کا راستے سے ہٹے رہنا ہے، کیونکہ ان پر چمک سرکانے سے line کا باقی حصہ غلط جگہ پر جا گرے گا۔
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Converting images yourself
 

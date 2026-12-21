@@ -18,13 +18,13 @@ Pranešimų nutildymas juos sulaiko, išskyrus pačios SigmaOS patvirtinimus, sk
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Orai
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Vieta nustatoma pagal jūsų IP adresą, o to paprastai pakanka, bet ne visada. Galite ją patikslinti komanda `sigmaos weather location --set Malibu` arba nurodyti tiksliai, pridėdami koordinates: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Paleiskite `sigmaos weather location` atskirai, kad pamatytumėte, kur, jos manymu, esate, ir `--clear`, kad grįžtumėte prie automatinio nustatymo.
 
@@ -32,4 +32,4 @@ Vieta nustatoma pagal jūsų IP adresą, o to paprastai pakanka, bet ne visada. 
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

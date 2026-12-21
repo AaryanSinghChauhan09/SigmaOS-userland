@@ -6,7 +6,7 @@ Sam SigmaOS instaliran je kao obični pacman paketi iz [SigmaOS Package Reposito
 
 Kada budu objavljena nova izdanja, desno od vašeg sata pojavit će se ikona kružne strelice. Kliknite je i postupak ažuriranja će započeti.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Četiri kanala
 
@@ -38,6 +38,6 @@ Ako ste već upoznati s Archom, možda ćete doći u iskušenje da sami samo pok
 
 Ako ikada imate problem nakon što napravite ažuriranje, možete vratiti sustav na snapshot snimljen prije ažuriranja. Samo ponovno pokrenite i odaberite snapshot u izborniku za podizanje sustava iz vremena prije nego što ste započeli ažuriranje.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Ako su vaše konfiguracijske datoteke nekako oštećene, možete također izvršiti ponovnu instalaciju SigmaOSja pomoću `sigmaos reinstall` u terminalu. To će ponovno instalirati sve zadane SigmaOS pakete, staviti vas na stable (edge na Apple Silicon) i vratiti na stariju verziju sve pakete koji su previše novi, te resetirati sve konfiguracijske datoteke. Imajte na umu da će sve vaše korisničke promjene konfiguracije zadanih postavki SigmaOSja pri tome biti prepisane!

@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### موسم
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 مقام کا پتہ آپ کے IP ایڈریس سے لگایا جاتا ہے، جو عام طور پر کافی حد تک درست ہوتا ہے، لیکن ہمیشہ نہیں۔ آپ `sigmaos weather location --set Malibu` کے ساتھ اسے مقرر کر سکتے ہیں، یا نقاط شامل کر کے اسے بالکل درست بنا سکتے ہیں: `sigmaos weather location --set Malibu 34.0259,-118.7798`۔ یہ دیکھنے کے لیے کہ اس کے خیال میں آپ کہاں ہیں، `sigmaos weather location` کو اسی طرح چلائیں، اور خودکار شناخت پر واپس جانے کے لیے `--clear` استعمال کریں۔
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

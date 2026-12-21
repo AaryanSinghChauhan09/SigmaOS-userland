@@ -4,17 +4,17 @@ Všetko v SigmaOS sa deje cez klávesnicu — _VŠETKO!_ Keď sa systém prvýkr
 
 SigmaOS menu však väčšinu času ani nemá byť hlavným spôsobom, ako sa systém ovláda. Dá sa to aj rýchlejšie! Všetky najdôležitejšie aplikácie sú naviazané priamo na jednotlivé klávesové skratky. Terminál spustíte pomocou `Super + Return` a prehliadač pomocou `Super + Shift + Return`. Skúste urobiť jedno po druhom a uvidíte kúzlo dlaždicového usporiadania Hyprlandu v akcii:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Potom môžete stlačiť `Super + J` a zoradia sa na seba namiesto vedľa seba:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Stlačte `Super + J` znova a vrátia sa do polohy vedľa seba. Potom v prehliadači skúste `Super + Shift + Arrow Right` a okná sa vymenia.
 
 Teraz skúste `Super + Shift + T` na spustenie monitora Activity. Zobrazí sa ako plávajúce okno. Do dlaždíc ho dostanete pomocou `Super + T` (a stlačením znova ho opäť urobíte plávajúcim). Teraz stlačte `Super + Shift + F` a otvorí sa správca súborov. Budete mať pekné usporiadanie na štyri časti:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Medzi oknami, ktoré chcete mať aktívne, sa pohybujete pomocou `Super + Arrow`. Tým sa prepne zameranie a kurzor sa presunie do stredu novej aplikácie. Na okraji obrazovky pokračuje na monitor v danom smere.
 
@@ -32,13 +32,13 @@ Na celú obrazovku môžete prejsť pomocou `Super + F`, prípadne len na celú 
 
 Predvolené rozloženie SigmaOS sa volá dwindle. Všetky okná, ktoré otvoríte na jednej pracovnej ploche, udržuje stále viditeľné, aj keď ich na to musí zmenšiť.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Môžete sa však rozhodnúť aj premeniť pracovnú plochu na rolujúce rozloženie, kde sú okná zoradené vedľa seba až za viditeľný okraj displeja. Jednu pracovnú plochu do tohto rozloženia prepnete pomocou `Super + L`.
 
 Opätovné stlačenie `Super + L` prepne pracovnú plochu na plávajúcu, kde sa okná voľne prekrývajú a ukladáte si ich sami, a tretie stlačenie ju vráti na dwindle. `Super + Alt + L` nimi prechádza opačným smerom. Okno, ktoré je aj tak plávajúce — také, ktoré ste si vytiahli pomocou `Super + T`, alebo aplikácia, ktorá sa vždy otvára ako plávajúca — zostane plávajúce, aj keď sa pracovná plocha vráti na dlaždicové usporiadanie. Horný panel označuje pracovnú plochu, na ktorej ste, jej rozložením: štvorec pre dwindle, kruh pre rolujúce a trojuholník pre plávajúce. Kliknutím na túto značku sa rozloženie tiež cykluje, rovnako ako klávesom displeja na laptopoch, ktoré ho majú.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Voľba je na každú pracovnú plochu a zostáva zachovaná. Môžete si tak nechať pracovnú plochu 1 na dwindle na prehliadanie a pracovnú plochu 2 na rolujúcom na kód a po reštarte sa vrátia presne takto.
 
@@ -70,7 +70,7 @@ Okno môžete zo zoskupenia presunúť von pomocou `Super + Alt + G`, alebo cel�
 
 Okno môžete vytiahnuť z jeho priradenia k pracovnej ploche pomocou `Super + O`. Tým ho pripnete ako plávajúce okno, ktoré vás nasleduje, na ktorúkoľvek pracovnú plochu prejdete. Skvelé pre prehrávače videa a podobné.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Pracovná plocha scratchpad
 

@@ -8,28 +8,28 @@ Denne installasjonsmetoden leveres fortsatt med LUKS-kryptering for partisjonen 
 
 For å installere ved siden av Windows, skriv `disk management` i Start-menyen og velg alternativet for **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Finn riktig partisjon, høyreklikk, og velg **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Skriv inn hvor mye du vil krympe volumet med. Merk at dette blir størrelsen på den fremtidige SigmaOS-installasjonen din, inkludert oppstartspartisjonen.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Når du er ferdig, bør du se noe slikt som dette, der seksjonen på 50GB er der vi installerer SigmaOS i dette eksemplet.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Installere SigmaOS
 
 Installasjonsprosessen for SigmaOS er i praksis den samme som normalt. Etter at du velger disken din, får du alternativet **Free space install**. Velg det alternativet for å unngå å slette hele disken.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Bekreft at alt ser bra ut, og vent til installasjonen er ferdig som normalt. Det er også her du kan velge å installere uten kryptering (ikke anbefalt), akkurat som ved en installasjon på full disk.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Legge til andre installasjoner i oppstartslasteren
 
@@ -41,7 +41,7 @@ For å legge til andre operativsystemer, kjør `limine-scan` og følg instruksjo
 
 Det er viktig å merke seg at denne installasjonsmetoden ikke er kompatibel med Bitlocker, siden den krypterer hele disken, ikke bare partisjonen. Hvis du får en feil som sier at Bitlocker er aktivert, start opp i Windows, gå til **Settings -> Privacy & Security -> Device encryption** og slå av Bitlocker. Det kan ta en stund å dekryptere disken.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Installere Windows på nytt
 

@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 ඉන්පසු `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` සමඟ සැකසුම යොදන්න, එමඟින් SDDM පිවිසුම් තිරයට ද එම වර්ණ සහ ලාංඡනයම ලැබෙනු ඇත. ඔබට එය ආපසු හැරවීමට අවශ්‍ය නම්, ඔබට `sigmaos plymouth reset` භාවිත කළ හැකිය.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### තිරරකින්නා
 
 තිරරකින්නා සඳහා භාවිත කරන ලාංඡනය ඔබට _පෙනුම > වෙළඳ නාමකරණය > තිරරකින්නා_ යටතේ වෙනස් කළ හැකිය. එය ASCII ලාංඡනයකි, එබැවින් ඔබට පෙළ කෙලින්ම සංස්කරණය කළ හැකිය, නමුත් ඔබට එයට png හෝ svg රූපයක් ද ලබා දිය හැකි අතර, අපි එය ASCII බවට පරිවර්තනය කරන්නෙමු. එය හරිම අපූරු පෙනුමක් ගනියි.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 එම මෙනුවේ ප්‍රවේශ තුනක් ඇත:
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 කවුළුව විවෘතව ඇති අතරතුර දීප්තිමත් සුදු ආලෝක තීරුවක් සෑම තත්පර කිහිපයකට වරක් කලාව හරහා නැඹුරු වී ගමන් කර ඉන්පසු එය නැවත නිශ්චලව තබයි. ඔබේම කලාවට ද එය ලැබේ, එහි ඇති සෑම අක්ෂරයක්ම එක් තීරුවක් පළල වන තුරු — _රූපයකින් සකසන්න_ මඟින් නිපදවන ඕනෑම දෙයක් එසේය. emoji හෝ ද්විත්ව පළල අක්ෂරවලින් ගොඩනැඟූ කලාව ඒ වෙනුවට නිශ්චලව පවතින අතර, ඔබ ඔබේම fastfetch config එකක් තබා ගන්නේ නම් තිරය ද එසේම පවතියි: එම අවස්ථාවල නිශ්චල ලාංඡනයක් යනු සජීවිකරණය අසාර්ථක වීමක් වෙනුවට එය බාධාවක් නොවී ඉවත්ව සිටීමයි, මන්ද ඒවා හරහා දිලිසීමක් ලිස්සා යැවීමෙන් පේළියේ ඉතිරි කොටස වැරදි ස්ථානයකට පත්වන බැවිනි.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### රූප ඔබ විසින්ම පරිවර්තනය කිරීම
 

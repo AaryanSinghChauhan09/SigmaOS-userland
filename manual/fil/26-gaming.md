@@ -14,7 +14,7 @@ Pagkatapos mo itong i-install, mailulunsad mo ang Steam gamit ang `Super + Space
 
 Tandaang maaaring tumagal ng 10-20 segundo bago magbukas ang Steam, at hindi ito magbibigay ng anumang visual na feedback na naglo-load ito.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Para magsimula:
 
 Puwede mo ring bigyan ang isang paboritong laro ng sarili nitong entry sa app launcher gamit ang _Install > Gaming > RetroArch Game Launcher_, na hinahayaan kang pumili ng core at ROM, at dumiretso sa laro mula sa `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ I-install ang web app ng Xbox Cloud Gaming sa pamamagitan ng pagpili sa _Install
 
 Kung mayroon ka nang Xbox Game Pass, matibay itong paraan para laruin ang Fortnite at iba pang larong hindi mo mapapatakbo nang native sa Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 I-install ang cloud-gaming na serbisyong [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) sa pamamagitan ng pagpili sa _Install > Gaming > NVIDIA GeForce NOW_ mula sa menu ng SigmaOS (`Super + Space`). Isa pang mahusay na paraan para laruin ang mga larong hindi available nang native sa Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ I-install ang Minecraft sa pamamagitan ng pagpili sa _Install > Gaming > Minecra
 
 Tulad ng Steam, tandaang maaaring matagalan bago lumabas ang susunod na screen pagkatapos mag-log in o magbukas, at wala kang makukuhang feedback habang naghihintay ka.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Mga Controller ng Xbox
 
@@ -70,7 +70,7 @@ Puwede mo ring gawing host ang isang makinang SigmaOS sa pamamagitan ng pagpapat
 
 I-install ang [Battle.net](https://eu.shop.battle.net/en-us) sa pamamagitan ng pagpili sa _Install > Gaming > Battle.net_ mula sa menu ng SigmaOS (`Super + Space`). Binibigyan ka nito ng mga larong tulad ng Diablo, Starcraft, at World of Warcraft bilang standalone na install na tumatakbo sa ilalim ng GE-Proton — hindi kailangan ng Steam, Lutris, o Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Mga larong Windows)
 

@@ -6,7 +6,7 @@ Apasă `Super + Ctrl + PrtScr` pentru a selecta o regiune de pe ecran pentru ext
 
 Acest lucru este foarte util pentru a prelua adrese din subsolurile imaginilor sau numere de telefon încorporate în titlurile de pe site-uri web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dictarea
 

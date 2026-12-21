@@ -2,7 +2,7 @@
 
 SigmaOS utilise JetBrainsMono Nerd Font comme police du terminal et du système par défaut.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Vous pouvez changer cela via le menu _Apparence > Police_ dans le menu SigmaOS (`Super + Space`). Cela définit la police à chasse fixe partout : le terminal, la barre, et tout le reste qui la demande.
 

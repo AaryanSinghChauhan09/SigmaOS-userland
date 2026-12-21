@@ -6,7 +6,7 @@ Premi `Super + Ctrl + PrtScr` per selezionare una regione sullo schermo da cui e
 
 È molto utile per catturare indirizzi dai piè di pagina delle immagini o numeri di telefono incorporati nei titoli dei siti web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dettatura
 

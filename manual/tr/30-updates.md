@@ -6,7 +6,7 @@ SigmaOS'nin kendisi, [SigmaOS Paket Deposu](https://github.com/AaryanSinghChauha
 
 Yeni sürümler çıktığında, saatinizin sağında bir dairesel ok simgesi belirecektir. Ona tıklayın, güncelleme süreci başlayacaktır.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Dört kanal
 
@@ -38,6 +38,6 @@ Arch'e zaten aşinaysanız, kendiniz `pacman -Syu` veya `yay -Syu` çalıştırm
 
 Bir güncelleme yaptıktan sonra hiç sorun yaşarsanız, sisteminizi güncellemeden önce alınan anlık görüntüye geri alabilirsiniz. Tek yapmanız gereken yeniden başlatmak ve önyükleme menüsünde güncellemeyi başlatmadan önceye ait anlık görüntüyü seçmektir.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Yapılandırma dosyalarınız bir şekilde bozulduysa, terminalde `sigmaos reinstall` kullanarak bir SigmaOS yeniden kurulumu da gerçekleştirebilirsiniz. Bu, tüm varsayılan SigmaOS paketlerini yeniden kuracak, sizi stable kanalına alacak (Apple Silicon'da edge) ve çok yeni olan tüm paketleri eski sürüme düşürecek ve tüm yapılandırma dosyalarını sıfırlayacaktır. Bunu yapmanın, SigmaOS varsayılanlarında yaptığınız tüm kullanıcı yapılandırma değişikliklerinin üzerine yazacağını unutmayın!

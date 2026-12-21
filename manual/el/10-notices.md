@@ -18,13 +18,13 @@
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Καιρός
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Η τοποθεσία εντοπίζεται από τη διεύθυνσή σου IP, κάτι που συνήθως είναι αρκετά κοντά, αλλά όχι πάντα. Μπορείς να την καρφιτσώσεις με `sigmaos weather location --set Malibu`, ή να είσαι ακριβής προσθέτοντας συντεταγμένες: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Τρέξε το `sigmaos weather location` μόνο του για να δεις πού νομίζει ότι βρίσκεσαι, και το `--clear` για να επιστρέψεις στον αυτόματο εντοπισμό.
 
@@ -32,4 +32,4 @@
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

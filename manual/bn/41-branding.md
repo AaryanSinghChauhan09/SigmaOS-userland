@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 তারপর `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` দিয়ে সেটআপটি প্রয়োগ করুন, যা SDDM লগইন স্ক্রিনকেও একই রং ও লোগো দেবে। ফিরিয়ে নিতে চাইলে আপনি `sigmaos plymouth reset` ব্যবহার করতে পারেন।
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### স্ক্রিনসেভার
 
 আপনি _Appearance > Branding > Screensaver_-এর অধীনে স্ক্রিনসেভারের জন্য ব্যবহৃত লোগো পরিবর্তন করতে পারেন। এটি একটি ASCII লোগো, তাই আপনি সরাসরি টেক্সট সম্পাদনা করতে পারেন, আবার এটিকে একটি png বা svg ছবিও দিতে পারেন, এবং আমরা সেটিকে ASCII-তে রূপান্তর করে দেব। দেখতে বেশ দারুণ লাগে।
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 সেই মেনুতে তিনটি এন্ট্রি আছে:
 
@@ -32,7 +32,7 @@ SigmaOS মেনু থেকে আপনি যে _About_ স্ক্রি
 
 উইন্ডোটি খোলা থাকা অবস্থায় প্রতি কয়েক সেকেন্ডে উজ্জ্বল সাদা আলোর একটি ব্যান্ড আর্টটির ওপর দিয়ে হেলে যায় এবং তারপর আবার এটিকে স্থির রেখে যায়। আপনার নিজের আর্টও এটি পায়, যতক্ষণ এর প্রতিটি অক্ষর এক কলাম চওড়া হয় — _Set From Image_ যা কিছু তৈরি করে তার সবই এমন। ইমোজি বা দ্বিগুণ-প্রস্থের অক্ষর দিয়ে তৈরি আর্ট বরং স্থির থাকে, এবং স্ক্রিনটিও তেমনই থাকে যদি আপনি নিজের একটি fastfetch config রেখে দেন: এসব ক্ষেত্রে স্থির লোগো মানে অ্যানিমেশন ব্যর্থ হওয়ার বদলে রাস্তা থেকে সরে থাকা, কারণ সেগুলোর ওপর দিয়ে একটি ঝিলিক টেনে নিলে লাইনের বাকি অংশ ভুল জায়গায় গিয়ে পড়ত।
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### নিজে ছবি রূপান্তর করা
 

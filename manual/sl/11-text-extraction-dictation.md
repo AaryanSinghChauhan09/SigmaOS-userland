@@ -6,7 +6,7 @@ Pritisnite `Super + Ctrl + PrtScr`, da izberete območje na zaslonu za zajem bes
 
 To je zelo uporabno za zajemanje naslovov iz nog slik ali telefonskih številk, vdelanih v naslove spletnih strani.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Narekovanje
 

@@ -4,17 +4,17 @@
 
 אבל תפריט SigmaOS אפילו לא נועד להיות הדרך העיקרית להפעיל את המערכת רוב הזמן. אפשר להיות מהירים יותר מזה! כל היישומים החשובים ביותר קשורים ישירות למקשי קיצור נפרדים. מפעילים את הטרמינל עם `Super + Return` ודפדפן עם `Super + Shift + Return`. נסו לעשות אחד אחרי השני, ותראו את הקסם של הריצוף של Hyprland בפעולה:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 אפשר אז ללחוץ על `Super + J` כדי לערום אותם אחד על גבי השני במקום זה לצד זה:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 לחצו שוב על `Super + J` כדי להחזיר אותם למיקומים שלהם זה לצד זה. אחר כך נסו את `Super + Shift + Arrow Right` בזמן שאתם בדפדפן כדי להחליף בין החלונות.
 
 עכשיו נסו את `Super + Shift + T` כדי להפעיל את מנטר הפעילות. הוא יופיע כחלון צף. אפשר לרצף אותו באמצעות `Super + T` (וללחוץ על זה שוב כדי להפוך אותו שוב לצף). עכשיו לחצו על `Super + Shift + F` כדי לפתוח את מנהל הקבצים. תהיה לכם מערכת מסודרת של ארבעה חלונות:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 מנווטים בין החלון שרוצים שיהיה פעיל באמצעות `Super + Arrow`. זה יחליף את המוקד ויעביר את הסמן למרכז היישום החדש. בקצה של מסך, זה ממשיך אל המסך שבצד הזה.
 
@@ -32,13 +32,13 @@
 
 פריסת ברירת המחדל של SigmaOS נקראת dwindle. היא שומרת את כל החלונות שפותחים בסביבת עבודה אחת גלויים בכל זמן, גם אם היא צריכה לכווץ אותם.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 אבל אפשר גם לבחור להפוך סביבת עבודה לפריסת הגלילה, שבה חלונות מסודרים זה לצד זה, מעבר לקצה הנראה של התצוגה. הופכים סביבת עבודה אחת לפריסה הזו באמצעות `Super + L`.
 
 לחיצה נוספת על `Super + L` הופכת את סביבת העבודה לצפה, שבה חלונות חופפים בחופשיות וממקמים אותם בעצמכם, ולחיצה שלישית מחזירה אותה ל־dwindle. `Super + Alt + L` עובר ביניהן בכיוון ההפוך. חלון שצף בכל מקרה — אחד שהוצאתם עם `Super + T`, או יישום שתמיד נפתח כצף — נשאר צף כשסביבת העבודה חוזרת לריצוף. הסרגל העליון מסמן את סביבת העבודה שבה אתם נמצאים בפריסה שלה: ריבוע ל־dwindle, עיגול לגלילה, ומשולש לצפה. לחיצה על הסימן הזה גם מחליפה את הפריסה במעגליות, וכך גם מקש התצוגה במחשבים ניידים שיש להם אחד כזה.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 הבחירה היא לפי סביבת עבודה, והיא נשמרת. כך אפשר להשאיר את סביבת עבודה 1 על dwindle לגלישה ואת סביבת עבודה 2 על גלילה לקוד, והן יחזרו כך אחרי הפעלה מחדש.
 
@@ -70,7 +70,7 @@ hl.config({
 
 אפשר להוציא חלון מהקצאת סביבת העבודה שלו עם `Super + O`. זה יצמיד אותו כחלון צף שעוקב אחריכם לכל סביבת עבודה שתעברו אליה. נהדר לנגני וידאו וכדומה.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### סביבת עבודת Scratchpad
 

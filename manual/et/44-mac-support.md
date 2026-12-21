@@ -66,7 +66,7 @@ SigmaOS Mac on nüüd osa SigmaOS Apple Siliconile lahendusest ja iga Mac, mille
 
 Lihtsas testis suutsime 2019. aasta MacBook Prol saavutada 36% jõudluse kasvu ainuüksi SigmaOS paigaldamisega.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### SigmaOS paigaldamine Macile
 

@@ -18,13 +18,13 @@ Kunyamazisha arifa huzizuia, isipokuwa uthibitisho wa SigmaOS wenyewe, arifa za 
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Hali ya Hewa
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Mahali hugunduliwa kutoka anwani yako ya IP, ambayo kwa kawaida huwa karibu vya kutosha, lakini si mara zote. Unaweza kuweka bayana kwa `sigmaos weather location --set Malibu`, au kuwa sahihi kabisa kwa kuongeza viwianishi: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Endesha `sigmaos weather location` peke yake ili kuona inakodhania uko, na `--clear` ili kurudi kwenye ugunduzi wa kiotomatiki.
 
@@ -32,4 +32,4 @@ Mahali hugunduliwa kutoka anwani yako ya IP, ambayo kwa kawaida huwa karibu vya 
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

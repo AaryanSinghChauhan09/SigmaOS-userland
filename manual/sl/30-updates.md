@@ -6,7 +6,7 @@ Sam SigmaOS je nameščen kot običajni paketi pacman iz [repozitorija paketov S
 
 Ko izidejo nove izdaje, se bo desno od tvoje ure prikazala ikona krožne puščice. Klikni jo in postopek posodobitve se bo začel.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Štirje kanali
 
@@ -38,6 +38,6 @@ Ko moraš spremeniti nastavitev v samem BIOS-u, drži `Alt` v sistemskem meniju 
 
 Če imaš po posodobitvi kdaj težave, lahko sistem povrneš na posnetek stanja, narejen pred posodobitvijo. Preprosto znova zaženi računalnik in v zagonskem meniju izberi posnetek stanja iz časa, preden si začel posodobitev.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Če so se tvoje konfiguracijske datoteke nekako poškodovale, lahko z `sigmaos reinstall` v terminalu izvedeš tudi ponovno namestitev SigmaOSja. To bo znova namestilo vse privzete pakete SigmaOS, te postavilo na stable (edge na Apple Silicon), znižalo različico vseh paketov, ki so prenovi, in ponastavilo vse konfiguracijske datoteke. Upoštevaj, da bodo pri tem prepisane vse tvoje uporabniške spremembe konfiguracije privzetih nastavitev SigmaOSja!

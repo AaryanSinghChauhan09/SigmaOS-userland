@@ -59,6 +59,6 @@ UWSM пропускає файл із синтаксичною помилкою,
 
 Щоб з’являвся розширений запит підтвердження, потрібно увімкнути Settings > Advanced > Use Hardware Acceleration. _Примітка: Щоб це запрацювало, потрібне перезавантаження._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Або якщо ви не запускали 1Password після завантаження системи, запит не з’явиться.

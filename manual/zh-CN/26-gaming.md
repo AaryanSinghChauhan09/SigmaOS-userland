@@ -14,7 +14,7 @@ SigmaOS 不只是为了 _pRoDUcTiVItY_，也是为了玩得开心，还有什么
 
 请注意，Steam 可能需要 10-20 秒才能启动，而且它不会提供任何正在加载的视觉反馈。
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch 已完全预配置了漂亮的 CRT Royale 着色器，带来完美的�
 
 你还可以使用 _安装 > 游戏 > RetroArch Game Launcher_ 为你喜欢的游戏在应用启动器中添加自己的条目，它让你可以选择一个核心和一个 ROM，并直接从 `Super + Space` 跳进游戏。
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch 已完全预配置了漂亮的 CRT Royale 着色器，带来完美的�
 
 如果你已经有 Xbox Game Pass，这是一个玩 Fortnite 和其他无法在 Linux 上原生运行的游戏的好方法。
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 通过在 SigmaOS 菜单（`Super + Space`）中选择 _安装 > 游戏 > NVIDIA GeForce NOW_ 来安装云游戏服务 [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)。这是玩那些无法在 Linux 上原生获得的游戏的另一个好方法。
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ RetroArch 已完全预配置了漂亮的 CRT Royale 着色器，带来完美的�
 
 和 Steam 一样，请注意，登录或启动后可能需要一段时间才会出现下一个屏幕，而且你在等待时不会得到任何反馈。
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ RetroArch 已完全预配置了漂亮的 CRT Royale 着色器，带来完美的�
 
 通过在 SigmaOS 菜单（`Super + Space`）中选择 _安装 > 游戏 > Battle.net_ 来安装 [Battle.net](https://eu.shop.battle.net/en-us)。这让你可以将 Diablo、Starcraft 和 World of Warcraft 等游戏作为独立安装在 GE-Proton 下运行——不需要 Steam、Lutris 或 Heroic。
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows 游戏)
 

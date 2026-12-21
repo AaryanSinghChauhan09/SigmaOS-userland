@@ -10,11 +10,11 @@ _Anda harus mematikan Secure Boot dan/atau TPM di BIOS. Anda harus mematikan ked
 
 Lalu jawab pertanyaan konfigurasinya, dan konfirmasikan seperti ini:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Lalu pilih drive untuk instalasi Anda, dan duduk santai dan saksikan pertunjukan instalasinya berjalan. Ini dapat selesai dalam waktu kurang dari satu menit di mesin modern tercepat, tetapi tidak akan memakan waktu lebih dari 5 menit bahkan di komputer yang lebih tua.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Sekarang Anda siap untuk SigmaOS!
 

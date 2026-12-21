@@ -20,8 +20,8 @@ Bruk `Super + A`, deretter `Super + C` for å kopiere alt i et fokusert tekstfel
 
 Utklippstavlehistorikken leveres av SigmaOS-skallet og fungerer for både tekst og bilder. Du åpner den med `Super + Ctrl + V` og velger oppføringen med Retur, som limer den rett inn i appen du var i. Bruk `Shift + Return` for bare å kopiere den til utklippstavlen, `Alt + Return` for å åpne den, `Delete` for å fjerne den fra historikken og `Shift + Delete` for å tømme hele historikken.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Du kan også søke i historikken bare ved å begynne å skrive:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

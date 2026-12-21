@@ -18,13 +18,13 @@ Bildirimleri sessize almak onları geride tutar; ancak SigmaOS'nin kendi onaylar
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Hava Durumu
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Konum, IP adresinizden tespit edilir; bu genellikle yeterince yakındır, ancak her zaman değil. `sigmaos weather location --set Malibu` ile sabitleyebilir veya koordinatları ekleyerek tam olarak belirtebilirsiniz: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Nerede olduğunuzu düşündüğünü görmek için `sigmaos weather location` komutunu tek başına çalıştırın ve otomatik tespite geri dönmek için `--clear` kullanın.
 
@@ -32,4 +32,4 @@ Konum, IP adresinizden tespit edilir; bu genellikle yeterince yakındır, ancak 
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

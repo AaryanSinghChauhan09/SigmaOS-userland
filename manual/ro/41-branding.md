@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Apoi aplică configurația cu `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, ceea ce îi va da și ecranului de autentificare SDDM aceleași culori și același logo. Dacă vrei să revii la ce era înainte, poți folosi `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Screensaver
 
 Poți schimba logo-ul folosit pentru screensaver din _Aspect > Branding > Screensaver_. Este un logo ASCII, așa că poți edita textul direct, dar îi poți da și o imagine png sau svg, iar noi o vom converti în ASCII. Arată destul de tare.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 În acel meniu sunt trei intrări:
 
@@ -32,7 +32,7 @@ Aceleași trei opțiuni se află sub _Aspect > Branding > Despre_ pentru ecranul
 
 Cât timp fereastra este deschisă, o bandă de lumină albă strălucitoare trece înclinat peste desen la fiecare câteva secunde și apoi îl lasă din nou nemișcat. Și desenul tău primește același tratament, atâta timp cât fiecare caracter din el are lățimea de o coloană — tot ce produce _Setează din imagine_ are. Desenele construite din emoji sau caractere cu lățime dublă rămân nemișcate în schimb, la fel și ecranul dacă păstrezi un config fastfetch propriu: un logo nemișcat în aceste cazuri înseamnă că animația se dă la o parte, nu că eșuează, deoarece glisarea unei sclipiri peste ele ar așeza restul rândului în locul greșit.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Convertirea imaginilor pe cont propriu
 

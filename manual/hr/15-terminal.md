@@ -22,18 +22,18 @@ Budući da je Tmux programljiv, možemo koristiti funkcije za stvaranje raspored
 
 Dakle `tdl c` pokrenulo bi ovo (ili samo `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Možete pokrenuti i drugoga agenta s `tdl c cx` (opencode + claude) (ili samo `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Tu je i `tds`, koji pokreće četverostruki kvadrat s uređivačem gore lijevo, preglednikom razlika uživo gore desno, terminalom dolje lijevo i opencodeom dolje desno.
 
 Tu konfiguraciju rasporeda možete pokrenuti i za svaki poddirektorij u trenutačnome direktoriju pomoću `tdlm [agent]`, a zatim se kretati pomoću `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Na kraju, roj agenata možete pokrenuti pomoću `tsl [panes] [command]`. Dakle `tsl 4 c` dat će vam četverostruku mrežu opencode agenata:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

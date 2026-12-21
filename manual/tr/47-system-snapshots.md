@@ -6,11 +6,11 @@ Bir anlık görüntüyü önyüklemek ve geri yüklemek için onu Limine boot lo
 
 O ekrandan, tarih ve sürüme göre önyüklemek istediğiniz anlık görüntüyü seçin. Anlık görüntü alındığı sırada kullanılan SigmaOS sürümü sol alt köşede görülebilir.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 İçeri girdiğinizde, önyüklenebilir bir anlık görüntüde olduğunuzu bildiren bir bildirim açılır ve üzerine tıklarsanız geri yükleme işlemini başlatır. Alternatif olarak `sigmaos-snapshot restore` komutunu kullanabilirsiniz.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Bu, kök dosya sisteminizi geri yükler, ancak `/home` dizininizi geri yüklemez. Yani bozuk bir sistem güncellemesini geri almak için işe yarar, ancak kaybolan kişisel dosyaları kurtarmak için işe yaramaz.
 

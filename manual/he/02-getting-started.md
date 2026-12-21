@@ -10,11 +10,11 @@ _חובה לכבות את Secure Boot ו/או TPM ב-BIOS. חייבים לכבו
 
 לאחר מכן ענו על שאלות התצורה, ואשרו אותן כך:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 לאחר מכן בחרו כונן להתקנה, שבו בנחת וצפו במופע ההתקנה. אפשר לסיים בפחות מדקה במכונות המודרניות המהירות ביותר, אבל זה לא אמור לקחת יותר מ-5 דקות אפילו במחשב ישן יותר.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 עכשיו אתם מוכנים ל-SigmaOS!
 

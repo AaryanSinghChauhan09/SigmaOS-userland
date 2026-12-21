@@ -20,8 +20,8 @@ Użyj `Super + A`, a następnie `Super + C`, aby skopiować wszystko w aktywnym 
 
 Historię schowka zapewnia powłoka SigmaOS i działa ona zarówno dla tekstu, jak i obrazów. Wywołujesz ją za pomocą `Super + Ctrl + V` i wybierasz wpis klawiszem return, co wkleja go bezpośrednio do aplikacji, w której byłeś. Użyj `Shift + Return`, aby tylko skopiować go do schowka, `Alt + Return`, aby go otworzyć, `Delete`, aby usunąć go z historii, oraz `Shift + Delete`, aby wyczyścić całą historię.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Możesz też przeszukiwać historię, po prostu zaczynając pisać:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

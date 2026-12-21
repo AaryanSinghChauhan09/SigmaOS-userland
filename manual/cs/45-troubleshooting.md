@@ -59,6 +59,6 @@ K tomu může dojít ze 2 důvodů:
 
 Aby se zobrazila bohatá výzva ke schválení, musí být zapnutá volba Settings > Advanced > Use Hardware Acceleration. _Poznámka: Aby to začalo fungovat, je nutný restart._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Nebo pokud jste od spuštění počítače nespustili 1Password, výzva se nezobrazí.

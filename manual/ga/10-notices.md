@@ -18,13 +18,13 @@ Coinníonn ciúnú fógraí siar iad, seachas deimhnithe SigmaOS féin, foláiri
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Aimsir
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Aimsítear an suíomh ó do sheoladh IP, rud atá gar go leor de ghnáth, ach ní i gcónaí é. Is féidir leat é a shocrú go beacht le `sigmaos weather location --set Malibu`, nó a bheith cruinn faoi trí chomhordanáidí a chur leis: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Rith `sigmaos weather location` leis féin chun a fheiceáil cá measann sé go bhfuil tú, agus `--clear` chun filleadh ar an uathbhrath.
 
@@ -32,4 +32,4 @@ Aimsítear an suíomh ó do sheoladh IP, rud atá gar go leor de ghnáth, ach n�
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

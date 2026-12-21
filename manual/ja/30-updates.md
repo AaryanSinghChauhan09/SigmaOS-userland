@@ -6,7 +6,7 @@ SigmaOS 自体は [SigmaOS パッケージリポジトリ](https://github.com/Aa
 
 新しいリリースが出ると、時計の右側に円形の矢印アイコンが表示されます。それをクリックすれば、アップデート処理が始まります。
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### 4つのチャンネル
 
@@ -38,6 +38,6 @@ BIOS 自体の設定を変更する必要があるときは、システムメニ
 
 アップデート後に問題が起きたら、アップデート前に取得されたスナップショットへシステムをロールバックできます。再起動して、アップデートを開始する前のブートローダーメニューでそのスナップショットを選ぶだけです。
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 何らかの理由で設定ファイルが破損してしまった場合は、ターミナルで `sigmaos reinstall` を使って SigmaOS の再インストールも行えます。これにより、すべてのデフォルトの SigmaOS パッケージが再インストールされ、stable（Apple Silicon では edge）に戻され、新しすぎるパッケージはダウングレードされ、すべての設定ファイルがリセットされます。これを行うと、SigmaOS のデフォルトに対してあなたが行ったユーザー設定の変更はすべて上書きされるので注意してください！

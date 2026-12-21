@@ -6,11 +6,11 @@ Pour démarrer sur un instantané et le restaurer, sélectionnez-le dans le char
 
 Depuis cet écran, choisissez l’instantané sur lequel vous voulez démarrer en fonction de la date et de la version. La version d’SigmaOS au moment de l’instantané est visible dans le coin inférieur gauche.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Une fois dedans, une notification apparaîtra pour vous signaler que vous êtes dans un instantané démarrable et, si vous cliquez dessus, elle lancera le processus de restauration. Sinon, vous pouvez utiliser `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Cela restaurera votre système de fichiers racine, mais pas votre `/home`. Cela fonctionne donc pour annuler une mise à jour système cassée, mais pas pour récupérer des fichiers personnels perdus.
 

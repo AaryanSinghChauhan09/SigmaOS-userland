@@ -22,18 +22,18 @@ SigmaOS kemur með vinnuvistfræðilega hagrædda Tmux-stillingu, sem hefur marg
 
 Svo `tdl c` myndi byrja þetta (eða bara `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Þú getur líka byrjað annan agent með `tdl c cx` (opencode + claude) (eða bara `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Það er líka `tds`, sem byrjar fjórskiptan ferning með ritilinn efst til vinstri, lifandi mismunaskoðara efst til hægri, terminal neðst til vinstri og opencode neðst til hægri.
 
 Þú getur líka byrjað þessa skipulagsstillingu fyrir hverja undirmöppu í núverandi möppu með `tdlm [agent]` og flett síðan með `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Loks geturðu byrjað sveim af agents með `tsl [panes] [command]`. Svo `tsl 4 c` gefur þér fjórskipt net af opencode-agents:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

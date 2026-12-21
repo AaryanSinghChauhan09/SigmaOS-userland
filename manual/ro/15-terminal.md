@@ -22,18 +22,18 @@ Deoarece Tmux este programabil, putem folosi funcții ca să creăm aranjări. S
 
 Astfel, `tdl c` ar porni aceasta (sau doar `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Poți porni și un al doilea agent cu `tdl c cx` (opencode + claude) (sau doar `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Există și `tds`, care pornește un pătrat în patru, cu editorul în stânga sus, un observator de diferențe în timp real în dreapta sus, un terminal în stânga jos și opencode în dreapta jos.
 
 Poți porni și această configurație de aranjare pentru fiecare subdirector din directorul curent folosind `tdlm [agent]`, apoi navighezi folosind `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 În final, poți porni un roi de agenți folosind `tsl [panes] [command]`. Astfel, `tsl 4 c` îți va da o grilă în patru de agenți opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

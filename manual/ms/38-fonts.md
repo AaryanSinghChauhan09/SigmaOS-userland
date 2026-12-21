@@ -2,7 +2,7 @@
 
 SigmaOS menggunakan JetBrainsMono Nerd Font sebagai fon terminal dan fon sistem secara lalai.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Anda boleh menukarnya melalui menu _Appearance > Font_ dalam menu SigmaOS (`Super + Space`). Itu menetapkan fon monospace di mana-mana sahaja: terminal, bar, dan apa sahaja yang memerlukannya.
 

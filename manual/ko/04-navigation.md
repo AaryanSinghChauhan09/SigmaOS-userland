@@ -4,17 +4,17 @@ SigmaOS에서는 모든 것이 키보드로 이루어집니다 — _전부 다�
 
 하지만 SigmaOS 메뉴는 대부분의 시간에 시스템을 조작하는 주된 방법이 되도록 의도된 것조차 아닙니다. 그보다 더 빨라질 수 있습니다! 가장 중요한 애플리케이션은 모두 개별 단축키에 직접 바인딩되어 있습니다. `Super + Return`으로 터미널을 시작하고 `Super + Shift + Return`으로 브라우저를 시작합니다. 하나를 실행한 뒤 바로 다른 하나를 실행해 보세요. Hyprland 타일링의 마법이 실제로 작동하는 모습을 보게 될 것입니다:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 그런 다음 `Super + J`를 누르면 나란히 있는 대신 서로 위아래로 쌓을 수 있습니다:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 `Super + J`를 다시 누르면 나란히 있는 위치로 돌아갑니다. 그런 다음 브라우저에 있는 동안 `Super + Shift + Arrow Right`를 눌러 창들을 서로 바꿔 보세요.
 
 이제 `Super + Shift + T`를 눌러 Activity 모니터를 시작해 보세요. 플로팅 창으로 나타날 것입니다. `Super + T`를 사용해 타일링할 수 있고 (다시 누르면 다시 플로팅으로 만들 수 있습니다). 이제 `Super + Shift + F`를 눌러 파일 관리자를 여세요. 깔끔한 4분할 구성이 완성될 것입니다:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 `Super + Arrow`로 활성화하려는 창 사이를 이동합니다. 이렇게 하면 초점이 전환되고 커서가 새 애플리케이션의 중앙으로 이동합니다. 화면 가장자리에서는 그쪽에 있는 모니터로 이어집니다.
 
@@ -32,13 +32,13 @@ SigmaOS에서는 모든 것이 키보드로 이루어집니다 — _전부 다�
 
 SigmaOS의 기본 레이아웃은 dwindle이라고 합니다. 단일 워크스페이스에 여는 모든 창을, 창을 축소해야 하더라도 항상 모두 보이게 유지합니다.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 하지만 워크스페이스를 창들이 디스플레이의 보이는 가장자리를 넘어 나란히 줄지어 있는 스크롤링 레이아웃으로 전환하도록 선택할 수도 있습니다. `Super + L`을 통해 단일 워크스페이스를 이 레이아웃으로 전환합니다.
 
 `Super + L`을 다시 누르면 워크스페이스가 플로팅으로 전환되어 창들이 자유롭게 겹치고 직접 배치하게 되며, 세 번째로 누르면 dwindle로 돌아갑니다. `Super + Alt + L`은 반대 방향으로 순환합니다. 어차피 떠 있는 창 — `Super + T`로 꺼낸 창이나 항상 플로팅으로 열리는 앱 — 은 워크스페이스가 타일링으로 돌아가도 계속 떠 있습니다. 상단 바는 현재 있는 워크스페이스에 그 레이아웃을 표시합니다. dwindle은 사각형, 스크롤링은 원, 플로팅은 삼각형입니다. 그 표시를 클릭해도 레이아웃이 순환하고, 그런 키가 있는 노트북에서는 디스플레이 키를 눌러도 마찬가지입니다.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 이 선택은 워크스페이스별로 적용되며 유지됩니다. 따라서 워크스페이스 1은 브라우징용으로 dwindle에 두고 워크스페이스 2는 코드용으로 스크롤링에 둘 수 있으며, 재시작 후에도 그런 상태로 돌아올 것입니다.
 
@@ -70,7 +70,7 @@ hl.config({
 
 `Super + O`로 창을 워크스페이스 할당에서 꺼낼 수 있습니다. 그러면 창이 어느 워크스페이스로 이동하든 따라다니는 플로팅 창으로 고정됩니다. 동영상 플레이어 같은 것에 좋습니다.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### 스크래치패드 워크스페이스
 

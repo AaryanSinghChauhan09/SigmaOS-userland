@@ -6,7 +6,7 @@ Pressione `Super + Ctrl + PrtScr` para selecionar uma região da tela para extra
 
 Isso é muito útil para pegar endereços em rodapés de imagens ou números de telefone incorporados em títulos de sites.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Ditado
 

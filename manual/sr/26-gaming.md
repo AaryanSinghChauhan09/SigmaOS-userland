@@ -14,7 +14,7 @@ SigmaOS није само за _pRoDUcTiVItY_, већ је и за забаву,
 
 Имајте на уму да Steam-у може бити потребно 10-20 секунди да се покрене и да неће пружити никакву визуелну повратну информацију да се учитава.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch је у потпуности унапред конфигурисан �
 
 Омиљеној игри можете дати и сопствени унос у покретачу апликација помоћу _Install > Gaming > RetroArch Game Launcher_, што вам омогућава да изаберете језгро и ROM и да скочите право у игру из `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch је у потпуности унапред конфигурисан �
 
 Ако већ имате Xbox Game Pass, ово је солидан начин да играте Fortnite и друге наслове које не можете изворно да покренете на Linux-у.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Инсталирајте сервис за гејминг у облаку [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) тако што ћете изабрати _Install > Gaming > NVIDIA GeForce NOW_ из SigmaOS менија (`Super + Space`). Још један одличан начин да играте наслове који нису доступни изворно на Linux-у.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ RetroArch је у потпуности унапред конфигурисан �
 
 Као и Steam, имајте на уму да након пријављивања или покретања може проћи неко време док се не појави следећи екран и да нећете добити никакву повратну информацију док чекате.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox контролери
 
@@ -70,7 +70,7 @@ SigmaOS машину можете претворити и у хост покре
 
 Инсталирајте [Battle.net](https://eu.shop.battle.net/en-us) тако што ћете изабрати _Install > Gaming > Battle.net_ из SigmaOS менија (`Super + Space`). То вам даје наслове као што су Diablo, Starcraft и World of Warcraft као самосталну инсталацију која ради под GE-Proton-ом — није потребан Steam, Lutris ни Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows игре)
 

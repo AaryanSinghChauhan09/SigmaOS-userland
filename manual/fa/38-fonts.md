@@ -2,7 +2,7 @@
 
 SigmaOS به‌صورت پیش‌فرض از JetBrainsMono Nerd Font هم به‌عنوان قلم ترمینال و هم قلم سیستم استفاده می‌کند.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 می‌توانید این را از طریق منوی _ظاهر > قلم_ در منوی SigmaOS (`Super + Space`) تغییر دهید. این کار قلم تک‌فاصله را در همه‌جا تنظیم می‌کند: ترمینال، نوار و هر چیز دیگری که آن را درخواست کند.
 

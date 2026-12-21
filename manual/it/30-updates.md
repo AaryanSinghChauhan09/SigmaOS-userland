@@ -6,7 +6,7 @@ SigmaOS stesso è installato come normali pacchetti pacman dal [Repository dei p
 
 Quando vengono pubblicate nuove release, a destra dell'orologio apparirà un'icona con una freccia circolare. Cliccala e il processo di aggiornamento si avvierà.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Quattro canali
 
@@ -38,6 +38,6 @@ Se hai già familiarità con Arch, potresti essere tentato di eseguire semplicem
 
 Se dopo un aggiornamento dovessi mai avere un problema, puoi ripristinare il sistema allo snapshot creato prima dell'aggiornamento. Basta riavviare e selezionare nel menu di avvio lo snapshot precedente all'inizio dell'aggiornamento.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Se in qualche modo i tuoi file di configurazione sono stati danneggiati, puoi anche eseguire una reinstallazione di SigmaOS utilizzando `sigmaos reinstall` nel terminale. Questo reinstallerà tutti i pacchetti predefiniti di SigmaOS, ti riporterà su stable (edge su Apple Silicon), effettuerà il downgrade di eventuali pacchetti troppo recenti e reimposterà tutti i file di configurazione. Tieni presente che, così facendo, tutte le modifiche apportate alla configurazione utente rispetto ai valori predefiniti di SigmaOS verranno sovrascritte!

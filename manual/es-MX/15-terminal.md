@@ -22,18 +22,18 @@ Como Tmux es programable, podemos usar funciones para crear distribuciones. Sigm
 
 Así, `tdl c` iniciaría esto (o simplemente `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 También puedes iniciar un segundo agente con `tdl c cx` (opencode + claude) (o simplemente `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 También existe `tds`, que inicia un cuadrado de cuatro partes con el editor arriba a la izquierda, un observador de diferencias en vivo arriba a la derecha, una terminal abajo a la izquierda y opencode abajo a la derecha.
 
 También puedes iniciar esta configuración de distribución para cada subdirectorio del directorio actual con `tdlm [agent]`, y luego navegar con `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Por último, puedes iniciar un enjambre de agentes con `tsl [panes] [command]`. Así, `tsl 4 c` te dará una cuadrícula de cuatro agentes de opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

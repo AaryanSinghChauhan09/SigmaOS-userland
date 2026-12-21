@@ -14,7 +14,7 @@ Eftir að þú hefur sett það upp geturðu ræst Steam með `Super + Space`.
 
 Athugaðu að Steam getur tekið 10-20 sekúndur að ræsa sig og það gefur engin sjónræn merki um að það sé að hlaðast inn.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Til að byrja:
 
 Þú getur líka gefið uppáhaldsleiknum þínum sína eigin færslu í forritaræsinum með _Setja upp > Leikir > RetroArch Game Launcher_, sem gerir þér kleift að velja kjarna og ROM og hoppa beint inn í leikinn frá `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Settu upp Xbox Cloud Gaming vefforritið með því að velja _Setja upp > Leiki
 
 Ef þú ert nú þegar með Xbox Game Pass er þetta traust leið til að spila Fortnite og aðra titla sem þú getur ekki keyrt innfætt á Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Settu upp skýjaleikjaþjónustuna [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) með því að velja _Setja upp > Leikir > NVIDIA GeForce NOW_ í SigmaOS-valmyndinni (`Super + Space`). Önnur frábær leið til að spila titla sem eru ekki fáanlegir innfætt á Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Settu upp Minecraft með því að velja _Setja upp > Leikir > Minecraft_ í Sig
 
 Eins og með Steam skaltu athuga að það getur tekið smá tíma eftir innskráningu eða ræsingu þar til næsti skjár birtist, og þú færð engin merki á meðan þú bíður.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ Ef bæði SigmaOS-vélin þín og fjarlæga leikjatölvan eru tengdar með snúr
 
 Settu upp [Battle.net](https://eu.shop.battle.net/en-us) með því að velja _Setja upp > Leikir > Battle.net_ í SigmaOS-valmyndinni (`Super + Space`). Þetta gefur þér titla eins og Diablo, Starcraft og World of Warcraft sem sjálfstæða uppsetningu sem keyrir undir GE-Proton — engin þörf á Steam, Lutris eða Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows games)
 

@@ -2,7 +2,7 @@
 
 SigmaOS pagal numatytuosius nustatymus naudoja JetBrainsMono Nerd Font ir kaip terminalo, ir kaip sistemos šriftą.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Tai galite pakeisti per SigmaOS meniu (`Super + Space`) esantį meniu _Appearance > Font_. Taip vienodo pločio šriftas nustatomas visur: terminale, juostoje ir visame kitame, kam jo reikia.
 

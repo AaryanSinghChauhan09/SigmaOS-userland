@@ -22,18 +22,18 @@ Tmux はプログラマブルなので、関数を使ってレイアウトを作
 
 だから `tdl c` はこれを起動します（または単に `ic`）：
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 `tdl c cx`（opencode + claude）で 2 つ目のエージェントも起動できます（または単に `icx`）：
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 `tds` もあります。これは左上にエディタ、右上にライブ差分ウォッチャー、左下にターミナル、右下に opencode という 4 分割の四角を起動します。
 
 `tdlm [agent]` を使って、現在のディレクトリ内のすべてのサブディレクトリに対してこのレイアウト設定を起動し、`alt + 1/2/3/4/5/...` で移動することもできます：
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 最後に、`tsl [panes] [command]` でエージェントの swarm を起動できます。だから `tsl 4 c` は opencode エージェントの 4 分割グリッドを提供します：
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

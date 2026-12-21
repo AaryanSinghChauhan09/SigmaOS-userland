@@ -6,7 +6,7 @@ Bonyeza `Super + Ctrl + PrtScr` ili kuchagua eneo kwenye skrini kwa ajili ya uch
 
 Hii ni muhimu sana kwa kuchukua anwani kutoka kwenye vijachini vya picha au nambari za simu zilizopachikwa kwenye vichwa vya habari vya tovuti.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Kuandika kwa Sauti
 

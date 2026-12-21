@@ -59,6 +59,6 @@ UWSM sleppir skrá með málfræðivillu, en banvæn villa sem kemur bara fram �
 
 Til að ítarlegi staðfestingarglugginn birtist þarf Settings > Advanced > Use Hardware Acceleration að vera kveikt. _Athugið: Þetta krefst endurræsingar til að byrja að virka._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Eða ef þú hefur ekki ræst 1Password síðan þú ræstir tölvuna mun glugginn ekki birtast.

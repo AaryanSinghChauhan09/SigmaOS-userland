@@ -4,17 +4,17 @@ Tout dans SigmaOS se fait au clavier — _TOUT !_ Quand le système démarre pou
 
 Mais le menu SigmaOS n'est même pas censé être le principal moyen d'utiliser le système la plupart du temps. On peut aller plus vite que ça ! Toutes les applications les plus importantes sont liées directement à des raccourcis individuels. Vous lancez le terminal avec `Super + Return` et un navigateur avec `Super + Shift + Return`. Essayez de faire l'un après l'autre, et vous verrez la magie du tiling de Hyprland en action :
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Vous pouvez ensuite appuyer sur `Super + J` pour les empiler l'une sur l'autre au lieu de les mettre côte à côte :
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Appuyez de nouveau sur `Super + J` pour les remettre côte à côte. Essayez ensuite `Super + Shift + Arrow Right` pendant que vous êtes dans le navigateur pour échanger les fenêtres.
 
 Essayez maintenant `Super + Shift + T` pour lancer le moniteur d'activité. Il apparaîtra sous forme de fenêtre flottante. Vous pouvez le mettre en mosaïque avec `Super + T` (et appuyer de nouveau dessus pour le rendre à nouveau flottant). Appuyez maintenant sur `Super + Shift + F` pour ouvrir le gestionnaire de fichiers. Vous aurez une belle configuration en quatre parties :
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Vous naviguez entre les fenêtres pour choisir celle qui doit être active avec `Super + Arrow`. Cela change le focus et déplace le curseur au centre de la nouvelle application. Au bord d'un écran, cela se poursuit sur le moniteur situé de ce côté.
 
@@ -32,13 +32,13 @@ Vous pouvez aussi passer en plein écran avec `Super + F` ou même simplement en
 
 La disposition par défaut d'SigmaOS s'appelle dwindle. Elle garde toutes les fenêtres que vous ouvrez sur un seul espace de travail visibles à tout moment, même si elle doit les réduire.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Mais vous pouvez aussi choisir de transformer un espace de travail en disposition défilante, où les fenêtres sont alignées côte à côte, au-delà du bord visible de l'écran. Vous transformez un espace de travail unique en cette disposition via `Super + L`.
 
 Appuyer de nouveau sur `Super + L` rend l'espace de travail flottant, où les fenêtres se chevauchent librement et où vous les placez vous-même, et une troisième pression le ramène à dwindle. `Super + Alt + L` les parcourt dans l'autre sens. Une fenêtre qui flotte de toute façon — celle que vous avez détachée avec `Super + T`, ou une application qui s'ouvre toujours en flottant — continue de flotter quand l'espace de travail revient en mosaïque. La barre supérieure marque l'espace de travail où vous vous trouvez avec sa disposition : un carré pour dwindle, un cercle pour scrolling, et un triangle pour floating. Cliquer sur cette marque fait aussi défiler les dispositions, tout comme la touche d'affichage sur les ordinateurs portables qui en ont une.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Le choix se fait par espace de travail, et il persiste. Vous pouvez donc garder l'espace de travail 1 en dwindle pour naviguer et l'espace de travail 2 en scrolling pour coder, et ils reviendront ainsi après un redémarrage.
 
@@ -70,7 +70,7 @@ Vous pouvez sortir une fenêtre du groupe avec `Super + Alt + G` ou démonter to
 
 Vous pouvez détacher une fenêtre de son affectation à un espace de travail avec `Super + O`. Cela l'épinglera comme une fenêtre flottante qui vous suit sur n'importe quel espace de travail où vous allez. Parfait pour les lecteurs vidéo et ce genre de choses.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Espace de travail scratchpad
 

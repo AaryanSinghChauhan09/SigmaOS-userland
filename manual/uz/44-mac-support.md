@@ -66,7 +66,7 @@ SigmaOS Mac endi Apple Silicon uchun SigmaOS tarkibiga kiradi va uni ishlatgan h
 
 Oddiy testda biz 2019-yilgi MacBook Pro’ga shunchaki SigmaOS o‘rnatish orqali 36% unumdorlik o‘sishiga erisha oldik.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Mac’ga SigmaOS o‘rnatish
 

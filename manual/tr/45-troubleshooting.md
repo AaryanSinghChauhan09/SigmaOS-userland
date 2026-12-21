@@ -59,6 +59,6 @@ Bu, 2 nedenden dolayı olabilir:
 
 Zengin onay isteminin görünmesi için Settings > Advanced > Use Hardware Acceleration açık olmalıdır. _Not: Bunun çalışmaya başlaması için yeniden başlatma gerekir._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Ya da bilgisayarı açtıktan sonra 1Password'u başlatmadıysanız istem görünmez.

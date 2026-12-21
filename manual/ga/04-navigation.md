@@ -4,17 +4,17 @@ Tarlaíonn gach rud in SigmaOS tríd an méarchlár — _GACH RUD!_ Nuair a thos
 
 Ach ní hé Roghchlár SigmaOS an príomhbhealach fiú chun an córas a oibriú an chuid is mó den am. Is féidir linn éirí níos tapúla ná sin! Tá na feidhmchláir is tábhachtaí ar fad ceangailte go díreach le heochracha aicearra aonair. Tosaíonn tú an teirminéal le `Super + Return` agus brabhsálaí le `Super + Shift + Return`. Bain triail as ceann i ndiaidh a chéile, agus feicfidh tú draíocht thíliú Hyprland i mbun gnímh:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Ansin is féidir leat `Super + J` a bhrú chun iad a chruachadh ar bharr a chéile in áit taobh le taobh:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Brúigh `Super + J` arís chun iad a chur ar ais ina suíomhanna taobh le taobh. Ansin bain triail as `Super + Shift + Arrow Right` agus tú sa bhrabhsálaí chun na fuinneoga a mhalartú.
 
 Anois bain triail as `Super + Shift + T` chun monatóir Activity a thosú. Beidh sé sin le feiceáil mar fhuinneog ar snámh. Is féidir leat é a thíliú le `Super + T` (agus é sin a bhrú arís chun é a chur ar snámh arís). Anois brúigh `Super + Shift + F` chun bainisteoir na gcomhad a oscailt. Beidh socrú néata ceithre threo agat:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Nascleanann tú idir an fhuinneog ar mian leat a bheith gníomhach le `Super + Arrow`. Athróidh sé sin an fócas agus bogfaidh sé an cúrsóir go lár an fheidhmchláir nua. Ag imeall scáileáin, leanann sé ar aghaidh chuig an monatóir ar an taobh sin.
 
@@ -32,13 +32,13 @@ Is féidir leat dul go lánscáileán le `Super + F` nó fiú go dtí an leithea
 
 Tugtar dwindle ar leagan amach réamhshocraithe SigmaOS. Coinníonn sé na fuinneoga go léir a osclaíonn tú ar spás oibre amháin le feiceáil i gcónaí, fiú más gá dó iad a chrapadh.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Ach is féidir leat freisin spás oibre a thiontú ina leagan amach scrollaithe, áit a bhfuil fuinneoga líneáilte taobh le taobh, thar imeall infheicthe an taispeántais. Tiontaíonn tú spás oibre amháin ina leagan amach seo le `Super + L`.
 
 Trí `Super + L` a bhrú arís, éiríonn an spás oibre ar snámh, áit a bhforluíonn fuinneoga go saor agus a gcuireann tú féin iad, agus cuireann tríú brú ar ais go dwindle é. Téann `Super + Alt + L` tríothu an bealach eile. Fanann fuinneog a bhíonn ar snámh ar aon nós — ceann a phreab tú amach le `Super + T`, nó aip a osclaíonn ar snámh i gcónaí — ar snámh nuair a théann an spás oibre ar ais go tíliú. Marcálann an barra uachtair an spás oibre a bhfuil tú air lena leagan amach: cearnóg do dwindle, ciorcal do scrollú, agus triantán do ar snámh. Déanann cliceáil ar an marc sin timthriall tríd an leagan amach freisin, agus déanann eochair an taispeántais ar ríomhairí glúine a bhfuil ceann acu an rud céanna.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Tá an rogha in aghaidh an spáis oibre, agus fanann sí. Mar sin is féidir leat spás oibre 1 a choinneáil ar dwindle le haghaidh brabhsála agus spás oibre 2 ar scrollú le haghaidh cóid, agus tiocfaidh siad ar ais mar sin tar éis atosaithe.
 
@@ -70,7 +70,7 @@ Is féidir leat fuinneog a bhogadh amach as an ngrúpáil le `Super + Alt + G` n
 
 Is féidir leat fuinneog a phreabadh amach as a leithdháileadh spáis oibre le `Super + O`. Biorálfaidh sé sin í mar fhuinneog ar snámh a leanann tú ar cibé spás oibre a théann tú chuige. Iontach do sheinnteoirí físe agus a leithéid.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Spás oibre scratchpad
 

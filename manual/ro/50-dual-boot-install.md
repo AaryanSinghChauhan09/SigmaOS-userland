@@ -8,28 +8,28 @@ Această metodă de instalare vine în continuare cu criptare LUKS pentru parti�
 
 Pentru a instala alături de Windows, tastați `disk management` în meniul Start și selectați opțiunea **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Găsiți partiția corespunzătoare, faceți clic dreapta și alegeți **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Introduceți dimensiunea cu care doriți să micșorați volumul. Rețineți că aceasta va fi dimensiunea viitoarei instalări SigmaOS, inclusiv partiția de boot.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Când ați terminat, ar trebui să vedeți ceva de genul acesta, unde secțiunea de 50GB este cea în care vom instala SigmaOS în acest exemplu.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Instalarea SigmaOS
 
 Procesul de instalare pentru SigmaOS este, efectiv, același ca în mod normal. După ce selectați discul, vi se va oferi opțiunea **Free space install**. Selectați acea opțiune pentru a împiedica ștergerea întregului disc.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Confirmați că totul arată bine și așteptați finalizarea instalării ca în mod normal. Tot aici puteți alege să instalați fără criptare (nerecomandat), la fel ca la o instalare pe întreg discul.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Adăugarea altor instalări în bootloader
 
@@ -41,7 +41,7 @@ Pentru a adăuga alte sisteme de operare, rulați `limine-scan` și urmați inst
 
 Este important de reținut că această metodă de instalare nu este compatibilă cu Bitlocker, deoarece acesta criptează întregul disc, nu doar partiția. Dacă întâlniți o eroare care indică faptul că Bitlocker este activat, porniți în Windows, accesați **Settings -> Privacy & Security -> Device encryption** și dezactivați Bitlocker. Decriptarea discului poate dura ceva timp.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Reinstalarea Windows
 

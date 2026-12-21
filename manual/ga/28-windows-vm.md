@@ -6,7 +6,7 @@ Teastaíonn fíorúlú KVM ó do mheaisín chuige seo, rud atá ag an gcuid is m
 
 Fiafraíonn an suiteálaí díot cé mhéad RAM, cé mhéad croí CPU, agus cé mhéad diosca le tabhairt dó (is é 64GB nó níos mó an bunmhéid ciallmhar), ansin ainm úsáideora agus pasfhocal Windows. Fág bán iad sin agus gheobhaidh tú `docker` / `admin`. Tógann an íoslódáil tamall — is gnách 10-15 nóiméad — agus is féidir leat an dul chun cinn a leanúint sa bhrabhsálaí ag `http://127.0.0.1:8006`. Iarrann an brabhsálaí an t-ainm úsáideora agus an pasfhocal céanna sula n-osclaíonn sé an consól.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## É a úsáid
 

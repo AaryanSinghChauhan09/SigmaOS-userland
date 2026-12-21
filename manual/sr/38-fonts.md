@@ -2,7 +2,7 @@
 
 SigmaOS подразумевано користи JetBrainsMono Nerd Font и као терминалски и као системски фонт.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Ово можете променити кроз мени _Изглед > Фонт_ у SigmaOS менију (`Super + Space`). Тиме се фонт фиксне ширине поставља свуда: у терминалу, на траци и у свему осталом што га тражи.
 

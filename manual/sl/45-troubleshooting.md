@@ -59,6 +59,6 @@ To se lahko zgodi iz 2 razlogov:
 
 Da se prikaže bogati poziv za odobritev, mora biti vklopljena možnost Settings > Advanced > Use Hardware Acceleration. _Opomba: Za začetek delovanja je potreben ponovni zagon._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Ali če od zagona še niste zagnali 1Password, se poziv ne bo prikazal.

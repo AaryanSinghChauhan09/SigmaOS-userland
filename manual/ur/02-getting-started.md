@@ -10,11 +10,11 @@ _آپ کو BIOS میں Secure Boot اور/یا TPM بند کرنا ہوگا۔ Si
 
 پھر کنفیگریشن کے سوالات کے جواب دیں، اور ان کی اس طرح تصدیق کریں:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 پھر اپنی انسٹالیشن کے لیے ایک ڈرائیو منتخب کریں، اور آرام سے بیٹھ کر انسٹالیشن کا تماشا دیکھیں۔ یہ تیز ترین جدید مشینوں پر ایک منٹ سے بھی کم میں ہو سکتا ہے، لیکن پرانے کمپیوٹر پر بھی اس میں 5 منٹ سے زیادہ نہیں لگنا چاہیے۔
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 اب آپ SigmaOS کے لیے تیار ہیں!
 

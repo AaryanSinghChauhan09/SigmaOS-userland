@@ -2,7 +2,7 @@
 
 Gumagamit ang SigmaOS ng JetBrainsMono Nerd Font bilang default na font ng terminal at ng sistema.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Maaari mong baguhin ito sa pamamagitan ng menu na _Hitsura > Font_ sa menu ng SigmaOS (`Super + Space`). Itinatakda niyon ang monospace na font sa lahat ng lugar: sa terminal, sa bar, at sa anumang iba pang humihingi nito.
 

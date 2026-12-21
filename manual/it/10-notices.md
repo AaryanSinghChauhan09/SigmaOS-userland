@@ -18,13 +18,13 @@ Silenziare le notifiche le trattiene, tranne le conferme di SigmaOS, gli avvisi 
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Meteo
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 La posizione viene rilevata dal tuo indirizzo IP, che di solito è abbastanza precisa, ma non sempre. Puoi fissarla con `sigmaos weather location --set Malibu`, o essere preciso aggiungendo le coordinate: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Esegui `sigmaos weather location` da solo per vedere dove pensa che tu sia, e `--clear` per tornare al rilevamento automatico.
 
@@ -32,4 +32,4 @@ La posizione viene rilevata dal tuo indirizzo IP, che di solito è abbastanza pr
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

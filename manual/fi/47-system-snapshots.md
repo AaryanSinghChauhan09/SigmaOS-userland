@@ -6,11 +6,11 @@ Käynnistääksesi tilannevedoksesta ja palauttaaksesi sen valitset sen Limine-k
 
 Valitse siltä näytöltä tilannevedos, johon haluat käynnistää, päivämäärän ja version perusteella. SigmaOSn versio tilannevedoksen ottohetkellä näkyy vasemmassa alakulmassa.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Kun pääset sisään, esiin ponnahtaa ilmoitus, joka kertoo, että olet käynnistettävässä tilannevedoksessa, ja jos napsautat sitä, palautusprosessi käynnistyy. Vaihtoehtoisesti voit käyttää komentoa `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Tämä palauttaa juuritiedostojärjestelmäsi, mutta ei `/home`-hakemistoasi. Se toimii siis rikkinäisen järjestelmäpäivityksen perumiseen, mutta ei kadonneiden henkilökohtaisten tiedostojen palauttamiseen.
 

@@ -59,6 +59,6 @@ UWSM прескаче датотеку са синтаксном грешком,
 
 Да би се појавио богати упит за одобрење, Settings > Advanced > Use Hardware Acceleration мора да буде укључено. _Напомена: Ово захтева поновно покретање да би почело да ради._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Или ако нисте покренули 1Password откако сте покренули рачунар, упит се неће појавити.

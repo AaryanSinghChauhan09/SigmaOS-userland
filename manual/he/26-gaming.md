@@ -14,7 +14,7 @@ SigmaOS היא לא רק בשביל _פרודוקטיביות_, היא גם בש
 
 שימו לב ש-Steam עשוי לקחת 10-20 שניות להיפתח, והוא לא יספק שום חיווי חזותי על כך שהוא נטען.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch מוגדר מראש במלואו עם שיידר CRT Royale היפהפ
 
 תוכלו גם לתת למשחק אהוב כניסה משלו במפעיל האפליקציות באמצעות _התקנה > גיימינג > RetroArch Game Launcher_, שמאפשר לכם לבחור ליבה ו-ROM, ולקפוץ ישירות לתוך המשחק מ-`Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch מוגדר מראש במלואו עם שיידר CRT Royale היפהפ
 
 אם כבר יש לכם Xbox Game Pass, זו דרך מוצלחת לשחק ב-Fortnite ובמשחקים אחרים שאי אפשר להריץ באופן נייטיב ב-Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 התקינו את שירות הגיימינג בענן [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) על ידי בחירת _התקנה > גיימינג > NVIDIA GeForce NOW_ מתפריט SigmaOS (`Super + Space`). עוד דרך מצוינת לשחק במשחקים שאינם זמינים באופן נייטיב ב-Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ RetroArch מוגדר מראש במלואו עם שיידר CRT Royale היפהפ
 
 כמו Steam, שימו לב שייתכן שייקח זמן לאחר ההתחברות או ההפעלה עד שהמסך הבא יופיע, ושלא תקבלו שום חיווי בזמן ההמתנה.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## בקרי Xbox
 
@@ -70,7 +70,7 @@ RetroArch מוגדר מראש במלואו עם שיידר CRT Royale היפהפ
 
 התקינו את [Battle.net](https://eu.shop.battle.net/en-us) על ידי בחירת _התקנה > גיימינג > Battle.net_ מתפריט SigmaOS (`Super + Space`). זה נותן לכם משחקים כמו Diablo, Starcraft ו-World of Warcraft כהתקנה עצמאית הרצה תחת GE-Proton — בלי צורך ב-Steam, Lutris או Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (משחקי Windows)
 

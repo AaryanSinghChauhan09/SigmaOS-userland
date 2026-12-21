@@ -22,18 +22,18 @@ Vì Tmux có thể lập trình được, chúng ta có thể dùng các hàm đ
 
 Vì vậy `tdl c` sẽ khởi động cái này (hoặc chỉ `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Bạn cũng có thể khởi động một agent thứ hai bằng `tdl c cx` (opencode + claude) (hoặc chỉ `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Ngoài ra còn có `tds`, khởi động một hình vuông bốn ô với trình soạn thảo ở trên bên trái, một trình theo dõi diff trực tiếp ở trên bên phải, một terminal ở dưới bên trái, và opencode ở dưới bên phải.
 
 Bạn cũng có thể khởi động cấu hình bố cục này cho mọi thư mục con trong thư mục hiện tại bằng `tdlm [agent]`, sau đó điều hướng bằng `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Cuối cùng, bạn có thể khởi động một đàn agent bằng `tsl [panes] [command]`. Vì vậy `tsl 4 c` sẽ cho bạn một lưới bốn ô các agent opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

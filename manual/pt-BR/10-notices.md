@@ -18,13 +18,13 @@ Silenciar as notificações as segura, exceto as próprias confirmações do Sig
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Clima
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 A localização é detectada a partir do seu endereço IP, o que geralmente é perto o suficiente, mas nem sempre. Você pode fixá-la com `sigmaos weather location --set Malibu`, ou ser exato sobre ela adicionando coordenadas: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Execute `sigmaos weather location` sozinho para ver onde ele acha que você está, e `--clear` para voltar à detecção automática.
 
@@ -32,4 +32,4 @@ A localização é detectada a partir do seu endereço IP, o que geralmente é p
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

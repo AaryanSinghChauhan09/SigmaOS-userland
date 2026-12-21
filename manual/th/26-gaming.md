@@ -14,7 +14,7 @@ SigmaOS ไม่ได้มีไว้แค่สำหรับ _pRoDUcTiVI
 
 โปรดทราบว่า Steam อาจใช้เวลา 10-20 วินาทีในการเริ่มทำงาน และมันจะไม่แสดงสัญญาณภาพใด ๆ ให้เห็นเลยว่ากำลังโหลดอยู่
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch ได้รับการกำหนดค่าล่วงหน�
 
 คุณยังสามารถให้เกมโปรดมีรายการของตัวเองในตัวเปิดแอปได้ด้วย _Install > Gaming > RetroArch Game Launcher_ ซึ่งให้คุณเลือก core และ ROM และกระโดดเข้าเกมได้ทันทีจาก `Super + Space`
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch ได้รับการกำหนดค่าล่วงหน�
 
 ถ้าคุณมี Xbox Game Pass อยู่แล้ว นี่เป็นวิธีที่ยอดเยี่ยมในการเล่น Fortnite และเกมอื่น ๆ ที่คุณไม่สามารถรันแบบเนทีฟบน Linux ได้
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 ติดตั้งบริการเกมบนคลาวด์ [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) โดยเลือก _Install > Gaming > NVIDIA GeForce NOW_ จากเมนู SigmaOS (`Super + Space`) อีกหนึ่งวิธีที่ยอดเยี่ยมในการเล่นเกมที่ไม่มีให้เล่นแบบเนทีฟบน Linux
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ RetroArch ได้รับการกำหนดค่าล่วงหน�
 
 เช่นเดียวกับ Steam โปรดทราบว่าอาจต้องใช้เวลาสักพักหลังจากเข้าสู่ระบบหรือเริ่มทำงานกว่าหน้าจอถัดไปจะปรากฏ และคุณจะไม่ได้รับสัญญาณตอบรับใด ๆ เลยในขณะที่กำลังรออยู่
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ RetroArch ได้รับการกำหนดค่าล่วงหน�
 
 ติดตั้ง [Battle.net](https://eu.shop.battle.net/en-us) โดยเลือก _Install > Gaming > Battle.net_ จากเมนู SigmaOS (`Super + Space`) ตัวเลือกนี้จะให้คุณได้เกมอย่าง Diablo, Starcraft, และ World of Warcraft ในรูปแบบการติดตั้งแบบสแตนด์อโลนที่รันภายใต้ GE-Proton — ไม่ต้องใช้ Steam, Lutris, หรือ Heroic เลย
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (เกม Windows)
 

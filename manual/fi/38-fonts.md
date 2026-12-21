@@ -2,7 +2,7 @@
 
 SigmaOS käyttää JetBrainsMono Nerd Font -fonttia oletuksena sekä päätteen että järjestelmän fonttina.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Voit vaihtaa tämän SigmaOS-valikon _Appearance > Font_ -valikon kautta (`Super + Space`). Se asettaa tasavälisen fontin kaikkialle: päätteeseen, palkkiin ja kaikkeen muuhun, mikä sitä tarvitsee.
 

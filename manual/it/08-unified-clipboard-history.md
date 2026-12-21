@@ -20,8 +20,8 @@ Usa `Super + A`, poi `Super + C` per copiare tutto in un campo di testo attivo o
 
 La cronologia degli appunti è fornita dalla shell di SigmaOS e funziona sia per il testo che per le immagini. La attivi con `Super + Ctrl + V` e selezioni la voce desiderata con Return, che la incolla direttamente nell'app in cui ti trovavi. Usa `Shift + Return` solo per copiarla negli appunti, `Alt + Return` per aprirla, `Delete` per rimuoverla dalla cronologia e `Shift + Delete` per cancellare l'intera cronologia.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Puoi anche cercare nella cronologia semplicemente iniziando a digitare:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

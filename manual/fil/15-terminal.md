@@ -22,18 +22,18 @@ Ang `tdl [agent]` ay nagsisimula ng isang three-way split na istilong IDE na int
 
 Kaya ang `tdl c` ay magsisimula nito (o `ic` lang):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Maaari ka ring magsimula ng pangalawang agent gamit ang `tdl c cx` (opencode + claude) (o `icx` lang):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Mayroon ding `tds`, na nagsisimula ng isang four-way square na may editor sa itaas kaliwa, isang live diff watcher sa itaas kanan, isang terminal sa ibaba kaliwa, at opencode sa ibaba kanan.
 
 Maaari mo ring simulan ang configuration ng layout na ito para sa bawat subdirectory sa kasalukuyang directory gamit ang `tdlm [agent]`, pagkatapos ay mag-navigate gamit ang `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Sa wakas, maaari kang magsimula ng isang swarm ng mga agent gamit ang `tsl [panes] [command]`. Kaya ang `tsl 4 c` ay magbibigay sa iyo ng isang four-way grid ng mga opencode agent:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

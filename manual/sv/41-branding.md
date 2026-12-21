@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Sedan tillämpar du konfigurationen med `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, vilket också ger SDDM-inloggningsskärmen samma färger och logotyp. Om du vill återställa kan du använda `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Skärmsläckare
 
 Du kan ändra logotypen som används för skärmsläckaren under _Utseende > Varumärkning > Skärmsläckare_. Det är en ASCII-logotyp, så du kan redigera texten direkt, men du kan också ge den en png- eller svg-bild, så konverterar vi den till ASCII. Det ser ganska coolt ut.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Det finns tre alternativ i den menyn:
 
@@ -32,7 +32,7 @@ Samma tre alternativ finns under _Utseende > Varumärkning > Om_ för _Om_-skär
 
 Medan fönstret är öppet lutar ett band av starkt vitt ljus över konsten med några sekunders mellanrum och lämnar den sedan stilla igen. Din egen konst får det också, så länge varje tecken i den är en kolumn brett — allt som _Ställ in från bild_ producerar är det. Konst byggd av emoji eller tecken med dubbel bredd förblir i stället stilla, och det gör skärmen också om du behåller en egen fastfetch-konfiguration: en stilla logotyp i de fallen är animationen som håller sig undan snarare än att den misslyckas, eftersom att skjuta en glimt över dem skulle få resten av raden att hamna på fel plats.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Konvertera bilder själv
 

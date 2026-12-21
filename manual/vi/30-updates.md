@@ -6,7 +6,7 @@ SigmaOS tự thân được cài đặt dưới dạng các gói pacman thông t
 
 Khi có bản phát hành mới, một biểu tượng mũi tên vòng tròn sẽ xuất hiện ở phía bên phải đồng hồ của bạn. Nhấp vào đó và quá trình cập nhật sẽ bắt đầu.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Bốn kênh
 
@@ -38,6 +38,6 @@ Nếu bạn đã quen với Arch, bạn có thể bị cám dỗ chỉ tự mìn
 
 Nếu bạn từng gặp sự cố sau khi thực hiện một bản cập nhật, bạn có thể khôi phục hệ thống của mình về snapshot được chụp trước khi cập nhật. Chỉ cần khởi động lại và chọn snapshot trong menu tải khởi động từ trước khi bạn bắt đầu cập nhật.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Nếu bằng cách nào đó các tệp cấu hình của bạn đã bị hỏng, bạn cũng có thể thực hiện cài đặt lại SigmaOS bằng `sigmaos reinstall` trong terminal. Thao tác này sẽ cài đặt lại tất cả các gói SigmaOS mặc định, đưa bạn về stable (edge trên Apple Silicon) và hạ cấp bất kỳ gói nào quá mới, đồng thời đặt lại tất cả các tệp cấu hình. Lưu ý rằng làm như vậy sẽ ghi đè lên tất cả các thay đổi cấu hình người dùng của bạn đối với các mặc định của SigmaOS!

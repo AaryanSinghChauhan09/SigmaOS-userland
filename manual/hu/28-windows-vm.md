@@ -6,7 +6,7 @@ A gépednek ehhez KVM virtualizációra van szüksége, amit a legtöbb gép tud
 
 A telepítő megkérdezi, mennyi RAM-ot, hány CPU-magot és mennyi lemezterületet adsz át (64GB vagy több az ésszerű minimum), majd egy Windows felhasználónevet és jelszót kér. Hagyd ezeket üresen, és `docker` / `admin` lesz belőle. A letöltés eltart egy ideig — 10-15 perc teljesen normális —, a folyamatot pedig a böngészőben követheted a `http://127.0.0.1:8006` címen. A böngésző ugyanazt a felhasználónevet és jelszót kéri, mielőtt megnyitná a konzolt.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Használat
 

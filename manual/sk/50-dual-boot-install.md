@@ -8,28 +8,28 @@ Táto metóda inštalácie stále predvolene zahŕňa šifrovanie oddielu pomoco
 
 Ak chcete inštalovať popri Windowse, zadajte do ponuky Štart `disk management` a vyberte možnosť **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Nájdite príslušný oddiel, kliknite naň pravým tlačidlom myši a vyberte možnosť **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Zadajte veľkosť, o ktorú chcete zväzok zmenšiť. Upozorňujeme, že to bude veľkosť vašej budúcej inštalácie SigmaOS vrátane zavádzacieho oddielu.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Keď budete hotoví, mali by ste vidieť niečo podobné, kde 50GB časť je v tomto príklade miestom, kam nainštalujeme SigmaOS.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Inštalácia SigmaOS
 
 Proces inštalácie SigmaOS je v podstate rovnaký ako zvyčajne. Po výbere disku dostanete možnosť **Free space install**. Vyberte túto možnosť, aby ste zabránili vymazaniu celého disku.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Skontrolujte, či všetko vyzerá dobre, a počkajte, kým sa inštalácia dokončí ako zvyčajne. Tu sa tiež môžete rozhodnúť pre inštaláciu bez šifrovania (neodporúča sa), rovnako ako pri inštalácii na celý disk.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Pridanie ďalších inštalácií do zavádzača
 
@@ -41,7 +41,7 @@ Ak chcete pridať ďalšie operačné systémy, spustite `limine-scan` a podľa 
 
 Je dôležité poznamenať, že táto metóda inštalácie nie je kompatibilná s nástrojom Bitlocker, pretože ten šifruje celý disk, nielen oddiel. Ak narazíte na chybu oznamujúcu, že je Bitlocker povolený, spustite Windows, prejdite do časti **Settings -> Privacy & Security -> Device encryption** a Bitlocker vypnite. Dešifrovanie disku môže chvíľu trvať.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Opätovná inštalácia Windowsu
 

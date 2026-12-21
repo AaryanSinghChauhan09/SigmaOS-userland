@@ -59,6 +59,6 @@ Hili linaweza kutokea kwa sababu 2:
 
 Ili kishawishi kamili cha uidhinishaji kionekane, Settings > Advanced > Use Hardware Acceleration lazima iwe imewashwa. _Kumbuka: Hii inahitaji kuwasha upya ili kuanza kufanya kazi._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Au ikiwa hujazindua 1Password tangu kuwasha, kishawishi hakitaonekana.

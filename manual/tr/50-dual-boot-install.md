@@ -8,28 +8,28 @@ Bu kurulum yöntemi de varsayılan olarak bölüm için LUKS şifrelemesiyle gel
 
 Windows'un yanına kurmak için başlat menüsüne `disk management` yazın ve **Sabit disk bölümleri oluştur ve biçimlendir** seçeneğini belirleyin.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Uygun bölümü bulun, sağ tıklayın ve **Birimi Küçült** seçeneğini belirleyin.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Birimi ne kadar küçültmek istediğinizi girin. Bunun, önyükleme bölümü de dahil olmak üzere gelecekteki SigmaOS kurulumunuzun boyutu olacağını unutmayın.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Bitirdiğinizde, bu örnekte SigmaOS'yi kuracağımız 50GB'lık bölümün olduğu buna benzer bir şey görmelisiniz.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS'yi Kurma
 
 SigmaOS kurulum süreci aslında normal kurulumla aynıdır. Diskinizi seçtikten sonra size **Boş alana kurulum** seçeneği sunulacaktır. Tam diski silmeyi önlemek için o seçeneği belirleyin.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Her şeyin doğru göründüğünü onaylayın ve kurulumun normal şekilde bitmesini bekleyin. Burası aynı zamanda, tam disk kurulumunda olduğu gibi, şifresiz kurulum yapmayı da seçebileceğiniz yerdir (önerilmez).
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Diğer Kurulumları Önyükleyiciye Ekleme
 
@@ -41,7 +41,7 @@ Diğer işletim sistemlerini eklemek için `limine-scan` komutunu çalıştırı
 
 Bu kurulum yönteminin Bitlocker ile uyumlu olmadığını belirtmek önemlidir, çünkü Bitlocker yalnızca bölümü değil tüm diski şifreler. Bitlocker'ın etkin olduğunu belirten bir hatayla karşılaşırsanız, Windows'a önyükleme yapın, **Ayarlar -> Gizlilik ve güvenlik -> Cihaz şifreleme** bölümüne gidin ve Bitlocker'ı kapatın. Diskin şifresinin çözülmesi biraz zaman alabilir.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows'u Yeniden Kurma
 

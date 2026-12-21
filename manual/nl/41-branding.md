@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Pas de configuratie vervolgens toe met `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, waarmee ook het SDDM-inlogscherm dezelfde kleuren en hetzelfde logo krijgt. Als je dit wilt terugdraaien, kun je `sigmaos plymouth reset` gebruiken.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Schermbeveiliging
 
 Je kunt het logo dat voor de schermbeveiliging wordt gebruikt wijzigen onder _Appearance > Branding > Screensaver_. Het is een ASCII-logo, dus je kunt de tekst rechtstreeks bewerken, maar je kunt het ook een png- of svg-afbeelding geven, en dan zetten wij die om naar ASCII. Het ziet er behoorlijk gaaf uit.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Dat menu bevat drie opties:
 
@@ -32,7 +32,7 @@ Dezelfde drie opties staan onder _Appearance > Branding > About_ voor het _About
 
 Terwijl het venster open is, schuift er om de paar seconden een band van fel wit licht schuin over de afbeelding heen en laat die daarna weer stil achter. Je eigen afbeelding krijgt dat ook, zolang elk teken erin één kolom breed is — en dat geldt voor alles wat _Set From Image_ produceert. Afbeeldingen die zijn opgebouwd uit emoji of tekens met dubbele breedte blijven in plaats daarvan stil, en dat geldt ook voor het scherm als je je eigen fastfetch-config behoudt: een stil logo is in die gevallen de animatie die uit de weg blijft in plaats van faalt, omdat een glinstering eroverheen schuiven ervoor zou zorgen dat de rest van de regel op de verkeerde plek terechtkomt.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Zelf afbeeldingen omzetten
 

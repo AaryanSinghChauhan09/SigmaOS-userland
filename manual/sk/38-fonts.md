@@ -2,7 +2,7 @@
 
 SigmaOS predvolene používa JetBrainsMono Nerd Font ako terminálové aj systémové písmo.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Zmeniť to môžete cez ponuku _Vzhľad > Písmo_ v ponuke SigmaOS (`Super + Space`). Tým sa nastaví monospace písmo všade: v termináli, na lište a vo všetkom ostatnom, čo si ho vyžiada.
 

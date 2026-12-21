@@ -6,7 +6,7 @@ Máy của bạn cần ảo hóa KVM cho việc này, mà hầu hết máy đề
 
 Trình cài đặt sẽ hỏi bạn muốn cấp bao nhiêu RAM, bao nhiêu lõi CPU và bao nhiêu dung lượng ổ đĩa (64GB trở lên là mức sàn hợp lý), rồi hỏi tên người dùng và mật khẩu Windows. Cứ để trống những trường đó và bạn sẽ có `docker` / `admin`. Việc tải xuống mất một lúc — 10-15 phút là bình thường — và bạn có thể theo dõi tiến trình trong trình duyệt tại `http://127.0.0.1:8006`. Trình duyệt sẽ yêu cầu cùng tên người dùng và mật khẩu đó trước khi mở console.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Sử dụng
 

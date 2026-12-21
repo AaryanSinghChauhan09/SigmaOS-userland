@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Затим примените подешавање помоћу `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, чиме ће и SDDM екран за пријаву добити исте боје и лого. Ако желите да вратите на старо, можете да употребите `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Чувар екрана
 
 Лого који се користи за чувар екрана можете да промените под _Изглед > Брендирање > Чувар екрана_. То је ASCII лого, па текст можете да уређујете директно, али можете да му дате и png или svg слику, а ми ћемо је претворити у ASCII. Изгледа прилично кул.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 У том менију постоје три ставке:
 
@@ -32,7 +32,7 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Док је прозор отворен, трака јарке беле светлости сваких неколико секунди пређе преко уметности, а затим је поново остави мирну. Добија је и ваша сопствена уметност, све док је сваки знак у њој широк једну колону — а све што произведе _Постави са слике_ јесте такво. Уметност направљена од емоџија или знакова двоструке ширине уместо тога остаје мирна, а исто важи и за екран ако задржите сопствену fastfetch конфигурацију: миран лого у тим случајевима значи да се анимација склања с пута, а не да је отказала, јер би клизање одсјаја преко њих довело остатак реда на погрешно место.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Самостално претварање слика
 

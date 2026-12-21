@@ -4,17 +4,17 @@ Allt í SigmaOS gerist með lyklaborðinu — _ALLT!_ Þegar kerfið ræsist í 
 
 En SigmaOS-valmyndin er ekki einu sinni ætluð sem helsta leiðin til að stjórna kerfinu mestan tímann. Við getum verið hraðari en það! Öll mikilvægustu forritin eru bundin beint við einstaka flýtilykla. Þú ræsir terminal með `Super + Return` og vafra með `Super + Shift + Return`. Prófaðu annað á eftir hinu og þú sérð töfra flísalags Hyprland í verki:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Þú getur síðan ýtt á `Super + J` til að stafla þeim hvorn ofan á annan í stað þess að hafa þá hlið við hlið:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Ýttu aftur á `Super + J` til að færa þá aftur í stöðuna hlið við hlið. Prófaðu síðan `Super + Shift + Arrow Right` á meðan þú ert í vafranum til að víxla gluggunum.
 
 Prófaðu nú `Super + Shift + T` til að ræsa Activity monitor. Hann birtist sem fljótandi gluggi. Þú getur flísað hann með `Super + T` (og ýtt aftur á það til að gera hann aftur fljótandi). Ýttu nú á `Super + Shift + F` til að opna skráarstjórann. Þú verður með snyrtilega uppsetningu í fjórar áttir:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Þú ferð á milli glugganna sem þú vilt hafa virka með `Super + Arrow`. Það skiptir um fókus og færir bendilinn í miðju nýja forritsins. Við jaðar skjás heldur það áfram yfir á skjáinn þeim megin.
 
@@ -32,13 +32,13 @@ Ef þú heldur inni `Super` og notar músina til að smella á glugga geturðu e
 
 Sjálfgefið skipulag SigmaOS heitir dwindle. Það heldur öllum gluggunum sem þú opnar á einu vinnusvæði sýnilegum öllum stundum, jafnvel þótt það þurfi að minnka þá.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 En þú getur líka valið að breyta vinnusvæði í skrunskipulagið þar sem gluggar raðast hlið við hlið, út fyrir sýnilegan jaðar skjásins. Þú breytir einu vinnusvæði í þetta skipulag með `Super + L`.
 
 Að ýta aftur á `Super + L` gerir vinnusvæðið fljótandi, þar sem gluggar skarast frjálst og þú staðsetur þá sjálfur, og þriðji smellurinn færir það aftur í dwindle. `Super + Alt + L` fer í gegnum þau í hina áttina. Gluggi sem flýtur hvort sem er — einn sem þú sprettir út með `Super + T`, eða forrit sem opnast alltaf fljótandi — heldur áfram að fljóta þegar vinnusvæðið fer aftur í flísalag. Efsta stikan merkir vinnusvæðið sem þú ert á með skipulagi þess: ferning fyrir dwindle, hring fyrir skrun og þríhyrning fyrir fljótandi. Að smella á það merki fer líka í gegnum skipulögin, og það gerir skjáhnappurinn líka á fartölvum sem hafa slíkan hnapp.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Valið gildir fyrir hvert vinnusvæði fyrir sig og það helst. Þannig geturðu haft vinnusvæði 1 á dwindle fyrir vafur og vinnusvæði 2 á skrun fyrir kóða, og þau koma þannig til baka eftir endurræsingu.
 
@@ -70,7 +70,7 @@ Hægt er að flokka glugga saman með `Super + G`. Þegar þú ert kominn í hó
 
 Þú getur spretti glugga út úr úthlutun hans á vinnusvæði með `Super + O`. Það festir hann sem fljótandi glugga sem fylgir þér á hvaða vinnusvæði sem þú ferð á. Frábært fyrir myndbandsspilar og þess háttar.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-vinnusvæði
 

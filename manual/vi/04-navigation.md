@@ -4,17 +4,17 @@ Mọi thứ trong SigmaOS đều diễn ra qua bàn phím — _MỌI THỨ!_ Khi
 
 Nhưng SigmaOS menu thậm chí không được thiết kế để là cách chính để vận hành hệ thống trong phần lớn thời gian. Chúng ta có thể nhanh hơn thế! Tất cả các ứng dụng quan trọng nhất đều được gán trực tiếp vào các phím tắt riêng. Bạn mở terminal bằng `Super + Return` và trình duyệt bằng `Super + Shift + Return`. Hãy thử làm lần lượt từng cái, và bạn sẽ thấy sự kỳ diệu của cơ chế xếp cửa sổ của Hyprland đang hoạt động:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Sau đó bạn có thể nhấn `Super + J` để xếp chúng chồng lên nhau thay vì cạnh nhau:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Nhấn `Super + J` lần nữa để đưa chúng trở lại vị trí cạnh nhau. Sau đó thử `Super + Shift + Arrow Right` khi đang ở trong trình duyệt để hoán đổi các cửa sổ.
 
 Bây giờ thử `Super + Shift + T` để mở Activity monitor. Nó sẽ xuất hiện dưới dạng một cửa sổ nổi. Bạn có thể xếp nó bằng `Super + T` (và nhấn lại để biến nó thành cửa sổ nổi lần nữa). Bây giờ nhấn `Super + Shift + F` để mở trình quản lý tệp. Bạn sẽ có một bố cục bốn cửa sổ gọn gàng:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Bạn điều hướng giữa các cửa sổ mà bạn muốn kích hoạt bằng `Super + Arrow`. Thao tác này sẽ chuyển tiêu điểm và di chuyển con trỏ đến giữa ứng dụng mới. Ở cạnh của một màn hình, nó sẽ tiếp tục sang màn hình ở phía đó.
 
@@ -32,13 +32,13 @@ Bạn cũng có thể chuyển sang toàn màn hình bằng `Super + F` hoặc t
 
 Bố cục mặc định của SigmaOS được gọi là dwindle. Nó giữ mọi cửa sổ bạn mở trên một workspace luôn hiển thị mọi lúc, ngay cả khi nó phải thu nhỏ chúng xuống.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Nhưng bạn cũng có thể chọn biến một workspace thành bố cục cuộn, nơi các cửa sổ được xếp cạnh nhau, vượt ra ngoài cạnh hiển thị của màn hình. Bạn biến một workspace đơn lẻ thành bố cục này bằng `Super + L`.
 
 Nhấn `Super + L` lần nữa sẽ biến workspace thành nổi, nơi các cửa sổ chồng lên nhau một cách tự do và bạn tự đặt chúng, và lần nhấn thứ ba sẽ đưa nó trở lại dwindle. `Super + Alt + L` đi qua chúng theo chiều ngược lại. Một cửa sổ vốn đã nổi — một cửa sổ bạn đã bật ra bằng `Super + T`, hoặc một ứng dụng luôn mở dưới dạng nổi — vẫn tiếp tục nổi khi workspace quay trở lại chế độ xếp cửa sổ. Thanh trên cùng đánh dấu workspace bạn đang ở bằng bố cục của nó: một hình vuông cho dwindle, một hình tròn cho cuộn, và một hình tam giác cho nổi. Nhấp vào dấu đó cũng chuyển đổi bố cục, và phím hiển thị trên các laptop có phím đó cũng vậy.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Lựa chọn này áp dụng cho từng workspace, và nó được giữ nguyên. Vì vậy bạn có thể giữ workspace 1 ở dwindle để duyệt web và workspace 2 ở cuộn để viết code, và chúng sẽ trở lại như vậy sau khi khởi động lại.
 
@@ -70,7 +70,7 @@ Bạn có thể di chuyển một cửa sổ ra khỏi nhóm bằng `Super + Alt
 
 Bạn có thể tách một cửa sổ ra khỏi phân bổ workspace của nó bằng `Super + O`. Thao tác đó sẽ ghim nó thành một cửa sổ nổi đi theo bạn đến bất kỳ workspace nào bạn đi tới. Rất tuyệt cho trình phát video và những thứ tương tự.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Workspace scratchpad
 

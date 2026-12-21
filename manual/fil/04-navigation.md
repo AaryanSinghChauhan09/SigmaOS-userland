@@ -4,17 +4,17 @@ Lahat sa SigmaOS ay nangyayari sa pamamagitan ng keyboard — _LAHAT!_ Kapag una
 
 Pero ang SigmaOS menu ay hindi pa nga inilaan na maging pangunahing paraan para patakbuhin ang system sa karamihan ng oras. Mas bibilis pa tayo riyan! Lahat ng pinakamahahalagang application ay direktang naka-bind sa mga indibidwal na hotkey. Sinisimulan mo ang terminal gamit ang `Super + Return` at ang browser gamit ang `Super + Shift + Return`. Subukan mong gawin ang isa pagkatapos ang isa pa, at makikita mo ang mahika ng tiling ng Hyprland sa aksyon:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Maaari mo ring pindutin ang `Super + J` para pagpatung-patungin sila sa ibabaw ng isa't isa sa halip na magkatabi:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Pindutin ulit ang `Super + J` para ibalik sila sa magkatabing posisyon nila. Pagkatapos ay subukan ang `Super + Shift + Arrow Right` habang nasa browser para pagpalitin ang mga window.
 
 Ngayon subukan ang `Super + Shift + T` para simulan ang Activity monitor. Lalabas iyon bilang isang floating window. Maaari mo itong i-tile gamit ang `Super + T` (at pindutin ulit iyon para gawin ulit itong floating). Ngayon pindutin ang `Super + Shift + F` para buksan ang file manager. Magkakaroon ka ng isang maayos na four-way setup:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Nag-navigate ka sa pagitan ng window na gusto mong maging active gamit ang `Super + Arrow`. Ililipat nito ang focus at ililipat ang cursor sa gitna ng bagong application. Sa gilid ng isang screen, nagpapatuloy ito papunta sa monitor sa gilid na iyon.
 
@@ -32,13 +32,13 @@ Maaari ka ring mag-full screen gamit ang `Super + F` o kahit full-width lang (na
 
 Ang default layout ng SigmaOS ay tinatawag na dwindle. Pinapanatili nitong nakikita sa lahat ng oras ang lahat ng window na binubuksan mo sa isang workspace, kahit pa kailangan nitong paliitin ang mga ito.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Pero maaari mo ring piliing gawing scrolling layout ang isang workspace kung saan ang mga window ay nakahilera nang magkatabi, lampas sa nakikitang gilid ng display. Ginagawa mong ganitong layout ang isang workspace sa pamamagitan ng `Super + L`.
 
 Ang pagpindot ulit sa `Super + L` ay ginagawang floating ang workspace, kung saan malayang nagpapatong-patong ang mga window at ikaw mismo ang naglalagay sa mga ito, at ang pangatlong pagpindot ay ibinabalik ito sa dwindle. Dumadaan ang `Super + Alt + L` sa mga ito sa kabaligtarang direksyon. Ang isang window na floating naman talaga — isa na inilabas mo gamit ang `Super + T`, o isang app na palaging bumubukas nang floating — ay nananatiling floating kapag bumalik ang workspace sa tiling. Minamarkahan ng top bar ang workspace na kinaroroonan mo gamit ang layout nito: isang parisukat para sa dwindle, isang bilog para sa scrolling, at isang tatsulok para sa floating. Ang pag-click sa markang iyon ay nag-iikot din sa layout, at ganoon din ang ginagawa ng display key sa mga laptop na mayroon nito.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Ang pagpili ay bawat workspace, at nananatili ito. Kaya maaari mong panatilihin ang workspace 1 sa dwindle para sa pag-browse at ang workspace 2 sa scrolling para sa code, at babalik ang mga ito nang ganoon pagkatapos ng isang restart.
 
@@ -70,7 +70,7 @@ Maaari mong ilipat ang isang window palabas ng pagpapangkat gamit ang `Super + A
 
 Maaari mong ilabas ang isang window mula sa alokasyon ng workspace nito gamit ang `Super + O`. Ipi-pin nito iyon bilang isang floating window na sumusunod sa iyo sa anumang workspace na puntahan mo. Mahusay para sa mga video player at mga katulad nito.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad workspace
 

@@ -6,7 +6,7 @@ Samotné SigmaOS sa inštaluje ako bežné balíčky pacman z [SigmaOS Package R
 
 Keď vyjdú nové vydania, napravo od vašich hodín sa objaví ikona kruhovej šípky. Kliknite na ňu a proces aktualizácie sa spustí.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Štyri kanály
 
@@ -38,6 +38,6 @@ Ak už Arch poznáte, možno vás bude lákať jednoducho si sami spustiť `pacm
 
 Ak budete mať po vykonaní aktualizácie niekedy problém, môžete svoj systém vrátiť späť na snapshot vytvorený pred aktualizáciou. Stačí reštartovať a v ponuke zavádzača vybrať snapshot spred spustenia aktualizácie.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Ak sa vaše konfiguračné súbory nejakým spôsobom poškodili, môžete pomocou `sigmaos reinstall` v termináli vykonať aj preinštalovanie SigmaOS. Tým sa preinštalujú všetky predvolené balíčky SigmaOS, prepne vás na stable (edge na Apple Silicon), downgradujú sa všetky balíčky, ktoré sú príliš nové, a obnovia sa všetky konfiguračné súbory. Upozorňujeme, že týmto sa prepíšu všetky vaše používateľské zmeny konfigurácie voči predvoleným nastaveniam SigmaOS!

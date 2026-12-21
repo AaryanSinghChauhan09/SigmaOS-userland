@@ -6,7 +6,7 @@
 
 สิ่งนี้มีประโยชน์มากสำหรับการดึงที่อยู่จากส่วนท้ายของรูปภาพ หรือเบอร์โทรศัพท์ที่ฝังอยู่ในพาดหัวเว็บไซต์
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### การพิมพ์ด้วยเสียง
 

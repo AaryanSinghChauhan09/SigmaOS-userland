@@ -4,17 +4,17 @@ Tot a SigmaOS passa pel teclat — _TOT!_ Quan el sistema s'inicia per primera v
 
 Però el menú d'SigmaOS ni tan sols està pensat per ser la manera principal d'operar el sistema la major part del temps. Podem anar més ràpid que això! Totes les aplicacions més importants estan lligades directament a tecles d'accés ràpid individuals. Inicies el terminal amb `Super + Return` i un navegador amb `Super + Shift + Return`. Prova de fer una cosa després de l'altra, i veuràs la màgia del mosaic de Hyprland en acció:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Llavors pots prémer `Super + J` per apilar-les una damunt de l'altra en lloc de costat a costat:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Prem `Super + J` de nou per tornar-les a les seves posicions de costat a costat. Després prova `Super + Shift + Arrow Right` mentre ets al navegador per intercanviar les finestres.
 
 Ara prova `Super + Shift + T` per iniciar el monitor d'activitat. Això apareixerà com una finestra flotant. Pots posar-la en mosaic amb `Super + T` (i prémer-ho de nou perquè torni a ser flotant). Ara prem `Super + Shift + F` per obrir el gestor de fitxers. Tindràs una disposició perfecta en quatre parts:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Et desplaces entre la finestra que vols que estigui activa amb `Super + Arrow`. Això canviarà el focus i mourà el cursor al centre de la nova aplicació. A la vora d'una pantalla, continua fins al monitor d'aquell costat.
 
@@ -32,13 +32,13 @@ També pots anar a pantalla completa amb `Super + F` o fins i tot només a ampla
 
 La disposició per defecte d'SigmaOS s'anomena dwindle. Manté totes les finestres que obres en un únic espai de treball visibles en tot moment, fins i tot si ha d'encongir-les.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Però també pots triar convertir un espai de treball en la disposició de desplaçament on les finestres s'alineen costat a costat, més enllà de la vora visible de la pantalla. Converteixes un únic espai de treball en aquesta disposició amb `Super + L`.
 
 Prémer `Super + L` de nou converteix l'espai de treball en flotant, on les finestres se superposen lliurement i les col·loques tu mateix, i una tercera pressió el torna a dwindle. `Super + Alt + L` les recorre en l'altre sentit. Una finestra que flota de totes maneres — una que vas fer sortir amb `Super + T`, o una aplicació que sempre s'obre flotant — continua flotant quan l'espai de treball torna al mosaic. La barra superior marca l'espai de treball on et trobes amb la seva disposició: un quadrat per a dwindle, un cercle per a desplaçament i un triangle per a flotant. Fer clic a aquesta marca també recorre la disposició, i també ho fa la tecla de pantalla en els portàtils que en tenen una.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 L'elecció és per espai de treball, i es manté. Així pots mantenir l'espai de treball 1 en dwindle per navegar i l'espai de treball 2 en desplaçament per a codi, i tornaran d'aquesta manera després d'un reinici.
 
@@ -70,7 +70,7 @@ Pots moure una finestra fora de l'agrupació amb `Super + Alt + G` o desmuntar t
 
 Pots fer sortir una finestra de la seva assignació d'espai de treball amb `Super + O`. Això la fixarà com una finestra flotant que et segueix a qualsevol espai de treball al qual vagis. Ideal per a reproductors de vídeo i similars.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Espai de treball scratchpad
 

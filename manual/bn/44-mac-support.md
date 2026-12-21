@@ -66,7 +66,7 @@ SigmaOS Mac এখন Apple Silicon-এর জন্য SigmaOS-র অংশ, �
 
 একটি সাধারণ পরীক্ষায়, শুধু SigmaOS ইনস্টল করেই আমরা একটি 2019 MacBook Pro-তে 36% performance বৃদ্ধি পেতে সক্ষম হয়েছিলাম।
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Mac-এ SigmaOS ইনস্টল করা
 

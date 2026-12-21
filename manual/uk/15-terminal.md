@@ -22,18 +22,18 @@ SigmaOS постачається з ергономічно оптимізова�
 
 Тож `tdl c` запустило б ось це (або просто `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Ви також можете запустити другого агента через `tdl c cx` (opencode + claude) (або просто `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Є також `tds`, який запускає чотирибічний квадрат із редактором угорі ліворуч, живим спостерігачем різниць угорі праворуч, терміналом унизу ліворуч і opencode унизу праворуч.
 
 Ви також можете запустити цю конфігурацію схеми для кожного підкаталогу в поточному каталозі через `tdlm [agent]`, а потім переміщуватися через `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Нарешті, ви можете запустити рій агентів через `tsl [panes] [command]`. Тож `tsl 4 c` дасть вам чотирибічну сітку агентів opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

@@ -8,28 +8,28 @@
 
 若要與 Windows 並存安裝，請在開始功能表中輸入 `disk management`，並選取 **建立並格式化硬碟分割區** 選項。
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 找到適當的分割區，按右鍵，然後選擇 **壓縮磁碟區**。
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  輸入你想要壓縮的容量。請注意，這將是你未來 SigmaOS 安裝的大小，包含開機分割區。
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 完成後，你應該會看到類似這樣的畫面，其中 50GB 的區塊就是我們在本範例中要安裝 SigmaOS 的位置。
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## 安裝 SigmaOS
 
 SigmaOS 的安裝流程實際上與一般安裝相同。選取磁碟後，你會看到 **使用可用空間安裝** 選項。選取該選項，以避免清除整顆磁碟。
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 確認一切看起來都正確，然後像平常一樣等待安裝完成。在這裡，你也可以選擇不安裝加密（不建議），就像整顆磁碟安裝一樣。
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## 將其他安裝加入開機載入程式
 
@@ -41,7 +41,7 @@ SigmaOS 的安裝流程實際上與一般安裝相同。選取磁碟後，你會
 
 請務必注意，這種安裝方式與 Bitlocker 不相容，因為它加密的是整顆磁碟，而不只是分割區。如果你遇到錯誤，指出 Bitlocker 已啟用，請開機進入 Windows，前往 **設定 -> 隱私權與安全性 -> 裝置加密**，並關閉 Bitlocker。解密磁碟可能需要一段時間。
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## 重新安裝 Windows
 

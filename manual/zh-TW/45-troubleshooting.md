@@ -59,6 +59,6 @@ UWSM 會跳過有語法錯誤的檔案，但像 `bad substitution` 這種只有�
 
 若要顯示完整的核准提示，必須開啟 Settings > Advanced > Use Hardware Acceleration。_注意：這需要重新開機後才會開始生效。_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 或者，如果你自開機後還沒有啟動 1Password，提示就不會出現。

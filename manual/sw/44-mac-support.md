@@ -66,7 +66,7 @@ SigmaOS Mac sasa ni sehemu ya SigmaOS kwa Apple Silicon, na kila Mac iliyoiendes
 
 Katika jaribio rahisi, tuliweza kupata ongezeko la utendaji la 36% kwenye MacBook Pro ya 2019 kwa kusakinisha tu SigmaOS.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Kusakinisha SigmaOS kwenye Mac
 

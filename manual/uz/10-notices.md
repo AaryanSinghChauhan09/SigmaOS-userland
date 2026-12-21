@@ -18,13 +18,13 @@ Bildirishnomalarni ovozsiz qilish ularni ushlab turadi, bundan SigmaOS'ning o'z 
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Ob-havo
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Joylashuv IP manzilingiz bo'yicha aniqlanadi, bu odatda yetarlicha yaqin chiqadi, lekin har doim ham emas. Uni `sigmaos weather location --set Malibu` bilan aniq belgilab qo'yishingiz yoki koordinatalarni qo'shib, mutlaqo aniq qilishingiz mumkin: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Qayerda deb o'ylayotganini ko'rish uchun `sigmaos weather location` ni alohida ishga tushiring, avtomatik aniqlashga qaytish uchun esa `--clear` dan foydalaning.
 
@@ -32,4 +32,4 @@ Joylashuv IP manzilingiz bo'yicha aniqlanadi, bu odatda yetarlicha yaqin chiqadi
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

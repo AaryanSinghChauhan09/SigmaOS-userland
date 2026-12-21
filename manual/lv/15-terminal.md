@@ -22,18 +22,18 @@ Tā kā Tmux ir programmējams, mēs varam izmantot funkcijas, lai izveidotu izk
 
 Tātad `tdl c` startētu šo (vai vienkārši `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Tu vari arī startēt otru aģentu ar `tdl c cx` (opencode + claude) (vai vienkārši `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Ir arī `tds`, kas startē četrdaļīgu kvadrātu ar redaktoru augšējā kreisajā stūrī, dzīvu diff vērotāju augšējā labajā stūrī, termināli apakšējā kreisajā stūrī un opencode apakšējā labajā stūrī.
 
 Tu vari startēt šo izkārtojuma konfigurāciju arī katrai apakšdirektorijai pašreizējā direktorijā, izmantojot `tdlm [agent]`, pēc tam pārvietoties, izmantojot `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Visbeidzot, tu vari startēt aģentu spietu, izmantojot `tsl [panes] [command]`. Tātad `tsl 4 c` dos tev četrdaļīgu opencode aģentu režģi:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

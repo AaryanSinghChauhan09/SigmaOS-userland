@@ -10,11 +10,11 @@ _BIOS'ta Secure Boot ve/veya TPM'yi kapatmanız gerekir. SigmaOS'yi kurabilmek i
 
 Ardından yapılandırma sorularını yanıtlayın ve şu şekilde onaylayın:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Ardından kurulumunuz için bir sürücü seçin, arkanıza yaslanın ve kurulum şovunu izleyin. En hızlı modern makinelerde bir dakikadan kısa sürede bitebilir, ancak daha eski bir bilgisayarda bile 5 dakikadan fazla sürmemesi gerekir.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Artık SigmaOS'ye hazırsınız!
 

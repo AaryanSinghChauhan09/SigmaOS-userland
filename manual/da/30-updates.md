@@ -6,7 +6,7 @@ SigmaOS selv installeres som almindelige pacman-pakker fra [SigmaOS Package Repo
 
 Når der kommer nye udgivelser, vises et ikon med en cirkelpil til højre for dit ur. Klik på det, så starter opdateringsprocessen.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Fire kanaler
 
@@ -38,6 +38,6 @@ Hvis du allerede kender Arch, fristes du måske til bare at køre `pacman -Syu` 
 
 Hvis du nogensinde får et problem efter en opdatering, kan du rulle dit system tilbage til det snapshot, der blev taget før opdateringen. Genstart blot, og vælg snapshotet fra før, du startede opdateringen, i opstartsmenuen.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Hvis dine konfigurationsfiler på en eller anden måde er blevet beskadiget, kan du også geninstallere SigmaOS med `sigmaos reinstall` i terminalen. Det geninstallerer alle standardpakkerne fra SigmaOS, sætter dig på stable (edge på Apple Silicon) og nedgraderer eventuelle pakker, der er for nye, og nulstiller alle konfigurationsfilerne. Bemærk, at alle dine brugerændringer af SigmaOSs standardkonfiguration bliver overskrevet, når du gør dette!

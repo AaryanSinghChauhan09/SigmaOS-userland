@@ -14,7 +14,7 @@ Visi žaidimų diegimo įrankiai yra SigmaOS meniu skiltyje _Install > Gaming_ (
 
 Atkreipkite dėmesį, kad Steam paleidimas gali užtrukti 10-20 sekundžių ir ji nepateiks jokio vaizdinio atsako, kad kraunasi.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ Norėdami pradėti:
 
 Mėgstamam žaidimui taip pat galite sukurti atskirą įrašą programų paleidyklėje naudodami _Install > Gaming > RetroArch Game Launcher_, kuri leidžia pasirinkti branduolį ir ROM ir iškart pereiti į žaidimą paspaudus `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ Mėgstamam žaidimui taip pat galite sukurti atskirą įrašą programų paleidy
 
 Jei jau turite Xbox Game Pass, tai tvirtas būdas žaisti Fortnite ir kitus žaidimus, kurių negalite paleisti vietiškai Linux sistemoje.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 Įdiekite debesijos žaidimų paslaugą [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) SigmaOS meniu (`Super + Space`) pasirinkdami _Install > Gaming > NVIDIA GeForce NOW_. Dar vienas puikus būdas žaisti žaidimus, kurių nėra vietiškai Linux sistemoje.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Jei jau turite Xbox Game Pass, tai tvirtas būdas žaisti Fortnite ir kitus žai
 
 Kaip ir Steam atveju, atkreipkite dėmesį, kad prisijungus arba paleidus gali praeiti šiek tiek laiko, kol pasirodys kitas ekranas, ir laukdami negausite jokio atsako.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox valdikliai
 
@@ -70,7 +70,7 @@ SigmaOS kompiuterį taip pat galite paversti pagrindiniu kompiuteriu paleidę `s
 
 Įdiekite [Battle.net](https://eu.shop.battle.net/en-us) SigmaOS meniu (`Super + Space`) pasirinkdami _Install > Gaming > Battle.net_. Taip gausite tokius žaidimus kaip Diablo, Starcraft ir World of Warcraft kaip atskirą diegimą, veikiantį su GE-Proton — Steam, Lutris ar Heroic nereikia.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows žaidimai)
 

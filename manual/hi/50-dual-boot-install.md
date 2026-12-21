@@ -8,28 +8,28 @@
 
 Windows के साथ-साथ इंस्टॉल करने के लिए, स्टार्ट मेन्यू में `disk management` टाइप करें और **Create and format hard disk partitions** का विकल्प चुनें।
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 उचित पार्टीशन खोजें, राइट-क्लिक करें, और **Shrink Volume** चुनें।
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  वह मात्रा दर्ज करें जितना आप वॉल्यूम को छोटा करना चाहते हैं। ध्यान दें कि यही आपके भविष्य के SigmaOS इंस्टॉल का आकार होगा, जिसमें बूट पार्टीशन भी शामिल है।
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 जब आप काम पूरा कर लें, तो आपको कुछ ऐसा दिखना चाहिए जहाँ इस उदाहरण में 50GB वाला भाग वह जगह है जहाँ हम SigmaOS इंस्टॉल करेंगे।
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS इंस्टॉल करना
 
 SigmaOS की इंस्टॉल प्रक्रिया प्रभावी रूप से सामान्य प्रक्रिया जैसी ही है। अपनी डिस्क चुनने के बाद, आपको **Free space install** का विकल्प मिलेगा। पूरी डिस्क को मिटाने से रोकने के लिए वह विकल्प चुनें।
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 पुष्टि करें कि सब कुछ ठीक लग रहा है और सामान्य तरीके से इंस्टॉल पूरा होने की प्रतीक्षा करें। यहीं पर आप पूरी ड्राइव पर इंस्टॉल करने की तरह ही बिना एन्क्रिप्शन के इंस्टॉल करना भी चुन सकते हैं (अनुशंसित नहीं है)।
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## बूटलोडर में अन्य इंस्टॉल जोड़ना
 
@@ -41,7 +41,7 @@ SigmaOS की इंस्टॉल प्रक्रिया प्रभा
 
 यह ध्यान रखना महत्वपूर्ण है कि यह इंस्टॉल विधि Bitlocker के साथ संगत नहीं है, क्योंकि यह केवल पार्टीशन को नहीं, बल्कि पूरी ड्राइव को एन्क्रिप्ट करता है। यदि आपको यह बताने वाली त्रुटि मिलती है कि Bitlocker सक्षम है, तो Windows में बूट करें, **Settings -> Privacy & Security -> Device encryption** पर जाएँ और Bitlocker को बंद कर दें। ड्राइव को डिक्रिप्ट करने में कुछ समय लग सकता है।
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows को फिर से इंस्टॉल करना
 

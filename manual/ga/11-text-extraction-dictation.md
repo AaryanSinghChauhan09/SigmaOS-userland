@@ -6,7 +6,7 @@ Buail `Super + Ctrl + PrtScr` chun réigiún ar an scáileán a roghnú le hagha
 
 Tá sé seo an-chabhrach chun seoltaí a ghabháil as buntásca íomhánna nó uimhreacha gutháin atá leabaithe i gceannlínte suíomhanna gréasáin.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Deachtú
 

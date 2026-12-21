@@ -59,6 +59,6 @@ Cela peut se produire pour 2 raisons :
 
 Pour que l'invite d'approbation enrichie apparaisse, Paramètres > Avancé > Use Hardware Acceleration doit être activé. _Remarque : Cela nécessite un redémarrage pour commencer à fonctionner._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Ou si vous n'avez pas lancé 1Password depuis le démarrage, l'invite n'apparaîtra pas.

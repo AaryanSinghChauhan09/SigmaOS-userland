@@ -14,7 +14,7 @@ SigmaOS மெனுவிலிருந்து (`Super + Space`) _நிற�
 
 Steam தொடங்க 10-20 வினாடிகள் ஆகலாம் என்பதையும், அது ஏற்றப்படுகிறது என்பதற்கான எந்தக் காட்சிப் பின்னூட்டத்தையும் அது வழங்காது என்பதையும் கவனிக்கவும்.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch அந்தச் சரியான ரெட்ரோ தோற்�
 
 _நிறுவு > கேமிங் > RetroArch Game Launcher_ மூலம் உங்களுக்குப் பிடித்த விளையாட்டுக்கு ஆப் லாஞ்சரில் அதற்கென தனி உள்ளீட்டையும் கொடுக்கலாம், இது ஒரு கோரையும் ஒரு ROM-ஐயும் தேர்ந்தெடுத்து, `Super + Space` இலிருந்து நேராக விளையாட்டுக்குள் செல்ல உங்களை அனுமதிக்கிறது.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS மெனுவிலிருந்து (`Super + Space`) _நிற�
 
 உங்களிடம் ஏற்கனவே Xbox Game Pass இருந்தால், Linux-இல் நேட்டிவாக இயக்க முடியாத Fortnite மற்றும் பிற தலைப்புகளை விளையாட இது ஒரு உறுதியான வழியாகும்.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS மெனுவிலிருந்து (`Super + Space`) _நிறுவு > கேமிங் > NVIDIA GeForce NOW_ என்பதைத் தேர்ந்தெடுப்பதன் மூலம் கிளவுட்-கேமிங் சேவையான [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)-ஐ நிறுவவும். Linux-இல் நேட்டிவாகக் கிடைக்காத தலைப்புகளை விளையாட மற்றொரு சிறந்த வழி.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS மெனுவிலிருந்து (`Super + Space`) _நிற�
 
 Steam-ஐப் போலவே, உள்நுழைந்த பிறகு அல்லது தொடங்கிய பிறகு அடுத்த திரை தோன்ற சிறிது நேரம் ஆகலாம் என்பதையும், நீங்கள் காத்திருக்கும்போது எந்தப் பின்னூட்டமும் கிடைக்காது என்பதையும் கவனிக்கவும்.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ SigmaOS மெனுவிலிருந்து (`Super + Space`) _நிற�
 
 SigmaOS மெனுவிலிருந்து (`Super + Space`) _நிறுவு > கேமிங் > Battle.net_ என்பதைத் தேர்ந்தெடுப்பதன் மூலம் [Battle.net](https://eu.shop.battle.net/en-us)-ஐ நிறுவவும். இது GE-Proton-இன் கீழ் இயங்கும் தனித்த நிறுவலாக Diablo, Starcraft மற்றும் World of Warcraft போன்ற தலைப்புகளை உங்களுக்கு வழங்குகிறது — Steam, Lutris அல்லது Heroic தேவையில்லை.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows விளையாட்டுகள்)
 

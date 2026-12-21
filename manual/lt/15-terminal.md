@@ -22,18 +22,18 @@ Kadangi Tmux galima programuoti, galime naudoti funkcijas išdėstymams kurti. S
 
 Taigi `tdl c` paleistų tai (arba tiesiog `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Taip pat galite paleisti antrą agentą su `tdl c cx` (opencode + claude) (arba tiesiog `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Taip pat yra `tds`, kuris paleidžia keturių dalių kvadratą su redaguokliu viršuje kairėje, gyvu diff stebėtoju viršuje dešinėje, terminalu apačioje kairėje ir opencode apačioje dešinėje.
 
 Taip pat galite paleisti šią išdėstymo konfigūraciją kiekvienam pakatalogiui dabartiniame kataloge naudodami `tdlm [agent]`, tada naršyti naudodami `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Galiausiai galite paleisti agentų spiečių naudodami `tsl [panes] [command]`. Taigi `tsl 4 c` jums duos keturių dalių opencode agentų tinklelį:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

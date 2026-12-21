@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 फिर `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` के साथ सेटअप लागू करें, जो SDDM लॉगिन स्क्रीन को भी वही रंग और लोगो दे देगा। यदि आप इसे वापस पहले जैसा करना चाहते हैं, तो आप `sigmaos plymouth reset` का उपयोग कर सकते हैं।
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### स्क्रीनसेवर
 
 आप _दिखावट > ब्रांडिंग > स्क्रीनसेवर_ के अंतर्गत स्क्रीनसेवर के लिए उपयोग किया जाने वाला लोगो बदल सकते हैं। यह एक ASCII लोगो है, इसलिए आप पाठ को सीधे संपादित कर सकते हैं, लेकिन आप इसे एक png या svg छवि भी दे सकते हैं, और हम उसे ASCII में बदल देंगे। यह काफी शानदार दिखता है।
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 उस मेनू में तीन प्रविष्टियाँ हैं:
 
@@ -32,7 +32,7 @@ SigmaOS मेनू से मिलने वाली _About_ स्क्र
 
 जब विंडो खुली होती है, तो हर कुछ सेकंड में तेज़ सफ़ेद रोशनी की एक पट्टी कला के ऊपर तिरछी पार जाती है और फिर उसे फिर से स्थिर छोड़ देती है। आपकी अपनी कला को भी यह मिलती है, बशर्ते उसमें प्रत्येक वर्ण एक कॉलम चौड़ा हो — _छवि से सेट करें_ द्वारा बनाई गई हर चीज़ ऐसी ही होती है। emoji या दोहरी-चौड़ाई वाले वर्णों से बनी कला इसके बजाय स्थिर रहती है, और यदि आप अपनी खुद की fastfetch config रखते हैं तो स्क्रीन भी स्थिर रहती है: उन मामलों में स्थिर लोगो एनीमेशन की विफलता नहीं है, बल्कि उसका रास्ते से दूर रहना है, क्योंकि उन पर एक चमक सरकाने से बाकी पंक्ति गलत जगह पर जा पड़ेगी।
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### छवियों को स्वयं बदलना
 

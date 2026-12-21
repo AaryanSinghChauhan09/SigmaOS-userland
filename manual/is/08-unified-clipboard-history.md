@@ -20,8 +20,8 @@ Notaðu `Super + A` og síðan `Super + C` til að afrita allt í virkum textare
 
 SigmaOS-skelin sér um sögu klemmuspjaldsins og hún virkar bæði fyrir texta og myndir. Þú kallar hana fram með `Super + Ctrl + V` og velur færsluna þína með Return, sem límir hana beint inn í forritið sem þú varst í. Notaðu `Shift + Return` til að afrita hana aðeins á klemmuspjaldið, `Alt + Return` til að opna hana, `Delete` til að fjarlægja hana úr sögunni og `Shift + Delete` til að hreinsa alla söguna.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Þú getur líka leitað í sögunni með því einfaldlega að byrja að skrifa:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

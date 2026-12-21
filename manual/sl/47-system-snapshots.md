@@ -6,11 +6,11 @@ Posnetke samodejno ustvarimo ob vsaki posodobitvi SigmaOS, če pa želite ustvar
 
 Na tem zaslonu izberite posnetek, ki ga želite zagnati, glede na datum in različico. Različico SigmaOS v času posnetka lahko vidite v spodnjem levem kotu.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Ko se sistem zažene, se prikaže obvestilo, da ste v zagonskem posnetku, in če ga kliknete, se začne postopek obnovitve. Lahko pa uporabite tudi `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 To bo obnovilo vaš korenski datotečni sistem, ne pa vašega `/home`. Deluje torej za razveljavitev pokvarjene sistemske posodobitve, ne pa za obnovitev izgubljenih osebnih datotek.
 

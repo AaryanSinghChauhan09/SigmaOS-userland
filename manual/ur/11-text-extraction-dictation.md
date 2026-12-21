@@ -6,7 +6,7 @@
 
 یہ تصویری فوٹرز سے پتے یا ویب سائٹ کی سرخیوں میں شامل فون نمبرز اٹھانے کے لیے بہت کارآمد ہے۔
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### ڈکٹیشن
 

@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Nastavitev nato uveljavite z `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, kar bo prijavnemu zaslonu SDDM dalo enake barve in logotip. Če želite spremembo razveljaviti, lahko uporabite `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Ohranjevalnik zaslona
 
 Logotip za ohranjevalnik zaslona lahko spremenite pod _Videz > Blagovna znamka > Ohranjevalnik zaslona_. Gre za logotip ASCII, zato lahko besedilo uredite neposredno, lahko pa mu podate tudi sliko png ali svg in pretvorili jo bomo v ASCII. Videti je precej kul.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 V tem meniju so trije vnosi:
 
@@ -32,7 +32,7 @@ Enake tri možnosti so pod _Videz > Blagovna znamka > O programu_ za zaslon _O p
 
 Medtem ko je okno odprto, se vsakih nekaj sekund čez umetnost nagne pas svetle bele svetlobe in jo nato spet pusti pri miru. Tudi vaša umetnost ga dobi, če je vsak znak v njej širok en stolpec — vse, kar ustvari _Nastavi iz slike_, je takšno. Umetnost, sestavljena iz emojijev ali znakov dvojne širine, namesto tega ostane pri miru, prav tako pa tudi zaslon, če obdržite svojo konfiguracijo fastfetch: mirujoč logotip v teh primerih pomeni, da se animacija umakne s poti, in ne, da je odpovedala, saj bi drsenje odseva čez njih preostanek vrstice postavilo na napačno mesto.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Samostojno pretvarjanje slik
 

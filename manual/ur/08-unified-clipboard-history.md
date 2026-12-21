@@ -20,8 +20,8 @@ _نوٹ کریں کہ زیادہ تر agent harnesses تصاویر پیسٹ کر
 
 کلپ بورڈ ہسٹری SigmaOS shell فراہم کرتا ہے اور یہ متن اور تصاویر دونوں کے لیے کام کرتی ہے۔ آپ اسے `Super + Ctrl + V` سے کھولتے ہیں اور return کے ساتھ اپنا اندراج منتخب کرتے ہیں، جو اسے سیدھا اسی app میں پیسٹ کر دیتا ہے جس میں آپ تھے۔ اسے صرف کلپ بورڈ پر کاپی کرنے کے لیے `Shift + Return`، اسے کھولنے کے لیے `Alt + Return`، اسے ہسٹری سے ہٹانے کے لیے `Delete` اور پوری ہسٹری صاف کرنے کے لیے `Shift + Delete` استعمال کریں۔
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 آپ صرف لکھنا شروع کر کے ہسٹری میں تلاش بھی کر سکتے ہیں:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

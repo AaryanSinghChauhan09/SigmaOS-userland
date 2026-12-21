@@ -2,7 +2,7 @@
 
 SigmaOS standart bo'yicha ham terminal, ham tizim shrifti sifatida JetBrainsMono Nerd Font dan foydalanadi.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Buni SigmaOS menyusidagi (`Super + Space`) _Tashqi ko'rinish > Shrift_ menyusi orqali o'zgartirishingiz mumkin. Bu monospace shriftni hamma joyda o'rnatadi: terminalda, barda va uni so'raydigan boshqa hamma narsada.
 

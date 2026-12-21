@@ -4,17 +4,17 @@
 
 但 SigmaOS menu 甚至根本不是設計來在大多數時候作為操作系統的主要方式。我們可以比那更快！所有最重要的應用程式都直接綁定到個別快捷鍵。你可以用 `Super + Return` 啟動終端機，用 `Super + Shift + Return` 啟動瀏覽器。試著接連啟動這兩者，你就會看到 Hyprland 平鋪功能的神奇之處：
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 接著你可以按下 `Super + J`，將它們上下堆疊，而不是並排：
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 再次按下 `Super + J`，即可讓它們回到並排位置。然後在瀏覽器中試試 `Super + Shift + Arrow Right` 來交換視窗。
 
 現在試試 `Super + Shift + T` 來啟動 Activity monitor。它會以浮動視窗的形式出現。你可以用 `Super + T` 將它平鋪（再按一次則讓它再次浮動）。現在按下 `Super + Shift + F` 開啟檔案管理器。你將得到一個整齊的四分布局：
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 你用 `Super + Arrow` 在想要啟用的視窗之間導覽。這會切換焦點，並將游標移到新應用程式的中央。在螢幕邊緣時，它會繼續前往該側的螢幕。
 
@@ -32,13 +32,13 @@
 
 SigmaOS 的預設版面配置稱為 dwindle。它讓你在單一工作區上開啟的所有視窗始終保持可見，即使必須將它們縮小也一樣。
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 但你也可以選擇將工作區改為捲動版面配置，讓視窗並排排列，延伸到顯示器可見邊緣之外。你透過 `Super + L` 將單一工作區切換為這種版面配置。
 
 再次按下 `Super + L` 會使工作區轉為浮動，視窗會自由重疊，由你自行放置，第三次按下則讓它回到 dwindle。`Super + Alt + L` 會以相反方向依序切換它們。一個本來就會浮動的視窗 — 你用 `Super + T` 彈出的視窗，或總是以浮動方式開啟的 app — 在工作區回到平鋪模式時，會保持浮動。頂部列會以其版面配置標示你所在的工作區：正方形代表 dwindle，圓形代表 scrolling，三角形代表浮動。點擊該標記也會循環切換版面配置，配有此鍵的筆記型電腦上的顯示鍵也會這樣做。
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 這項選擇是依工作區分別設定的，而且會保留下來。所以你可以讓工作區 1 使用 dwindle 來瀏覽，讓工作區 2 使用 scrolling 來寫程式，重新啟動後它們都會以那樣的方式回來。
 
@@ -70,7 +70,7 @@ hl.config({
 
 你可以用 `Super + O` 將視窗從其工作區指派中彈出。那會將它釘選為浮動視窗，無論你前往哪個工作區，它都會跟著你。非常適合影片播放器之類的東西。
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad 工作區
 

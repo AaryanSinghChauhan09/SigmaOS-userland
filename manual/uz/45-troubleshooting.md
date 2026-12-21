@@ -59,6 +59,6 @@ Bu 2 sababga ko'ra sodir bo'lishi mumkin:
 
 To'liq tasdiqlash so'rovi ko'rinishi uchun Settings > Advanced > Use Hardware Acceleration yoqilgan bo'lishi kerak. _Eslatma: Bu ishlay boshlashi uchun qayta yuklash talab qilinadi._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Yoki tizim yuklanganidan beri 1Password ni ishga tushirmagan bo'lsangiz, so'rov ko'rinmaydi.

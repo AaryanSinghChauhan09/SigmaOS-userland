@@ -22,18 +22,18 @@ SigmaOS একটি ergonomically-optimized Tmux কনফিগারেশন
 
 ফলে `tdl c` এটি চালু করবে (বা শুধু `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 আপনি `tdl c cx` (opencode + claude) (বা শুধু `icx`) দিয়ে দ্বিতীয় একটি এজেন্টও চালু করতে পারেন:
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 এছাড়া `tds`ও রয়েছে, যা উপরে বামে সম্পাদক, উপরে ডানে একটি লাইভ ডিফ পর্যবেক্ষক, নিচে বামে একটি টার্মিনাল এবং নিচে ডানে opencode-সহ একটি চারমুখী বর্গ চালু করে।
 
 আপনি `tdlm [agent]` ব্যবহার করে বর্তমান ডিরেক্টরির প্রতিটি সাবডিরেক্টরির জন্যও এই লেআউট কনফিগারেশন চালু করতে পারেন, তারপর `alt + 1/2/3/4/5/...` ব্যবহার করে ঘুরে বেড়াতে পারেন:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 সবশেষে, আপনি `tsl [panes] [command]` ব্যবহার করে এজেন্টের একটি ঝাঁক চালু করতে পারেন। ফলে `tsl 4 c` আপনাকে opencode এজেন্টের একটি চারমুখী গ্রিড দেবে:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

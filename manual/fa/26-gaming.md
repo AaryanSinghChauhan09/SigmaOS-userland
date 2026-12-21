@@ -14,7 +14,7 @@ SigmaOS فقط برای _بهره‌وری_ نیست، برای تفریح هم 
 
 توجه داشته باشید که راه‌اندازی Steam ممکن است ۱۰-۲۰ ثانیه طول بکشد، و هیچ بازخورد بصری مبنی بر در حال بارگذاری بودن آن ارائه نمی‌دهد.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch از پیش به‌طور کامل با شیدر زیبای CRT Royale
 
 همچنین می‌توانید به یک بازی موردعلاقه ورودی مخصوص خودش را در لانچر برنامه بدهید با _Install > Gaming > RetroArch Game Launcher_، که به شما اجازه می‌دهد یک هسته و یک ROM انتخاب کنید، و مستقیم از `Super + Space` وارد بازی شوید.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch از پیش به‌طور کامل با شیدر زیبای CRT Royale
 
 اگر از قبل Xbox Game Pass دارید، این روش خوبی برای بازی Fortnite و عناوین دیگری است که نمی‌توانید به‌صورت بومی روی لینوکس اجرا کنید.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 سرویس بازی ابری [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) را با انتخاب _Install > Gaming > NVIDIA GeForce NOW_ از منوی SigmaOS (`Super + Space`) نصب کنید. روش عالی دیگری برای بازی عناوینی که به‌صورت بومی روی لینوکس در دسترس نیستند.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ Minecraft را با انتخاب _Install > Gaming > Minecraft_ از منوی Si
 
 مانند Steam، توجه داشته باشید که پس از ورود یا راه‌اندازی ممکن است مدتی طول بکشد تا صفحه بعدی ظاهر شود، و در حین انتظار هیچ بازخوردی دریافت نخواهید کرد.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ Minecraft را با انتخاب _Install > Gaming > Minecraft_ از منوی Si
 
 [Battle.net](https://eu.shop.battle.net/en-us) را با انتخاب _Install > Gaming > Battle.net_ از منوی SigmaOS (`Super + Space`) نصب کنید. این عناوینی مانند Diablo، Starcraft و World of Warcraft را به‌صورت نصبی مستقل که زیر GE-Proton اجرا می‌شود در اختیارتان می‌گذارد — بدون نیاز به Steam، Lutris یا Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (بازی‌های Windows)
 

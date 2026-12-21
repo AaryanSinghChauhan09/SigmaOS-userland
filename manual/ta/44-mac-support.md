@@ -66,7 +66,7 @@ SigmaOS Mac இப்போது Apple Silicon-க்கான SigmaOS-இன�
 
 ஒரு எளிய சோதனையில், SigmaOS-ஐ நிறுவியதாலேயே 2019 MacBook Pro-இல் 36% செயல்திறன் மேம்பாட்டை எங்களால் அடைய முடிந்தது.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Mac-இல் SigmaOS-ஐ நிறுவுதல்
 

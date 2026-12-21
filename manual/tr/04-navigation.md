@@ -4,17 +4,17 @@ SigmaOS'de her şey klavye ile olur — _HER ŞEY!_ Sistem ilk başladığında,
 
 Ama SigmaOS menüsü, çoğu zaman sistemi işletmenin ana yolu olarak bile düşünülmemiştir. Bundan daha hızlı olabiliriz! En önemli uygulamaların tümü doğrudan tek tek kısayol tuşlarına bağlanmıştır. Terminali `Super + Return` ile, bir tarayıcıyı da `Super + Shift + Return` ile başlatırsınız. Birini diğerinin ardından deneyin; Hyprland'in döşeme büyüsünü iş başında göreceksiniz:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Ardından, yan yana yerine üst üste yığmak için `Super + J` tuşlarına basabilirsiniz:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Yan yana konumlarına geri döndürmek için tekrar `Super + J` tuşlarına basın. Ardından tarayıcıdayken pencereleri takas etmek için `Super + Shift + Arrow Right` tuşlarını deneyin.
 
 Şimdi Activity izleyicisini başlatmak için `Super + Shift + T` tuşlarını deneyin. Bu, yüzen bir pencere olarak belirecektir. `Super + T` kullanarak onu döşeyebilirsiniz (ve tekrar yüzer hâle getirmek için aynı tuşlara tekrar basabilirsiniz). Şimdi dosya yöneticisini açmak için `Super + Shift + F` tuşlarına basın. Elinizde düzgün bir dörtlü kurulum olacak:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Etkin olmasını istediğiniz pencereye `Super + Arrow` ile gidersiniz. Bu, odağı değiştirir ve imleci yeni uygulamanın merkezine taşır. Bir ekranın kenarında, o taraftaki monitörde devam eder.
 
@@ -32,13 +32,13 @@ Bir pencereyi `Super + W` veya `Super + Q` ile kapatırsınız (ve tüm pencerel
 
 SigmaOS'nin varsayılan düzenine dwindle denir. Tek bir çalışma alanında açtığınız tüm pencereleri, onları küçültmek zorunda kalsa bile her zaman görünür tutar.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Ama bir çalışma alanını, pencerelerin yan yana, ekranın görünür kenarının ötesine sıralandığı scrolling düzenine dönüştürmeyi de seçebilirsiniz. Tek bir çalışma alanını `Super + L` ile bu düzene dönüştürürsünüz.
 
 Tekrar `Super + L` tuşlarına basmak çalışma alanını yüzen hâle getirir; burada pencereler serbestçe çakışır ve onları kendiniz yerleştirirsiniz; üçüncü bir basış onu dwindle düzenine geri döndürür. `Super + Alt + L` bunların arasından diğer yönde gider. Zaten yüzen bir pencere — `Super + T` ile kopardığınız bir pencere veya her zaman yüzen olarak açılan bir uygulama — çalışma alanı döşemeye geri döndüğünde yüzer durumda kalır. Üst çubuk, üzerinde olduğunuz çalışma alanını düzeniyle işaretler: dwindle için bir kare, scrolling için bir daire ve yüzen için bir üçgen. O işarete tıklamak da düzeni dolaştırır; buna sahip dizüstü bilgisayarlardaki ekran tuşu da öyle yapar.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Bu seçim çalışma alanı başınadır ve kalıcıdır. Yani 1. çalışma alanını gezinmek için dwindle düzeninde, 2. çalışma alanını kod için scrolling düzeninde tutabilirsiniz; yeniden başlatmanın ardından da o şekilde geri gelirler.
 
@@ -70,7 +70,7 @@ Bir pencereyi `Super + Alt + G` ile gruplandırmanın dışına taşıyabilir ve
 
 Bir pencereyi `Super + O` ile çalışma alanı tahsisinden koparabilirsiniz. Bu, onu hangi çalışma alanına giderseniz gidin sizi izleyen yüzen bir pencere olarak sabitler. Video oynatıcılar ve benzerleri için harikadır.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad çalışma alanı
 

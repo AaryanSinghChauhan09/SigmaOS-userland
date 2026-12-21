@@ -6,7 +6,7 @@ Mașina ta are nevoie de virtualizare KVM pentru asta, ceea ce majoritatea au �
 
 Programul de instalare te întreabă câtă RAM, câte nuclee CPU și cât spațiu pe disc să îi aloci (64GB sau mai mult este limita minimă rezonabilă), apoi un nume de utilizator și o parolă pentru Windows. Lasă-le necompletate și primești `docker` / `admin`. Descărcarea durează ceva — 10-15 minute este normal — și poți urmări progresul în browser la `http://127.0.0.1:8006`. Browserul solicită același nume de utilizator și aceeași parolă înainte de a deschide consola.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Utilizare
 

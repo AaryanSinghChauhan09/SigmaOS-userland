@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Ezután alkalmazd a beállítást az `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` paranccsal, amely az SDDM bejelentkezési képernyőnek is ugyanazokat a színeket és logót adja. Ha vissza akarod állítani, használhatod az `sigmaos plymouth reset` parancsot.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Képernyővédő
 
 A képernyővédőhöz használt logót a _Megjelenés > Arculat > Képernyővédő_ alatt módosíthatod. Ez egy ASCII logó, így közvetlenül szerkesztheted a szöveget, de megadhatsz neki egy png vagy svg képet is, és mi átkonvertáljuk ASCII-vé. Elég jól néz ki.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Három bejegyzés van abban a menüben:
 
@@ -32,7 +32,7 @@ Ugyanez a három lehetőség érhető el a _Megjelenés > Arculat > Névjegy_ al
 
 Amíg az ablak nyitva van, néhány másodpercenként egy élénk fehér fénysáv dől végig a grafikán, majd újra mozdulatlanul hagyja. A saját grafikád is megkapja, amíg minden karaktere egy oszlop széles — minden, amit a _Beállítás képből_ létrehoz, ilyen. Az emojikból vagy dupla szélességű karakterekből készült grafikák ehelyett mozdulatlanok maradnak, és a képernyő is az marad, ha saját fastfetch configod van: a mozdulatlan logó ezekben az esetekben azt jelenti, hogy az animáció félreáll az útból, nem pedig hogy hibázik, mivel ha egy csillanást csúsztatna végig rajtuk, a sor többi része rossz helyre kerülne.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Képek konvertálása saját kezűleg
 

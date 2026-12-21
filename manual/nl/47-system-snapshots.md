@@ -6,11 +6,11 @@ Om een snapshot op te starten en te herstellen, selecteer je deze in de Limine b
 
 Kies vanaf dat scherm de snapshot waarin je wilt opstarten op basis van de datum en versie. De versie van SigmaOS op het moment van de snapshot zie je in de linkerbenedenhoek.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Wanneer je binnen bent, verschijnt er een melding die je laat weten dat je in een opstartbare snapshot zit en als je erop klikt, start het herstelproces. Je kunt ook `sigmaos-snapshot restore` gebruiken.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Hiermee wordt je rootbestandssysteem hersteld, maar niet je `/home`. Het werkt dus om een defecte systeemupdate terug te draaien, maar niet om verloren persoonlijke bestanden te herstellen.
 

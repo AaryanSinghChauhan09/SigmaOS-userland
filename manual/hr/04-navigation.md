@@ -4,17 +4,17 @@ Sve se u SigmaOSju događa putem tipkovnice — _SVE!_ Kad se sustav prvi put po
 
 Ali SigmaOS izbornik većinu vremena čak nije ni zamišljen kao glavni način upravljanja sustavom. Možemo i brže od toga! Sve najvažnije aplikacije izravno su vezane uz pojedinačne prečace. Terminal pokrećete s `Super + Return`, a preglednik s `Super + Shift + Return`. Pokušajte učiniti jedno za drugim i vidjet ćete čaroliju Hyprlandova popločavanja na djelu:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Zatim možete pritisnuti `Super + J` da ih složite jedan na drugi umjesto jedan pokraj drugoga:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Pritisnite `Super + J` ponovno da ih vratite u položaj jedan pokraj drugoga. Zatim, dok ste u pregledniku, isprobajte `Super + Shift + Arrow Right` da zamijenite prozore.
 
 Sada isprobajte `Super + Shift + T` da pokrenete Activity monitor. Pojavit će se kao plutajući prozor. Možete ga popločiti s pomoću `Super + T` (i pritisnite to ponovno da opet postane plutajući). Sada pritisnite `Super + Shift + F` da otvorite upravitelj datoteka. Dobit ćete uredan raspored s četiri prozora:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Između prozora koji želite da bude aktivan krećete se s `Super + Arrow`. To će prebaciti fokus i pomaknuti pokazivač u središte nove aplikacije. Na rubu zaslona nastavlja se na monitor s te strane.
 
@@ -32,13 +32,13 @@ Također možete prijeći na cijeli zaslon s `Super + F` ili čak samo na punu �
 
 SigmaOSjev zadani raspored naziva se dwindle. Svi prozori koje otvorite na jednom radnom prostoru ostaju vidljivi u svakom trenutku, čak i ako ih mora smanjiti.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Ali također možete odabrati pretvoriti radni prostor u scrolling raspored, gdje su prozori poredani jedan pokraj drugoga, izvan vidljivog ruba zaslona. Jedan radni prostor u ovaj raspored pretvarate s pomoću `Super + L`.
 
 Ponovnim pritiskom na `Super + L` radni prostor postaje plutajući, gdje se prozori slobodno preklapaju i sami ih postavljate, a treći pritisak vraća ga na dwindle. `Super + Alt + L` prolazi kroz njih u suprotnom smjeru. Prozor koji ionako pluta — onaj koji ste izdvojili s `Super + T` ili aplikacija koja se uvijek otvara plutajuća — ostaje plutajući kad se radni prostor vrati na popločavanje. Gornja traka označava radni prostor na kojem se nalazite njegovim rasporedom: kvadrat za dwindle, krug za scrolling i trokut za plutajući. Klik na tu oznaku također kruži kroz rasporede, a to čini i tipka za zaslon na prijenosnim računalima koja je imaju.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Izbor se odnosi na svaki radni prostor zasebno i ostaje zapamćen. Tako radni prostor 1 možete držati na dwindleu za pregledavanje, a radni prostor 2 na scrollingu za kod, i vratit će se takvi nakon ponovnog pokretanja.
 
@@ -70,7 +70,7 @@ Prozor možete izbaciti iz grupiranja s `Super + Alt + G` ili rastaviti cijelu g
 
 Prozor možete izdvojiti iz njegove dodjele radnom prostoru s `Super + O`. To će ga prikvačiti kao plutajući prozor koji vas prati na koji god radni prostor odete. Izvrsno za reproduktore videozapisa i slično.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad radni prostor
 

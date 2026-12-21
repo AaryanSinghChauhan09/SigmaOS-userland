@@ -6,11 +6,11 @@ Per arrencar i restaurar una instantània, la seleccioneu des del carregador d'a
 
 Des d'aquesta pantalla, trieu la instantània en què voleu arrencar segons la data i la versió. La versió d'SigmaOS en el moment de la instantània es pot veure a la cantonada inferior esquerra.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Quan hi arribeu, apareixerà una notificació que us avisarà que sou en una instantània arrencable i, si hi feu clic, iniciarà el procés de restauració. Alternativament, podeu utilitzar `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Això restaurarà el vostre sistema de fitxers arrel, però no el vostre `/home`. Així que funciona per revertir una actualització del sistema defectuosa, però no per recuperar fitxers personals perduts.
 

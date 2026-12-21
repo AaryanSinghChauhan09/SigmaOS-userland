@@ -6,7 +6,7 @@ Mesin anda memerlukan virtualisasi KVM untuk ini, dan kebanyakan mesin memang me
 
 Pemasang akan bertanya berapa banyak RAM, berapa banyak teras CPU, dan berapa banyak cakera yang hendak diserahkan (64GB atau lebih ialah had minimum yang masuk akal), kemudian nama pengguna dan kata laluan Windows. Biarkan kosong dan anda akan mendapat `docker` / `admin`. Muat turun mengambil masa yang agak lama — 10-15 minit adalah biasa — dan anda boleh mengikuti kemajuannya dalam pelayar di `http://127.0.0.1:8006`. Pelayar akan meminta nama pengguna dan kata laluan yang sama sebelum membuka konsol.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Menggunakannya
 

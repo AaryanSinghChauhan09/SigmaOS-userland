@@ -6,7 +6,7 @@ A sua máquina precisa de virtualização KVM para isto, o que a maioria tem —
 
 O instalador pergunta quanta RAM, quantos núcleos de CPU e quanto disco quer atribuir (64GB ou mais é o mínimo sensato), e depois um nome de utilizador e uma palavra-passe do Windows. Deixe-os em branco e fica com `docker` / `admin`. A transferência demora algum tempo — 10-15 minutos é normal — e pode acompanhar o progresso no browser em `http://127.0.0.1:8006`. O browser pede o mesmo nome de utilizador e a mesma palavra-passe antes de abrir a consola.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Utilizar
 

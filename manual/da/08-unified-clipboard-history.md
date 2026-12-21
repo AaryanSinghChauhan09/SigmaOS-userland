@@ -20,8 +20,8 @@ Brug `Super + A` og derefter `Super + C` til at kopiere alt i et fokuseret tekst
 
 Historikken for udklipsholderen leveres af SigmaOS-skallen og virker til både tekst og billeder. Du aktiverer den med `Super + Ctrl + V` og vælger dit element med Return, hvorefter det indsættes direkte i den app, du var i. Brug `Shift + Return` til kun at kopiere det til udklipsholderen, `Alt + Return` til at åbne det, `Delete` til at fjerne det fra historikken og `Shift + Delete` til at rydde hele historikken.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Du kan også søge i historikken ved bare at begynde at skrive:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

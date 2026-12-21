@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Notaðu síðan uppsetninguna með `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, sem gefur SDDM-innskráningarskjánum líka sömu liti og merki. Ef þú vilt taka þetta til baka geturðu notað `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Skjáhvíla
 
 Þú getur breytt merkinu sem notað er fyrir skjáhvíluna undir _Útlit > Vörumerking > Skjáhvíla_. Þetta er ASCII-merki, svo þú getur breytt textanum beint, en þú getur líka gefið því png- eða svg-mynd og við breytum henni í ASCII. Það lítur ansi vel út.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Það eru þrír valkostir í þeirri valmynd:
 
@@ -32,7 +32,7 @@ Sömu þrír valkostirnir eru undir _Útlit > Vörumerking > Um_ fyrir _Um_-skj�
 
 Meðan glugginn er opinn hallast rönd af björtu hvítu ljósi yfir listina á nokkurra sekúndna fresti og skilur hana síðan eftir kyrr aftur. Þín eigin list fær það líka, svo lengi sem sérhver stafur í henni er einn dálk á breidd — allt sem _Setja frá mynd_ býr til er það. List sem er byggð úr emoji eða tvíbreiðum stöfum helst kyrr í staðinn, og það sama gerir skjárinn ef þú geymir þína eigin fastfetch-stillingu: kyrrt merki í þeim tilvikum þýðir að hreyfimyndin heldur sig frá frekar en að hún mistakist, þar sem það að renna glampa yfir þau myndi koma restinni af línunni á rangan stað.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Að breyta myndum sjálfur
 

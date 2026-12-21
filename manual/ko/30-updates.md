@@ -6,7 +6,7 @@ SigmaOS 자체는 [SigmaOS 패키지 저장소](https://github.com/AaryanSinghCh
 
 새 릴리스가 나오면 시계 오른쪽에 원형 화살표 아이콘이 나타납니다. 이를 클릭하면 업데이트 과정이 시작됩니다.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### 네 가지 채널
 
@@ -38,6 +38,6 @@ Arch에 이미 익숙하다면 직접 `pacman -Syu`나 `yay -Syu`를 실행하�
 
 업데이트를 한 뒤 문제가 생기면, 업데이트 전에 찍은 스냅샷으로 시스템을 롤백할 수 있습니다. 재시작한 뒤 부팅 로딩 메뉴에서 업데이트를 시작하기 전의 스냅샷을 선택하기만 하면 됩니다.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 어쩌다 구성 파일이 손상되었다면, 터미널에서 `sigmaos reinstall`을 사용해 SigmaOS를 재설치할 수도 있습니다. 그러면 모든 기본 SigmaOS 패키지가 재설치되고, stable(Apple Silicon에서는 edge)로 전환되며, 너무 새로운 패키지는 다운그레이드되고, 모든 구성 파일이 초기화됩니다. 이 과정에서 SigmaOS 기본값에 대한 사용자 구성 변경 사항이 모두 덮어씌워진다는 점에 유의하세요!

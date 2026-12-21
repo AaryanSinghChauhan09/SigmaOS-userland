@@ -10,11 +10,11 @@ _Lazima uzime Secure Boot na/au TPM kwenye BIOS. Lazima uzime hivi ili uweze kus
 
 Kisha jibu maswali ya usanidi, na uyathibitishe kama hivi:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Kisha chagua kiendeshi kwa ajili ya usakinishaji wako, na ukae utazame onyesho la usakinishaji likiendelea. Inaweza kukamilika chini ya dakika moja kwenye mashine za kisasa zenye kasi zaidi, lakini haipaswi kuchukua zaidi ya dakika 5 hata kwenye kompyuta ya zamani.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Sasa uko tayari kwa SigmaOS!
 

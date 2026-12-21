@@ -59,6 +59,6 @@ Das kann 2 Gründe haben:
 
 Damit die ausführliche Genehmigungsabfrage erscheint, muss Settings > Advanced > Use Hardware Acceleration eingeschaltet sein. _Hinweis: Das erfordert einen Neustart, damit es funktioniert._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Oder wenn du 1Password seit dem Hochfahren nicht gestartet hast, erscheint die Abfrage nicht.

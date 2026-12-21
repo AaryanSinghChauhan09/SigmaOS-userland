@@ -2,7 +2,7 @@
 
 SigmaOS இயல்பாகவே டெர்மினல் மற்றும் சிஸ்டம் எழுத்துரு இரண்டிற்கும் JetBrainsMono Nerd Font-ஐப் பயன்படுத்துகிறது.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 SigmaOS மெனுவில் (`Super + Space`) உள்ள _Appearance > Font_ மெனு வழியாக இதை மாற்றலாம். அது எல்லா இடங்களிலும் monospace எழுத்துருவை அமைக்கிறது: டெர்மினல், பார், மற்றும் அதைக் கேட்கும் வேறு எதுவும்.
 

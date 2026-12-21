@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Wende die Einrichtung dann mit `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png` an; dadurch erhält auch der SDDM-Anmeldebildschirm dieselben Farben und dasselbe Logo. Wenn du das rückgängig machen willst, kannst du `sigmaos plymouth reset` verwenden.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Bildschirmschoner
 
 Das für den Bildschirmschoner verwendete Logo kannst du unter _Erscheinungsbild > Branding > Bildschirmschoner_ ändern. Es ist ein ASCII-Logo, du kannst den Text also direkt bearbeiten, aber du kannst ihm auch ein png- oder svg-Bild geben, und wir wandeln das in ASCII um. Sieht ziemlich cool aus.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 In diesem Menü gibt es drei Einträge:
 
@@ -32,7 +32,7 @@ Dieselben drei Optionen findest du unter _Erscheinungsbild > Branding > Info_ f�
 
 Während das Fenster geöffnet ist, legt sich alle paar Sekunden ein Streifen hellen weißen Lichts schräg über die Grafik und lässt sie danach wieder still stehen. Deine eigene Grafik bekommt das auch, solange jedes Zeichen darin genau eine Spalte breit ist — und das ist alles, was _Aus Bild setzen_ erzeugt. Aus Emojis oder Zeichen doppelter Breite gebaute Grafik bleibt stattdessen still stehen, und dasselbe gilt für den Bildschirm, wenn du eine eigene fastfetch-Konfiguration behältst: Ein stilles Logo bedeutet in diesen Fällen, dass die Animation sich heraushält, statt zu versagen, denn ließe man einen Lichtschimmer darübergleiten, würde der Rest der Zeile an der falschen Stelle landen.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Bilder selbst umwandeln
 

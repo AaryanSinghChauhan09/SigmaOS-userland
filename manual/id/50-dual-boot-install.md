@@ -8,28 +8,28 @@ Metode instalasi ini tetap dilengkapi enkripsi LUKS untuk partisi secara default
 
 Untuk menginstal di samping Windows, ketik `disk management` di menu Start dan pilih opsi **Create and format hard disk partitions**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Temukan partisi yang sesuai, klik kanan, dan pilih **Shrink Volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Masukkan jumlah yang ingin Anda kecilkan dari volume tersebut. Perhatikan bahwa ini akan menjadi ukuran instalasi SigmaOS Anda di masa mendatang, termasuk partisi boot.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Setelah selesai, Anda akan melihat sesuatu seperti ini, di mana bagian 50GB adalah tempat kami akan menginstal SigmaOS dalam contoh ini.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Menginstal SigmaOS
 
 Proses instalasi SigmaOS pada dasarnya sama seperti biasa. Setelah Anda memilih disk, Anda akan diberikan opsi **Free space install**. Pilih opsi tersebut untuk mencegah penghapusan seluruh disk.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Konfirmasi bahwa semuanya terlihat baik dan tunggu hingga instalasi selesai seperti biasa. Di sini Anda juga dapat memilih untuk menginstal tanpa enkripsi (tidak disarankan), sama seperti pada instalasi satu drive penuh.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Menambahkan Instalasi Lain ke Bootloader
 
@@ -41,7 +41,7 @@ Untuk menambahkan sistem operasi lain, jalankan `limine-scan` dan ikuti petunjuk
 
 Penting untuk dicatat bahwa metode instalasi ini tidak kompatibel dengan Bitlocker karena Bitlocker mengenkripsi seluruh drive, bukan hanya partisi. Jika Anda menemukan error yang menyatakan bahwa Bitlocker diaktifkan, boot ke Windows, buka **Settings -> Privacy & Security -> Device encryption** dan nonaktifkan Bitlocker. Mungkin perlu waktu untuk mendekripsi drive.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Menginstal Ulang Windows
 

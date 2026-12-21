@@ -6,7 +6,7 @@ Tekan `Super + Ctrl + PrtScr` untuk memilih area di layar untuk ekstraksi teks. 
 
 Ini sangat membantu untuk mengambil alamat dari footer gambar atau nomor telepon yang tertanam di headline situs web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dikte
 

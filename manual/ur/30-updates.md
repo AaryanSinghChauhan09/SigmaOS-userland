@@ -6,7 +6,7 @@ SigmaOS خود [SigmaOS Package Repository](https://github.com/AaryanSinghChauha
 
 جب نئی ریلیزز آتی ہیں، تو آپ کی گھڑی کے دائیں جانب ایک دائرے والے تیر کا آئیکن ظاہر ہوگا۔ اس پر کلک کریں اور اپ ڈیٹ کا عمل شروع ہو جائے گا۔
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### چار چینلز
 
@@ -38,6 +38,6 @@ SigmaOS اپنا `linux-sigmaos` کرنل بوٹ کرتا ہے، لیکن آپ �
 
 اگر اپ ڈیٹ کرنے کے بعد آپ کو کبھی کوئی مسئلہ پیش آئے، تو آپ اپنے سسٹم کو اپ ڈیٹ سے پہلے لیے گئے snapshot پر واپس لے جا سکتے ہیں۔ بس restart کریں اور boot loading مینیو میں اپ ڈیٹ شروع کرنے سے پہلے والا snapshot منتخب کریں۔
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 اگر کسی طرح آپ کی configuration files خراب ہو گئی ہوں، تو آپ terminal میں `sigmaos reinstall` کا استعمال کرتے ہوئے SigmaOS reinstall بھی انجام دے سکتے ہیں۔ یہ تمام default SigmaOS پیکیجز دوبارہ انسٹال کر دے گا، آپ کو stable پر رکھ دے گا (Apple Silicon پر edge) اور جو پیکیجز بہت نئے ہیں انہیں downgrade کر دے گا، اور تمام configuration files کو reset کر دے گا۔ نوٹ کریں کہ ایسا کرنے سے SigmaOS defaults میں آپ کی تمام user config تبدیلیاں overwrite ہو جائیں گی!

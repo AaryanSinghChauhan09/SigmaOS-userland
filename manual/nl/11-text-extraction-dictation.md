@@ -6,7 +6,7 @@ Druk op `Super + Ctrl + PrtScr` om een gebied op het scherm te selecteren voor t
 
 Dit is erg handig om adressen uit voetteksten van afbeeldingen of telefoonnummers in koppen van websites te halen.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dicteren
 

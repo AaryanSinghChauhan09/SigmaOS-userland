@@ -20,8 +20,8 @@ Utilisez `Super + A`, puis `Super + C` pour tout copier dans un champ de texte a
 
 L'historique du presse-papiers est fourni par le shell SigmaOS et fonctionne à la fois pour le texte et pour les images. Vous le déclenchez avec `Super + Ctrl + V` et vous sélectionnez votre entrée avec Entrée, ce qui la colle directement dans l'appli où vous étiez. Utilisez `Shift + Return` pour la copier seulement dans le presse-papiers, `Alt + Return` pour l'ouvrir, `Delete` pour la retirer de l'historique, et `Shift + Delete` pour effacer tout l'historique.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Vous pouvez aussi rechercher dans l'historique simplement en commençant à taper :
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

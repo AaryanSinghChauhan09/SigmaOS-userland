@@ -20,8 +20,8 @@ Kasuta `Super + A` ja seejärel `Super + C`, et kopeerida kõik fokuseeritud tek
 
 Lõikelaua ajaloo tagab SigmaOS kest ja see töötab nii teksti kui ka piltidega. Käivitad selle `Super + Ctrl + V` abil ja valid kirje Returniga, mis kleebib selle otse rakendusse, milles olid. Kasuta `Shift + Return`, et see ainult lõikelauale kopeerida, `Alt + Return`, et see avada, `Delete`, et see ajaloost eemaldada, ja `Shift + Delete`, et kogu ajalugu tühjendada.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Ajalugu saad otsida ka lihtsalt kirjutama hakates:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

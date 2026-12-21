@@ -59,6 +59,6 @@ UWSM نحو کی خرابی والی فائل کو چھوڑ دیتا ہے، لی
 
 بھرپور منظوری کی پرامپٹ نظر آنے کے لیے، ترتیبات > ایڈوانسڈ > ہارڈویئر ایکسلریشن استعمال کریں کو آن کرنا ضروری ہے۔ _نوٹ: اسے کام شروع کرنے کے لیے دوبارہ بوٹ کی ضرورت ہوتی ہے۔_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 یا اگر آپ نے بوٹ اپ کے بعد سے 1Password لانچ نہیں کیا ہے تو پرامپٹ نظر نہیں آئے گی۔

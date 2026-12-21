@@ -66,7 +66,7 @@ SigmaOS Mac er nú hluti af SigmaOS fyrir Apple Silicon, og sérhver Mac sem key
 
 Í einfaldri prófun náðum við 36% afkastabót á 2019 MacBook Pro bara með því að setja upp SigmaOS.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Uppsetning SigmaOS á Mac
 

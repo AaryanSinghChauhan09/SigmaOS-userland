@@ -4,17 +4,17 @@ Totul în SigmaOS se întâmplă prin tastatură — _TOTUL!_ Când sistemul por
 
 Dar meniul SigmaOS nici măcar nu este gândit să fie modul principal de operare a sistemului în cea mai mare parte a timpului. Putem merge mai repede decât atât! Toate aplicațiile cele mai importante sunt legate direct de taste rapide individuale. Pornești terminalul cu `Super + Return` și un browser cu `Super + Shift + Return`. Încearcă să le faci una după alta și vei vedea magia placării din Hyprland în acțiune:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Poți apoi apăsa `Super + J` pentru a le stivui una peste alta în loc să fie una lângă alta:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Apasă din nou `Super + J` pentru a le readuce în pozițiile una lângă alta. Apoi încearcă `Super + Shift + Arrow Right` cât timp ești în browser pentru a schimba ferestrele între ele.
 
 Acum încearcă `Super + Shift + T` pentru a porni monitorul Activity. Acesta va apărea ca o fereastră plutitoare. Îl poți placa folosind `Super + T` (și apasă din nou pentru a-l face plutitor din nou). Acum apasă `Super + Shift + F` pentru a deschide managerul de fișiere. Vei avea o configurație îngrijită în patru direcții:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Navighezi între ferestrele pe care vrei să le activezi cu `Super + Arrow`. Asta va schimba focalizarea și va muta cursorul în centrul noii aplicații. La marginea unui ecran, continuă spre monitorul din acea parte.
 
@@ -32,13 +32,13 @@ Poți de asemenea trece pe tot ecranul cu `Super + F` sau chiar doar pe toată l
 
 Dispoziția implicită a SigmaOS se numește dwindle. Păstrează toate ferestrele pe care le deschizi pe un singur spațiu de lucru vizibile în permanență, chiar dacă trebuie să le micșoreze.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Dar poți alege și să transformi un spațiu de lucru în dispoziția derulantă, în care ferestrele sunt aliniate una lângă alta, dincolo de marginea vizibilă a ecranului. Transformi un singur spațiu de lucru în această dispoziție prin `Super + L`.
 
 Apăsarea din nou a `Super + L` transformă spațiul de lucru în unul plutitor, în care ferestrele se suprapun liber și le așezi tu, iar o a treia apăsare îl readuce la dwindle. `Super + Alt + L` le parcurge în sens invers. O fereastră care oricum plutește — una pe care ai scos-o cu `Super + T` sau o aplicație care se deschide mereu plutitoare — continuă să plutească atunci când spațiul de lucru revine la placare. Bara de sus marchează spațiul de lucru pe care ești cu dispoziția lui: un pătrat pentru dwindle, un cerc pentru derulantă și un triunghi pentru plutitoare. Clicul pe acel semn parcurge ciclic și dispoziția, la fel ca tasta de afișare de pe laptopurile care au una.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Alegerea este per spațiu de lucru și rămâne. Așa că poți păstra spațiul de lucru 1 pe dwindle pentru navigare și spațiul de lucru 2 pe derulantă pentru cod și vor reveni în felul acesta după o repornire.
 
@@ -70,7 +70,7 @@ Poți muta o fereastră în afara grupării cu `Super + Alt + G` sau poți dezas
 
 Poți detașa o fereastră din alocarea spațiului ei de lucru cu `Super + O`. Asta o va fixa ca fereastră plutitoare care te urmează pe orice spațiu de lucru mergi. Excelent pentru playere video și altele asemenea.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Spațiul de lucru scratchpad
 

@@ -2,7 +2,7 @@
 
 SigmaOS 預設使用 JetBrainsMono Nerd Font 作為終端機字型與系統字型。
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 你可以透過 SigmaOS 選單 (`Super + Space`) 中的 _Appearance > Font_ 選單來變更。這會在所有地方設定等寬字型：終端機、狀態列，以及任何其他需要等寬字型的程式。
 

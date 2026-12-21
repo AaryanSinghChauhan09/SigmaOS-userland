@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Poi applica la configurazione con `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, che darà anche alla schermata di accesso SDDM gli stessi colori e lo stesso logo. Se vuoi annullare tutto, puoi usare `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Salvaschermo
 
 Puoi cambiare il logo usato per il salvaschermo in _Appearance > Branding > Screensaver_. È un logo ASCII, quindi puoi modificare direttamente il testo, ma puoi anche dargli un'immagine png o svg e la convertiremo in ASCII. Fa davvero un bell'effetto.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 In quel menu ci sono tre voci:
 
@@ -32,7 +32,7 @@ Le stesse tre opzioni si trovano in _Appearance > Branding > About_ per la scher
 
 Mentre la finestra è aperta, ogni pochi secondi una fascia di luce bianca intensa attraversa obliquamente la grafica e poi la lascia di nuovo ferma. Succede anche alla tua grafica, purché ogni suo carattere sia largo una sola colonna, come tutto ciò che produce _Set From Image_. La grafica fatta di emoji o di caratteri a doppia larghezza resta invece ferma, e lo stesso vale per la schermata se tieni una tua configurazione fastfetch: in quei casi, un logo fermo significa che l'animazione si tiene alla larga, non che sta fallendo, perché far scivolare un riflesso su quei caratteri sposterebbe il resto della riga nel posto sbagliato.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Convertire le immagini da solo
 

@@ -14,7 +14,7 @@ SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > Steam_ තේ
 
 Steam ආරම්භ වීමට තත්පර 10-20 ක් ගත විය හැකි බවත්, එය loading වන බවට කිසිදු දෘශ්‍ය ප්‍රතිපෝෂණයක් ඔබට නොලැබෙන බවත් සටහන් කර ගන්න.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > RetroArch_ �
 
 _Install > Gaming > RetroArch Game Launcher_ සමඟ ඔබේ ප්‍රියතම ක්‍රීඩාවකට app launcher එකේම වෙනම entry එකක් ද දිය හැකිය, එය ඔබට core එකක් සහ ROM එකක් තෝරා ගැනීමට ඉඩ දෙන අතර, `Super + Space` වෙතින් කෙලින්ම ක්‍රීඩාවට පිවිසිය හැකිය.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > Xbox Cloud Ga
 
 ඔබට දැනටමත් Xbox Game Pass තිබේ නම්, Linux මත native ලෙස ධාවනය කළ නොහැකි Fortnite සහ වෙනත් titles ක්‍රීඩා කිරීමට මෙය හොඳ ක්‍රමයකි.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > NVIDIA GeForce NOW_ තේරීමෙන් cloud-gaming සේවාව වන [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) ස්ථාපනය කරන්න. Linux මත native ලෙස ලබා ගත නොහැකි titles ක්‍රීඩා කිරීමට තවත් හොඳ ක්‍රමයකි.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > Minecraft_ �
 
 Steam මෙන්ම, log in වූ පසු හෝ ආරම්භ වූ පසු ඊළඟ screen එක දිස් වීමට යම් වේලාවක් ගත විය හැකි බවත්, ඔබ බලා සිටින අතරතුර කිසිදු ප්‍රතිපෝෂණයක් නොලැබෙන බවත් සටහන් කර ගන්න.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > Moonlight_ �
 
 SigmaOS menu එකෙන් (`Super + Space`) _Install > Gaming > Battle.net_ තේරීමෙන් [Battle.net](https://eu.shop.battle.net/en-us) ස්ථාපනය කරන්න. මෙය ඔබට Diablo, Starcraft, සහ World of Warcraft වැනි titles GE-Proton යටතේ ධාවනය වන standalone install එකක් ලෙස ලබා දෙයි — Steam, Lutris, හෝ Heroic අවශ්‍ය නොවේ.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows ක්‍රීඩා)
 

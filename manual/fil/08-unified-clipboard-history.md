@@ -20,8 +20,8 @@ Gamitin ang `Super + A`, pagkatapos ay `Super + C` para kopyahin ang lahat sa is
 
 Ibinibigay ng SigmaOS shell ang kasaysayan ng clipboard at gumagana ito para sa teksto at mga larawan. Bubuksan mo ito gamit ang `Super + Ctrl + V` at pipiliin mo ang entry mo gamit ang return, na direktang magpe-paste nito sa app na ginagamit mo noon. Gamitin ang `Shift + Return` para kopyahin lang ito sa clipboard, `Alt + Return` para buksan ito, `Delete` para alisin ito sa kasaysayan, at `Shift + Delete` para i-clear ang buong kasaysayan.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Maaari mo ring hanapin ang kasaysayan sa pamamagitan lang ng pagsisimulang mag-type:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

@@ -20,8 +20,8 @@ _බොහෝ agent harness රූප ඇලවීමට `Ctrl + V` භාවි
 
 පසුරු පුවරු ඉතිහාසය SigmaOS shell එක මඟින් සපයන අතර එය පෙළ සහ රූප යන දෙකටම ක්‍රියා කරයි. `Super + Ctrl + V` මඟින් ඔබ එය ක්‍රියාත්මක කර return යතුරෙන් ඔබේ ඇතුළත් කිරීම තෝරන්න, එවිට එය ඔබ සිටි යෙදුම තුළට කෙළින්ම අලවනු ලැබේ. එය පසුරු පුවරුවට පමණක් පිටපත් කිරීමට `Shift + Return` ද, එය විවෘත කිරීමට `Alt + Return` ද, එය ඉතිහාසයෙන් ඉවත් කිරීමට `Delete` ද, මුළු ඉතිහාසයම හිස් කිරීමට `Shift + Delete` ද භාවිතා කරන්න.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 ඔබට ටයිප් කිරීම ආරම්භ කිරීමෙන්ම ඉතිහාසය සෙවිය හැකිය:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

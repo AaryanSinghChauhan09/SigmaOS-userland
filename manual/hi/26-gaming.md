@@ -14,7 +14,7 @@ SigmaOS मेनू (`Super + Space`) से _Install > Gaming > Steam_ चु�
 
 ध्यान दें कि Steam को शुरू होने में 10-20 सेकंड लग सकते हैं, और यह कोई विज़ुअल फ़ीडबैक नहीं देगा कि यह लोड हो रहा है।
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch उस परफ़ेक्ट रेट्रो लुक के �
 
 आप किसी पसंदीदा गेम को _Install > Gaming > RetroArch Game Launcher_ के साथ ऐप लॉन्चर में अपनी अलग एंट्री भी दे सकते हैं, जो आपको एक core और एक ROM चुनने देता है, और `Super + Space` से सीधे गेम में कूदने देता है।
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS मेनू (`Super + Space`) से _Install > Gaming > Xbox Cloud Gam
 
 अगर आपके पास पहले से Xbox Game Pass है, तो यह Fortnite और अन्य टाइटल खेलने का एक ठोस तरीक़ा है जिन्हें आप Linux पर नेटिव रूप से नहीं चला सकते।
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS मेनू (`Super + Space`) से _Install > Gaming > NVIDIA GeForce NOW_ चुनकर क्लाउड-गेमिंग सर्विस [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) इंस्टॉल करें। Linux पर नेटिव रूप से उपलब्ध नहीं हैं ऐसे टाइटल खेलने का एक और बढ़िया तरीक़ा।
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS मेनू (`Super + Space`) से _Install > Gaming > Minecraft_ च
 
 Steam की तरह, ध्यान दें कि लॉग इन करने या शुरू होने के बाद अगली स्क्रीन आने में कुछ समय लग सकता है, और इंतज़ार करते समय आपको कोई फ़ीडबैक नहीं मिलेगा।
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox कंट्रोलर
 
@@ -70,7 +70,7 @@ SigmaOS मेनू (`Super + Space`) से _Install > Gaming > Moonlight_ च
 
 SigmaOS मेनू (`Super + Space`) से _Install > Gaming > Battle.net_ चुनकर [Battle.net](https://eu.shop.battle.net/en-us) इंस्टॉल करें। यह आपको Diablo, Starcraft, और World of Warcraft जैसे टाइटल GE-Proton के अंतर्गत चलने वाले स्टैंडअलोन इंस्टॉल के रूप में देता है — किसी Steam, Lutris, या Heroic की ज़रूरत नहीं।
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows गेम)
 

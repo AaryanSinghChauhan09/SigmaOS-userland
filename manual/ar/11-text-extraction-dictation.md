@@ -6,7 +6,7 @@
 
 هذا مفيد جدًا لالتقاط العناوين من تذييلات الصور أو أرقام الهواتف المضمّنة في عناوين مواقع الويب الرئيسية.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### الإملاء
 

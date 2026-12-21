@@ -14,7 +14,7 @@ SigmaOS 메뉴(`Super + Space`)에서 _설치 > 게이밍 > Steam_을 선택해 
 
 Steam은 시작하는 데 10-20초가 걸릴 수 있으며, 로딩 중이라는 시각적인 피드백은 전혀 제공하지 않는다는 점에 유의하세요.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch는 완벽한 레트로 분위기를 위한 아름다운 CRT Royale 셰
 
 좋아하는 게임에 앱 런처의 전용 항목을 만들 수도 있습니다. _설치 > 게이밍 > RetroArch Game Launcher_를 사용하면 코어와 ROM을 선택해 `Super + Space`에서 게임으로 바로 뛰어들 수 있습니다.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOS 메뉴(`Super + Space`)에서 _설치 > 게이밍 > Xbox Cloud Gaming_�
 
 이미 Xbox Game Pass를 가지고 있다면, Fortnite나 Linux에서 네이티브로 실행할 수 없는 다른 타이틀을 플레이하기에 든든한 방법입니다.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOS 메뉴(`Super + Space`)에서 _설치 > 게이밍 > NVIDIA GeForce NOW_를 선택해 클라우드 게이밍 서비스 [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)를 설치하세요. Linux에서 네이티브로 이용할 수 없는 타이틀을 플레이하는 또 다른 훌륭한 방법입니다.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOS 메뉴(`Super + Space`)에서 _설치 > 게이밍 > Minecraft_를 선택
 
 Steam과 마찬가지로, 로그인하거나 시작한 뒤 다음 화면이 나타날 때까지 시간이 걸릴 수 있으며, 기다리는 동안 어떤 피드백도 제공되지 않는다는 점에 유의하세요.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xbox Controllers
 
@@ -70,7 +70,7 @@ SigmaOS 컴퓨터와 원격 게이밍 PC가 모두 유선으로 연결되어 있
 
 SigmaOS 메뉴(`Super + Space`)에서 _설치 > 게이밍 > Battle.net_을 선택해 [Battle.net](https://eu.shop.battle.net/en-us)을 설치하세요. 이를 통해 Diablo, Starcraft, World of Warcraft 같은 타이틀을 GE-Proton 아래에서 실행되는 독립 설치로 이용할 수 있습니다 — Steam, Lutris, Heroic이 필요 없습니다.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (Windows 게임)
 

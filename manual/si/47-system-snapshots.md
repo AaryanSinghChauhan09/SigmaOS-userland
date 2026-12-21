@@ -6,11 +6,11 @@
 
 එම තිරයෙන්, දිනය සහ අනුවාදය මත පදනම්ව ඔබට boot කිරීමට අවශ්‍ය ස්නැප්ෂොට් එක තෝරන්න. ස්නැප්ෂොට් එක ගත් අවස්ථාවේ තිබූ SigmaOS අනුවාදය පහළ වම් කෙළවරේ දැකිය හැකිය.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 ඔබ ඇතුළට පැමිණි විට, ඔබ boot කළ හැකි ස්නැප්ෂොට් එකක සිටින බව දැනුම් දෙන දැනුම්දීමක් popup වනු ඇත, ඔබ එය click කළහොත්, ප්‍රතිස්ථාපන ක්‍රියාවලිය ආරම්භ වනු ඇත. විකල්පයක් ලෙස, ඔබට `sigmaos-snapshot restore` භාවිතා කළ හැකිය.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 මෙය ඔබේ root filesystem එක ප්‍රතිස්ථාපනය කරනු ඇත, නමුත් ඔබේ `/home` එක නොවේ. එබැවින් එය බිඳ වැටුණු පද්ධති යාවත්කාලීනයක් ආපසු හැරවීමට ක්‍රියා කරයි, නමුත් නැතිවූ පුද්ගලික ගොනු නැවත ලබා ගැනීමට නොවේ.
 

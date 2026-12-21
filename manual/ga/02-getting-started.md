@@ -10,11 +10,11 @@ _Ní mór duit Secure Boot agus/nó TPM a mhúchadh sa BIOS. Caithfidh tú iad s
 
 Ansin freagair na ceisteanna cumraíochta, agus deimhnigh iad mar seo:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Ansin roghnaigh tiomántán do do shuiteáil, agus suigh siar agus féach ar sheó na suiteála. Is féidir é a dhéanamh i níos lú ná nóiméad ar na meaisíní nua-aimseartha is tapúla, ach níor cheart go dtógfadh sé níos mó ná 5 nóiméad fiú ar ríomhaire níos sine.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Anois tá tú réidh le SigmaOS!
 

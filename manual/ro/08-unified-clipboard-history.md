@@ -20,8 +20,8 @@ Folosește `Super + A`, apoi `Super + C` ca să copiezi tot dintr-un câmp de te
 
 Istoricul clipboardului este oferit de shell-ul SigmaOS și funcționează atât pentru text, cât și pentru imagini. Îl declanșezi cu `Super + Ctrl + V` și îți selectezi intrarea cu return, care o lipește direct în aplicația în care erai. Folosește `Shift + Return` doar ca să o copiezi în clipboard, `Alt + Return` ca să o deschizi, `Delete` ca să o elimini din istoric și `Shift + Delete` ca să ștergi tot istoricul.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 De asemenea, poți căuta în istoric pur și simplu începând să tastezi:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

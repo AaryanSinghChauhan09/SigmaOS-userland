@@ -8,28 +8,28 @@ Ova metoda instalacije i dalje prema zadanim postavkama dolazi s LUKS šifriranj
 
 Da biste instalirali uz Windows, u izborniku Start upišite `disk management` i odaberite opciju **Stvori i formatiraj particije tvrdog diska**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Pronađite odgovarajuću particiju, kliknite je desnom tipkom miša i odaberite **Smanji volumen**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Unesite iznos za koji želite smanjiti volumen. Imajte na umu da će to biti veličina vaše buduće instalacije SigmaOSja, uključujući particiju za pokretanje.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Kada završite, trebali biste vidjeti nešto slično ovome, gdje je odjeljak od 50GB mjesto na koje ćemo u ovom primjeru instalirati SigmaOS.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Instalacija SigmaOSja
 
 Postupak instalacije SigmaOSja zapravo je isti kao i inače. Nakon što odaberete disk, dobit ćete opciju **Instalacija na slobodni prostor**. Odaberite tu opciju kako biste spriječili brisanje cijelog diska.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Potvrdite da sve izgleda dobro i pričekajte da instalacija završi kao i inače. Ovdje također možete odabrati instalaciju bez šifriranja (ne preporučuje se), baš kao i kod instalacije na cijeli disk.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Dodavanje drugih instalacija u bootloader
 
@@ -41,7 +41,7 @@ Da biste dodali druge operacijske sustave, pokrenite `limine-scan` i slijedite u
 
 Važno je napomenuti da ova metoda instalacije nije kompatibilna s Bitlockerom jer on šifrira cijeli disk, a ne samo particiju. Ako naiđete na pogrešku koja navodi da je Bitlocker omogućen, pokrenite Windows, idite na **Postavke -> Privatnost i sigurnost -> Šifriranje uređaja** i isključite Bitlocker. Dešifriranje diska može potrajati.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Ponovna instalacija Windowsa
 

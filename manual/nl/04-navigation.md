@@ -4,17 +4,17 @@ Alles in SigmaOS gebeurt via het toetsenbord — _ALLES!_ Wanneer het systeem vo
 
 Maar het SigmaOS-menu is niet eens bedoeld als de belangrijkste manier om het systeem meestal te bedienen. We kunnen sneller dan dat! Alle belangrijkste applicaties zijn direct gebonden aan afzonderlijke sneltoetsen. Je start de terminal met `Super + Return` en een browser met `Super + Shift + Return`. Probeer het een na het ander te doen, en je ziet de magie van Hyprland's tiling in actie:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Je kunt dan op `Super + J` drukken om ze op elkaar te stapelen in plaats van naast elkaar:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Druk opnieuw op `Super + J` om ze terug te zetten naar hun posities naast elkaar. Probeer dan `Super + Shift + Arrow Right` terwijl je in de browser bent om de vensters te verwisselen.
 
 Probeer nu `Super + Shift + T` om de Activity monitor te starten. Die verschijnt als een zwevend venster. Je kunt hem tegelen met `Super + T` (en druk daar opnieuw op om hem weer zwevend te maken). Druk nu op `Super + Shift + F` om de bestandsbeheerder te openen. Je krijgt een nette opstelling in vieren:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Je navigeert tussen het venster dat je actief wilt hebben met `Super + Arrow`. Daarmee wissel je de focus en verplaats je de cursor naar het midden van de nieuwe applicatie. Aan de rand van een scherm gaat het verder naar de monitor aan die kant.
 
@@ -32,13 +32,13 @@ Je kunt ook volledig scherm gaan met `Super + F` of zelfs alleen volledige breed
 
 SigmaOS's standaardlayout heet dwindle. Deze houdt alle vensters die je op een enkele werkruimte opent te allen tijde zichtbaar, zelfs als hij ze daarvoor moet verkleinen.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Maar je kunt er ook voor kiezen om een werkruimte te veranderen in de scrolling layout, waarin vensters naast elkaar staan opgesteld, voorbij de zichtbare rand van het scherm. Je verandert een enkele werkruimte in deze layout via `Super + L`.
 
 Opnieuw op `Super + L` drukken verandert de werkruimte in zwevend, waarin vensters vrij overlappen en je ze zelf plaatst, en een derde druk brengt haar terug naar dwindle. `Super + Alt + L` doorloopt ze in de andere richting. Een venster dat toch al zweeft — een dat je eruit hebt gehaald met `Super + T`, of een app die altijd zwevend opent — blijft zweven wanneer de werkruimte teruggaat naar tiling. De bovenste balk markeert de werkruimte waarop je je bevindt met haar layout: een vierkant voor dwindle, een cirkel voor scrolling en een driehoek voor zwevend. Klikken op die markering doorloopt de layout ook, en dat doet de display-toets op laptops die er een hebben ook.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 De keuze geldt per werkruimte, en ze blijft behouden. Dus je kunt werkruimte 1 op dwindle houden om te browsen en werkruimte 2 op scrolling voor code, en ze komen na een herstart op die manier terug.
 
@@ -70,7 +70,7 @@ Je kunt een venster uit de groepering halen met `Super + Alt + G` of de hele gro
 
 Je kunt een venster uit zijn werkruimtetoewijzing halen met `Super + O`. Dat pint het vast als een zwevend venster dat je volgt naar welke werkruimte je ook gaat. Geweldig voor videospelers en dergelijke.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad-werkruimte
 

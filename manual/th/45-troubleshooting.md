@@ -59,6 +59,6 @@ UWSM จะข้ามไฟล์ที่มีข้อผิดพลาด
 
 เพื่อให้ข้อความแจ้งขออนุญาตแบบละเอียดปรากฏขึ้น ต้องเปิด Settings > Advanced > Use Hardware Acceleration ไว้ _หมายเหตุ: การตั้งค่านี้ต้อง reboot จึงจะเริ่มทำงาน_
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 หรือหากคุณยังไม่ได้เปิด 1Password นับตั้งแต่ boot เครื่อง ข้อความแจ้งนั้นจะไม่ปรากฏ

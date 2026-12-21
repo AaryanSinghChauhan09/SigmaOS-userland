@@ -22,18 +22,18 @@ SigmaOS با یک پیکربندی Tmux بهینه از نظر ارگونومی 
 
 بنابراین `tdl c` این را راه‌اندازی خواهد کرد (یا فقط `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 همچنین می‌توانید یک عامل دوم را با `tdl c cx` (opencode + claude) راه‌اندازی کنید (یا فقط `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 همچنین `tds` وجود دارد که یک مربع چهارطرفه را با ویرایشگر در بالا سمت چپ، یک ناظر زندهٔ دیف در بالا سمت راست، یک ترمینال در پایین سمت چپ و opencode در پایین سمت راست راه‌اندازی می‌کند.
 
 همچنین می‌توانید این پیکربندی چیدمان را برای هر زیرپوشه‌ای در پوشهٔ فعلی با `tdlm [agent]` راه‌اندازی کنید، سپس با `alt + 1/2/3/4/5/...` حرکت کنید:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 در پایان، می‌توانید با `tsl [panes] [command]` انبوهی از عامل‌ها را راه‌اندازی کنید. بنابراین `tsl 4 c` یک شبکهٔ چهارطرفه از عامل‌های opencode به شما خواهد داد:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

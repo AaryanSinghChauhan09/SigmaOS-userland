@@ -6,11 +6,11 @@ Ili kuwasha na kurejesha picha ya mfumo, unaichagua kutoka kwa kipakiaji cha kuw
 
 Kutoka kwenye skrini hiyo, chagua picha ya mfumo unayotaka kuwasha kulingana na tarehe na toleo. Toleo la SigmaOS wakati picha ya mfumo ilipoundwa linaweza kuonekana kwenye kona ya chini kushoto.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Unapofika ndani, arifa itatokea kukujulisha kuwa uko kwenye picha ya mfumo inayoweza kuwashwa na ukiibofya, itaanzisha mchakato wa kurejesha. Vinginevyo, unaweza kutumia `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Hii itarejesha mfumo wako wa faili wa mizizi, lakini si `/home` yako. Kwa hiyo inafaa kurejesha sasisho la mfumo lililoharibika, lakini si kurejesha faili za kibinafsi zilizopotea.
 

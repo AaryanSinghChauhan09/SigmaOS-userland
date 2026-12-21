@@ -6,11 +6,11 @@ Para inicializar e restaurar um snapshot, você o seleciona no bootloader Limine
 
 Nessa tela, escolha o snapshot que você quer inicializar com base na data e na versão. A versão do SigmaOS no momento do snapshot pode ser vista no canto inferior esquerdo.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Quando você entrar, uma notificação será exibida avisando que você está em um snapshot inicializável e, se você clicar nela, o processo de restauração será iniciado. Como alternativa, você pode usar `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Isso restaurará o seu sistema de arquivos raiz, mas não o seu `/home`. Portanto, funciona para reverter uma atualização do sistema com problemas, mas não para recuperar arquivos pessoais perdidos.
 

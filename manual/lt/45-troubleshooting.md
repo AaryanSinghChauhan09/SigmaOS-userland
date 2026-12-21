@@ -59,6 +59,6 @@ Tai gali nutikti dėl 2 priežasčių:
 
 Kad pasirodytų išsamus patvirtinimo raginimas, turi būti įjungta nuostata Settings > Advanced > Use Hardware Acceleration. _Pastaba: kad tai pradėtų veikti, reikia perkrauti kompiuterį._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Arba, jei nuo kompiuterio įkrovos nepaleidėte 1Password, raginimas nepasirodys.

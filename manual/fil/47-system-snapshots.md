@@ -6,11 +6,11 @@ Para mag-boot at mag-restore ng snapshot, piliin ito mula sa Limine boot loader.
 
 Mula sa screen na iyon, piliin ang snapshot na gusto mong i-boot batay sa petsa at bersyon. Makikita ang bersyon ng SigmaOS noong ginawa ang snapshot sa kaliwang ibabang sulok.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Pagdating mo sa loob, may lalabas na notification na nagpapaalam sa iyo na nasa isang bootable na snapshot ka at kung iki-click mo ito, magsisimula ang proseso ng pag-restore. Bilang alternatibo, maaari mong gamitin ang `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Ire-restore nito ang root filesystem mo, ngunit hindi ang `/home` mo. Kaya gumagana ito para i-revert ang isang nasirang update ng sistema, ngunit hindi para mabawi ang mga nawalang personal na file.
 

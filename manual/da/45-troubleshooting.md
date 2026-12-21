@@ -59,6 +59,6 @@ Der kan være 2 årsager til dette:
 
 For at den udvidede godkendelsesmeddelelse kan vises, skal Settings > Advanced > Use Hardware Acceleration være slået til. _Bemærk: Dette kræver en genstart, før det begynder at virke._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Eller hvis du ikke har startet 1Password, siden du startede op, vises meddelelsen ikke.

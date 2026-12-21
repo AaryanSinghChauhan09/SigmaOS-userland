@@ -20,8 +20,8 @@ _Обратите внимание, что большинство агентны
 
 Историю буфера обмена предоставляет оболочка SigmaOS, и она работает и для текста, и для изображений. Вы вызываете её сочетанием `Super + Ctrl + V` и выбираете нужную запись клавишей Return, после чего она сразу вставляется в приложение, в котором вы были. Используйте `Shift + Return`, чтобы только скопировать её в буфер обмена, `Alt + Return`, чтобы открыть её, `Delete`, чтобы удалить её из истории, и `Shift + Delete`, чтобы очистить всю историю.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Вы также можете искать по истории, просто начав вводить текст:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

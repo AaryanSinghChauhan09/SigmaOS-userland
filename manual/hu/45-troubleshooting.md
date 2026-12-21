@@ -59,6 +59,6 @@ Ennek 2 oka lehet:
 
 Ahhoz, hogy a részletes jóváhagyási kérés megjelenjen, a Settings > Advanced > Use Hardware Acceleration beállítást be kell kapcsolni. _Megjegyzés: Ennek életbe lépéséhez újraindítás szükséges._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Vagy ha a rendszer indítása óta nem indítottad el a 1Passwordot, a kérés nem fog megjelenni.

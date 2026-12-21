@@ -8,28 +8,28 @@ Aquest mètode d'instal·lació continua incloent per defecte el xifratge LUKS p
 
 Per instal·lar-lo al costat de Windows, escriu `disk management` al menú d'inici i selecciona l'opció **Crea i formata particions del disc dur**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Troba la partició adequada, fes-hi clic amb el botó dret i tria **Redueix el volum**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Introdueix la quantitat en què vols reduir el volum. Tingues en compte que aquesta serà la mida de la teva futura instal·lació d'SigmaOS, inclosa la partició d'arrencada.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Quan hagis acabat, hauries de veure una cosa com aquesta, on la secció de 50GB és on instal·larem SigmaOS en aquest exemple.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Instal·lació d'SigmaOS
 
 El procés d'instal·lació d'SigmaOS és a la pràctica el mateix que el normal. Després de seleccionar el disc, tindràs l'opció **Instal·lació en espai lliure**. Selecciona aquesta opció per evitar esborrar tot el disc.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Confirma que tot es veu bé i espera que la instal·lació acabi com de costum. Aquí també podries triar instal·lar-lo sense xifrar (no recomanat), igual que en una instal·lació en tot el disc.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Com afegir altres instal·lacions al carregador d'arrencada
 
@@ -41,7 +41,7 @@ Per afegir altres sistemes operatius, executa `limine-scan` i segueix les indica
 
 És important tenir en compte que aquest mètode d'instal·lació no és compatible amb Bitlocker, ja que xifra tot el disc, no només la partició. Si trobes un error que indica que Bitlocker està activat, arrenca a Windows, ves a **Configuració -> Privadesa i seguretat -> Xifratge del dispositiu** i desactiva Bitlocker. Pot trigar una estona a desxifrar el disc.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Reinstal·lació de Windows
 

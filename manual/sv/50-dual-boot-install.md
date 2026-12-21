@@ -8,28 +8,28 @@ Den här installationsmetoden använder fortfarande LUKS-kryptering för partiti
 
 För att installera tillsammans med Windows skriver du `disk management` i Start-menyn och väljer alternativet **Skapa och formatera hårddiskpartitioner**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Hitta den partition som passar, högerklicka och välj **Krymp volym**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Ange hur mycket du vill krympa volymen med. Observera att detta blir storleken på din framtida SigmaOS-installation, inklusive startpartitionen.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 När du är klar bör du se något i stil med detta, där sektionen på 50 GB är den där vi installerar SigmaOS i det här exemplet.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Installera SigmaOS
 
 Installationsprocessen för SigmaOS är i praktiken densamma som vanligt. När du har valt din disk får du alternativet **Installation i ledigt utrymme**. Välj det alternativet för att undvika att hela disken rensas.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Bekräfta att allt ser bra ut och vänta tills installationen är klar, precis som vanligt. Det är också här du kan välja att installera utan kryptering (rekommenderas inte), precis som vid en installation på hela disken.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Lägga till andra installationer i starthanteraren
 
@@ -41,7 +41,7 @@ För att lägga till andra operativsystem kör du `limine-scan` och följer anvi
 
 Det är viktigt att observera att den här installationsmetoden inte är kompatibel med Bitlocker, eftersom den krypterar hela disken, inte bara partitionen. Om du får ett felmeddelande om att Bitlocker är aktiverat startar du Windows, går till **Inställningar -> Integritet och säkerhet -> Enhetskryptering** och stänger av Bitlocker. Det kan ta en stund att dekryptera disken.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Installera om Windows
 

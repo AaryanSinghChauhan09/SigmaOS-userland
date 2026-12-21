@@ -22,18 +22,18 @@ Kwa sababu Tmux inaweza kupangwa, tunaweza kutumia vitendaji kuunda mipangilio. 
 
 Kwa hiyo `tdl c` ingeanzisha hii (au tu `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Unaweza pia kuanzisha ajenti wa pili kwa `tdl c cx` (opencode + claude) (au tu `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Kuna pia `tds`, ambayo huanzisha mraba wa njia nne na kihariri juu kushoto, kiangaliaji cha tofauti cha moja kwa moja juu kulia, terminali chini kushoto, na opencode chini kulia.
 
 Unaweza pia kuanzisha usanidi huu wa mpangilio kwa kila saraka ndogo katika saraka ya sasa ukitumia `tdlm [agent]`, kisha kusogeza ukitumia `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Mwishowe, unaweza kuanzisha kundi la maajenti ukitumia `tsl [panes] [command]`. Kwa hiyo `tsl 4 c` itakupa gridi ya njia nne ya maajenti wa opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

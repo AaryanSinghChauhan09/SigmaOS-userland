@@ -2,7 +2,7 @@
 
 Το SigmaOS χρησιμοποιεί τη JetBrainsMono Nerd Font ως προεπιλεγμένη γραμματοσειρά τόσο για το τερματικό όσο και για το σύστημα.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Μπορείτε να το αλλάξετε μέσω του μενού _Appearance > Font_ στο μενού του SigmaOS (`Super + Space`). Αυτό ορίζει τη γραμματοσειρά σταθερού πλάτους παντού: στο τερματικό, στη μπάρα και σε οτιδήποτε άλλο τη ζητά.
 

@@ -6,7 +6,7 @@ Váš počítač k tomu potřebuje virtualizaci KVM, kterou většina má — n�
 
 Instalátor se zeptá, kolik RAM, kolik jader CPU a kolik místa na disku chcete předat (64GB a víc je rozumné minimum), a poté na uživatelské jméno a heslo pro Windows. Nechte je prázdná a dostanete `docker` / `admin`. Stahování chvíli trvá — 10-15 minut je normální — a průběh můžete sledovat v prohlížeči na adrese `http://127.0.0.1:8006`. Prohlížeč si před otevřením konzole vyžádá stejné uživatelské jméno a heslo.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Používání
 

@@ -8,28 +8,28 @@ Ta način namestitve privzeto še vedno vključuje šifriranje particije z LUKS,
 
 Za namestitev poleg Windows v začetni meni vnesite `disk management` in izberite možnost **Ustvari in formatiraj particije trdega diska**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Poiščite ustrezno particijo, kliknite jo z desno tipko in izberite **Skrči nosilec**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Vnesite velikost, za katero želite skrčiti nosilec. Upoštevajte, da bo to velikost vaše prihodnje namestitve SigmaOS, vključno z zagonsko particijo.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Ko končate, bi morali videti nekaj takega, kjer je razdelek s 50 GB tisti, kamor bomo v tem primeru namestili SigmaOS.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Namestitev SigmaOS
 
 Postopek namestitve SigmaOS je dejansko enak kot običajno. Ko izberete disk, boste dobili možnost **Namestitev na prosti prostor**. Izberite to možnost, da preprečite brisanje celotnega diska.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Potrdite, da je vse videti v redu, in počakajte, da se namestitev konča kot običajno. Tukaj lahko izberete tudi namestitev brez šifriranja (ni priporočljivo), tako kot pri namestitvi na celoten pogon.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Dodajanje drugih namestitev v zagonski nalagalnik
 
@@ -41,7 +41,7 @@ Za dodajanje drugih operacijskih sistemov zaženite `limine-scan` in sledite poz
 
 Pomembno je vedeti, da ta način namestitve ni združljiv z Bitlocker, saj šifrira celoten pogon, ne le particije. Če naletite na napako, da je Bitlocker omogočen, zaženite Windows, pojdite v **Nastavitve -> Zasebnost in varnost -> Šifriranje naprave** in izklopite Bitlocker. Dešifriranje pogona lahko traja nekaj časa.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Ponovna namestitev Windows
 

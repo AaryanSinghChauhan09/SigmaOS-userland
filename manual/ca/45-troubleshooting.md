@@ -59,6 +59,6 @@ Això pot passar per 2 motius:
 
 Perquè aparegui la sol·licitud d'aprovació completa, cal que Settings > Advanced > Use Hardware Acceleration estigui activat. _Nota: Això requereix un reinici per començar a funcionar._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 O si no has obert 1Password des que has arrencat, la sol·licitud no apareixerà.

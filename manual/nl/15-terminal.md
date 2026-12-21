@@ -22,18 +22,18 @@ Omdat Tmux programmeerbaar is, kunnen we functies gebruiken om layouts te maken.
 
 Dus `tdl c` zou dit starten (of gewoon `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Je kunt ook een tweede agent starten met `tdl c cx` (opencode + claude) (of gewoon `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Er is ook `tds`, dat een vierweg-vierkant start met de editor linksboven, een live diff-watcher rechtsboven, een terminal linksonder en opencode rechtsonder.
 
 Je kunt deze layoutconfiguratie ook starten voor elke subdirectory in de huidige map met `tdlm [agent]`, en vervolgens navigeren met `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Ten slotte kun je een zwerm agents starten met `tsl [panes] [command]`. Dus `tsl 4 c` geeft je een vierweg-raster van opencode-agents:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Appliquez ensuite la configuration avec `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, qui donnera aussi à l'écran de connexion SDDM les mêmes couleurs et le même logo. Si vous voulez revenir en arrière, vous pouvez utiliser `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Écran de veille
 
 Vous pouvez changer le logo utilisé pour l'écran de veille sous _Apparence > Image de marque > Écran de veille_. C'est un logo ASCII, vous pouvez donc modifier le texte directement, mais vous pouvez aussi lui fournir une image png ou svg, et nous la convertirons en ASCII. Ça rend plutôt bien.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Il y a trois entrées dans ce menu :
 
@@ -32,7 +32,7 @@ Les trois mêmes options se trouvent sous _Apparence > Image de marque > À prop
 
 Pendant que la fenêtre est ouverte, une bande de lumière blanche vive traverse l'illustration en diagonale toutes les quelques secondes, puis la laisse à nouveau immobile. Votre propre illustration en bénéficie aussi, tant que chaque caractère qu'elle contient occupe une seule colonne — c'est le cas de tout ce que produit _Définir à partir d'une image_. Une illustration construite à partir d'emoji ou de caractères double largeur reste immobile à la place, et l'écran aussi si vous conservez votre propre configuration fastfetch : un logo immobile dans ces cas, c'est l'animation qui s'écarte du chemin plutôt qu'un échec, car faire glisser un reflet dessus placerait le reste de la ligne au mauvais endroit.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Convertir les images vous-même
 

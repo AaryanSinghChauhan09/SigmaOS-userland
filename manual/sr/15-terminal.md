@@ -22,18 +22,18 @@ SigmaOS долази с ергономски оптимизованом Tmux к�
 
 Па би `tdl c` покренуо ово (или само `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Можете покренути и другог агента са `tdl c cx` (opencode + claude) (или само `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Постоји и `tds`, који покреће четворосмерни квадрат с едитором горе лево, посматрачем разлика уживо горе десно, терминалом доле лево и opencode-ом доле десно.
 
 Ову конфигурацију распореда можете покренути и за сваки поддиректоријум у тренутном директоријуму помоћу `tdlm [agent]`, затим навигати помоћу `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Коначно, можете покренути рој агената помоћу `tsl [panes] [command]`. Па ће вам `tsl 4 c` дати четворосмерну мрежу opencode агената:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

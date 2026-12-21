@@ -6,7 +6,7 @@
 
 זה שימושי מאוד לשליפת כתובות מכותרות תחתונות של תמונות או מספרי טלפון המשובצים בכותרות של אתרי אינטרנט.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### הכתבה
 

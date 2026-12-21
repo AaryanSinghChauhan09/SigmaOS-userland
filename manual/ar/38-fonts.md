@@ -2,7 +2,7 @@
 
 يستخدم SigmaOS خط JetBrainsMono Nerd Font خطًا للطرفية وللنظام على حد سواء بشكل افتراضي.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 يمكنك تغيير هذا من خلال قائمة _المظهر > الخط_ في قائمة SigmaOS (`Super + Space`). يؤدي ذلك إلى تعيين الخط أحادي المسافة في كل مكان: الطرفية، والشريط، وأي شيء آخر يطلبه.
 

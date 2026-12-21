@@ -18,13 +18,13 @@ Stummgeschaltete Benachrichtigungen werden zurückgehalten, außer SigmaOSs eige
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Wetter
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Der Standort wird anhand deiner IP-Adresse ermittelt, was meist nah genug dran ist, aber nicht immer. Du kannst ihn mit `sigmaos weather location --set Malibu` festlegen oder mit Koordinaten exakt angeben: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Führe `sigmaos weather location` allein aus, um zu sehen, wo es dich vermutet, und `--clear`, um zur automatischen Erkennung zurückzukehren.
 
@@ -32,4 +32,4 @@ Der Standort wird anhand deiner IP-Adresse ermittelt, was meist nah genug dran i
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

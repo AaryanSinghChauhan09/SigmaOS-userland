@@ -8,28 +8,28 @@ Diese Installationsmethode bietet standardmäßig trotzdem LUKS-Verschlüsselung
 
 Um SigmaOS neben Windows zu installieren, gib `disk management` im Startmenü ein und wähle die Option **Festplattenpartitionen erstellen und formatieren** aus.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Suche die passende Partition, klicke mit der rechten Maustaste darauf und wähle **Volume verkleinern**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
 Gib den Betrag ein, um den du das Volume verkleinern möchtest. Beachte, dass dies die Größe deiner zukünftigen SigmaOS-Installation einschließlich der Boot-Partition sein wird.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Wenn du fertig bist, solltest du etwas Ähnliches sehen wie hier, wobei der 50GB-Abschnitt in diesem Beispiel der Bereich ist, in dem wir SigmaOS installieren werden.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS installieren
 
 Der Installationsprozess für SigmaOS ist effektiv derselbe wie normal. Nachdem du deine Festplatte ausgewählt hast, erhältst du die Option **Installation auf freiem Speicherplatz**. Wähle diese Option, um zu verhindern, dass die gesamte Festplatte gelöscht wird.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Bestätige, dass alles gut aussieht, und warte wie gewohnt, bis die Installation abgeschlossen ist. Hier könntest du dich auch wie bei einer Installation auf der gesamten Festplatte dafür entscheiden, unverschlüsselt zu installieren (nicht empfohlen).
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Andere Installationen zum Bootloader hinzufügen
 
@@ -41,7 +41,7 @@ Um andere Betriebssysteme hinzuzufügen, führe `limine-scan` aus und folge den 
 
 Wichtig zu beachten ist, dass diese Installationsmethode nicht mit Bitlocker kompatibel ist, da Bitlocker die gesamte Festplatte verschlüsselt, nicht nur die Partition. Wenn du einen Fehler erhältst, der besagt, dass Bitlocker aktiviert ist, boote Windows, gehe zu **Einstellungen -> Datenschutz & Sicherheit -> Geräteverschlüsselung** und schalte Bitlocker aus. Es kann einige Zeit dauern, die Festplatte zu entschlüsseln.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows neu installieren
 

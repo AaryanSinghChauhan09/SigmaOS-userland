@@ -20,8 +20,8 @@ _குறிப்பு: பெரும்பாலான agent harnesses ப
 
 கிளிப்போர்டு வரலாறு SigmaOS shell-ஆல் வழங்கப்படுகிறது, இது உரை மற்றும் படங்கள் இரண்டிற்கும் வேலை செய்கிறது. `Super + Ctrl + V` கொண்டு அதைத் தூண்டி, Return கொண்டு உங்கள் உள்ளீட்டைத் தேர்ந்தெடுக்கவும்; அது நீங்கள் இருந்த செயலியிலேயே அதை நேரடியாக ஒட்டிவிடும். அதைக் கிளிப்போர்டுக்கு மட்டும் நகலெடுக்க `Shift + Return`-ஐயும், அதைத் திறக்க `Alt + Return`-ஐயும், வரலாற்றிலிருந்து அதை நீக்க `Delete`-ஐயும், முழு வரலாற்றையும் அழிக்க `Shift + Delete`-ஐயும் பயன்படுத்தவும்.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 தட்டச்சு செய்யத் தொடங்குவதன் மூலமே வரலாற்றையும் தேடலாம்:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

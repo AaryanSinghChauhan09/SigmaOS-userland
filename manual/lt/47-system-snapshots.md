@@ -6,11 +6,11 @@ Kad paleistumėte ir atkurtumėte momentinę kopiją, pasirinkite ją iš Limine
 
 Tame ekrane pasirinkite momentinę kopiją, į kurią norite paleisti sistemą, pagal datą ir versiją. Kokia SigmaOS versija buvo momentinės kopijos sukūrimo metu, galima pamatyti apatiniame kairiajame kampe.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Kai pateksite į sistemą, iššoks pranešimas, pranešantis, kad esate paleidžiamoje momentinėje kopijoje, ir jei jį spustelėsite, bus pradėtas atkūrimo procesas. Kitas būdas – naudoti `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Taip bus atkurta jūsų šakninė failų sistema, bet ne jūsų `/home`. Todėl tai veikia norint anuliuoti sugadintą sistemos naujinimą, bet ne norint atgauti prarastus asmeninius failus.
 

@@ -59,6 +59,6 @@ Ini boleh berlaku atas 2 sebab:
 
 Supaya gesaan kelulusan yang lengkap itu muncul, Settings > Advanced > Use Hardware Acceleration mesti dihidupkan. _Nota: Ini memerlukan but semula untuk mula berfungsi._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Atau jika anda belum melancarkan 1Password sejak but, gesaan itu tidak akan muncul.

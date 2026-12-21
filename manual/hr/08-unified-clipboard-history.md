@@ -20,8 +20,8 @@ Upotrijebite `Super + A`, zatim `Super + C` da biste kopirali sve u fokusiranom 
 
 Povijest međuspremnika pruža SigmaOS shell i radi i za tekst i za slike. Pokrećete je pomoću `Super + Ctrl + V` i tipkom return odabirete svoj unos, čime ga lijepite izravno u aplikaciju u kojoj ste bili. Upotrijebite `Shift + Return` da biste ga samo kopirali u međuspremnik, `Alt + Return` da biste ga otvorili, `Delete` da biste ga uklonili iz povijesti i `Shift + Delete` da biste izbrisali cijelu povijest.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Povijest možete pretraživati i tako da jednostavno počnete tipkati:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

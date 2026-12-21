@@ -2,7 +2,7 @@
 
 Az SigmaOS alapértelmezés szerint a JetBrainsMono Nerd Font betűtípust használja terminál- és rendszerbetűtípusként is.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Ezt az SigmaOS menüben (`Super + Space`), a _Megjelenés > Betűtípus_ menüpontban változtathatod meg. Ez mindenhol beállítja a monospace betűtípust: a terminálban, a sávban és minden másban, ami azt kéri.
 

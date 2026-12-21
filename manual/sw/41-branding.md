@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Kisha tumia mpangilio huo kwa `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, ambayo pia itaipa skrini ya kuingia ya SDDM rangi na nembo hizo hizo. Ikiwa unataka kurudisha, unaweza kutumia `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Kiokoa skrini
 
 Unaweza kubadilisha nembo inayotumika kwa kiokoa skrini chini ya _Mwonekano > Chapa > Kiokoa Skrini_. Ni nembo ya ASCII, kwa hivyo unaweza kuhariri maandishi moja kwa moja, lakini pia unaweza kuipa picha ya png au svg, nasi tutaibadilisha kuwa ASCII. Inaonekana poa sana.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Kuna vipengee vitatu katika menyu hiyo:
 
@@ -32,7 +32,7 @@ Chaguo hizo hizo tatu ziko chini ya _Mwonekano > Chapa > Kuhusu_ kwa ajili ya sk
 
 Wakati dirisha liko wazi, mkanda wa mwanga mweupe mkali huelekea kupita kwenye sanaa kila baada ya sekunde chache na kisha huiacha imetulia tena. Sanaa yako mwenyewe pia huipata, mradi kila herufi ndani yake ina upana wa safu wima moja — kila kitu kinachotengenezwa na _Weka Kutoka kwenye Picha_ kiko hivyo. Sanaa iliyotengenezwa kwa emoji au herufi zenye upana maradufu hubaki imetulia badala yake, na ndivyo ilivyo kwa skrini ukiweka usanidi wako mwenyewe wa fastfetch: nembo iliyotulia katika hali hizo ni uhuishaji ukijiepusha usiingilie badala ya kushindwa, kwani kutelezesha mwanga unaometa kupitia kwao kungeweka sehemu iliyobaki ya mstari mahali pasipofaa.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Kubadilisha picha mwenyewe
 

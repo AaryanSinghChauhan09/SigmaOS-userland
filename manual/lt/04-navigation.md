@@ -4,17 +4,17 @@ Viskas SigmaOS sistemoje vyksta klaviatūra — _VISKAS!_ Kai sistema paleidžia
 
 Tačiau SigmaOS meniu net nėra skirtas būti pagrindiniu būdu valdyti sistemą didžiąją laiko dalį. Galime greičiau! Visos svarbiausios programos yra tiesiogiai susietos su atskirais sparčiaisiais klavišais. Terminalą paleidžiate su `Super + Return`, o naršyklę — su `Super + Shift + Return`. Pabandykite vieną po kito ir pamatysite Hyprland plytelių išdėstymo magiją veikiant:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Galite tada paspausti `Super + J`, kad sukrautumėte juos vieną ant kito, o ne greta:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Paspauskite `Super + J` dar kartą, kad grąžintumėte juos į greta esančias pozicijas. Tada pabandykite `Super + Shift + Arrow Right` būdami naršyklėje, kad sukeistumėte langus.
 
 Dabar pabandykite `Super + Shift + T`, kad paleistumėte Activity monitorių. Jis pasirodys kaip plaukiojantis langas. Galite jį išdėstyti plytelėmis naudodami `Super + T` (ir paspauskite tai dar kartą, kad vėl būtų plaukiojantis). Dabar paspauskite `Super + Shift + F`, kad atvertumėte failų tvarkyklę. Turėsite tvarkingą keturių dalių sąranką:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Tarp langų, kurį norite aktyvinti, naršote su `Super + Arrow`. Tai perkels fokusą ir perkels žymeklį į naujos programos centrą. Ekrano krašte jis tęsiasi į monitorių toje pusėje.
 
@@ -32,13 +32,13 @@ Taip pat galite eiti į viso ekrano režimą su `Super + F` arba net tiesiog per
 
 SigmaOS numatytasis išdėstymas vadinamas dwindle. Jis laiko visus langus, kuriuos atidarote vienoje darbo srityje, visada matomus, net jei turi juos sumažinti.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Bet taip pat galite pasirinkti paversti darbo sritį slenkančiu išdėstymu, kur langai išrikiuoti greta, už matomo ekrano krašto. Vieną darbo sritį į šį išdėstymą paverčiate per `Super + L`.
 
 Dar kartą paspaudus `Super + L`, darbo sritis tampa plaukiojanti, kur langai laisvai persidengia ir juos išdėstote patys, o trečias paspaudimas grąžina ją į dwindle. `Super + Alt + L` pereina per juos priešinga kryptimi. Langas, kuris bet kokiu atveju plaukioja — kurį iškėlėte su `Super + T` arba programa, kuri visada atsidaro plaukiojanti — lieka plaukiojantis, kai darbo sritis grįžta į plytelių išdėstymą. Viršutinė juosta pažymi jūsų darbo sritį jos išdėstymu: kvadratas dwindle, apskritimas slenkančiam ir trikampis plaukiojančiam. Spustelėjus tą ženklą taip pat cikliškai keičiamas išdėstymas, ir taip pat daro ekrano klavišas nešiojamuosiuose kompiuteriuose, kurie tokį turi.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Pasirinkimas yra kiekvienai darbo sričiai atskirai ir jis išlieka. Taigi galite laikyti 1 darbo sritį dwindle naršymui, o 2 darbo sritį slenkančią kodui, ir jos tokios sugrįš po perkrovimo.
 
@@ -70,7 +70,7 @@ Galite perkelti langą iš grupės su `Super + Alt + G` arba išardyti visą gru
 
 Galite iškelti langą iš jam paskirtos darbo srities su `Super + O`. Tai prisegs jį kaip plaukiojantį langą, kuris seka jus į bet kurią darbo sritį, į kurią einate. Puikiai tinka vaizdo grotuvams ir panašiems dalykams.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad darbo sritis
 

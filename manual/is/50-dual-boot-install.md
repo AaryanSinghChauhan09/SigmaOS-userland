@@ -8,28 +8,28 @@
 
 Til að setja upp við hlið Windows skaltu slá inn `disk management` í upphafsvalmyndina og velja valkostinn **Búa til og forsníða disksneiðar harðs disks**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Finndu viðeigandi disksneið, hægrismelltu og veldu **Minnka drif**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Sláðu inn magnið sem þú vilt minnka drifið um. Athugaðu að þetta verður stærð framtíðaruppsetningar þinnar á SigmaOS, að ræsidisksneiðinni meðtalinni.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Þegar þú ert búinn ættir þú að sjá eitthvað á þessa leið, þar sem 50GB hlutinn er þar sem við setjum upp SigmaOS í þessu dæmi.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Að setja upp SigmaOS
 
 Uppsetningarferlið fyrir SigmaOS er í raun það sama og venjulega. Eftir að þú velur diskinn þinn færðu valkostinn **Uppsetning í lausu plássi**. Veldu þann valkost til að koma í veg fyrir að allur diskurinn verði þurrkaður út.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Staðfestu að allt líti vel út og bíddu eftir að uppsetningunni ljúki eins og venjulega. Þetta er líka þar sem þú getur valið að setja upp án dulritunar (ekki mælt með því) rétt eins og við uppsetningu á öllum diski.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Að bæta öðrum uppsetningum við ræsistjórann
 
@@ -41,7 +41,7 @@ Til að bæta við öðrum stýrikerfum skaltu keyra `limine-scan` og fylgja lei
 
 Mikilvægt er að athuga að þessi uppsetningaraðferð er ekki samhæf við Bitlocker, þar sem það dulritar allan diskinn, ekki bara disksneiðina. Ef þú færð villu þar sem segir að Bitlocker sé virkt skaltu ræsa í Windows, fara í **Stillingar -> Persónuvernd og öryggi -> Dulritun tækis** og slökkva á Bitlocker. Það getur tekið nokkurn tíma að afkóða diskinn.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Að setja Windows upp aftur
 

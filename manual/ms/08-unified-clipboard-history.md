@@ -20,8 +20,8 @@ Gunakan `Super + A`, kemudian `Super + C` untuk menyalin semua dalam medan teks 
 
 Sejarah papan klip disediakan oleh shell SigmaOS dan berfungsi untuk kedua-dua teks dan imej. Anda mencetuskannya dengan `Super + Ctrl + V` dan memilih entri anda dengan return, yang menampalnya terus ke dalam aplikasi yang anda gunakan. Gunakan `Shift + Return` untuk hanya menyalinnya ke papan klip, `Alt + Return` untuk membukanya, `Delete` untuk mengalih keluarnya daripada sejarah, dan `Shift + Delete` untuk mengosongkan keseluruhan sejarah.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Anda juga boleh mencari sejarah hanya dengan mula menaip:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

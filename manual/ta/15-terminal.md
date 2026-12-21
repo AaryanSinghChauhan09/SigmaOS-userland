@@ -22,18 +22,18 @@ Tmux நிரல்படுத்தக்கூடியது என்ப�
 
 எனவே `tdl c` இதைத் தொடங்கும் (அல்லது வெறும் `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 `tdl c cx` (opencode + claude) மூலம் இரண்டாவது Agent-ஐயும் தொடங்கலாம் (அல்லது வெறும் `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 `tds` உம் உள்ளது, இது மேல் இடதுபுறத்தில் எடிட்டர், மேல் வலதுபுறத்தில் ஒரு நேரடி வேறுபாடு கண்காணிப்பாளர், கீழ் இடதுபுறத்தில் ஒரு டெர்மினல், மற்றும் கீழ் வலதுபுறத்தில் opencode ஆகியவற்றுடன் நான்கு-வழி சதுரத்தைத் தொடங்குகிறது.
 
 `tdlm [agent]` ஐப் பயன்படுத்தி தற்போதைய கோப்பகத்தில் உள்ள ஒவ்வொரு துணை கோப்பகத்திற்கும் இந்த தளவமைப்பு கட்டமைப்பைத் தொடங்கலாம், பிறகு `alt + 1/2/3/4/5/...` ஐப் பயன்படுத்தி வழிசெலுத்தலாம்:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 இறுதியாக, `tsl [panes] [command]` ஐப் பயன்படுத்தி Agent-களின் கூட்டத்தைத் தொடங்கலாம். எனவே `tsl 4 c` உங்களுக்கு opencode Agent-களின் நான்கு-வழி கட்டத்தைத் தரும்:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

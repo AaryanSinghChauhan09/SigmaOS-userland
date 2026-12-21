@@ -2,7 +2,7 @@
 
 SigmaOS usa JetBrainsMono Nerd Font como fuente de la terminal y del sistema de forma predeterminada.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Puedes cambiarla en el menú _Apariencia > Fuente_ del menú de SigmaOS (`Super + Space`). Eso establece la fuente monoespaciada en todas partes: la terminal, la barra y cualquier otro elemento que la solicite.
 

@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Deretter bruker du oppsettet med `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, som også gir SDDM-innloggingsskjermen de samme fargene og logoen. Hvis du vil tilbakestille, kan du bruke `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Skjermsparer
 
 Du kan endre logoen som brukes til skjermspareren under _Utseende > Merkevare > Skjermsparer_. Det er en ASCII-logo, så du kan redigere teksten direkte, men du kan også gi den et png- eller svg-bilde, så konverterer vi det til ASCII. Det ser ganske kult ut.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Det er tre oppføringer i den menyen:
 
@@ -32,7 +32,7 @@ De samme tre alternativene ligger under _Utseende > Merkevare > Om_ for _Om_-skj
 
 Mens vinduet er åpent, sklir et bånd av skarpt hvitt lys over kunsten med noen sekunders mellomrom og lar den deretter være i ro igjen. Din egen kunst får det også, så lenge hvert tegn i den er én kolonne bredt — det er alt _Angi fra bilde_ produserer. Kunst bygget av emoji eller tegn med dobbel bredde forblir i ro i stedet, og det gjør skjermen også hvis du beholder en egen fastfetch-konfigurasjon: en logo i ro i de tilfellene er animasjonen som holder seg unna i stedet for å feile, siden å skyve et glimt over dem ville fått resten av linjen til å havne på feil sted.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Konvertere bilder selv
 

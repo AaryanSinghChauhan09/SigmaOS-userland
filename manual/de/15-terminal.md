@@ -22,18 +22,18 @@ Weil Tmux programmierbar ist, können wir Funktionen verwenden, um Layouts zu er
 
 So würde `tdl c` dies starten (oder einfach `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Du kannst auch einen zweiten Agenten mit `tdl c cx` (opencode + claude) starten (oder einfach `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Es gibt auch `tds`, das ein viergeteiltes Quadrat startet mit dem Editor oben links, einem Live-Diff-Watcher oben rechts, einem Terminal unten links und opencode unten rechts.
 
 Du kannst diese Layout-Konfiguration auch für jedes Unterverzeichnis im aktuellen Verzeichnis mit `tdlm [agent]` starten und dann mit `alt + 1/2/3/4/5/...` navigieren:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Schließlich kannst du einen Schwarm von Agenten mit `tsl [panes] [command]` starten. So gibt dir `tsl 4 c` ein viergeteiltes Raster von opencode-Agenten:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

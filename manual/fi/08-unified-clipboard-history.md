@@ -20,8 +20,8 @@ Käytä `Super + A` ja sitten `Super + C` kopioidaksesi kaiken kohdistetussa tek
 
 Leikepöydän historian tarjoaa SigmaOS shell, ja se toimii sekä tekstille että kuville. Käynnistät sen näppäimillä `Super + Ctrl + V` ja valitset merkintäsi returnilla, mikä liittää sen suoraan sovellukseen, jossa olit. Käytä `Shift + Return` vain kopioidaksesi sen leikepöydälle, `Alt + Return` avataksesi sen, `Delete` poistaaksesi sen historiasta ja `Shift + Delete` tyhjentääksesi koko historian.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Voit myös hakea historiasta yksinkertaisesti alkamalla kirjoittaa:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

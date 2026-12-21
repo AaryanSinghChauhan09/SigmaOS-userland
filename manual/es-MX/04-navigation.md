@@ -4,17 +4,17 @@ Todo en SigmaOS sucede mediante el teclado — _¡TODO!_ Cuando el sistema arran
 
 Pero el menú de SigmaOS ni siquiera está pensado para ser la forma principal de operar el sistema la mayor parte del tiempo. ¡Podemos ser más rápidos que eso! Todas las aplicaciones más importantes están asignadas directamente a teclas de acceso rápido individuales. Inicias la terminal con `Super + Return` y un navegador con `Super + Shift + Return`. Prueba hacer una tras otra y verás la magia del mosaico de Hyprland en acción:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Luego puedes presionar `Super + J` para apilarlas una sobre otra en lugar de ponerlas una al lado de la otra:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Presiona `Super + J` otra vez para devolverlas a sus posiciones una al lado de la otra. Luego prueba `Super + Shift + Arrow Right` mientras estás en el navegador para intercambiar las ventanas.
 
 Ahora prueba `Super + Shift + T` para iniciar el monitor de actividad. Aparecerá como una ventana flotante. Puedes ponerla en mosaico con `Super + T` (y presionarlo otra vez para volver a hacerla flotante). Ahora presiona `Super + Shift + F` para abrir el administrador de archivos. Tendrás una elegante configuración dividida en cuatro:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Navegas entre la ventana que quieres activar con `Super + Arrow`. Esto cambiará el foco y moverá el cursor al centro de la nueva aplicación. En el borde de una pantalla, continúa hacia el monitor de ese lado.
 
@@ -32,13 +32,13 @@ También puedes ir a pantalla completa con `Super + F` o incluso solo a todo el 
 
 El diseño predeterminado de SigmaOS se llama dwindle. Mantiene visibles en todo momento todas las ventanas que abres en un solo espacio de trabajo, incluso si tiene que reducir su tamaño.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Pero también puedes elegir convertir un espacio de trabajo en el diseño scrolling, donde las ventanas se alinean una al lado de la otra, más allá del borde visible de la pantalla. Conviertes un solo espacio de trabajo en este diseño mediante `Super + L`.
 
 Presionar `Super + L` otra vez convierte el espacio de trabajo en flotante, donde las ventanas se superponen libremente y tú las colocas, y una tercera presión lo devuelve a dwindle. `Super + Alt + L` los recorre en el sentido contrario. Una ventana que de todos modos es flotante —una que sacaste con `Super + T`, o una app que siempre se abre flotante— sigue flotando cuando el espacio de trabajo vuelve al mosaico. La barra superior marca el espacio de trabajo en el que estás con su diseño: un cuadrado para dwindle, un círculo para scrolling y un triángulo para flotante. Hacer clic en esa marca también recorre los diseños en ciclo, y lo mismo hace la tecla de pantalla en las laptops que tienen una.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 La elección es por espacio de trabajo, y se conserva. Así puedes mantener el espacio de trabajo 1 en dwindle para navegar y el espacio de trabajo 2 en scrolling para código, y volverán así después de un reinicio.
 
@@ -70,7 +70,7 @@ Puedes sacar una ventana del grupo con `Super + Alt + G` o desarmar todo el grup
 
 Puedes sacar una ventana de su asignación de espacio de trabajo con `Super + O`. Eso la anclará como una ventana flotante que te sigue a cualquier espacio de trabajo al que vayas. Ideal para reproductores de video y cosas por el estilo.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Espacio de trabajo scratchpad
 

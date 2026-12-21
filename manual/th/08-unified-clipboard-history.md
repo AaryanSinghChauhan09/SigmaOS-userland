@@ -20,8 +20,8 @@ _โปรดทราบว่า agent harness ส่วนใหญ่จะ�
 
 ประวัติคลิปบอร์ดให้บริการโดย SigmaOS shell และใช้งานได้ทั้งกับข้อความและรูปภาพ คุณเรียกใช้งานได้ด้วย `Super + Ctrl + V` และเลือกรายการของคุณด้วย return ซึ่งจะวางมันลงในแอปที่คุณอยู่ก่อนหน้านี้โดยตรง ใช้ `Shift + Return` เพื่อเพียงคัดลอกมันไปยังคลิปบอร์ด ใช้ `Alt + Return` เพื่อเปิดมัน ใช้ `Delete` เพื่อลบมันออกจากประวัติ และใช้ `Shift + Delete` เพื่อล้างประวัติทั้งหมด
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 คุณยังสามารถค้นหาในประวัติได้เพียงแค่เริ่มพิมพ์:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

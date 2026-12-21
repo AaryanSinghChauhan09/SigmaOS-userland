@@ -6,11 +6,11 @@ Untuk melakukan boot dan memulihkan snapshot, Anda memilihnya dari boot loader L
 
 Dari layar tersebut, pilih snapshot yang ingin Anda boot berdasarkan tanggal dan versinya. Versi SigmaOS pada saat snapshot dibuat dapat dilihat di sudut kiri bawah.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Saat Anda masuk ke dalamnya, sebuah notifikasi akan muncul untuk memberitahu Anda bahwa Anda berada di snapshot yang dapat di-boot, dan jika Anda mengkliknya, proses pemulihan akan dimulai. Sebagai alternatif, Anda dapat menggunakan `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Ini akan memulihkan filesystem root Anda, tetapi bukan `/home` Anda. Jadi ini berfungsi untuk mengembalikan pembaruan sistem yang rusak, tetapi bukan untuk memulihkan file pribadi yang hilang.
 

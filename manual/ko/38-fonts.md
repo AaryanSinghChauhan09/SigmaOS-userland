@@ -2,7 +2,7 @@
 
 SigmaOS는 기본적으로 JetBrainsMono Nerd Font를 터미널 폰트이자 시스템 폰트로 사용합니다.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 SigmaOS 메뉴(`Super + Space`)의 _모양 > 폰트_ 메뉴에서 이를 변경할 수 있습니다. 그러면 터미널, 바, 그리고 고정폭 폰트를 요청하는 모든 곳의 고정폭 폰트가 한꺼번에 설정됩니다.
 

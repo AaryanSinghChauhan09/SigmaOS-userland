@@ -6,11 +6,11 @@ Pokud chcete ze snímku nabootovat a obnovit systém, vyberete ho v zavaděči L
 
 Na této obrazovce si podle data a verze vyberte snímek, ze kterého chcete nabootovat. Verzi SigmaOS v době pořízení snímku vidíte v levém dolním rohu.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Když se do systému dostanete, vyskočí oznámení, že jste v bootovatelném snímku, a pokud na něj kliknete, spustí se proces obnovy. Případně můžete použít `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Tím se obnoví váš kořenový souborový systém, ale ne váš `/home`. Hodí se to tedy na vrácení rozbité aktualizace systému, ale ne na obnovu ztracených osobních souborů.
 

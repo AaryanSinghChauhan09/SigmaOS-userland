@@ -8,28 +8,28 @@ Bu o‘rnatish usuli ham sukut bo‘yicha bo‘lim uchun LUKS shifrlash bilan ke
 
 Windows yoniga o‘rnatish uchun boshlash menyusiga `disk management` deb yozing va **Create and format hard disk partitions** variantini tanlang.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Kerakli bo‘limni toping, sichqonchaning o‘ng tugmasini bosing va **Shrink Volume** ni tanlang.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Hajmni qancha qisqartirmoqchi bo‘lsangiz, o‘sha miqdorni kiriting. Eslatib o‘tamiz, bu yuklash bo‘limini ham o‘z ichiga olgan holda kelajakdagi SigmaOS o‘rnatishingizning hajmi bo‘ladi.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Tugatganingizda, shunga o‘xshash narsani ko‘rishingiz kerak, bunda 50GB lik bo‘lim ushbu misolda SigmaOS ni o‘rnatadigan joyimiz bo‘ladi.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## SigmaOS ni o‘rnatish
 
 SigmaOS ni o‘rnatish jarayoni amalda odatdagidek bir xil. Diskingizni tanlaganingizdan so‘ng, sizga **Free space install** varianti taklif qilinadi. To‘liq diskni o‘chirib yubormaslik uchun o‘sha variantni tanlang.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Hammasi to‘g‘ri ekanini tasdiqlang va odatdagidek o‘rnatish tugashini kuting. To‘liq diskka o‘rnatishda bo‘lgani kabi, aynan shu yerda shifrlanmagan holda o‘rnatishni ham tanlashingiz mumkin (tavsiya etilmaydi).
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Boshqa o‘rnatilgan tizimlarni yuklagichga qo‘shish
 
@@ -41,7 +41,7 @@ Boshqa operatsion tizimlarni qo‘shish uchun `limine-scan` ni ishga tushiring v
 
 Shuni ta’kidlash kerakki, bu o‘rnatish usuli Bitlocker bilan mos kelmaydi, chunki u faqat bo‘limni emas, balki butun diskni shifrlaydi. Agar Bitlocker yoqilganligi haqidagi xatoga duch kelsangiz, Windows ni yuklang, **Settings -> Privacy & Security -> Device encryption** bo‘limiga o‘ting va Bitlocker ni o‘chiring. Disk shifrini ochish biroz vaqt olishi mumkin.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Windows ni qayta o‘rnatish
 

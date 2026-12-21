@@ -6,7 +6,7 @@ SigmaOS yenyewe husakinishwa kama vifurushi vya kawaida vya pacman kutoka [Hifad
 
 Matoleo mapya yanapotolewa, aikoni ya mshale wa duara itaonekana upande wa kulia wa saa yako. Ibofye na mchakato wa kusasisha utaanza.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Vituo vinne
 
@@ -38,6 +38,6 @@ Ikiwa tayari unaifahamu Arch, unaweza kujaribiwa kuendesha tu `pacman -Syu` au `
 
 Ikiwa utapata tatizo baada ya kufanya sasisho, unaweza kurejesha mfumo wako kwenye snapshot iliyochukuliwa kabla ya sasisho. Washa upya tu na uchague snapshot katika menyu ya upakiaji wa kuwasha kutoka kabla ya kuanza sasisho.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Ikiwa kwa namna fulani faili zako za usanidi zimeharibika, unaweza pia kufanya usakinishaji upya wa SigmaOS kwa kutumia `sigmaos reinstall` kwenye terminal. Hii itasakinisha upya vifurushi vyote vya chaguo-msingi vya SigmaOS, itakuweka kwenye stable (edge kwenye Apple Silicon) na itashusha toleo la vifurushi vyovyote vilivyo vipya kupita kiasi, na itaweka upya faili zote za usanidi. Kumbuka kuwa mabadiliko yako yote ya usanidi wa mtumiaji kwenye chaguo-msingi za SigmaOS yatafutwa kwa kufanya hivi!

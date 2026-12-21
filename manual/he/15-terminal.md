@@ -22,18 +22,18 @@ SigmaOS מגיעה עם הגדרת Tmux מותאמת ארגונומית, שיש 
 
 כך ש-`tdl c` יתחיל את זה (או פשוט `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 אפשר גם להתחיל סוכן שני עם `tdl c cx` (opencode + claude) (או פשוט `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 יש גם את `tds`, שמתחיל ריבוע של ארבעה עם העורך למעלה משמאל, צופה diff חי למעלה מימין, טרמינל למטה משמאל, ו-opencode למטה מימין.
 
 אפשר גם להתחיל את הגדרת הפריסה הזו עבור כל תת-ספרייה בספרייה הנוכחית באמצעות `tdlm [agent]`, ואחר כך לנווט באמצעות `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 לבסוף, אפשר להתחיל נחיל של סוכנים באמצעות `tsl [panes] [command]`. כך ש-`tsl 4 c` ייתן לכם רשת של ארבעה סוכני opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

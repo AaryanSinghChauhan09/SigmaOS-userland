@@ -6,7 +6,7 @@ SigmaOS pats ir instalēts kā parastas pacman pakotnes no [SigmaOS pakotņu rep
 
 Kad tiek izlaisti jauni laidieni, pulksteņa labajā pusē parādīsies apļa bultiņas ikona. Noklikšķiniet uz tās, un sāksies atjaunināšanas process.
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### Četri kanāli
 
@@ -38,6 +38,6 @@ Ja jūs jau pārzināt Arch, jums varētu rasties kārdinājums vienkārši paš
 
 Ja pēc atjaunināšanas jums kādreiz rodas problēma, jūs varat atcelt sistēmu uz momentuzņēmumu, kas uzņemts pirms atjaunināšanas. Vienkārši restartējiet un palaišanas ielādes izvēlnē izvēlieties momentuzņēmumu no laika pirms atjaunināšanas sākšanas.
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 Ja jūsu konfigurācijas faili kaut kā ir sabojāti, jūs varat arī veikt SigmaOS pārinstalēšanu, izmantojot `sigmaos reinstall` terminālī. Tas pārinstalēs visas noklusējuma SigmaOS pakotnes, novietos jūs stable kanālā (edge Apple Silicon) un pazeminās visas pakotnes, kas ir pārāk jaunas, kā arī atiestatīs visus konfigurācijas failus. Ņemiet vērā, ka, to darot, visas jūsu lietotāja konfigurācijas izmaiņas SigmaOS noklusējumos tiks pārrakstītas!

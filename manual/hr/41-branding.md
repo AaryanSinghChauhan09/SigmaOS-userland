@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Zatim primijenite postavke naredbom `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, čime će i SDDM zaslon za prijavu dobiti iste boje i logotip. Ako se želite vratiti na staro, možete upotrijebiti `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Čuvar zaslona
 
 Logotip koji se koristi za čuvar zaslona možete promijeniti pod _Izgled > Brendiranje > Čuvar zaslona_. To je ASCII logotip, pa tekst možete uređivati izravno, ali mu možete dati i png ili svg sliku, a mi ćemo je pretvoriti u ASCII. Izgleda prilično cool.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 U tom izborniku postoje tri stavke:
 
@@ -32,7 +32,7 @@ Iste tri opcije nalaze se pod _Izgled > Brendiranje > O programu_ za zaslon _O p
 
 Dok je prozor otvoren, traka jarkog bijelog svjetla svakih nekoliko sekundi prelazi preko crteža i zatim ga opet ostavlja mirnog. I vaš vlastiti crtež dobiva taj efekt, sve dok je svaki znak u njemu širok jedan stupac — a sve što proizvede _Postavi iz slike_ jest. Crtež sastavljen od emojija ili znakova dvostruke širine umjesto toga ostaje miran, a isto vrijedi i za zaslon ako zadržite vlastitu konfiguraciju za fastfetch: miran logotip u tim slučajevima znači da se animacija drži po strani, a ne da je zakazala, jer bi klizanje odsjaja preko njih ostatak retka smjestilo na pogrešno mjesto.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Samostalno pretvaranje slika
 

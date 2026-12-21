@@ -6,7 +6,7 @@ Presiona `Super + Ctrl + PrtScr` para seleccionar una región de la pantalla par
 
 Esto es muy útil para extraer direcciones de pies de imágenes o números de teléfono incrustados en titulares de sitios web.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dictado
 

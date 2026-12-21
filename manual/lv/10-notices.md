@@ -18,13 +18,13 @@ Paziņojumu apklusināšana tos aiztur, izņemot pašas SigmaOS apstiprinājumus
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Laikapstākļi
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Atrašanās vieta tiek noteikta pēc tavas IP adreses, kas parasti ir pietiekami precīzi, bet ne vienmēr. Vari to precizēt ar `sigmaos weather location --set Malibu` vai norādīt pavisam precīzi, pievienojot koordinātas: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Palaid `sigmaos weather location` atsevišķi, lai redzētu, kur, pēc tā domām, tu atrodies, un `--clear`, lai atgrieztos pie automātiskās noteikšanas.
 
@@ -32,4 +32,4 @@ Atrašanās vieta tiek noteikta pēc tavas IP adreses, kas parasti ir pietiekami
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

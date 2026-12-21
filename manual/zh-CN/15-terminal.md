@@ -22,18 +22,18 @@ SigmaOS 附带了经过人体工程学优化的 Tmux 配置，其中有很多键
 
 所以 `tdl c` 会启动这个界面（或者直接用 `ic`）：
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 你也可以用 `tdl c cx`（opencode + claude）启动第二个智能体（或者直接用 `icx`）：
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 还有 `tds`，它启动一个四分方形布局，左上是编辑器，右上是实时差异监视器，左下是终端，右下是 opencode。
 
 你也可以使用 `tdlm [agent]` 为当前目录中的每个子目录启动此布局配置，然后使用 `alt + 1/2/3/4/5/...` 进行导航：
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 最后，你可以使用 `tsl [panes] [command]` 启动一群智能体。所以 `tsl 4 c` 会为你提供一个 opencode 智能体的四分网格：
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

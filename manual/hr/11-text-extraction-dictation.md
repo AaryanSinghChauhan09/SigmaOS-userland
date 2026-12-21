@@ -6,7 +6,7 @@ Pritisnite `Super + Ctrl + PrtScr` za odabir područja na zaslonu za izdvajanje 
 
 To je vrlo korisno za kopiranje adresa iz podnožja slika ili telefonskih brojeva ugrađenih u naslove web-stranica.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Diktiranje
 

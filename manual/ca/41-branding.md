@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 A continuació, aplica la configuració amb `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, que també donarà a la pantalla d'inici de sessió SDDM els mateixos colors i el mateix logotip. Si vols revertir-ho, pots fer servir `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Protector de pantalla
 
 Pots canviar el logotip que fa servir el protector de pantalla a _Aparença > Imatge de marca > Protector de pantalla_. És un logotip en ASCII, o sigui que pots editar el text directament, però també li pots donar una imatge png o svg, i la convertirem a ASCII. Queda força xulo.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Aquest menú té tres entrades:
 
@@ -32,7 +32,7 @@ Les mateixes tres opcions són a _Aparença > Imatge de marca > Quant a_ per a l
 
 Mentre la finestra és oberta, una franja de llum blanca brillant passa inclinada per sobre de la imatge cada pocs segons i després la torna a deixar quieta. La teva imatge també la rep, sempre que tots els caràcters que la formen ocupin una sola columna d'amplada: tot el que produeix _Defineix des d'una imatge_ ho compleix. En canvi, la imatge feta amb emoji o caràcters d'amplada doble es queda quieta, i també ho fa la pantalla si tens una configuració de fastfetch pròpia: en aquests casos, un logotip quiet és l'animació fent-se a un costat en lloc de fallar, perquè fer lliscar una lluentor per sobre d'ells faria que la resta de la línia anés a parar al lloc equivocat.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Convertir imatges tu mateix
 

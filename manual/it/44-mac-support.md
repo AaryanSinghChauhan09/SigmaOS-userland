@@ -66,7 +66,7 @@ Il [README dell'installer](https://github.com/AaryanSinghChauhan09/SigmaOS-mac-i
 
 In un semplice test, siamo riusciti a ottenere un aumento delle prestazioni del 36% su un MacBook Pro del 2019 semplicemente installando SigmaOS.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Installare SigmaOS su Mac
 

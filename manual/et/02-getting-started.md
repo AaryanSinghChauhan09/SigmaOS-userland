@@ -10,11 +10,11 @@ _Pead BIOS-is Secure Booti ja/või TPM-i välja lülitama. Pead need välja lül
 
 Seejärel vasta konfiguratsiooniküsimustele ja kinnita need nii:
 
- ![install-config](images/install-config.webp)
+ ![install-config](../images/install-config.webp)
 
 Seejärel vali paigaldamiseks ketas, istu maha ja vaata paigaldusetendust. Kiireimatel tänapäevastel masinatel saab sellega hakkama vähem kui minutiga, kuid isegi vanemal arvutil ei tohiks see võtta rohkem kui 5 minutit.
 
- ![install-done](images/install-done.webp)
+ ![install-done](../images/install-done.webp)
 
 Nüüd oled SigmaOSks valmis!
 

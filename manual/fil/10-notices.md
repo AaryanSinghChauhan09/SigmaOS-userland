@@ -18,13 +18,13 @@ Pinipigilan ng pagtatahimik sa mga abiso ang mga ito, maliban sa sariling mga ku
 
 `Super + Ctrl + Alt + T`
 
- ![notice-datetime](images/notice-datetime.webp)
+ ![notice-datetime](../images/notice-datetime.webp)
 
 ### Panahon
 
 `Super + Ctrl + Alt + W`
 
- ![notice-weather](images/notice-weather.webp)
+ ![notice-weather](../images/notice-weather.webp)
 
 Natutukoy ang lokasyon mula sa iyong IP address, na karaniwang sapat nang malapit, pero hindi palagi. Maaari mo itong tiyakin gamit ang `sigmaos weather location --set Malibu`, o maging eksakto tungkol dito sa pamamagitan ng pagdaragdag ng mga coordinate: `sigmaos weather location --set Malibu 34.0259,-118.7798`. Patakbuhin ang `sigmaos weather location` nang mag-isa para makita kung nasaan ka sa tingin nito, at `--clear` para bumalik sa auto-detection.
 
@@ -32,4 +32,4 @@ Natutukoy ang lokasyon mula sa iyong IP address, na karaniwang sapat nang malapi
 
 `Super + Ctrl + Alt + B`
 
- ![notice-battery](images/notice-battery.webp)
+ ![notice-battery](../images/notice-battery.webp)

@@ -22,18 +22,18 @@ Karena Tmux dapat diprogram, kita dapat menggunakan fungsi untuk membuat tata le
 
 Jadi `tdl c` akan memulai ini (atau hanya `ic`):
 
- ![tmux-tdl](images/tmux-tdl.webp)
+ ![tmux-tdl](../images/tmux-tdl.webp)
 
 Anda juga dapat memulai agen kedua dengan `tdl c cx` (opencode + claude) (atau hanya `icx`):
 
- ![tmux-tdl2](images/tmux-tdl2.webp)
+ ![tmux-tdl2](../images/tmux-tdl2.webp)
 
 Ada juga `tds`, yang memulai persegi empat arah dengan editor kiri atas, pemantau diff langsung kanan atas, terminal kiri bawah, dan opencode kanan bawah.
 
 Anda juga dapat memulai konfigurasi tata letak ini untuk setiap subdirektori dalam direktori saat ini menggunakan `tdlm [agent]`, lalu menavigasi menggunakan `alt + 1/2/3/4/5/...`:
 
- ![tmux-tdlm](images/tmux-tdlm.webp)
+ ![tmux-tdlm](../images/tmux-tdlm.webp)
 
 Terakhir, Anda dapat memulai kawanan agen menggunakan `tsl [panes] [command]`. Jadi `tsl 4 c` akan memberi Anda kisi empat arah agen opencode:
 
- ![tmux-tsl](images/tmux-tsl.webp)
+ ![tmux-tsl](../images/tmux-tsl.webp)

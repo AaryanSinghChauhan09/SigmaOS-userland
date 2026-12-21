@@ -4,17 +4,17 @@ Semuanya di SigmaOS terjadi lewat keyboard — _SEMUANYA!_ Saat sistem pertama k
 
 Tapi SigmaOS menu bahkan tidak dimaksudkan sebagai cara utama untuk mengoperasikan sistem di sebagian besar waktu. Kita bisa lebih cepat dari itu! Semua aplikasi terpenting terikat langsung ke hotkey tersendiri. Kamu memulai terminal dengan `Super + Return` dan browser dengan `Super + Shift + Return`. Coba lakukan satu demi satu, dan kamu akan melihat keajaiban tiling Hyprland bekerja:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Kamu kemudian bisa menekan `Super + J` untuk menumpuknya satu di atas yang lain, bukan bersebelahan:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Tekan `Super + J` lagi untuk mengembalikannya ke posisi bersebelahan. Kemudian coba `Super + Shift + Arrow Right` saat berada di browser untuk menukar jendela.
 
 Sekarang coba `Super + Shift + T` untuk memulai Activity monitor. Itu akan muncul sebagai jendela mengambang. Kamu bisa men-tiling-nya menggunakan `Super + T` (dan tekan lagi untuk membuatnya mengambang kembali). Sekarang tekan `Super + Shift + F` untuk membuka file manager. Kamu akan mendapatkan pengaturan empat arah yang rapi:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 Kamu menavigasi di antara jendela yang ingin kamu aktifkan dengan `Super + Arrow`. Ini akan memindahkan fokus dan memindahkan kursor ke tengah aplikasi baru. Di tepi layar, ini berlanjut ke monitor di sisi tersebut.
 
@@ -32,13 +32,13 @@ Kamu juga bisa masuk layar penuh dengan `Super + F` atau bahkan hanya selebar pe
 
 Tata letak default SigmaOS disebut dwindle. Tata letak ini membuat semua jendela yang kamu buka di satu workspace tetap terlihat sepanjang waktu, bahkan jika harus mengecilkannya.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 Tapi kamu juga bisa memilih untuk mengubah sebuah workspace menjadi tata letak scrolling, di mana jendela berbaris bersebelahan, melampaui tepi layar yang terlihat. Kamu mengubah satu workspace menjadi tata letak ini melalui `Super + L`.
 
 Menekan `Super + L` lagi mengubah workspace menjadi mengambang, di mana jendela tumpang tindih dengan bebas dan kamu menempatkannya sendiri, dan tekanan ketiga mengembalikannya ke dwindle. `Super + Alt + L` melewatinya ke arah sebaliknya. Jendela yang memang mengambang — yang kamu keluarkan dengan `Super + T`, atau aplikasi yang selalu terbuka mengambang — tetap mengambang saat workspace kembali ke tiling. Bilah atas menandai workspace yang sedang kamu gunakan dengan tata letaknya: persegi untuk dwindle, lingkaran untuk scrolling, dan segitiga untuk mengambang. Mengklik tanda itu juga mengganti tata letak, dan begitu juga tombol display pada laptop yang memilikinya.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 Pilihan ini berlaku per workspace, dan menetap. Jadi kamu bisa mempertahankan workspace 1 di dwindle untuk browsing dan workspace 2 di scrolling untuk kode, dan keduanya akan kembali seperti itu setelah restart.
 
@@ -70,7 +70,7 @@ Kamu bisa memindahkan jendela keluar dari pengelompokan dengan `Super + Alt + G`
 
 Kamu bisa mengeluarkan jendela dari alokasi workspace-nya dengan `Super + O`. Itu akan menyematkannya sebagai jendela mengambang yang mengikutimu ke workspace mana pun yang kamu tuju. Hebat untuk pemutar video dan sejenisnya.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Workspace scratchpad
 

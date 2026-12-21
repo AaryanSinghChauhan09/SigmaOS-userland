@@ -4,17 +4,17 @@ Az SigmaOSban minden a billentyűzeten keresztül történik — _MINDEN!_ Amiko
 
 De az SigmaOS menünek még csak nem is az a rendeltetése, hogy az idő nagy részében ez legyen a rendszer kezelésének fő módja. Ennél gyorsabbak is tudunk lenni! Az összes legfontosabb alkalmazás közvetlenül külön gyorsbillentyűkhöz van rendelve. A terminált a `Super + Return`, a böngészőt pedig a `Super + Shift + Return` billentyűkombinációval indítod. Próbáld ki az egyiket a másik után, és meglátod a Hyprland csempézési varázsát működés közben:
 
- ![navigation-browser-terminal](images/navigation-browser-terminal.webp)
+ ![navigation-browser-terminal](../images/navigation-browser-terminal.webp)
 
 Ezután megnyomhatod a `Super + J` billentyűkombinációt, hogy egymás mellé helyett egymásra halmozd őket:
 
- ![navigation-stacked](images/navigation-stacked.webp)
+ ![navigation-stacked](../images/navigation-stacked.webp)
 
 Nyomd meg ismét a `Super + J` billentyűkombinációt, hogy visszaállítsd őket az egymás melletti helyzetükbe. Ezután próbáld ki a `Super + Shift + Arrow Right` billentyűkombinációt, miközben a böngészőben vagy, hogy megcseréld az ablakokat.
 
 Most próbáld ki a `Super + Shift + T` billentyűkombinációt az Activity figyelő elindításához. Ez lebegő ablakként jelenik meg. A `Super + T` billentyűkombinációval csempézheted (és ha ismét megnyomod, újra lebegővé teheted). Most nyomd meg a `Super + Shift + F` billentyűkombinációt a fájlkezelő megnyitásához. Szép négyes elrendezésed lesz:
 
- ![navigation-fourway-tiling](images/navigation-fourway-tiling.webp)
+ ![navigation-fourway-tiling](../images/navigation-fourway-tiling.webp)
 
 A `Super + Arrow` billentyűkombinációval navigálsz az aktívvá tenni kívánt ablakok között. Ez átváltja a fókuszt, és a kurzort az új alkalmazás közepére helyezi. Egy képernyő szélén átvisz az azon az oldalon lévő monitorra.
 
@@ -32,13 +32,13 @@ A `Super + F` billentyűkombinációval teljes képernyőre is válthatsz, a `Su
 
 Az SigmaOS alapértelmezett elrendezését dwindle-nek hívják. Egyetlen munkaterületen megnyitott összes ablakodat folyamatosan láthatóan tartja, még ha ehhez össze is kell zsugorítania őket.
 
- ![navigation-dwindle-layout](images/navigation-dwindle-layout.webp)
+ ![navigation-dwindle-layout](../images/navigation-dwindle-layout.webp)
 
 De választhatod azt is, hogy egy munkaterületet scrolling elrendezéssé alakítasz, ahol az ablakok egymás mellett sorakoznak, a képernyő látható szélén túl. Egyetlen munkaterületet a `Super + L` billentyűkombinációval alakíthatsz át erre az elrendezésre.
 
 A `Super + L` ismételt megnyomásával a munkaterület lebegővé válik, ahol az ablakok szabadon átfedik egymást, és te magad helyezed el őket, egy harmadik megnyomással pedig visszatér a dwindle elrendezéshez. A `Super + Alt + L` fordított irányban halad végig rajtuk. Egy ablak, amely amúgy is lebeg — egy olyan, amelyet a `Super + T` billentyűkombinációval kiemeltél, vagy egy alkalmazás, amely mindig lebegve nyílik meg — lebegve marad, amikor a munkaterület visszatér a csempézéshez. A felső sáv az éppen használt munkaterületet az elrendezésével jelöli: egy négyzet a dwindle, egy kör a scrolling, és egy háromszög a lebegő elrendezést jelzi. Erre a jelre kattintva szintén végiglépegethetsz az elrendezéseken, és így tesz a kijelzőgomb is azokon a laptopokon, amelyeken van ilyen.
 
- ![navigation-scrolling-layout](images/navigation-scrolling-layout.webp)
+ ![navigation-scrolling-layout](../images/navigation-scrolling-layout.webp)
 
 A választás munkaterületenként történik, és megmarad. Így az 1. munkaterületet dwindle elrendezésen tarthatod böngészéshez, a 2. munkaterületet pedig scrolling elrendezésen kódoláshoz, és újraindítás után is így térnek vissza.
 
@@ -70,7 +70,7 @@ Egy ablakot a `Super + Alt + G` billentyűkombinációval helyezhetsz ki a csopo
 
 Egy ablakot a `Super + O` billentyűkombinációval emelhetsz ki a munkaterületi kiosztásából. Ez lebegő ablakként rögzíti, amely követ téged, bármelyik munkaterületre is mész. Nagyszerű videolejátszókhoz és hasonlókhoz.
 
- ![navigation-popped-window](images/navigation-popped-window.webp)
+ ![navigation-popped-window](../images/navigation-popped-window.webp)
 
 ### Scratchpad munkaterület
 

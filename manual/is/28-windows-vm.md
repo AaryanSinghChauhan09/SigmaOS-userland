@@ -6,7 +6,7 @@ Vélin þín þarf KVM-sýndarvæðingu til þess, sem flestar styðja — en st
 
 Uppsetningarforritið spyr hversu mikið RAM, hversu marga CPU-kjarna og hversu mikinn disk þú vilt afhenda (64GB eða meira er skynsamlegt lágmark), síðan um Windows-notandanafn og lykilorð. Skildu þau eftir auð og þú færð `docker` / `admin`. Niðurhalið tekur drjúgan tíma — 10-15 mínútur eru eðlilegar — og þú getur fylgst með framvindunni í vafranum á `http://127.0.0.1:8006`. Vafrinn biður um sama notandanafn og lykilorð áður en hann opnar stjórnborðið.
 
- ![windows-vm](images/windows-vm.webp)
+ ![windows-vm](../images/windows-vm.webp)
 
 ## Að nota það
 

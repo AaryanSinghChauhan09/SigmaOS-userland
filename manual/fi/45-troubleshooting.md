@@ -59,6 +59,6 @@ Tämä voi johtua kahdesta syystä:
 
 Jotta monipuolinen hyväksyntäkehote ilmestyisi, Settings > Advanced > Use Hardware Acceleration on kytkettävä päälle. _Huomautus: Tämä vaatii uudelleenkäynnistyksen, jotta se alkaa toimia._
 
- ![troubleshooting-1password](images/troubleshooting-1password.webp)
+ ![troubleshooting-1password](../images/troubleshooting-1password.webp)
 
 Tai jos et ole käynnistänyt 1Passwordia käynnistyksen jälkeen, kehote ei ilmesty.

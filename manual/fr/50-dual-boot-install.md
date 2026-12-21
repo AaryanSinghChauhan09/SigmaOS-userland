@@ -8,28 +8,28 @@ Cette méthode d'installation inclut toujours le chiffrement LUKS pour la partit
 
 Pour installer SigmaOS aux côtés de Windows, tapez `disk management` dans le menu Démarrer et sélectionnez l'option **Créer et formater des partitions de disque dur**.
 
- ![dual-boot-1](images/dual-boot-1.webp)
+ ![dual-boot-1](../images/dual-boot-1.webp)
 
 Trouvez la partition appropriée, faites un clic droit et choisissez **Réduire le volume**.
 
-![dual-boot-2](images/dual-boot-2.webp)
+![dual-boot-2](../images/dual-boot-2.webp)
 
  Saisissez la quantité dont vous souhaitez réduire le volume. Notez que ce sera la taille de votre future installation d'SigmaOS, partition de démarrage incluse.
 
- ![dual-boot-3](images/dual-boot-3.webp)
+ ![dual-boot-3](../images/dual-boot-3.webp)
 
 Quand vous avez terminé, vous devriez voir quelque chose comme ceci, où la section de 50GB est l'endroit où nous installerons SigmaOS dans cet exemple.
 
- ![dual-boot-4](images/dual-boot-4.webp)
+ ![dual-boot-4](../images/dual-boot-4.webp)
 
 ## Installation d'SigmaOS
 
 Le processus d'installation d'SigmaOS est en pratique le même que d'habitude. Après avoir sélectionné votre disque, vous aurez l'option **Installation dans l'espace libre**. Sélectionnez cette option pour éviter d'effacer tout le disque.
 
- ![dual-boot-5](images/dual-boot-5.webp)
+ ![dual-boot-5](../images/dual-boot-5.webp)
 
 Vérifiez que tout semble correct et attendez que l'installation se termine comme d'habitude. C'est aussi là que vous pouvez choisir d'installer sans chiffrement (non recommandé), comme pour une installation sur tout le disque.
- ![dual-boot-6](images/dual-boot-6.webp)
+ ![dual-boot-6](../images/dual-boot-6.webp)
 
 ## Ajout d'autres installations au chargeur de démarrage
 
@@ -41,7 +41,7 @@ Pour ajouter d'autres systèmes d'exploitation, exécutez `limine-scan` et suive
 
 Il est important de noter que cette méthode d'installation n'est pas compatible avec Bitlocker, car il chiffre l'intégralité du disque, et pas seulement la partition. Si vous rencontrez une erreur indiquant que Bitlocker est activé, démarrez sous Windows, allez dans **Paramètres -> Confidentialité et sécurité -> Chiffrement de l'appareil** et désactivez Bitlocker. Le déchiffrement du disque peut prendre un certain temps.
 
- ![dual-boot-7](images/dual-boot-7.webp)
+ ![dual-boot-7](../images/dual-boot-7.webp)
 
 ## Réinstallation de Windows
 

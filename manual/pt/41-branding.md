@@ -12,13 +12,13 @@ sigmaos plymouth preview '#1d2021' '#ebdbb2' logo.png preview.png
 
 Depois aplique a configuração com `sigmaos plymouth set '#1d2021' '#ebdbb2' logo.png`, o que também dará ao ecrã de início de sessão SDDM as mesmas cores e o mesmo logótipo. Se quiser reverter, pode usar `sigmaos plymouth reset`.
 
- ![branding-plymouth-shopify](images/branding-plymouth-shopify.webp)
+ ![branding-plymouth-shopify](../images/branding-plymouth-shopify.webp)
 
 ### Proteção de ecrã
 
 Pode alterar o logótipo usado na proteção de ecrã em _Aparência > Imagem de Marca > Proteção de Ecrã_. É um logótipo ASCII, por isso pode editar o texto diretamente, mas também lhe pode passar uma imagem png ou svg, e nós convertemo-la para ASCII. Fica mesmo giro.
 
- ![branding-screensaver](images/branding-screensaver.webp)
+ ![branding-screensaver](../images/branding-screensaver.webp)
 
 Esse menu tem três entradas:
 
@@ -32,7 +32,7 @@ As mesmas três opções estão em _Aparência > Imagem de Marca > Sobre_ para o
 
 Enquanto a janela estiver aberta, uma faixa de luz branca intensa inclina-se sobre a imagem de poucos em poucos segundos e depois deixa-a outra vez imóvel. A sua própria imagem também a recebe, desde que cada carácter nela ocupe apenas uma coluna — tudo o que _Definir a Partir de uma Imagem_ produz ocupa. Imagens feitas com emoji ou caracteres de largura dupla ficam imóveis, em vez disso, e o mesmo acontece ao ecrã se mantiver uma configuração do fastfetch só sua: um logótipo imóvel nesses casos significa que a animação se está a manter fora do caminho, e não que falhou, porque fazer deslizar um brilho sobre elas faria o resto da linha ir parar ao sítio errado.
 
- ![branding-about](images/branding-about.webp)
+ ![branding-about](../images/branding-about.webp)
 
 ### Converter imagens por si próprio
 

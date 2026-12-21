@@ -2,7 +2,7 @@
 
 SigmaOS gebruikt JetBrainsMono Nerd Font standaard als zowel het terminal- als het systeemlettertype.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Je kunt dit wijzigen via het menu _Appearance > Font_ in het SigmaOS-menu (`Super + Space`). Daarmee stel je het monospace-lettertype overal in: de terminal, de balk en alles wat er verder om vraagt.
 

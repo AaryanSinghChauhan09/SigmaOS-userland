@@ -6,11 +6,11 @@ Untuk but dan memulihkan petikan, anda memilihnya daripada pemuat but Limine. Me
 
 Daripada skrin itu, pilih petikan yang anda mahu but berdasarkan tarikh dan versi. Versi SigmaOS pada masa petikan diambil boleh dilihat di sudut kiri bawah.
 
- ![snapshots-bootloader](images/snapshots-bootloader.webp)
+ ![snapshots-bootloader](../images/snapshots-bootloader.webp)
 
 Apabila anda masuk ke dalamnya, satu pemberitahuan akan muncul memberitahu anda bahawa anda berada dalam petikan yang boleh dibut dan jika anda mengkliknya, proses pemulihan akan dimulakan. Sebagai alternatif, anda boleh menggunakan `sigmaos-snapshot restore`.
 
- ![snapshots-restore](images/snapshots-restore.webp)
+ ![snapshots-restore](../images/snapshots-restore.webp)
 
 Ini akan memulihkan sistem fail root anda, tetapi bukan `/home` anda. Jadi ia berfungsi untuk mengembalikan kemas kini sistem yang rosak, tetapi bukan untuk memulihkan fail peribadi yang hilang.
 

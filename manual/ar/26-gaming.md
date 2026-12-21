@@ -14,7 +14,7 @@ SigmaOS ليست فقط من أجل _الإنتاجية_، بل هي أيضًا 
 
 لاحظ أن Steam قد يستغرق من 10 إلى 20 ثانية ليبدأ، ولن يقدم أي مؤشر مرئي على أنه قيد التحميل.
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArch مهيأ مسبقًا بالكامل مع مُظلّل CRT Royale ال
 
 يمكنك أيضًا منح لعبة مفضلة إدخالها الخاص في مشغّل التطبيقات باستخدام _تثبيت > الألعاب > RetroArch Game Launcher_، والذي يتيح لك اختيار نواة وملف ROM، والقفز مباشرة إلى اللعبة من `Super + Space`.
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ RetroArch مهيأ مسبقًا بالكامل مع مُظلّل CRT Royale ال
 
 إذا كان لديك Xbox Game Pass بالفعل، فهذه طريقة قوية للعب Fortnite وعناوين أخرى لا يمكنك تشغيلها أصليًا على Linux.
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 ثبّت خدمة الألعاب السحابية [NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/) بتحديد _تثبيت > الألعاب > NVIDIA GeForce NOW_ من قائمة SigmaOS (`Super + Space`). طريقة رائعة أخرى للعب العناوين غير المتوفرة أصليًا على Linux.
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ RetroArch مهيأ مسبقًا بالكامل مع مُظلّل CRT Royale ال
 
 كما هو الحال مع Steam، لاحظ أن ظهور الشاشة التالية قد يستغرق بعض الوقت بعد تسجيل الدخول أو بدء التشغيل، ولن تحصل على أي مؤشر أثناء الانتظار.
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## وحدات تحكم Xbox
 
@@ -70,7 +70,7 @@ RetroArch مهيأ مسبقًا بالكامل مع مُظلّل CRT Royale ال
 
 ثبّت [Battle.net](https://eu.shop.battle.net/en-us) بتحديد _تثبيت > الألعاب > Battle.net_ من قائمة SigmaOS (`Super + Space`). يمنحك هذا عناوين مثل Diablo وStarcraft وWorld of Warcraft كتثبيت مستقل يعمل تحت GE-Proton — دون الحاجة إلى Steam أو Lutris أو Heroic.
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris (ألعاب Windows)
 

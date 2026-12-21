@@ -6,7 +6,7 @@ Metin çıkarma için ekranda bir bölge seçmek üzere `Super + Ctrl + PrtScr` 
 
 Bu, görsel altbilgilerinden adresleri veya web sitesi başlıklarına gömülü telefon numaralarını kapmak için çok faydalıdır.
 
- ![text-extraction](images/text-extraction.webp)
+ ![text-extraction](../images/text-extraction.webp)
 
 ### Dikte
 

@@ -14,7 +14,7 @@ SigmaOSメニュー（`Super + Space`）から_Install > Gaming > Steam_を選�
 
 Steamは起動に10〜20秒かかることがあり、読み込み中であることを示す視覚的なフィードバックは何も表示されない点に注意しよう。
 
- ![gaming-steam](images/gaming-steam.webp)
+ ![gaming-steam](../images/gaming-steam.webp)
 
 ## RetroArch
 
@@ -30,7 +30,7 @@ RetroArchは美しいCRT Royaleシェーダーで完全に事前設定されて�
 
 _Install > Gaming > RetroArch Game Launcher_で、お気に入りのゲームにアプリランチャー専用の項目を与えることもできる。コアとROMを選べば、`Super + Space`からそのままゲームに飛び込める。
 
- ![gaming-retroarch](images/gaming-retroarch.webp)
+ ![gaming-retroarch](../images/gaming-retroarch.webp)
 
 ## Xbox Cloud Gaming
 
@@ -38,13 +38,13 @@ SigmaOSメニュー（`Super + Space`）から_Install > Gaming > Xbox Cloud Gam
 
 すでにXbox Game Passを持っているなら、Fortniteや、Linuxでネイティブには動かせないその他のタイトルをプレイするのに、これは確実な方法だ。
 
- ![gaming-xbox-cloud](images/gaming-xbox-cloud.webp)
+ ![gaming-xbox-cloud](../images/gaming-xbox-cloud.webp)
 
 ## NVIDIA GeForce Now
 
 SigmaOSメニュー（`Super + Space`）から_Install > Gaming > NVIDIA GeForce NOW_を選んで、クラウドゲーミングサービスの[NVIDIA GeForce NOW](https://www.nvidia.com/en-us/geforce-now/)をインストールしよう。Linuxでネイティブには利用できないタイトルをプレイする、もう一つの素晴らしい方法だ。
 
- ![gaming-geforce-now](images/gaming-geforce-now.webp)
+ ![gaming-geforce-now](../images/gaming-geforce-now.webp)
 
 ## Minecraft
 
@@ -52,7 +52,7 @@ SigmaOSメニュー（`Super + Space`）から_Install > Gaming > Minecraft_を�
 
 Steamと同じく、ログイン後や起動後に次の画面が表示されるまで時間がかかることがあり、待っている間は何のフィードバックも得られない点に注意しよう。
 
- ![gaming-minecraft](images/gaming-minecraft.webp)
+ ![gaming-minecraft](../images/gaming-minecraft.webp)
 
 ## Xboxコントローラー
 
@@ -70,7 +70,7 @@ SigmaOSマシンとリモートのゲーミングPCの両方が有線接続な�
 
 SigmaOSメニュー（`Super + Space`）から_Install > Gaming > Battle.net_を選んで、[Battle.net](https://eu.shop.battle.net/en-us)をインストールしよう。これで、Diablo、Starcraft、World of Warcraftといったタイトルを、GE-Protonで動くスタンドアロンのインストールとして手に入れられる。Steamも、Lutrisも、Heroicも要らない。
 
- ![gaming-starcraft](images/gaming-starcraft.webp)
+ ![gaming-starcraft](../images/gaming-starcraft.webp)
 
 ## Lutris（Windowsゲーム）
 

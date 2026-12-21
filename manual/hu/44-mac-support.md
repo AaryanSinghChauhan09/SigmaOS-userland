@@ -66,7 +66,7 @@ Az SigmaOS Mac most már az SigmaOS for Apple Silicon része, és minden Mac tá
 
 Egy egyszerű tesztben 36%-os teljesítménynövekedést tudtunk elérni egy 2019-es MacBook Prón pusztán az SigmaOS telepítésével.
 
- ![macbook-sigmaos](images/macbook-sigmaos.webp)
+ ![macbook-sigmaos](../images/macbook-sigmaos.webp)
 
 ### Az SigmaOS telepítése Macre
 

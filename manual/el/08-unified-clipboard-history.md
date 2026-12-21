@@ -20,8 +20,8 @@ _Σημειώστε ότι τα περισσότερα agent harnesses θα χρ
 
 Το ιστορικό προχείρου παρέχεται από το SigmaOS shell και λειτουργεί τόσο για κείμενο όσο και για εικόνες. Το ενεργοποιείτε με το `Super + Ctrl + V` και επιλέγετε την καταχώρισή σας με return, το οποίο την επικολλά απευθείας στην εφαρμογή στην οποία βρισκόσασταν. Χρησιμοποιήστε το `Shift + Return` για να την αντιγράψετε μόνο στο πρόχειρο, το `Alt + Return` για να την ανοίξετε, το `Delete` για να την αφαιρέσετε από το ιστορικό και το `Shift + Delete` για να διαγράψετε ολόκληρο το ιστορικό.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Μπορείτε επίσης να αναζητήσετε στο ιστορικό απλώς ξεκινώντας να πληκτρολογείτε:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

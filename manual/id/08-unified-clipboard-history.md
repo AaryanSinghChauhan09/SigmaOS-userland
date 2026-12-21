@@ -20,8 +20,8 @@ Gunakan `Super + A`, lalu `Super + C` untuk menyalin semua yang ada di bidang te
 
 Riwayat clipboard disediakan oleh shell SigmaOS dan bekerja untuk teks maupun gambar. Kamu memicunya dengan `Super + Ctrl + V` dan memilih entrimu dengan Return, yang akan langsung menempelkannya ke aplikasi yang tadi kamu gunakan. Gunakan `Shift + Return` untuk hanya menyalinnya ke clipboard, `Alt + Return` untuk membukanya, `Delete` untuk menghapusnya dari riwayat, dan `Shift + Delete` untuk menghapus seluruh riwayat.
 
- ![clipboard-history](images/clipboard-history.webp)
+ ![clipboard-history](../images/clipboard-history.webp)
 
 Kamu juga bisa mencari di riwayat hanya dengan mulai mengetik:
 
- ![clipboard-history-search](images/clipboard-history-search.webp)
+ ![clipboard-history-search](../images/clipboard-history-search.webp)

@@ -2,7 +2,7 @@
 
 SigmaOS sử dụng JetBrainsMono Nerd Font làm cả phông chữ terminal và phông chữ hệ thống theo mặc định.
 
- ![fonts-jetbrainsmono](images/fonts-jetbrainsmono.webp)
+ ![fonts-jetbrainsmono](../images/fonts-jetbrainsmono.webp)
 
 Bạn có thể thay đổi điều này qua menu _Appearance > Font_ trong menu SigmaOS (`Super + Space`). Điều đó đặt phông chữ monospace ở mọi nơi: terminal, thanh bar và bất kỳ thứ gì khác yêu cầu nó.
 

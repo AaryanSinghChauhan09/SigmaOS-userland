@@ -6,7 +6,7 @@ SigmaOS 本身是通过 [SigmaOS 软件包仓库](https://github.com/AaryanSingh
 
 当有新版本发布时，时钟右侧会出现一个圆圈箭头图标。点击它，更新过程就会开始。
 
-![update-available](images/update-available.webp)
+![update-available](../images/update-available.webp)
 
 ### 四个通道
 
@@ -38,6 +38,6 @@ SigmaOS 启动其自带的 `linux-sigmaos` 内核，但你可以同时安装其�
 
 如果在更新后遇到任何问题，你可以将系统回滚到更新前拍摄的快照。只需重启，然后在启动加载菜单中选择开始更新之前创建的快照。
 
-![bootloader](images/bootloader.webp)
+![bootloader](../images/bootloader.webp)
 
 如果你的配置文件以某种方式损坏了，你还可以在终端中使用 `sigmaos reinstall` 执行 SigmaOS 重新安装。这将重新安装所有默认的 SigmaOS 软件包，将你置于 stable 通道（在 Apple Silicon 上为 edge），降级任何版本过新的软件包，并重置所有配置文件。请注意，这样做会覆盖你对 SigmaOS 默认配置所做的所有用户配置更改！
