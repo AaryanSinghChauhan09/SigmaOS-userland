@@ -26,7 +26,7 @@ Use this skill whenever modifying `SigmaOS-userland` code, tests, manifests, or 
 ## 2. Current Status
 
 - **Working State:** Implemented — see STATUS.md
-- **Maturity:** Unspecified
+- **Maturity:** implemented
 - **Test Evidence:** see STATUS.md for verification evidence
 - **Next Milestone:** See STATUS.md §1 and wiki REMAINING_WORK.md backlog
 - **CI Workflows:** i18n-check.yml, i18n-sync.yml, test.yml, visual-evidence.yml
