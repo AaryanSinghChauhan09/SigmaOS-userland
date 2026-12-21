@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-userland
 - **Description:** SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived)
-- **Implementation:** No source files detected (meta/docs only)
+- **Implementation:** 959 shell script(s), ~104615 LOC
 - **Language:** shell · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 4
-- **Last commit:** docs: fix broken relative links in imported and component docs (2026-12-21)
+- **Last commit:** docs: describe both Arch and Debian base tracks (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
