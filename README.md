@@ -1,6 +1,8 @@
 # SigmaOS
 
-SigmaOS is a sovereign, auditable Arch-based Linux distribution — forked from
+SigmaOS is a sovereign, auditable Linux distribution shipped on two base
+tracks — Arch-derived (pacman, Hyprland desktop) and Debian-derived (trixie,
+APT, XFCE) — forked from
 [Omarchy](https://omarchy.org) (MIT License, © DHH and contributors) and
 rebranded/re-engineered under the SigmaOS identity: Rust-oriented core,
 safety-first install/rollback, explicit hardware support, predictable updates.
