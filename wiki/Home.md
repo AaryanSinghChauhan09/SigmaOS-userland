@@ -4,7 +4,7 @@ SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based
 
 ## Overview
 
-`SigmaOS-userland` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-userland` — SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
