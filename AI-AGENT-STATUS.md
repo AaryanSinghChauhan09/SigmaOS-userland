@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 959 shell script(s), ~104615 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 4
-- **Last commit:** docs(readme): add See Also fleet links (2026-12-21)
+- **Last commit:** docs: sync component description from manifest across doc surfaces (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
