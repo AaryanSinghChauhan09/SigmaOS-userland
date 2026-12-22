@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-userland
 - **Description:** SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
-- **Implementation:** 959 shell script(s), ~104615 LOC
+- **Implementation:** 959 shell script(s), ~104616 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 4
-- **Last commit:** docs: sync component description from manifest across doc surfaces (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
