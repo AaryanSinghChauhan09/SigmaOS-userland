@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-userland
-- **Description:** SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived)
+- **Description:** SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
 - **Implementation:** 959 shell script(s), ~104615 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 4

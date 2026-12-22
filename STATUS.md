@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution (Omarchy-derived)
+- **Description:** SigmaOS userland — the user-space layer of the sovereign, auditable Arch-based distribution
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `sigmaos-userland` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
