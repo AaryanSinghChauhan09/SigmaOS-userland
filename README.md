@@ -77,6 +77,11 @@ The manual lives in [`manual/`](manual/), which is its authoritative source.
 
 GPL-3.0-or-later — see [LICENSE](LICENSE). SigmaOS userland derives from the MIT-licensed Omarchy project; that attribution is retained.
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
