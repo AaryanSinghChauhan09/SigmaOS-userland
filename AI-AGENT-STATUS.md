@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** 959 shell script(s), ~104616 LOC
 - **Language:** shell · **Maturity:** implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 4
-- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
-- **Working tree:** 3 uncommitted change(s)
+- **Last commit:** docs: align README license with GPL-3.0-or-later LICENSE (2026-12-23)
+- **Working tree:** clean
 
 ## Connection status
 
