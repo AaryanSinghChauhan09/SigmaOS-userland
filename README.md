@@ -75,7 +75,7 @@ The manual lives in [`manual/`](manual/), which is its authoritative source.
 
 ## License
 
-Omarchy is released under the [MIT License](https://opensource.org/licenses/MIT).
+GPL-3.0-or-later — see [LICENSE](LICENSE). SigmaOS userland derives from the MIT-licensed Omarchy project; that attribution is retained.
 
 ## See Also
 
