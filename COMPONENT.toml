@@ -16,4 +16,4 @@ provides = ["sigmaos-userland"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
